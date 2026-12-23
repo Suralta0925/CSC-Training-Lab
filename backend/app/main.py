@@ -1,6 +1,9 @@
 from contextlib import asynccontextmanager
 
-from fastapi import FastAPI
+from pathlib import Path
+
+from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
 
 from app.api.routes import catalog, exam, system
 from app.core import config
@@ -31,7 +34,28 @@ def create_app() -> FastAPI:
     app.include_router(system.router)
     app.include_router(catalog.router)
     app.include_router(exam.router)
+    _serve_frontend(app)
     return app
+
+
+def frontend_dist() -> Path:
+    return Path(__file__).resolve().parents[2] / "frontend" / "dist"
+
+
+def _serve_frontend(app: FastAPI) -> None:
+    """Serve the built React app (with SPA fallback) when frontend/dist exists."""
+    dist = frontend_dist()
+    if not (dist / "index.html").is_file():
+        return
+
+    @app.get("/{path:path}", include_in_schema=False)
+    def spa(path: str):
+        if path.startswith("api/"):
+            raise HTTPException(404, "Not found")
+        target = (dist / path).resolve()
+        if path and target.is_file() and dist.resolve() in target.parents:
+            return FileResponse(target)
+        return FileResponse(dist / "index.html")
 
 
 app = create_app()

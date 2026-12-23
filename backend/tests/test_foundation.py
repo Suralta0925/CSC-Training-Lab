@@ -87,3 +87,19 @@ def test_upgrade_from_v1_keeps_existing_rows(data_dir):
         row = c.execute(text("SELECT attempts, correct, streak, first_ok, difficulty FROM question_stats")).one()
     assert tuple(row) == (4, 3, 2, 0, 1)
     assert any("before_migration" in b["name"] for b in backup.list_backups())
+
+
+def test_spa_fallback_and_api_404(client, tmp_path, monkeypatch):
+    from fastapi.testclient import TestClient
+    from app import main
+    (tmp_path / "assets").mkdir()
+    (tmp_path / "index.html").write_text("<html>app</html>")
+    (tmp_path / "assets" / "a.js").write_text("x=1")
+    monkeypatch.setattr(main, "frontend_dist", lambda: tmp_path)
+    with TestClient(main.create_app()) as c:
+        assert c.get("/").text == "<html>app</html>"
+        assert c.get("/practice/deep/link").text == "<html>app</html>"
+        assert c.get("/assets/a.js").text == "x=1"
+        assert c.get("/api/nope").status_code == 404
+        assert c.get("/../../etc/passwd").text == "<html>app</html>"
+        assert c.get("/api/health").json()["status"] == "ok"

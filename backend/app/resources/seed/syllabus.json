@@ -1,0 +1,3341 @@
+[
+ {
+  "code": "A",
+  "name": "Verbal Ability",
+  "description": "English and Filipino vocabulary, grammar, sentence construction, language comprehension, and understanding written information.",
+  "leaves": [
+   {
+    "key": "A1/Synonyms",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": null,
+    "name": "Synonyms"
+   },
+   {
+    "key": "A1/Antonyms",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": null,
+    "name": "Antonyms"
+   },
+   {
+    "key": "A1/Homonyms",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": null,
+    "name": "Homonyms"
+   },
+   {
+    "key": "A1/Homophones",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": null,
+    "name": "Homophones"
+   },
+   {
+    "key": "A1/Context clues/Definition clues",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": "Context clues",
+    "name": "Definition clues"
+   },
+   {
+    "key": "A1/Context clues/Synonym clues",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": "Context clues",
+    "name": "Synonym clues"
+   },
+   {
+    "key": "A1/Context clues/Antonym clues",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": "Context clues",
+    "name": "Antonym clues"
+   },
+   {
+    "key": "A1/Context clues/Example clues",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": "Context clues",
+    "name": "Example clues"
+   },
+   {
+    "key": "A1/Context clues/Inference clues",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": "Context clues",
+    "name": "Inference clues"
+   },
+   {
+    "key": "A1/Word knowledge/Denotation and connotation",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": "Word knowledge",
+    "name": "Denotation and connotation"
+   },
+   {
+    "key": "A1/Word knowledge/Idiomatic expressions",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": "Word knowledge",
+    "name": "Idiomatic expressions"
+   },
+   {
+    "key": "A1/Word knowledge/Commonly confused words",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": "Word knowledge",
+    "name": "Commonly confused words"
+   },
+   {
+    "key": "A1/Word knowledge/Prefixes and suffixes",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": "Word knowledge",
+    "name": "Prefixes and suffixes"
+   },
+   {
+    "key": "A1/Word knowledge/Root words",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": "Word knowledge",
+    "name": "Root words"
+   },
+   {
+    "key": "A1/Word knowledge/Figurative language",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": "Word knowledge",
+    "name": "Figurative language"
+   },
+   {
+    "key": "A1/Word knowledge/Filipino vocabulary and word meanings",
+    "topic_code": "A1",
+    "topic_name": "Vocabulary and Word Meaning",
+    "group": "Word knowledge",
+    "name": "Filipino vocabulary and word meanings"
+   },
+   {
+    "key": "A2/Contextual vocabulary",
+    "topic_code": "A2",
+    "topic_name": "Sentence Completion",
+    "group": null,
+    "name": "Contextual vocabulary"
+   },
+   {
+    "key": "A2/Subject-verb agreement",
+    "topic_code": "A2",
+    "topic_name": "Sentence Completion",
+    "group": null,
+    "name": "Subject-verb agreement"
+   },
+   {
+    "key": "A2/Verb tense consistency",
+    "topic_code": "A2",
+    "topic_name": "Sentence Completion",
+    "group": null,
+    "name": "Verb tense consistency"
+   },
+   {
+    "key": "A2/Pronoun agreement",
+    "topic_code": "A2",
+    "topic_name": "Sentence Completion",
+    "group": null,
+    "name": "Pronoun agreement"
+   },
+   {
+    "key": "A2/Prepositions",
+    "topic_code": "A2",
+    "topic_name": "Sentence Completion",
+    "group": null,
+    "name": "Prepositions"
+   },
+   {
+    "key": "A2/Articles",
+    "topic_code": "A2",
+    "topic_name": "Sentence Completion",
+    "group": null,
+    "name": "Articles"
+   },
+   {
+    "key": "A2/Conjunctions",
+    "topic_code": "A2",
+    "topic_name": "Sentence Completion",
+    "group": null,
+    "name": "Conjunctions"
+   },
+   {
+    "key": "A2/Transitional words",
+    "topic_code": "A2",
+    "topic_name": "Sentence Completion",
+    "group": null,
+    "name": "Transitional words"
+   },
+   {
+    "key": "A2/Parallel structure",
+    "topic_code": "A2",
+    "topic_name": "Sentence Completion",
+    "group": null,
+    "name": "Parallel structure"
+   },
+   {
+    "key": "A2/Logical sentence relationships",
+    "topic_code": "A2",
+    "topic_name": "Sentence Completion",
+    "group": null,
+    "name": "Logical sentence relationships"
+   },
+   {
+    "key": "A3/Subject-verb agreement errors",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Subject-verb agreement errors"
+   },
+   {
+    "key": "A3/Pronoun reference errors",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Pronoun reference errors"
+   },
+   {
+    "key": "A3/Incorrect verb tenses",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Incorrect verb tenses"
+   },
+   {
+    "key": "A3/Incorrect preposition usage",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Incorrect preposition usage"
+   },
+   {
+    "key": "A3/Incorrect article usage",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Incorrect article usage"
+   },
+   {
+    "key": "A3/Faulty parallelism",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Faulty parallelism"
+   },
+   {
+    "key": "A3/Misplaced modifiers",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Misplaced modifiers"
+   },
+   {
+    "key": "A3/Dangling modifiers",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Dangling modifiers"
+   },
+   {
+    "key": "A3/Double negatives",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Double negatives"
+   },
+   {
+    "key": "A3/Redundancy",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Redundancy"
+   },
+   {
+    "key": "A3/Incorrect word forms",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Incorrect word forms"
+   },
+   {
+    "key": "A3/Sentence fragments",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Sentence fragments"
+   },
+   {
+    "key": "A3/Run-on sentences",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Run-on sentences"
+   },
+   {
+    "key": "A3/Punctuation",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Punctuation"
+   },
+   {
+    "key": "A3/Capitalization",
+    "topic_code": "A3",
+    "topic_name": "Error Recognition",
+    "group": null,
+    "name": "Capitalization"
+   },
+   {
+    "key": "A4/Subject and predicate",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Subject and predicate"
+   },
+   {
+    "key": "A4/Simple sentences",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Simple sentences"
+   },
+   {
+    "key": "A4/Compound sentences",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Compound sentences"
+   },
+   {
+    "key": "A4/Complex sentences",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Complex sentences"
+   },
+   {
+    "key": "A4/Compound-complex sentences",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Compound-complex sentences"
+   },
+   {
+    "key": "A4/Independent clauses",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Independent clauses"
+   },
+   {
+    "key": "A4/Dependent clauses",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Dependent clauses"
+   },
+   {
+    "key": "A4/Phrase identification",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Phrase identification"
+   },
+   {
+    "key": "A4/Active and passive voice",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Active and passive voice"
+   },
+   {
+    "key": "A4/Direct and indirect speech",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Direct and indirect speech"
+   },
+   {
+    "key": "A4/Parallel sentence construction",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Parallel sentence construction"
+   },
+   {
+    "key": "A4/Sentence transformation",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Sentence transformation"
+   },
+   {
+    "key": "A4/Logical arrangement of sentence components",
+    "topic_code": "A4",
+    "topic_name": "Sentence Structure",
+    "group": null,
+    "name": "Logical arrangement of sentence components"
+   },
+   {
+    "key": "A5/Topic sentences",
+    "topic_code": "A5",
+    "topic_name": "Paragraph Organization",
+    "group": null,
+    "name": "Topic sentences"
+   },
+   {
+    "key": "A5/Supporting details",
+    "topic_code": "A5",
+    "topic_name": "Paragraph Organization",
+    "group": null,
+    "name": "Supporting details"
+   },
+   {
+    "key": "A5/Concluding sentences",
+    "topic_code": "A5",
+    "topic_name": "Paragraph Organization",
+    "group": null,
+    "name": "Concluding sentences"
+   },
+   {
+    "key": "A5/Chronological organization",
+    "topic_code": "A5",
+    "topic_name": "Paragraph Organization",
+    "group": null,
+    "name": "Chronological organization"
+   },
+   {
+    "key": "A5/Spatial organization",
+    "topic_code": "A5",
+    "topic_name": "Paragraph Organization",
+    "group": null,
+    "name": "Spatial organization"
+   },
+   {
+    "key": "A5/Order of importance",
+    "topic_code": "A5",
+    "topic_name": "Paragraph Organization",
+    "group": null,
+    "name": "Order of importance"
+   },
+   {
+    "key": "A5/Cause-and-effect organization",
+    "topic_code": "A5",
+    "topic_name": "Paragraph Organization",
+    "group": null,
+    "name": "Cause-and-effect organization"
+   },
+   {
+    "key": "A5/Compare-and-contrast organization",
+    "topic_code": "A5",
+    "topic_name": "Paragraph Organization",
+    "group": null,
+    "name": "Compare-and-contrast organization"
+   },
+   {
+    "key": "A5/Problem-and-solution organization",
+    "topic_code": "A5",
+    "topic_name": "Paragraph Organization",
+    "group": null,
+    "name": "Problem-and-solution organization"
+   },
+   {
+    "key": "A5/Identifying irrelevant sentences",
+    "topic_code": "A5",
+    "topic_name": "Paragraph Organization",
+    "group": null,
+    "name": "Identifying irrelevant sentences"
+   },
+   {
+    "key": "A5/Sentence sequencing",
+    "topic_code": "A5",
+    "topic_name": "Paragraph Organization",
+    "group": null,
+    "name": "Sentence sequencing"
+   },
+   {
+    "key": "A5/Paragraph coherence and cohesion",
+    "topic_code": "A5",
+    "topic_name": "Paragraph Organization",
+    "group": null,
+    "name": "Paragraph coherence and cohesion"
+   },
+   {
+    "key": "A6/Main idea identification",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Main idea identification"
+   },
+   {
+    "key": "A6/Supporting details",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Supporting details"
+   },
+   {
+    "key": "A6/Explicit information",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Explicit information"
+   },
+   {
+    "key": "A6/Implied information",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Implied information"
+   },
+   {
+    "key": "A6/Making inferences",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Making inferences"
+   },
+   {
+    "key": "A6/Drawing conclusions",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Drawing conclusions"
+   },
+   {
+    "key": "A6/Author's purpose",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Author's purpose"
+   },
+   {
+    "key": "A6/Author's tone and attitude",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Author's tone and attitude"
+   },
+   {
+    "key": "A6/Fact versus opinion",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Fact versus opinion"
+   },
+   {
+    "key": "A6/Cause and effect",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Cause and effect"
+   },
+   {
+    "key": "A6/Contextual vocabulary",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Contextual vocabulary"
+   },
+   {
+    "key": "A6/Identifying the best title",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Identifying the best title"
+   },
+   {
+    "key": "A6/Evaluating arguments",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Evaluating arguments"
+   },
+   {
+    "key": "A6/English reading comprehension",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "English reading comprehension"
+   },
+   {
+    "key": "A6/Filipino reading comprehension",
+    "topic_code": "A6",
+    "topic_name": "Reading Comprehension",
+    "group": null,
+    "name": "Filipino reading comprehension"
+   }
+  ]
+ },
+ {
+  "code": "B",
+  "name": "Numerical Ability",
+  "description": "Mathematical knowledge, arithmetic fluency, number patterns, and problem solving.",
+  "leaves": [
+   {
+    "key": "B1/Fundamental operations/Addition",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fundamental operations",
+    "name": "Addition"
+   },
+   {
+    "key": "B1/Fundamental operations/Subtraction",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fundamental operations",
+    "name": "Subtraction"
+   },
+   {
+    "key": "B1/Fundamental operations/Multiplication",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fundamental operations",
+    "name": "Multiplication"
+   },
+   {
+    "key": "B1/Fundamental operations/Division",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fundamental operations",
+    "name": "Division"
+   },
+   {
+    "key": "B1/Fundamental operations/Order of operations (PEMDAS)",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fundamental operations",
+    "name": "Order of operations (PEMDAS)"
+   },
+   {
+    "key": "B1/Number systems/Natural numbers",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Number systems",
+    "name": "Natural numbers"
+   },
+   {
+    "key": "B1/Number systems/Whole numbers",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Number systems",
+    "name": "Whole numbers"
+   },
+   {
+    "key": "B1/Number systems/Integers",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Number systems",
+    "name": "Integers"
+   },
+   {
+    "key": "B1/Number systems/Rational numbers",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Number systems",
+    "name": "Rational numbers"
+   },
+   {
+    "key": "B1/Number systems/Irrational numbers",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Number systems",
+    "name": "Irrational numbers"
+   },
+   {
+    "key": "B1/Number systems/Real numbers",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Number systems",
+    "name": "Real numbers"
+   },
+   {
+    "key": "B1/Fractions/Proper fractions",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fractions",
+    "name": "Proper fractions"
+   },
+   {
+    "key": "B1/Fractions/Improper fractions",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fractions",
+    "name": "Improper fractions"
+   },
+   {
+    "key": "B1/Fractions/Mixed numbers",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fractions",
+    "name": "Mixed numbers"
+   },
+   {
+    "key": "B1/Fractions/Simplifying fractions",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fractions",
+    "name": "Simplifying fractions"
+   },
+   {
+    "key": "B1/Fractions/Equivalent fractions",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fractions",
+    "name": "Equivalent fractions"
+   },
+   {
+    "key": "B1/Fractions/Comparing fractions",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fractions",
+    "name": "Comparing fractions"
+   },
+   {
+    "key": "B1/Fractions/Addition and subtraction of fractions",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fractions",
+    "name": "Addition and subtraction of fractions"
+   },
+   {
+    "key": "B1/Fractions/Multiplication and division of fractions",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fractions",
+    "name": "Multiplication and division of fractions"
+   },
+   {
+    "key": "B1/Fractions/Converting fractions to decimals",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Fractions",
+    "name": "Converting fractions to decimals"
+   },
+   {
+    "key": "B1/Decimals/Decimal place values",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Decimals",
+    "name": "Decimal place values"
+   },
+   {
+    "key": "B1/Decimals/Decimal operations",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Decimals",
+    "name": "Decimal operations"
+   },
+   {
+    "key": "B1/Decimals/Rounding",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Decimals",
+    "name": "Rounding"
+   },
+   {
+    "key": "B1/Decimals/Decimal-to-fraction conversion",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Decimals",
+    "name": "Decimal-to-fraction conversion"
+   },
+   {
+    "key": "B1/Decimals/Comparing decimal values",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Decimals",
+    "name": "Comparing decimal values"
+   },
+   {
+    "key": "B1/Percentages/Percentage, base, and rate",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Percentages",
+    "name": "Percentage, base, and rate"
+   },
+   {
+    "key": "B1/Percentages/Percentage increase and decrease",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Percentages",
+    "name": "Percentage increase and decrease"
+   },
+   {
+    "key": "B1/Percentages/Percentage change",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Percentages",
+    "name": "Percentage change"
+   },
+   {
+    "key": "B1/Percentages/Discounts",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Percentages",
+    "name": "Discounts"
+   },
+   {
+    "key": "B1/Percentages/Markup and markdown",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Percentages",
+    "name": "Markup and markdown"
+   },
+   {
+    "key": "B1/Percentages/Commission",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Percentages",
+    "name": "Commission"
+   },
+   {
+    "key": "B1/Percentages/Tax calculations",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Percentages",
+    "name": "Tax calculations"
+   },
+   {
+    "key": "B1/Percentages/Simple interest",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Percentages",
+    "name": "Simple interest"
+   },
+   {
+    "key": "B1/Ratio and proportion/Simplifying ratios",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Ratio and proportion",
+    "name": "Simplifying ratios"
+   },
+   {
+    "key": "B1/Ratio and proportion/Equivalent ratios",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Ratio and proportion",
+    "name": "Equivalent ratios"
+   },
+   {
+    "key": "B1/Ratio and proportion/Direct proportion",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Ratio and proportion",
+    "name": "Direct proportion"
+   },
+   {
+    "key": "B1/Ratio and proportion/Inverse proportion",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Ratio and proportion",
+    "name": "Inverse proportion"
+   },
+   {
+    "key": "B1/Ratio and proportion/Sharing quantities proportionally",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Ratio and proportion",
+    "name": "Sharing quantities proportionally"
+   },
+   {
+    "key": "B1/Ratio and proportion/Unit rates",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Ratio and proportion",
+    "name": "Unit rates"
+   },
+   {
+    "key": "B1/Other arithmetic concepts/Factors and multiples",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Other arithmetic concepts",
+    "name": "Factors and multiples"
+   },
+   {
+    "key": "B1/Other arithmetic concepts/Prime and composite numbers",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Other arithmetic concepts",
+    "name": "Prime and composite numbers"
+   },
+   {
+    "key": "B1/Other arithmetic concepts/Divisibility rules",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Other arithmetic concepts",
+    "name": "Divisibility rules"
+   },
+   {
+    "key": "B1/Other arithmetic concepts/Greatest common divisor (GCD)",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Other arithmetic concepts",
+    "name": "Greatest common divisor (GCD)"
+   },
+   {
+    "key": "B1/Other arithmetic concepts/Least common multiple (LCM)",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Other arithmetic concepts",
+    "name": "Least common multiple (LCM)"
+   },
+   {
+    "key": "B1/Other arithmetic concepts/Exponents",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Other arithmetic concepts",
+    "name": "Exponents"
+   },
+   {
+    "key": "B1/Other arithmetic concepts/Square roots",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Other arithmetic concepts",
+    "name": "Square roots"
+   },
+   {
+    "key": "B1/Other arithmetic concepts/Signed-number operations",
+    "topic_code": "B1",
+    "topic_name": "Basic Arithmetic Operations",
+    "group": "Other arithmetic concepts",
+    "name": "Signed-number operations"
+   },
+   {
+    "key": "B2/Arithmetic sequences",
+    "topic_code": "B2",
+    "topic_name": "Number Sequences",
+    "group": null,
+    "name": "Arithmetic sequences"
+   },
+   {
+    "key": "B2/Geometric sequences",
+    "topic_code": "B2",
+    "topic_name": "Number Sequences",
+    "group": null,
+    "name": "Geometric sequences"
+   },
+   {
+    "key": "B2/Increasing patterns",
+    "topic_code": "B2",
+    "topic_name": "Number Sequences",
+    "group": null,
+    "name": "Increasing patterns"
+   },
+   {
+    "key": "B2/Decreasing patterns",
+    "topic_code": "B2",
+    "topic_name": "Number Sequences",
+    "group": null,
+    "name": "Decreasing patterns"
+   },
+   {
+    "key": "B2/Alternating sequences",
+    "topic_code": "B2",
+    "topic_name": "Number Sequences",
+    "group": null,
+    "name": "Alternating sequences"
+   },
+   {
+    "key": "B2/Missing-number problems",
+    "topic_code": "B2",
+    "topic_name": "Number Sequences",
+    "group": null,
+    "name": "Missing-number problems"
+   },
+   {
+    "key": "B2/Difference patterns",
+    "topic_code": "B2",
+    "topic_name": "Number Sequences",
+    "group": null,
+    "name": "Difference patterns"
+   },
+   {
+    "key": "B2/Second-difference patterns",
+    "topic_code": "B2",
+    "topic_name": "Number Sequences",
+    "group": null,
+    "name": "Second-difference patterns"
+   },
+   {
+    "key": "B2/Multiplication and division patterns",
+    "topic_code": "B2",
+    "topic_name": "Number Sequences",
+    "group": null,
+    "name": "Multiplication and division patterns"
+   },
+   {
+    "key": "B2/Combined operations",
+    "topic_code": "B2",
+    "topic_name": "Number Sequences",
+    "group": null,
+    "name": "Combined operations"
+   },
+   {
+    "key": "B2/Square and cube number patterns",
+    "topic_code": "B2",
+    "topic_name": "Number Sequences",
+    "group": null,
+    "name": "Square and cube number patterns"
+   },
+   {
+    "key": "B2/Fibonacci-type sequences",
+    "topic_code": "B2",
+    "topic_name": "Number Sequences",
+    "group": null,
+    "name": "Fibonacci-type sequences"
+   },
+   {
+    "key": "B3/Age problems/Present ages",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Age problems",
+    "name": "Present ages"
+   },
+   {
+    "key": "B3/Age problems/Past ages",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Age problems",
+    "name": "Past ages"
+   },
+   {
+    "key": "B3/Age problems/Future ages",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Age problems",
+    "name": "Future ages"
+   },
+   {
+    "key": "B3/Age problems/Age relationships",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Age problems",
+    "name": "Age relationships"
+   },
+   {
+    "key": "B3/Distance, rate, and time/Distance calculations",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Distance, rate, and time",
+    "name": "Distance calculations"
+   },
+   {
+    "key": "B3/Distance, rate, and time/Speed calculations",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Distance, rate, and time",
+    "name": "Speed calculations"
+   },
+   {
+    "key": "B3/Distance, rate, and time/Travel time",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Distance, rate, and time",
+    "name": "Travel time"
+   },
+   {
+    "key": "B3/Distance, rate, and time/Meeting problems",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Distance, rate, and time",
+    "name": "Meeting problems"
+   },
+   {
+    "key": "B3/Distance, rate, and time/Catching-up problems",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Distance, rate, and time",
+    "name": "Catching-up problems"
+   },
+   {
+    "key": "B3/Work problems/Individual work rates",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Work problems",
+    "name": "Individual work rates"
+   },
+   {
+    "key": "B3/Work problems/Combined work rates",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Work problems",
+    "name": "Combined work rates"
+   },
+   {
+    "key": "B3/Work problems/Time required to complete a task",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Work problems",
+    "name": "Time required to complete a task"
+   },
+   {
+    "key": "B3/Financial problems/Buying and selling",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Financial problems",
+    "name": "Buying and selling"
+   },
+   {
+    "key": "B3/Financial problems/Profit and loss",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Financial problems",
+    "name": "Profit and loss"
+   },
+   {
+    "key": "B3/Financial problems/Discounts",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Financial problems",
+    "name": "Discounts"
+   },
+   {
+    "key": "B3/Financial problems/Simple interest",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Financial problems",
+    "name": "Simple interest"
+   },
+   {
+    "key": "B3/Financial problems/Budget allocation",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Financial problems",
+    "name": "Budget allocation"
+   },
+   {
+    "key": "B3/Quantity problems/Ratio distribution",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Quantity problems",
+    "name": "Ratio distribution"
+   },
+   {
+    "key": "B3/Quantity problems/Mixtures",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Quantity problems",
+    "name": "Mixtures"
+   },
+   {
+    "key": "B3/Quantity problems/Average quantities",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Quantity problems",
+    "name": "Average quantities"
+   },
+   {
+    "key": "B3/Quantity problems/Unit conversion",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Quantity problems",
+    "name": "Unit conversion"
+   },
+   {
+    "key": "B3/Basic algebra applications/Translating words into equations",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Basic algebra applications",
+    "name": "Translating words into equations"
+   },
+   {
+    "key": "B3/Basic algebra applications/One-variable equations",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Basic algebra applications",
+    "name": "One-variable equations"
+   },
+   {
+    "key": "B3/Basic algebra applications/Consecutive integers",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Basic algebra applications",
+    "name": "Consecutive integers"
+   },
+   {
+    "key": "B3/Basic algebra applications/Number relationships",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Basic algebra applications",
+    "name": "Number relationships"
+   },
+   {
+    "key": "B3/Basic algebra applications/Basic inequalities",
+    "topic_code": "B3",
+    "topic_name": "Mathematical Word Problems",
+    "group": "Basic algebra applications",
+    "name": "Basic inequalities"
+   }
+  ]
+ },
+ {
+  "code": "C",
+  "name": "Analytical Ability",
+  "description": "Logical reasoning, abstract thinking, interpretation, and examining information before reaching conclusions.",
+  "leaves": [
+   {
+    "key": "C1/Synonym relationships",
+    "topic_code": "C1",
+    "topic_name": "Word Analogy",
+    "group": null,
+    "name": "Synonym relationships"
+   },
+   {
+    "key": "C1/Antonym relationships",
+    "topic_code": "C1",
+    "topic_name": "Word Analogy",
+    "group": null,
+    "name": "Antonym relationships"
+   },
+   {
+    "key": "C1/Part-to-whole relationships",
+    "topic_code": "C1",
+    "topic_name": "Word Analogy",
+    "group": null,
+    "name": "Part-to-whole relationships"
+   },
+   {
+    "key": "C1/Whole-to-part relationships",
+    "topic_code": "C1",
+    "topic_name": "Word Analogy",
+    "group": null,
+    "name": "Whole-to-part relationships"
+   },
+   {
+    "key": "C1/Object-to-function relationships",
+    "topic_code": "C1",
+    "topic_name": "Word Analogy",
+    "group": null,
+    "name": "Object-to-function relationships"
+   },
+   {
+    "key": "C1/Cause-and-effect relationships",
+    "topic_code": "C1",
+    "topic_name": "Word Analogy",
+    "group": null,
+    "name": "Cause-and-effect relationships"
+   },
+   {
+    "key": "C1/Tool-to-user relationships",
+    "topic_code": "C1",
+    "topic_name": "Word Analogy",
+    "group": null,
+    "name": "Tool-to-user relationships"
+   },
+   {
+    "key": "C1/Category-to-example relationships",
+    "topic_code": "C1",
+    "topic_name": "Word Analogy",
+    "group": null,
+    "name": "Category-to-example relationships"
+   },
+   {
+    "key": "C1/Degree and intensity relationships",
+    "topic_code": "C1",
+    "topic_name": "Word Analogy",
+    "group": null,
+    "name": "Degree and intensity relationships"
+   },
+   {
+    "key": "C1/Worker-to-workplace relationships",
+    "topic_code": "C1",
+    "topic_name": "Word Analogy",
+    "group": null,
+    "name": "Worker-to-workplace relationships"
+   },
+   {
+    "key": "C1/Object-to-characteristic relationships",
+    "topic_code": "C1",
+    "topic_name": "Word Analogy",
+    "group": null,
+    "name": "Object-to-characteristic relationships"
+   },
+   {
+    "key": "C1/Sequence and order relationships",
+    "topic_code": "C1",
+    "topic_name": "Word Analogy",
+    "group": null,
+    "name": "Sequence and order relationships"
+   },
+   {
+    "key": "C2/Propositions/Statements and non-statements",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Propositions",
+    "name": "Statements and non-statements"
+   },
+   {
+    "key": "C2/Propositions/True and false propositions",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Propositions",
+    "name": "True and false propositions"
+   },
+   {
+    "key": "C2/Propositions/Simple propositions",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Propositions",
+    "name": "Simple propositions"
+   },
+   {
+    "key": "C2/Propositions/Compound propositions",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Propositions",
+    "name": "Compound propositions"
+   },
+   {
+    "key": "C2/Logical connectives/AND (conjunction)",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Logical connectives",
+    "name": "AND (conjunction)"
+   },
+   {
+    "key": "C2/Logical connectives/OR (disjunction)",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Logical connectives",
+    "name": "OR (disjunction)"
+   },
+   {
+    "key": "C2/Logical connectives/NOT (negation)",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Logical connectives",
+    "name": "NOT (negation)"
+   },
+   {
+    "key": "C2/Logical connectives/IF-THEN (conditional)",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Logical connectives",
+    "name": "IF-THEN (conditional)"
+   },
+   {
+    "key": "C2/Logical connectives/IF AND ONLY IF (biconditional)",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Logical connectives",
+    "name": "IF AND ONLY IF (biconditional)"
+   },
+   {
+    "key": "C2/Truth tables/Negation",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Truth tables",
+    "name": "Negation"
+   },
+   {
+    "key": "C2/Truth tables/Conjunction",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Truth tables",
+    "name": "Conjunction"
+   },
+   {
+    "key": "C2/Truth tables/Disjunction",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Truth tables",
+    "name": "Disjunction"
+   },
+   {
+    "key": "C2/Truth tables/Conditional statements",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Truth tables",
+    "name": "Conditional statements"
+   },
+   {
+    "key": "C2/Truth tables/Biconditional statements",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Truth tables",
+    "name": "Biconditional statements"
+   },
+   {
+    "key": "C2/Logical equivalences/De Morgan's laws",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Logical equivalences",
+    "name": "De Morgan's laws"
+   },
+   {
+    "key": "C2/Logical equivalences/Double negation",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Logical equivalences",
+    "name": "Double negation"
+   },
+   {
+    "key": "C2/Logical equivalences/Conditional equivalence",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Logical equivalences",
+    "name": "Conditional equivalence"
+   },
+   {
+    "key": "C2/Logical equivalences/Contrapositive",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Logical equivalences",
+    "name": "Contrapositive"
+   },
+   {
+    "key": "C2/Logical equivalences/Converse and inverse",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Logical equivalences",
+    "name": "Converse and inverse"
+   },
+   {
+    "key": "C2/Argument validity/Valid and invalid arguments",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Argument validity",
+    "name": "Valid and invalid arguments"
+   },
+   {
+    "key": "C2/Argument validity/Premises and conclusions",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Argument validity",
+    "name": "Premises and conclusions"
+   },
+   {
+    "key": "C2/Argument validity/Modus ponens",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Argument validity",
+    "name": "Modus ponens"
+   },
+   {
+    "key": "C2/Argument validity/Modus tollens",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Argument validity",
+    "name": "Modus tollens"
+   },
+   {
+    "key": "C2/Argument validity/Syllogisms",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Argument validity",
+    "name": "Syllogisms"
+   },
+   {
+    "key": "C2/Argument validity/Logical fallacies",
+    "topic_code": "C2",
+    "topic_name": "Symbolic Logic",
+    "group": "Argument validity",
+    "name": "Logical fallacies"
+   },
+   {
+    "key": "C3/Shape sequences",
+    "topic_code": "C3",
+    "topic_name": "Abstract Reasoning",
+    "group": null,
+    "name": "Shape sequences"
+   },
+   {
+    "key": "C3/Pattern recognition",
+    "topic_code": "C3",
+    "topic_name": "Abstract Reasoning",
+    "group": null,
+    "name": "Pattern recognition"
+   },
+   {
+    "key": "C3/Missing figures",
+    "topic_code": "C3",
+    "topic_name": "Abstract Reasoning",
+    "group": null,
+    "name": "Missing figures"
+   },
+   {
+    "key": "C3/Figure classification",
+    "topic_code": "C3",
+    "topic_name": "Abstract Reasoning",
+    "group": null,
+    "name": "Figure classification"
+   },
+   {
+    "key": "C3/Figure analogy",
+    "topic_code": "C3",
+    "topic_name": "Abstract Reasoning",
+    "group": null,
+    "name": "Figure analogy"
+   },
+   {
+    "key": "C3/Rotations",
+    "topic_code": "C3",
+    "topic_name": "Abstract Reasoning",
+    "group": null,
+    "name": "Rotations"
+   },
+   {
+    "key": "C3/Reflections",
+    "topic_code": "C3",
+    "topic_name": "Abstract Reasoning",
+    "group": null,
+    "name": "Reflections"
+   },
+   {
+    "key": "C3/Symmetry",
+    "topic_code": "C3",
+    "topic_name": "Abstract Reasoning",
+    "group": null,
+    "name": "Symmetry"
+   },
+   {
+    "key": "C3/Spatial relationships",
+    "topic_code": "C3",
+    "topic_name": "Abstract Reasoning",
+    "group": null,
+    "name": "Spatial relationships"
+   },
+   {
+    "key": "C3/Visual transformations",
+    "topic_code": "C3",
+    "topic_name": "Abstract Reasoning",
+    "group": null,
+    "name": "Visual transformations"
+   },
+   {
+    "key": "C3/Number and symbol patterns",
+    "topic_code": "C3",
+    "topic_name": "Abstract Reasoning",
+    "group": null,
+    "name": "Number and symbol patterns"
+   },
+   {
+    "key": "C3/Odd-one-out problems",
+    "topic_code": "C3",
+    "topic_name": "Abstract Reasoning",
+    "group": null,
+    "name": "Odd-one-out problems"
+   },
+   {
+    "key": "C4/Explicit versus implicit statements",
+    "topic_code": "C4",
+    "topic_name": "Identifying Assumptions",
+    "group": null,
+    "name": "Explicit versus implicit statements"
+   },
+   {
+    "key": "C4/Unstated assumptions",
+    "topic_code": "C4",
+    "topic_name": "Identifying Assumptions",
+    "group": null,
+    "name": "Unstated assumptions"
+   },
+   {
+    "key": "C4/Necessary assumptions",
+    "topic_code": "C4",
+    "topic_name": "Identifying Assumptions",
+    "group": null,
+    "name": "Necessary assumptions"
+   },
+   {
+    "key": "C4/Sufficient assumptions",
+    "topic_code": "C4",
+    "topic_name": "Identifying Assumptions",
+    "group": null,
+    "name": "Sufficient assumptions"
+   },
+   {
+    "key": "C4/Evaluating arguments",
+    "topic_code": "C4",
+    "topic_name": "Identifying Assumptions",
+    "group": null,
+    "name": "Evaluating arguments"
+   },
+   {
+    "key": "C4/Distinguishing evidence from assumptions",
+    "topic_code": "C4",
+    "topic_name": "Identifying Assumptions",
+    "group": null,
+    "name": "Distinguishing evidence from assumptions"
+   },
+   {
+    "key": "C4/Identifying unsupported claims",
+    "topic_code": "C4",
+    "topic_name": "Identifying Assumptions",
+    "group": null,
+    "name": "Identifying unsupported claims"
+   },
+   {
+    "key": "C4/Recognizing hidden premises",
+    "topic_code": "C4",
+    "topic_name": "Identifying Assumptions",
+    "group": null,
+    "name": "Recognizing hidden premises"
+   },
+   {
+    "key": "C5/Deductive reasoning",
+    "topic_code": "C5",
+    "topic_name": "Drawing Conclusions",
+    "group": null,
+    "name": "Deductive reasoning"
+   },
+   {
+    "key": "C5/Inductive reasoning",
+    "topic_code": "C5",
+    "topic_name": "Drawing Conclusions",
+    "group": null,
+    "name": "Inductive reasoning"
+   },
+   {
+    "key": "C5/Inference",
+    "topic_code": "C5",
+    "topic_name": "Drawing Conclusions",
+    "group": null,
+    "name": "Inference"
+   },
+   {
+    "key": "C5/Logical deductions",
+    "topic_code": "C5",
+    "topic_name": "Drawing Conclusions",
+    "group": null,
+    "name": "Logical deductions"
+   },
+   {
+    "key": "C5/Syllogistic reasoning",
+    "topic_code": "C5",
+    "topic_name": "Drawing Conclusions",
+    "group": null,
+    "name": "Syllogistic reasoning"
+   },
+   {
+    "key": "C5/Conditional reasoning",
+    "topic_code": "C5",
+    "topic_name": "Drawing Conclusions",
+    "group": null,
+    "name": "Conditional reasoning"
+   },
+   {
+    "key": "C5/Cause-and-effect conclusions",
+    "topic_code": "C5",
+    "topic_name": "Drawing Conclusions",
+    "group": null,
+    "name": "Cause-and-effect conclusions"
+   },
+   {
+    "key": "C5/Identifying conclusions supported by evidence",
+    "topic_code": "C5",
+    "topic_name": "Drawing Conclusions",
+    "group": null,
+    "name": "Identifying conclusions supported by evidence"
+   },
+   {
+    "key": "C5/Identifying conclusions that cannot be established",
+    "topic_code": "C5",
+    "topic_name": "Drawing Conclusions",
+    "group": null,
+    "name": "Identifying conclusions that cannot be established"
+   },
+   {
+    "key": "C6/Tables/Reading tabular information",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Tables",
+    "name": "Reading tabular information"
+   },
+   {
+    "key": "C6/Tables/Comparing values",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Tables",
+    "name": "Comparing values"
+   },
+   {
+    "key": "C6/Tables/Highest and lowest values",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Tables",
+    "name": "Highest and lowest values"
+   },
+   {
+    "key": "C6/Tables/Calculating differences",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Tables",
+    "name": "Calculating differences"
+   },
+   {
+    "key": "C6/Tables/Calculating percentages",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Tables",
+    "name": "Calculating percentages"
+   },
+   {
+    "key": "C6/Graphs/Bar graphs",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Graphs",
+    "name": "Bar graphs"
+   },
+   {
+    "key": "C6/Graphs/Line graphs",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Graphs",
+    "name": "Line graphs"
+   },
+   {
+    "key": "C6/Graphs/Pie charts",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Graphs",
+    "name": "Pie charts"
+   },
+   {
+    "key": "C6/Graphs/Histograms",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Graphs",
+    "name": "Histograms"
+   },
+   {
+    "key": "C6/Graphs/Pictographs",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Graphs",
+    "name": "Pictographs"
+   },
+   {
+    "key": "C6/Statistical interpretation/Mean",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Statistical interpretation",
+    "name": "Mean"
+   },
+   {
+    "key": "C6/Statistical interpretation/Median",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Statistical interpretation",
+    "name": "Median"
+   },
+   {
+    "key": "C6/Statistical interpretation/Mode",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Statistical interpretation",
+    "name": "Mode"
+   },
+   {
+    "key": "C6/Statistical interpretation/Range",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Statistical interpretation",
+    "name": "Range"
+   },
+   {
+    "key": "C6/Statistical interpretation/Percentage distribution",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Statistical interpretation",
+    "name": "Percentage distribution"
+   },
+   {
+    "key": "C6/Statistical interpretation/Trends and patterns",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Statistical interpretation",
+    "name": "Trends and patterns"
+   },
+   {
+    "key": "C6/Statistical interpretation/Comparing datasets",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Statistical interpretation",
+    "name": "Comparing datasets"
+   },
+   {
+    "key": "C6/Applied interpretation/Growth and decline",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Applied interpretation",
+    "name": "Growth and decline"
+   },
+   {
+    "key": "C6/Applied interpretation/Year-to-year comparisons",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Applied interpretation",
+    "name": "Year-to-year comparisons"
+   },
+   {
+    "key": "C6/Applied interpretation/Ratios from datasets",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Applied interpretation",
+    "name": "Ratios from datasets"
+   },
+   {
+    "key": "C6/Applied interpretation/Misleading interpretations",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Applied interpretation",
+    "name": "Misleading interpretations"
+   },
+   {
+    "key": "C6/Applied interpretation/Drawing conclusions from multiple data sources",
+    "topic_code": "C6",
+    "topic_name": "Data Interpretation",
+    "group": "Applied interpretation",
+    "name": "Drawing conclusions from multiple data sources"
+   }
+  ]
+ },
+ {
+  "code": "D",
+  "name": "General Information",
+  "description": "Philippine Constitution, public service ethics (RA 6713), peace and human rights, and environmental management and protection.",
+  "leaves": [
+   {
+    "key": "D1/Fundamental principles/Nature of the Philippine State",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Fundamental principles",
+    "name": "Nature of the Philippine State"
+   },
+   {
+    "key": "D1/Fundamental principles/Sovereignty of the people",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Fundamental principles",
+    "name": "Sovereignty of the people"
+   },
+   {
+    "key": "D1/Fundamental principles/Republican and democratic principles",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Fundamental principles",
+    "name": "Republican and democratic principles"
+   },
+   {
+    "key": "D1/Fundamental principles/Civilian supremacy over the military",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Fundamental principles",
+    "name": "Civilian supremacy over the military"
+   },
+   {
+    "key": "D1/Fundamental principles/Separation of Church and State",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Fundamental principles",
+    "name": "Separation of Church and State"
+   },
+   {
+    "key": "D1/Fundamental principles/National territory",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Fundamental principles",
+    "name": "National territory"
+   },
+   {
+    "key": "D1/Fundamental principles/Public accountability",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Fundamental principles",
+    "name": "Public accountability"
+   },
+   {
+    "key": "D1/Legislative Branch/Congress of the Philippines",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Legislative Branch",
+    "name": "Congress of the Philippines"
+   },
+   {
+    "key": "D1/Legislative Branch/Senate",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Legislative Branch",
+    "name": "Senate"
+   },
+   {
+    "key": "D1/Legislative Branch/House of Representatives",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Legislative Branch",
+    "name": "House of Representatives"
+   },
+   {
+    "key": "D1/Legislative Branch/Qualifications of senators and representatives",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Legislative Branch",
+    "name": "Qualifications of senators and representatives"
+   },
+   {
+    "key": "D1/Legislative Branch/Legislative powers",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Legislative Branch",
+    "name": "Legislative powers"
+   },
+   {
+    "key": "D1/Legislative Branch/Lawmaking process",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Legislative Branch",
+    "name": "Lawmaking process"
+   },
+   {
+    "key": "D1/Legislative Branch/Impeachment powers",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Legislative Branch",
+    "name": "Impeachment powers"
+   },
+   {
+    "key": "D1/Legislative Branch/Congressional investigations",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Legislative Branch",
+    "name": "Congressional investigations"
+   },
+   {
+    "key": "D1/Executive Branch/President and Vice President",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Executive Branch",
+    "name": "President and Vice President"
+   },
+   {
+    "key": "D1/Executive Branch/Qualifications and terms of office",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Executive Branch",
+    "name": "Qualifications and terms of office"
+   },
+   {
+    "key": "D1/Executive Branch/Powers of the President",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Executive Branch",
+    "name": "Powers of the President"
+   },
+   {
+    "key": "D1/Executive Branch/Executive departments",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Executive Branch",
+    "name": "Executive departments"
+   },
+   {
+    "key": "D1/Executive Branch/Appointment powers",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Executive Branch",
+    "name": "Appointment powers"
+   },
+   {
+    "key": "D1/Executive Branch/Veto powers",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Executive Branch",
+    "name": "Veto powers"
+   },
+   {
+    "key": "D1/Executive Branch/Commander-in-Chief powers",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Executive Branch",
+    "name": "Commander-in-Chief powers"
+   },
+   {
+    "key": "D1/Executive Branch/Pardoning powers",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Executive Branch",
+    "name": "Pardoning powers"
+   },
+   {
+    "key": "D1/Judicial Branch/Supreme Court",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Judicial Branch",
+    "name": "Supreme Court"
+   },
+   {
+    "key": "D1/Judicial Branch/Lower courts",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Judicial Branch",
+    "name": "Lower courts"
+   },
+   {
+    "key": "D1/Judicial Branch/Judicial power",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Judicial Branch",
+    "name": "Judicial power"
+   },
+   {
+    "key": "D1/Judicial Branch/Judicial review",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Judicial Branch",
+    "name": "Judicial review"
+   },
+   {
+    "key": "D1/Judicial Branch/Qualifications of justices",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Judicial Branch",
+    "name": "Qualifications of justices"
+   },
+   {
+    "key": "D1/Judicial Branch/Independence of the judiciary",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Judicial Branch",
+    "name": "Independence of the judiciary"
+   },
+   {
+    "key": "D1/Judicial Branch/Constitutional interpretation",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Judicial Branch",
+    "name": "Constitutional interpretation"
+   },
+   {
+    "key": "D1/Constitutional Commissions/Civil Service Commission (CSC)",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Constitutional Commissions",
+    "name": "Civil Service Commission (CSC)"
+   },
+   {
+    "key": "D1/Constitutional Commissions/Commission on Elections (COMELEC)",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Constitutional Commissions",
+    "name": "Commission on Elections (COMELEC)"
+   },
+   {
+    "key": "D1/Constitutional Commissions/Commission on Audit (COA)",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Constitutional Commissions",
+    "name": "Commission on Audit (COA)"
+   },
+   {
+    "key": "D1/Constitutional Commissions/Powers and responsibilities",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Constitutional Commissions",
+    "name": "Powers and responsibilities"
+   },
+   {
+    "key": "D1/Constitutional Commissions/Independence of constitutional commissions",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Constitutional Commissions",
+    "name": "Independence of constitutional commissions"
+   },
+   {
+    "key": "D1/Bill of Rights/Due process",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Due process"
+   },
+   {
+    "key": "D1/Bill of Rights/Equal protection",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Equal protection"
+   },
+   {
+    "key": "D1/Bill of Rights/Freedom of speech and expression",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Freedom of speech and expression"
+   },
+   {
+    "key": "D1/Bill of Rights/Freedom of religion",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Freedom of religion"
+   },
+   {
+    "key": "D1/Bill of Rights/Freedom of the press",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Freedom of the press"
+   },
+   {
+    "key": "D1/Bill of Rights/Right to privacy",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Right to privacy"
+   },
+   {
+    "key": "D1/Bill of Rights/Protection against unreasonable searches and seizures",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Protection against unreasonable searches and seizures"
+   },
+   {
+    "key": "D1/Bill of Rights/Right against self-incrimination",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Right against self-incrimination"
+   },
+   {
+    "key": "D1/Bill of Rights/Right to information",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Right to information"
+   },
+   {
+    "key": "D1/Bill of Rights/Right to peaceful assembly",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Right to peaceful assembly"
+   },
+   {
+    "key": "D1/Bill of Rights/Right to counsel",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Right to counsel"
+   },
+   {
+    "key": "D1/Bill of Rights/Rights of persons under investigation",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Rights of persons under investigation"
+   },
+   {
+    "key": "D1/Bill of Rights/Rights of the accused",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Rights of the accused"
+   },
+   {
+    "key": "D1/Bill of Rights/Double jeopardy",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Double jeopardy"
+   },
+   {
+    "key": "D1/Bill of Rights/Protection against cruel and unusual punishment",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Protection against cruel and unusual punishment"
+   },
+   {
+    "key": "D1/Bill of Rights/Writ of habeas corpus",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Bill of Rights",
+    "name": "Writ of habeas corpus"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article IV: Citizenship",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article IV: Citizenship"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article V: Suffrage",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article V: Suffrage"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article VI: Legislative Department",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article VI: Legislative Department"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article VII: Executive Department",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article VII: Executive Department"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article VIII: Judicial Department",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article VIII: Judicial Department"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article IX: Constitutional Commissions",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article IX: Constitutional Commissions"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article X: Local Government",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article X: Local Government"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article XI: Accountability of Public Officers",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article XI: Accountability of Public Officers"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article XII: National Economy and Patrimony",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article XII: National Economy and Patrimony"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article XIII: Social Justice and Human Rights",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article XIII: Social Justice and Human Rights"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article XIV: Education, Science, Technology, Arts, Culture and Sports",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article XIV: Education, Science, Technology, Arts, Culture and Sports"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article XV: The Family",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article XV: The Family"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article XVI: General Provisions",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article XVI: General Provisions"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article XVII: Amendments or Revisions",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article XVII: Amendments or Revisions"
+   },
+   {
+    "key": "D1/Other constitutional articles/Article XVIII: Transitory Provisions",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Other constitutional articles",
+    "name": "Article XVIII: Transitory Provisions"
+   },
+   {
+    "key": "D1/Government structure/National government",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Government structure",
+    "name": "National government"
+   },
+   {
+    "key": "D1/Government structure/Local government units",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Government structure",
+    "name": "Local government units"
+   },
+   {
+    "key": "D1/Government structure/Provinces",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Government structure",
+    "name": "Provinces"
+   },
+   {
+    "key": "D1/Government structure/Cities",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Government structure",
+    "name": "Cities"
+   },
+   {
+    "key": "D1/Government structure/Municipalities",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Government structure",
+    "name": "Municipalities"
+   },
+   {
+    "key": "D1/Government structure/Barangays",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Government structure",
+    "name": "Barangays"
+   },
+   {
+    "key": "D1/Government structure/Local chief executives",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Government structure",
+    "name": "Local chief executives"
+   },
+   {
+    "key": "D1/Government structure/Local legislative councils",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Government structure",
+    "name": "Local legislative councils"
+   },
+   {
+    "key": "D1/Government structure/Checks and balances",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Government structure",
+    "name": "Checks and balances"
+   },
+   {
+    "key": "D1/Government structure/Decentralization",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Government structure",
+    "name": "Decentralization"
+   },
+   {
+    "key": "D1/Government structure/Local autonomy",
+    "topic_code": "D1",
+    "topic_name": "Philippine Constitution",
+    "group": "Government structure",
+    "name": "Local autonomy"
+   },
+   {
+    "key": "D2/Fundamental duties/Commitment to public interest",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Fundamental duties",
+    "name": "Commitment to public interest"
+   },
+   {
+    "key": "D2/Fundamental duties/Professionalism",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Fundamental duties",
+    "name": "Professionalism"
+   },
+   {
+    "key": "D2/Fundamental duties/Justness and sincerity",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Fundamental duties",
+    "name": "Justness and sincerity"
+   },
+   {
+    "key": "D2/Fundamental duties/Political neutrality",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Fundamental duties",
+    "name": "Political neutrality"
+   },
+   {
+    "key": "D2/Fundamental duties/Responsiveness to the public",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Fundamental duties",
+    "name": "Responsiveness to the public"
+   },
+   {
+    "key": "D2/Fundamental duties/Nationalism and patriotism",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Fundamental duties",
+    "name": "Nationalism and patriotism"
+   },
+   {
+    "key": "D2/Fundamental duties/Commitment to democracy",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Fundamental duties",
+    "name": "Commitment to democracy"
+   },
+   {
+    "key": "D2/Fundamental duties/Simple living",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Fundamental duties",
+    "name": "Simple living"
+   },
+   {
+    "key": "D2/Ethical standards/Honesty",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Ethical standards",
+    "name": "Honesty"
+   },
+   {
+    "key": "D2/Ethical standards/Integrity",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Ethical standards",
+    "name": "Integrity"
+   },
+   {
+    "key": "D2/Ethical standards/Accountability",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Ethical standards",
+    "name": "Accountability"
+   },
+   {
+    "key": "D2/Ethical standards/Fairness",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Ethical standards",
+    "name": "Fairness"
+   },
+   {
+    "key": "D2/Ethical standards/Respect for citizens",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Ethical standards",
+    "name": "Respect for citizens"
+   },
+   {
+    "key": "D2/Ethical standards/Avoidance of conflicts of interest",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Ethical standards",
+    "name": "Avoidance of conflicts of interest"
+   },
+   {
+    "key": "D2/Prohibited acts and transactions/Conflict of financial and material interests",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Prohibited acts and transactions",
+    "name": "Conflict of financial and material interests"
+   },
+   {
+    "key": "D2/Prohibited acts and transactions/Prohibited financial transactions",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Prohibited acts and transactions",
+    "name": "Prohibited financial transactions"
+   },
+   {
+    "key": "D2/Prohibited acts and transactions/Solicitation or acceptance of gifts",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Prohibited acts and transactions",
+    "name": "Solicitation or acceptance of gifts"
+   },
+   {
+    "key": "D2/Prohibited acts and transactions/Misuse of confidential information",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Prohibited acts and transactions",
+    "name": "Misuse of confidential information"
+   },
+   {
+    "key": "D2/Prohibited acts and transactions/Restrictions on outside employment",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Prohibited acts and transactions",
+    "name": "Restrictions on outside employment"
+   },
+   {
+    "key": "D2/Prohibited acts and transactions/Improper disclosure of information",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Prohibited acts and transactions",
+    "name": "Improper disclosure of information"
+   },
+   {
+    "key": "D2/SALN/Purpose of SALN",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "SALN",
+    "name": "Purpose of SALN"
+   },
+   {
+    "key": "D2/SALN/Declaration of assets",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "SALN",
+    "name": "Declaration of assets"
+   },
+   {
+    "key": "D2/SALN/Declaration of liabilities",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "SALN",
+    "name": "Declaration of liabilities"
+   },
+   {
+    "key": "D2/SALN/Business interests",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "SALN",
+    "name": "Business interests"
+   },
+   {
+    "key": "D2/SALN/Financial connections",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "SALN",
+    "name": "Financial connections"
+   },
+   {
+    "key": "D2/SALN/Filing requirements and deadlines",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "SALN",
+    "name": "Filing requirements and deadlines"
+   },
+   {
+    "key": "D2/SALN/Public accessibility",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "SALN",
+    "name": "Public accessibility"
+   },
+   {
+    "key": "D2/Other provisions/Disclosure of personal interests",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Other provisions",
+    "name": "Disclosure of personal interests"
+   },
+   {
+    "key": "D2/Other provisions/Divestment",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Other provisions",
+    "name": "Divestment"
+   },
+   {
+    "key": "D2/Other provisions/Review and compliance procedures",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Other provisions",
+    "name": "Review and compliance procedures"
+   },
+   {
+    "key": "D2/Other provisions/Administrative sanctions",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Other provisions",
+    "name": "Administrative sanctions"
+   },
+   {
+    "key": "D2/Other provisions/Accountability of public officials",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Other provisions",
+    "name": "Accountability of public officials"
+   },
+   {
+    "key": "D2/Related public service concepts/Transparency",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Related public service concepts",
+    "name": "Transparency"
+   },
+   {
+    "key": "D2/Related public service concepts/Accountability",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Related public service concepts",
+    "name": "Accountability"
+   },
+   {
+    "key": "D2/Related public service concepts/Anti-corruption",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Related public service concepts",
+    "name": "Anti-corruption"
+   },
+   {
+    "key": "D2/Related public service concepts/Good governance",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Related public service concepts",
+    "name": "Good governance"
+   },
+   {
+    "key": "D2/Related public service concepts/Public trust",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Related public service concepts",
+    "name": "Public trust"
+   },
+   {
+    "key": "D2/Related public service concepts/Citizen-centered service",
+    "topic_code": "D2",
+    "topic_name": "Code of Conduct and Ethical Standards (RA 6713)",
+    "group": "Related public service concepts",
+    "name": "Citizen-centered service"
+   },
+   {
+    "key": "D3/Fundamental human rights/Definition of human rights",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Fundamental human rights",
+    "name": "Definition of human rights"
+   },
+   {
+    "key": "D3/Fundamental human rights/Universal human rights",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Fundamental human rights",
+    "name": "Universal human rights"
+   },
+   {
+    "key": "D3/Fundamental human rights/Civil rights",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Fundamental human rights",
+    "name": "Civil rights"
+   },
+   {
+    "key": "D3/Fundamental human rights/Political rights",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Fundamental human rights",
+    "name": "Political rights"
+   },
+   {
+    "key": "D3/Fundamental human rights/Economic rights",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Fundamental human rights",
+    "name": "Economic rights"
+   },
+   {
+    "key": "D3/Fundamental human rights/Social rights",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Fundamental human rights",
+    "name": "Social rights"
+   },
+   {
+    "key": "D3/Fundamental human rights/Cultural rights",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Fundamental human rights",
+    "name": "Cultural rights"
+   },
+   {
+    "key": "D3/Fundamental human rights/Collective rights",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Fundamental human rights",
+    "name": "Collective rights"
+   },
+   {
+    "key": "D3/International frameworks/Universal Declaration of Human Rights (UDHR)",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "International frameworks",
+    "name": "Universal Declaration of Human Rights (UDHR)"
+   },
+   {
+    "key": "D3/International frameworks/International Covenant on Civil and Political Rights (ICCPR)",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "International frameworks",
+    "name": "International Covenant on Civil and Political Rights (ICCPR)"
+   },
+   {
+    "key": "D3/International frameworks/International Covenant on Economic, Social and Cultural Rights (ICESCR)",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "International frameworks",
+    "name": "International Covenant on Economic, Social and Cultural Rights (ICESCR)"
+   },
+   {
+    "key": "D3/International frameworks/Convention on the Rights of the Child (CRC)",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "International frameworks",
+    "name": "Convention on the Rights of the Child (CRC)"
+   },
+   {
+    "key": "D3/International frameworks/Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW)",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "International frameworks",
+    "name": "Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW)"
+   },
+   {
+    "key": "D3/International frameworks/Convention on the Rights of Persons with Disabilities (CRPD)",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "International frameworks",
+    "name": "Convention on the Rights of Persons with Disabilities (CRPD)"
+   },
+   {
+    "key": "D3/Human rights in the Philippines/Commission on Human Rights (CHR)",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Human rights in the Philippines",
+    "name": "Commission on Human Rights (CHR)"
+   },
+   {
+    "key": "D3/Human rights in the Philippines/Constitutional protection of human rights",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Human rights in the Philippines",
+    "name": "Constitutional protection of human rights"
+   },
+   {
+    "key": "D3/Human rights in the Philippines/Rights of children",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Human rights in the Philippines",
+    "name": "Rights of children"
+   },
+   {
+    "key": "D3/Human rights in the Philippines/Rights of women",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Human rights in the Philippines",
+    "name": "Rights of women"
+   },
+   {
+    "key": "D3/Human rights in the Philippines/Rights of indigenous peoples",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Human rights in the Philippines",
+    "name": "Rights of indigenous peoples"
+   },
+   {
+    "key": "D3/Human rights in the Philippines/Rights of persons with disabilities",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Human rights in the Philippines",
+    "name": "Rights of persons with disabilities"
+   },
+   {
+    "key": "D3/Human rights in the Philippines/Rights of workers",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Human rights in the Philippines",
+    "name": "Rights of workers"
+   },
+   {
+    "key": "D3/Human rights in the Philippines/Rights of vulnerable sectors",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Human rights in the Philippines",
+    "name": "Rights of vulnerable sectors"
+   },
+   {
+    "key": "D3/Peace and conflict concepts/Definition of peace",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and conflict concepts",
+    "name": "Definition of peace"
+   },
+   {
+    "key": "D3/Peace and conflict concepts/Positive and negative peace",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and conflict concepts",
+    "name": "Positive and negative peace"
+   },
+   {
+    "key": "D3/Peace and conflict concepts/Conflict resolution",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and conflict concepts",
+    "name": "Conflict resolution"
+   },
+   {
+    "key": "D3/Peace and conflict concepts/Conflict prevention",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and conflict concepts",
+    "name": "Conflict prevention"
+   },
+   {
+    "key": "D3/Peace and conflict concepts/Mediation",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and conflict concepts",
+    "name": "Mediation"
+   },
+   {
+    "key": "D3/Peace and conflict concepts/Negotiation",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and conflict concepts",
+    "name": "Negotiation"
+   },
+   {
+    "key": "D3/Peace and conflict concepts/Reconciliation",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and conflict concepts",
+    "name": "Reconciliation"
+   },
+   {
+    "key": "D3/Peace and conflict concepts/Peacebuilding",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and conflict concepts",
+    "name": "Peacebuilding"
+   },
+   {
+    "key": "D3/Peace and conflict concepts/Dialogue and diplomacy",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and conflict concepts",
+    "name": "Dialogue and diplomacy"
+   },
+   {
+    "key": "D3/Peace and security issues/Armed conflict",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and security issues",
+    "name": "Armed conflict"
+   },
+   {
+    "key": "D3/Peace and security issues/Insurgency",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and security issues",
+    "name": "Insurgency"
+   },
+   {
+    "key": "D3/Peace and security issues/Terrorism",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and security issues",
+    "name": "Terrorism"
+   },
+   {
+    "key": "D3/Peace and security issues/Internal displacement",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and security issues",
+    "name": "Internal displacement"
+   },
+   {
+    "key": "D3/Peace and security issues/Social inequality",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and security issues",
+    "name": "Social inequality"
+   },
+   {
+    "key": "D3/Peace and security issues/Religious and cultural discrimination",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and security issues",
+    "name": "Religious and cultural discrimination"
+   },
+   {
+    "key": "D3/Peace and security issues/Indigenous peoples' rights",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and security issues",
+    "name": "Indigenous peoples' rights"
+   },
+   {
+    "key": "D3/Peace and security issues/Bangsamoro peace process",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and security issues",
+    "name": "Bangsamoro peace process"
+   },
+   {
+    "key": "D3/Peace and security issues/Transitional justice",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and security issues",
+    "name": "Transitional justice"
+   },
+   {
+    "key": "D3/Peace and security issues/Community-based peacebuilding",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Peace and security issues",
+    "name": "Community-based peacebuilding"
+   },
+   {
+    "key": "D3/Violations and protections/Torture",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Violations and protections",
+    "name": "Torture"
+   },
+   {
+    "key": "D3/Violations and protections/Enforced disappearance",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Violations and protections",
+    "name": "Enforced disappearance"
+   },
+   {
+    "key": "D3/Violations and protections/Extrajudicial killing",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Violations and protections",
+    "name": "Extrajudicial killing"
+   },
+   {
+    "key": "D3/Violations and protections/Human trafficking",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Violations and protections",
+    "name": "Human trafficking"
+   },
+   {
+    "key": "D3/Violations and protections/Discrimination",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Violations and protections",
+    "name": "Discrimination"
+   },
+   {
+    "key": "D3/Violations and protections/Child abuse",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Violations and protections",
+    "name": "Child abuse"
+   },
+   {
+    "key": "D3/Violations and protections/Gender-based violence",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Violations and protections",
+    "name": "Gender-based violence"
+   },
+   {
+    "key": "D3/Violations and protections/Protection of civilians",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Violations and protections",
+    "name": "Protection of civilians"
+   },
+   {
+    "key": "D3/Violations and protections/Access to justice",
+    "topic_code": "D3",
+    "topic_name": "Peace and Human Rights",
+    "group": "Violations and protections",
+    "name": "Access to justice"
+   },
+   {
+    "key": "D4/Environmental fundamentals/Ecosystems",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental fundamentals",
+    "name": "Ecosystems"
+   },
+   {
+    "key": "D4/Environmental fundamentals/Biodiversity",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental fundamentals",
+    "name": "Biodiversity"
+   },
+   {
+    "key": "D4/Environmental fundamentals/Natural resources",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental fundamentals",
+    "name": "Natural resources"
+   },
+   {
+    "key": "D4/Environmental fundamentals/Renewable and nonrenewable resources",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental fundamentals",
+    "name": "Renewable and nonrenewable resources"
+   },
+   {
+    "key": "D4/Environmental fundamentals/Ecological balance",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental fundamentals",
+    "name": "Ecological balance"
+   },
+   {
+    "key": "D4/Environmental fundamentals/Climate systems",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental fundamentals",
+    "name": "Climate systems"
+   },
+   {
+    "key": "D4/Environmental fundamentals/Environmental sustainability",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental fundamentals",
+    "name": "Environmental sustainability"
+   },
+   {
+    "key": "D4/Environmental problems/Climate change",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental problems",
+    "name": "Climate change"
+   },
+   {
+    "key": "D4/Environmental problems/Global warming",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental problems",
+    "name": "Global warming"
+   },
+   {
+    "key": "D4/Environmental problems/Air pollution",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental problems",
+    "name": "Air pollution"
+   },
+   {
+    "key": "D4/Environmental problems/Water pollution",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental problems",
+    "name": "Water pollution"
+   },
+   {
+    "key": "D4/Environmental problems/Soil contamination",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental problems",
+    "name": "Soil contamination"
+   },
+   {
+    "key": "D4/Environmental problems/Deforestation",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental problems",
+    "name": "Deforestation"
+   },
+   {
+    "key": "D4/Environmental problems/Illegal logging",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental problems",
+    "name": "Illegal logging"
+   },
+   {
+    "key": "D4/Environmental problems/Habitat destruction",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental problems",
+    "name": "Habitat destruction"
+   },
+   {
+    "key": "D4/Environmental problems/Loss of biodiversity",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental problems",
+    "name": "Loss of biodiversity"
+   },
+   {
+    "key": "D4/Environmental problems/Ozone layer depletion",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental problems",
+    "name": "Ozone layer depletion"
+   },
+   {
+    "key": "D4/Environmental problems/Ocean pollution",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Environmental problems",
+    "name": "Ocean pollution"
+   },
+   {
+    "key": "D4/Waste management/Waste segregation",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Waste management",
+    "name": "Waste segregation"
+   },
+   {
+    "key": "D4/Waste management/Biodegradable waste",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Waste management",
+    "name": "Biodegradable waste"
+   },
+   {
+    "key": "D4/Waste management/Non-biodegradable waste",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Waste management",
+    "name": "Non-biodegradable waste"
+   },
+   {
+    "key": "D4/Waste management/Recyclable materials",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Waste management",
+    "name": "Recyclable materials"
+   },
+   {
+    "key": "D4/Waste management/Hazardous waste",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Waste management",
+    "name": "Hazardous waste"
+   },
+   {
+    "key": "D4/Waste management/Composting",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Waste management",
+    "name": "Composting"
+   },
+   {
+    "key": "D4/Waste management/Waste reduction",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Waste management",
+    "name": "Waste reduction"
+   },
+   {
+    "key": "D4/Waste management/Reuse and recycling",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Waste management",
+    "name": "Reuse and recycling"
+   },
+   {
+    "key": "D4/Waste management/Proper waste disposal",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Waste management",
+    "name": "Proper waste disposal"
+   },
+   {
+    "key": "D4/Philippine environmental laws/RA 9003: Ecological Solid Waste Management Act",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Philippine environmental laws",
+    "name": "RA 9003: Ecological Solid Waste Management Act"
+   },
+   {
+    "key": "D4/Philippine environmental laws/RA 8749: Philippine Clean Air Act",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Philippine environmental laws",
+    "name": "RA 8749: Philippine Clean Air Act"
+   },
+   {
+    "key": "D4/Philippine environmental laws/RA 9275: Philippine Clean Water Act",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Philippine environmental laws",
+    "name": "RA 9275: Philippine Clean Water Act"
+   },
+   {
+    "key": "D4/Philippine environmental laws/RA 6969: Toxic Substances and Hazardous and Nuclear Wastes Control Act",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Philippine environmental laws",
+    "name": "RA 6969: Toxic Substances and Hazardous and Nuclear Wastes Control Act"
+   },
+   {
+    "key": "D4/Philippine environmental laws/RA 9147: Wildlife Resources Conservation and Protection Act",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Philippine environmental laws",
+    "name": "RA 9147: Wildlife Resources Conservation and Protection Act"
+   },
+   {
+    "key": "D4/Philippine environmental laws/RA 9729: Climate Change Act",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Philippine environmental laws",
+    "name": "RA 9729: Climate Change Act"
+   },
+   {
+    "key": "D4/Philippine environmental laws/RA 10121: Philippine Disaster Risk Reduction and Management Act",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Philippine environmental laws",
+    "name": "RA 10121: Philippine Disaster Risk Reduction and Management Act"
+   },
+   {
+    "key": "D4/Philippine environmental laws/RA 11038: Expanded National Integrated Protected Areas System Act",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Philippine environmental laws",
+    "name": "RA 11038: Expanded National Integrated Protected Areas System Act"
+   },
+   {
+    "key": "D4/Protection practices/Sustainable development",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Protection practices",
+    "name": "Sustainable development"
+   },
+   {
+    "key": "D4/Protection practices/Forest conservation",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Protection practices",
+    "name": "Forest conservation"
+   },
+   {
+    "key": "D4/Protection practices/Marine conservation",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Protection practices",
+    "name": "Marine conservation"
+   },
+   {
+    "key": "D4/Protection practices/Watershed protection",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Protection practices",
+    "name": "Watershed protection"
+   },
+   {
+    "key": "D4/Protection practices/Renewable energy",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Protection practices",
+    "name": "Renewable energy"
+   },
+   {
+    "key": "D4/Protection practices/Energy efficiency",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Protection practices",
+    "name": "Energy efficiency"
+   },
+   {
+    "key": "D4/Protection practices/Water conservation",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Protection practices",
+    "name": "Water conservation"
+   },
+   {
+    "key": "D4/Protection practices/Environmental impact assessment",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Protection practices",
+    "name": "Environmental impact assessment"
+   },
+   {
+    "key": "D4/Protection practices/Community environmental programs",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Protection practices",
+    "name": "Community environmental programs"
+   },
+   {
+    "key": "D4/Disaster risk reduction/Disaster preparedness",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Disaster risk reduction",
+    "name": "Disaster preparedness"
+   },
+   {
+    "key": "D4/Disaster risk reduction/Disaster prevention",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Disaster risk reduction",
+    "name": "Disaster prevention"
+   },
+   {
+    "key": "D4/Disaster risk reduction/Disaster mitigation",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Disaster risk reduction",
+    "name": "Disaster mitigation"
+   },
+   {
+    "key": "D4/Disaster risk reduction/Disaster response",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Disaster risk reduction",
+    "name": "Disaster response"
+   },
+   {
+    "key": "D4/Disaster risk reduction/Disaster rehabilitation and recovery",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Disaster risk reduction",
+    "name": "Disaster rehabilitation and recovery"
+   },
+   {
+    "key": "D4/Disaster risk reduction/Earthquake safety",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Disaster risk reduction",
+    "name": "Earthquake safety"
+   },
+   {
+    "key": "D4/Disaster risk reduction/Flood management",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Disaster risk reduction",
+    "name": "Flood management"
+   },
+   {
+    "key": "D4/Disaster risk reduction/Typhoon preparedness",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Disaster risk reduction",
+    "name": "Typhoon preparedness"
+   },
+   {
+    "key": "D4/Disaster risk reduction/Landslide prevention",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Disaster risk reduction",
+    "name": "Landslide prevention"
+   },
+   {
+    "key": "D4/Disaster risk reduction/Early warning systems",
+    "topic_code": "D4",
+    "topic_name": "Environmental Management and Protection",
+    "group": "Disaster risk reduction",
+    "name": "Early warning systems"
+   }
+  ]
+ }
+]

@@ -5,7 +5,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
-from app.models import Question, QuestionCategory, Subject
+from app.models import ApplicationSetting, Question, QuestionCategory, Subject
 from app.services import backup, migrate
 
 
@@ -26,7 +26,8 @@ def test_unique_constraints(engine):
 def test_health_and_settings_roundtrip(client):
     h = client.get("/api/health").json()
     assert h["status"] == "ok" and "available" in h["wordnet"]
-    assert client.put("/api/settings", json={"values": {"theme": "dark", "n": 5}}).json() == {"theme": "dark", "n": 5}
+    out = client.put("/api/settings", json={"values": {"theme": "dark", "n": 5}}).json()
+    assert out["theme"] == "dark" and out["n"] == 5
     assert client.get("/api/settings").json()["n"] == 5
 
 
@@ -39,16 +40,13 @@ def test_migration_is_idempotent_and_keeps_data(engine, data_dir):
 
 
 def test_backup_and_restore_preserves_history(client, engine, data_dir):
-    with Session(engine) as s:
-        s.add(Subject(code="C", name="Analytical")); s.commit()
+    client.put("/api/settings", json={"values": {"keep": "me"}})
     name = client.post("/api/backups").json()["name"]
-    with Session(engine) as s:
-        s.query(Subject).delete(); s.commit()
-        assert s.query(Subject).count() == 0
+    client.put("/api/settings", json={"values": {"keep": "changed"}})
     r = client.post("/api/backups/restore", json={"name": name})
     assert r.status_code == 200 and r.json()["safety_copy"].endswith(".db")
     with Session(engine) as s:
-        assert [x.code for x in s.query(Subject)] == ["C"]
+        assert s.get(ApplicationSetting, "keep").value_json == "me"
 
 
 def test_restore_rejects_bad_files(client, data_dir):

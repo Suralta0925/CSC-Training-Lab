@@ -1,4 +1,4 @@
-import type { BackupInfo, Health, Mistake, Progress, SessionCreate, SessionSummary, SessionView, Subject } from '../types/api';
+import type { Analytics, BackupInfo, Health, Mistake, Progress, SessionCreate, SessionSummary, SessionView, Subject } from '../types/api';
 
 export class ApiError extends Error {
   constructor(message: string, public status: number) { super(message); this.name = 'ApiError'; }
@@ -27,6 +27,7 @@ const send = (method: string, body?: unknown): RequestInit => ({ method, body: b
 export const api = {
   subjects: () => request<Subject[]>('/api/subjects'),
   progress: () => request<Progress>('/api/progress'),
+  analytics: () => request<Analytics>('/api/analytics'),
   mistakes: () => request<Mistake[]>('/api/mistakes'),
   errorCategories: () => request<string[]>('/api/error-categories'),
   health: () => request<Health>('/api/health'),
@@ -37,6 +38,8 @@ export const api = {
   mark: (id: number, pos: number, marked: boolean) => request<SessionView>(`/api/sessions/${id}/questions/${pos}/mark`, send('PUT', { marked })),
   reflect: (id: number, pos: number, error_category: string | null, reflection: string | null) => request<SessionView>(`/api/sessions/${id}/answers/${pos}/reflection`, send('PUT', { error_category, reflection })),
   submit: (id: number) => request<SessionView>(`/api/sessions/${id}/submit`, send('POST')),
+  exportData: () => request<unknown>('/api/export'),
+  resetProgress: (confirm: string) => request<{ sessions: number; answers: number; backup: string }>('/api/progress/reset', send('POST', { confirm })),
   backups: () => request<BackupInfo[]>('/api/backups'),
   createBackup: () => request<{ name: string }>('/api/backups', send('POST')),
   restoreBackup: (name: string) => request<{ restored: string; safety_copy: string }>('/api/backups/restore', send('POST', { name })),

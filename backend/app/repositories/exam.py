@@ -1,7 +1,7 @@
 """All database access for exams and progress lives here (no SQL in services' logic or generators)."""
 from datetime import datetime
 
-from sqlalchemy import func, select
+from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session, selectinload
 
 from app.models import (ExamSession, Question, QuestionCategory, QuestionStat, SessionQuestion, StudyProgress,
@@ -50,12 +50,18 @@ def sessions(db: Session, limit: int = 100) -> list[ExamSession]:
     return list(db.scalars(select(ExamSession).order_by(ExamSession.id.desc()).limit(limit)))
 
 
+def counted():
+    """An answer counts toward progress in practice sessions at once, and in timed sessions only after submit."""
+    return or_(ExamSession.deadline_at.is_(None), ExamSession.submitted_at.is_not(None))
+
+
 def category_answers(db: Session, category_id: int) -> list[tuple[bool | None, datetime, str]]:
     """(is_correct, answered_at, difficulty-tag) for every answered question in a category, oldest first."""
     rows = db.execute(
         select(UserAnswer.is_correct, UserAnswer.answered_at, SessionQuestion.snapshot_json)
         .join(SessionQuestion, SessionQuestion.id == UserAnswer.session_question_id)
-        .where(SessionQuestion.category_id == category_id, UserAnswer.is_correct.is_not(None))
+        .join(ExamSession, ExamSession.id == SessionQuestion.session_id)
+        .where(SessionQuestion.category_id == category_id, UserAnswer.is_correct.is_not(None), counted())
         .order_by(UserAnswer.answered_at, UserAnswer.id)).all()
     return [(r[0], r[1], r[2].get("difficulty", 1)) for r in rows]
 

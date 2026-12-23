@@ -7,3 +7,7 @@ class SettingsIn(BaseModel):
 
 class RestoreIn(BaseModel):
     name: str
+
+
+class ResetIn(BaseModel):
+    confirm: str = ""

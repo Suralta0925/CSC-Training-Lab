@@ -2,7 +2,7 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 
-from app.api.routes import system
+from app.api.routes import catalog, exam, system
 from app.core import config
 from sqlalchemy.orm import Session
 
@@ -23,6 +23,8 @@ async def lifespan(_: FastAPI):
 def create_app() -> FastAPI:
     app = FastAPI(title="CSC Training Lab", lifespan=lifespan)
     app.include_router(system.router)
+    app.include_router(catalog.router)
+    app.include_router(exam.router)
     return app
 
 

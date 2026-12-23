@@ -10,16 +10,16 @@ from app.models import Question, QuestionCategory, QuestionOption, Subject
 from app.repositories import settings as settings_repo
 
 SEED_DIR = Path(__file__).resolve().parents[1] / "resources" / "seed"
-SEED_VERSION = 1
+SEED_VERSION = 2   # 2: adds the legacy generated pool
 
 
-def load_curated() -> list[QuestionDraft]:
+def load_curated(file: str = "curated_questions.json", source: str = "curated") -> list[QuestionDraft]:
     out = []
-    for r in json.loads((SEED_DIR / "curated_questions.json").read_text()):
+    for r in json.loads((SEED_DIR / file).read_text()):
         out.append(QuestionDraft(leaf_key=r["leaf"], difficulty=r["difficulty"], stem=r["stem"], options=r["options"],
                                  answer=r["answer"], explanations=r["explanations"], passage=r["passage"],
                                  extra={k: v for k, v in (r.get("extra") or {}).items() if v},
-                                 concept=r["concept"], tip=r["tip"], source="curated"))
+                                 concept=r["concept"], tip=r["tip"], source=source))
     return out
 
 
@@ -39,12 +39,12 @@ def seed(db: Session) -> dict:
                 db.add(c); cats[leaf["key"]] = c; added["categories"] += 1
     db.flush()
     have = set(db.scalars(select(Question.content_hash)))
-    for q in load_curated():
+    for q in load_curated() + load_curated("legacy_generated_questions.json", "legacy"):
         h = q.content_hash()
         if h in have or q.leaf_key not in cats:
             continue
         have.add(h)
-        db.add(Question(category_id=cats[q.leaf_key].id, source="curated", difficulty=q.difficulty, stem=q.stem,
+        db.add(Question(category_id=cats[q.leaf_key].id, source=q.source, difficulty=q.difficulty, stem=q.stem,
                         passage=q.passage, extra_json=q.extra or None, concept=q.concept, tip=q.tip, content_hash=h,
                         options=[QuestionOption(position=i, text=t, is_correct=i == q.answer, explanation=q.explanations[i])
                                  for i, t in enumerate(q.options)]))

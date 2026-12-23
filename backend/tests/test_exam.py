@@ -156,3 +156,15 @@ def test_catalog_lists_every_category(client):
     subs = client.get("/api/subjects").json()
     assert [s["code"] for s in subs] == ["A", "B", "C", "D"]
     assert sum(len(t["leaves"]) for s in subs for t in s["topics"]) == 473
+
+
+def test_mock_exam_has_150_items_with_the_practice_distribution(client):
+    r = client.post("/api/sessions", json={"mode": "mock", "seed": 11}).json()
+    assert r["total"] == 150 and r["remaining_s"] is not None and 189 * 60 < r["remaining_s"] <= 190 * 60
+    assert all(q["answer"] is None for q in r["questions"])
+    by = {}
+    for q in r["questions"]:
+        by[q["leaf"][0]] = by.get(q["leaf"][0], 0) + 1
+    assert by == {"A": 45, "B": 40, "C": 45, "D": 20}
+    keys = {(q["stem"], tuple(sorted(q["options"]))) for q in r["questions"]}
+    assert len(keys) == 150                                  # no duplicates inside the mock

@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from sqlalchemy import Boolean, DateTime, ForeignKey, Integer, String
+from sqlalchemy import JSON, Boolean, DateTime, ForeignKey, Integer, String
 from sqlalchemy.orm import Mapped, mapped_column
 
 from .base import Base
@@ -30,3 +30,6 @@ class QuestionStat(Base):
     streak: Mapped[int] = mapped_column(Integer, default=0)
     last_at: Mapped[datetime | None] = mapped_column(DateTime)
     due_at: Mapped[datetime | None] = mapped_column(DateTime, index=True)
+    first_ok: Mapped[bool] = mapped_column(Boolean, default=False)
+    difficulty: Mapped[int] = mapped_column(Integer, default=1)
+    days_json: Mapped[list | None] = mapped_column(JSON, default=list)  # distinct correct days since the last mistake

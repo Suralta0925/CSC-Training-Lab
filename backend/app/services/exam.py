@@ -1,0 +1,173 @@
+"""Centralised examination engine. Knows nothing about how questions are generated."""
+import random
+from datetime import datetime, timedelta
+
+from sqlalchemy.orm import Session
+
+from app.generators.base import QuestionDraft
+from app.models import ExamSession, SessionQuestion, UserAnswer
+from app.repositories import exam as repo
+from app.schemas.exam import SessionCreate
+from app.services import progress, questions
+
+MOCK_DISTRIBUTION = {"A": 45, "B": 40, "C": 45, "D": 20}   # practice distribution (150 items)
+MOCK_MINUTES = 190
+GRACE_S = 5
+
+
+class ExamError(Exception):
+    def __init__(self, message: str, status: int = 400):
+        super().__init__(message)
+        self.status = status
+
+
+def _select(db: Session, req: SessionCreate, rng: random.Random):
+    cats = repo.categories(db)
+    subj_by_id = {s.id: s.code for s in repo.subjects(db)}
+    seen: set[str] = set()
+    if req.mode == "mock":
+        picked = []
+        for code, n in MOCK_DISTRIBUTION.items():
+            picked += questions.spread(db, [c for c in cats if subj_by_id[c.subject_id] == code], n, None, rng, seen)
+        return picked
+    if req.mode == "mistakes":
+        picked = []
+        now = datetime.now()
+        for s in sorted(repo.missed_stats(db), key=lambda x: (x.due_at or now)):
+            if s.last_ok and s.streak >= 3:
+                continue
+            snap = repo.latest_snapshot(db, s.content_hash)
+            if snap and len(picked) < req.count:
+                cat = next(c for c in cats if c.id == snap.category_id)
+                d = snap.snapshot_json
+                picked.append((cat, QuestionDraft(leaf_key=cat.leaf_key, difficulty=d["difficulty"], stem=d["stem"],
+                                                  options=d["options"], answer=d["answer"], explanations=d["explanations"],
+                                                  passage=d.get("passage"), extra=d.get("extra") or {}, concept=d.get("concept"),
+                                                  tip=d.get("tip"), source=d.get("source", "curated"), seed=d.get("seed")).shuffled(rng)))
+        if not picked:
+            raise ExamError("There are no missed questions to review yet.", 409)
+        return picked
+    if req.mode == "topic":
+        scope = [c for c in cats if c.leaf_key in req.leaf_keys or (req.topic_code and c.topic_code == req.topic_code)]
+    elif req.mode == "subject":
+        scope = [c for c in cats if subj_by_id[c.subject_id] == req.subject_code]
+    else:  # mixed
+        scope = [c for c in cats if not req.leaf_keys or c.leaf_key in req.leaf_keys]
+    if not scope:
+        raise ExamError("No matching categories.", 404)
+    picked = questions.spread(db, scope, req.count, req.difficulty, rng, seen)
+    if not picked:
+        raise ExamError("No questions are available for that selection.", 409)
+    return picked
+
+
+def create(db: Session, req: SessionCreate, now: datetime | None = None) -> ExamSession:
+    now = now or datetime.now()
+    seed = req.seed if req.seed is not None else random.SystemRandom().getrandbits(31)
+    rng = random.Random(seed)
+    picked = _select(db, req, rng)
+    minutes = MOCK_MINUTES if req.mode == "mock" else req.minutes
+    sess = ExamSession(mode=req.mode, label=req.label or req.mode.title(), seed=seed, started_at=now,
+                       deadline_at=now + timedelta(minutes=minutes) if minutes else None, total=len(picked),
+                       scope_json=req.model_dump(exclude={"seed"}))
+    for i, (cat, d) in enumerate(picked):
+        sess.questions.append(SessionQuestion(position=i, category_id=cat.id, content_hash=d.content_hash(),
+                                              snapshot_json=d.to_snapshot()))
+    db.add(sess)
+    db.flush()
+    return sess
+
+
+def _is_exam(sess: ExamSession) -> bool:
+    return sess.mode == "mock" or sess.deadline_at is not None
+
+
+def _expire(db: Session, sess: ExamSession, now: datetime) -> None:
+    if sess.submitted_at is None and sess.deadline_at and now > sess.deadline_at + timedelta(seconds=GRACE_S):
+        submit(db, sess, sess.deadline_at)
+
+
+def get(db: Session, sid: int, now: datetime | None = None) -> ExamSession:
+    now = now or datetime.now()
+    sess = repo.session(db, sid)
+    if sess is None:
+        raise ExamError("Session not found.", 404)
+    _expire(db, sess, now)
+    return sess
+
+
+def _sq(sess: ExamSession, pos: int) -> SessionQuestion:
+    if not 0 <= pos < len(sess.questions):
+        raise ExamError("Question not found.", 404)
+    return sess.questions[pos]
+
+
+def answer(db: Session, sid: int, pos: int, chosen: int, time_spent: float | None = None,
+           now: datetime | None = None) -> SessionQuestion:
+    now = now or datetime.now()
+    sess = get(db, sid, now)
+    if sess.submitted_at:
+        raise ExamError("This session has been submitted.", 409)
+    sq = _sq(sess, pos)
+    snap = sq.snapshot_json
+    if not 0 <= chosen < len(snap["options"]):
+        raise ExamError("Invalid option.", 400)
+    exam = _is_exam(sess)
+    if sq.answer is not None and not exam:
+        raise ExamError("This answer is already locked. Use the reflection to learn from it.", 409)
+    ok = chosen == snap["answer"]
+    if sq.answer is None:
+        sq.answer = UserAnswer(chosen_position=chosen, is_correct=ok, answered_at=now, time_spent_s=time_spent)
+    else:
+        sq.answer.chosen_position, sq.answer.is_correct, sq.answer.answered_at = chosen, ok, now
+        sq.answer.time_spent_s = time_spent
+    db.flush()
+    if not exam:  # practice: feedback is immediate, so progress updates immediately
+        _record(db, sq, ok, now)
+    return sq
+
+
+def _record(db: Session, sq: SessionQuestion, ok: bool, now: datetime) -> None:
+    progress.apply_attempt(db, sq.category_id, sq.content_hash, sq.snapshot_json["difficulty"], ok, now)
+    pool = len(repo.curated_for(db, sq.category_id)) or 5
+    db.flush()
+    progress.refresh_category(db, sq.category_id, pool, now)
+
+
+def mark(db: Session, sid: int, pos: int, marked: bool) -> SessionQuestion:
+    sess = get(db, sid)
+    if sess.submitted_at:
+        raise ExamError("This session has been submitted.", 409)
+    sq = _sq(sess, pos)
+    sq.marked_for_review = marked
+    return sq
+
+
+def reflect(db: Session, sid: int, pos: int, error_category: str | None, text: str | None) -> SessionQuestion:
+    sess = get(db, sid)
+    sq = _sq(sess, pos)
+    if sq.answer is None:
+        raise ExamError("Answer the question before reflecting.", 409)
+    if error_category and error_category not in progress.ERROR_CATEGORIES:
+        raise ExamError("Unknown error category.", 400)
+    sq.answer.error_category, sq.answer.reflection = error_category, text
+    return sq
+
+
+def submit(db: Session, sess: ExamSession, now: datetime | None = None) -> ExamSession:
+    now = now or datetime.now()
+    if sess.submitted_at:
+        return sess
+    if _is_exam(sess):  # exam answers count only now
+        for sq in sess.questions:
+            if sq.answer is not None:
+                _record(db, sq, bool(sq.answer.is_correct), now)
+    sess.score = sum(1 for sq in sess.questions if sq.answer and sq.answer.is_correct)
+    sess.submitted_at = now
+    sess.duration_s = int((now - sess.started_at).total_seconds())
+    db.flush()
+    return sess
+
+
+def submit_by_id(db: Session, sid: int) -> ExamSession:
+    return submit(db, get(db, sid))

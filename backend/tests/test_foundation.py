@@ -68,3 +68,22 @@ def test_data_survives_restart(data_dir):
     with Session(e2) as s:
         assert s.query(Subject).count() == 1
     assert e2.connect().execute(text("PRAGMA foreign_keys")).scalar() == 1
+
+
+def test_upgrade_from_v1_keeps_existing_rows(data_dir):
+    """Simulates a user's existing database at revision 0001, then applies the newer migration."""
+    from alembic import command
+
+    from app.database import session as dbs
+    from app.services.migrate import _config
+    eng = dbs.make_engine(f"sqlite:///{data_dir / 'old.db'}")
+    command.upgrade(_config(eng), "0001")
+    with eng.begin() as c:
+        c.execute(text("INSERT INTO subjects(code,name,description) VALUES('A','Verbal','')"))
+        c.execute(text("INSERT INTO question_categories(subject_id,topic_code,topic_name,name,leaf_key) VALUES(1,'A1','t','n','A1/n')"))
+        c.execute(text("INSERT INTO question_stats(content_hash,category_id,attempts,correct,ever_wrong,last_ok,streak) VALUES('h',1,4,3,1,1,2)"))
+    assert migrate.upgrade(eng, data_dir / "old.db") is True
+    with eng.connect() as c:
+        row = c.execute(text("SELECT attempts, correct, streak, first_ok, difficulty FROM question_stats")).one()
+    assert tuple(row) == (4, 3, 2, 0, 1)
+    assert any("before_migration" in b["name"] for b in backup.list_backups())

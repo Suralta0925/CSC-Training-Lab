@@ -7,13 +7,17 @@ from app.core import config
 from sqlalchemy.orm import Session
 
 from app.database.session import get_engine
-from app.generators import numerical
+import threading
+
+from app.generators import numerical, verbal
 from app.services import migrate, seed
 
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     numerical.register_all()
+    if verbal.register_all():   # WordNet generators only when the local corpus is installed
+        threading.Thread(target=lambda: __import__('app.generators.verbal.lexicon', fromlist=['get']).get(), daemon=True).start()
     engine = get_engine()
     migrate.upgrade(engine, config.db_path() if str(engine.url).startswith("sqlite:///") else None)
     with Session(engine) as db:

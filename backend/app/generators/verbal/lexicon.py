@@ -2,8 +2,12 @@
 import difflib
 import random
 import re
+import threading
 from dataclasses import dataclass, field
 from functools import lru_cache
+
+# NLTK's WordNet reader shares file handles and is not thread-safe: every WordNet access takes this lock.
+WN_LOCK = threading.RLock()
 
 # Words never used as an answer or option (offensive, sexual, violent or otherwise unsuitable for study material).
 BLOCKED = set("""
@@ -144,5 +148,10 @@ class Lexicon:
 
 
 @lru_cache(maxsize=1)
+def _build() -> Lexicon:
+    with WN_LOCK:
+        return Lexicon()
+
+
 def get() -> Lexicon:
-    return Lexicon()
+    return _build()

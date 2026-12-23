@@ -27,6 +27,10 @@ class WordNetVocab:
 
     def generate(self, leaf: str, d: int, rng: random.Random) -> QuestionDraft:
         lx = lexicon.get()
+        with lexicon.WN_LOCK:
+            return self._generate(lx, leaf, d, rng)
+
+    def _generate(self, lx, leaf: str, d: int, rng: random.Random) -> QuestionDraft:
         if leaf == SYN:
             return self._syn(lx, d, rng)
         if leaf == ANT:

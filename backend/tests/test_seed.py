@@ -9,7 +9,7 @@ from app.validators.question import validate
 def test_seed_covers_whole_syllabus_and_is_idempotent(engine):
     with Session(engine) as db:
         a = seed.seed(db); db.commit()
-        assert a["subjects"] == 4 and a["categories"] == 473 and a["questions"] > 900
+        assert a["subjects"] == 4 and a["categories"] == 473 and a["questions"] > 3000
         assert seed.seed(db) == {"subjects": 0, "categories": 0, "questions": 0}
 
 
@@ -21,9 +21,9 @@ def test_seed_does_not_touch_existing_user_edits(engine):
         assert db.scalar(select(Subject.name).where(Subject.code == "A")) == "My renamed subject"
 
 
-def test_every_curated_question_passes_the_validator():
+def test_every_seed_question_passes_the_validator():
     bad = {}
-    for q in seed.load_curated():
+    for q in seed.load_curated() + seed.load_curated("legacy_generated_questions.json", "legacy"):
         probs = validate(q)
         if probs:
             bad[q.stem[:60]] = probs
@@ -40,4 +40,12 @@ def test_each_question_has_exactly_one_correct_option(engine):
 def test_startup_seeds_database(client, engine):
     with Session(engine) as db:
         assert db.scalar(select(func.count()).select_from(QuestionCategory)) == 473
-        assert db.scalar(select(func.count()).select_from(Question)) > 900
+        assert db.scalar(select(func.count()).select_from(Question)) > 3000
+
+
+def test_every_category_has_questions(engine):
+    with Session(engine) as db:
+        seed.seed(db); db.commit()
+        have = {c for (c,) in db.execute(select(Question.category_id).distinct())}
+        total = db.scalar(select(func.count()).select_from(QuestionCategory))
+        assert len(have) == total, f"{total - len(have)} categories have no questions"

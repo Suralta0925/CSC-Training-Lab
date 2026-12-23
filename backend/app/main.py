@@ -7,11 +7,13 @@ from app.core import config
 from sqlalchemy.orm import Session
 
 from app.database.session import get_engine
+from app.generators import numerical
 from app.services import migrate, seed
 
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
+    numerical.register_all()
     engine = get_engine()
     migrate.upgrade(engine, config.db_path() if str(engine.url).startswith("sqlite:///") else None)
     with Session(engine) as db:

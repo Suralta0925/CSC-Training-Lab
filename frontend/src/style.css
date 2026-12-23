@@ -53,3 +53,6 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:12p
 .picker{display:grid;gap:10px}.picker label{display:grid;gap:4px;font-size:.88rem}
 .leafrow{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
 .tag-ml{font-size:.7rem;padding:1px 6px;border-radius:10px;background:var(--warnbg);color:var(--warn);margin-left:6px}
+
+.causebar{display:grid;grid-template-columns:minmax(120px,220px) 1fr 2rem;gap:10px;align-items:center;font-size:.88rem;padding:4px 0}.block{display:block}small.block{font-size:.75rem}.days small{font-size:.65rem;color:var(--muted)}.days span{display:block}.days>div{justify-content:flex-end}
+a.item,a.card{text-decoration:none;color:inherit}a.item small{display:block;color:var(--muted);font-size:.78rem}a.item:hover b,a.item:hover>span:first-child{color:var(--accent)}

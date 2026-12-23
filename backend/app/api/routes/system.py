@@ -4,7 +4,8 @@ from sqlalchemy.orm import Session
 from app.database.session import get_engine, get_session
 from app.repositories import settings as settings_repo
 from app.schemas.common import RestoreIn, SettingsIn
-from app.services import backup, wordnet_status
+from app.schemas.common import ResetIn
+from app.services import backup, userdata, wordnet_status
 
 router = APIRouter(prefix="/api")
 
@@ -47,3 +48,17 @@ def restore(body: RestoreIn):
     except ValueError as e:
         raise HTTPException(400, str(e))
     return {"restored": body.name, "safety_copy": safety.name}
+
+
+@router.get("/export")
+def export_data(db: Session = Depends(get_session)):
+    return userdata.export_all(db)
+
+
+@router.post("/progress/reset")
+def reset_progress(body: ResetIn, db: Session = Depends(get_session)):
+    """Deletes the learner's history. A backup is taken first so it can be undone with a restore."""
+    if body.confirm != "RESET":
+        raise HTTPException(400, "Type RESET to confirm.")
+    safety = backup.create_backup(label="before_reset")
+    return {**userdata.reset_progress(db), "backup": safety.name}

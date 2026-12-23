@@ -158,13 +158,14 @@ def submit(db: Session, sess: ExamSession, now: datetime | None = None) -> ExamS
     now = now or datetime.now()
     if sess.submitted_at:
         return sess
+    sess.score = sum(1 for sq in sess.questions if sq.answer and sq.answer.is_correct)
+    sess.submitted_at = now          # set first: progress queries count timed answers only once submitted
+    sess.duration_s = int((now - sess.started_at).total_seconds())
+    db.flush()
     if _is_exam(sess):  # exam answers count only now
         for sq in sess.questions:
             if sq.answer is not None:
                 _record(db, sq, bool(sq.answer.is_correct), now)
-    sess.score = sum(1 for sq in sess.questions if sq.answer and sq.answer.is_correct)
-    sess.submitted_at = now
-    sess.duration_s = int((now - sess.started_at).total_seconds())
     db.flush()
     return sess
 

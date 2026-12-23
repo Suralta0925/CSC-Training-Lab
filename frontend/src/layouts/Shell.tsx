@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { NavLink } from 'react-router-dom';
 
-const LINKS: [string, string][] = [['/', 'Dashboard'], ['/subjects', 'Subjects'], ['/practice', 'Practice'], ['/notebook', 'Notebook'], ['/history', 'Attempts'], ['/settings', 'Settings']];
+const LINKS: [string, string][] = [['/', 'Dashboard'], ['/subjects', 'Subjects'], ['/practice', 'Practice'], ['/notebook', 'Notebook'], ['/progress', 'Progress'], ['/history', 'Attempts'], ['/settings', 'Settings']];
 
 export function Shell({ children }: { children: ReactNode }) {
   return <div className="shell"><nav aria-label="Main"><div className="brand">CSC Training Lab</div>

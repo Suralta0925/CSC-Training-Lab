@@ -45,7 +45,7 @@ export function SubjectPage() {
           {leaves.map(l => { const st = status[l.key]; return <div className="leafrow" key={l.key}>
             <span>{l.group ? l.group + ' › ' : ''}{l.name}{l.generated && <span className="tag-ml">generated</span>}<small>{l.curated} stored questions</small></span>
             <span className="row">{st && <Badge code={st.code} label={st.label} />}
-              <button className="btn ghost small-btn" onClick={() => void start({ mode: 'topic', leaf_keys: [l.key], count: 10, label: l.name })}>Practice</button></span></div>; })}
+              <Link className="btn ghost small-btn" to={`/category?key=${encodeURIComponent(l.key)}`}>Practice</Link></span></div>; })}
         </>}</div>;
     })}</div>;
 }

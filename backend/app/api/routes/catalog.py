@@ -6,7 +6,7 @@ from sqlalchemy.orm import Session
 from app.database.session import get_session
 from app.generators import registry
 from app.repositories import exam as repo
-from app.services import progress
+from app.services import analytics, progress
 
 router = APIRouter(prefix="/api")
 EXAM_DATE = date(2027, 3, 14)
@@ -58,3 +58,8 @@ def mistakes(db: Session = Depends(get_session)):
 @router.get("/error-categories")
 def error_categories():
     return progress.ERROR_CATEGORIES
+
+
+@router.get("/analytics")
+def analytics_overview(db: Session = Depends(get_session)):
+    return analytics.build(db)

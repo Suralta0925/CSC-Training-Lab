@@ -1,3 +1,5 @@
+> **Historical document.** Written before implementation began; it describes the plan, not the current repository. For the current state see [STATUS.md](STATUS.md) and [ARCHITECTURE.md](ARCHITECTURE.md).
+
 # CSC Training Lab: Phase 1 report
 
 Extraction report, architecture proposal, database design and migration plan.

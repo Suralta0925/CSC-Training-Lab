@@ -1,0 +1,57 @@
+# Decisions
+
+Only decisions supported by code, tests, documents, Git history, or an explicit statement by the project owner are listed. "Alternatives considered" appears only
+where there is evidence of one. Status: **implemented**, **proposed**, **unresolved**.
+
+## D1. Local-first, offline-first app (implemented)
+- **Context.** The owner studies for a fixed exam date and wants no accounts, cloud, paid API or runtime network call (project brief; README).
+- **Reasoning and evidence.** Fonts are bundled (`@fontsource`), WordNet is downloaded only by `scripts/setup.sh`, no runtime code makes outbound requests; the backend suite was also run with outbound connections blocked.
+- **Consequence.** All data lives in one SQLite file under `data/`; every generator must work from local data.
+
+## D2. Separate React/TypeScript frontend and FastAPI backend (implemented)
+- **Context.** The original was a single Claude Artifact. The brief required a standalone app with business logic outside UI components.
+- **Evidence.** `frontend/` and `backend/`; scoring, mastery and scheduling are in `backend/app/services`; the built frontend is served by FastAPI so one process runs the app (`main._serve_frontend`).
+- **Trade-off.** Two toolchains to install (`scripts/setup.sh` covers both).
+
+## D3. SQLite with Alembic migrations, add-only seeding (implemented)
+- **Context.** One user, one machine, updates must never delete history (brief).
+- **Evidence.** `models/`, `alembic/versions/0001` and `0002`; `services/seed.ensure_seeded` only adds; `services/migrate.upgrade` backs up before migrating; `docs/UPDATING.md`.
+- **Consequence.** Schema changes need a migration plus a data check (see TODO T1).
+
+## D4. SQL in repositories and services, never in generators or components (implemented, with exceptions)
+- **Evidence.** `generators/` imports no SQLAlchemy except through `services`; `repositories/exam.py` holds the main queries.
+- **Exceptions.** `services/progress.py`, `analytics.py` and `userdata.py` also build queries; moving them is optional cleanup (TODO L1).
+
+## D5. Validators are separate from generators (implemented)
+- **Evidence.** `validators/question.py` is called by `services/questions.draw` for every generated question; generators never validate themselves; tests call `validate` on every family.
+- **Reason.** A single quality gate protects the learner from any generator bug; invalid output is retried, then falls back to the stored bank.
+
+## D6. Every shown question is stored as a snapshot in its session (implemented)
+- **Evidence.** `session_questions.snapshot_json` plus the seed on the draft; history and review read the snapshot.
+- **Reason.** Generated questions are not stored in `questions`, and generator changes must not alter past reviews.
+
+## D7. Leaves keep independent learning histories (implemented in progress, **partly undermined** for statistics)
+- **Evidence.** `study_progress.category_id` unique per leaf; mastery and the weakest-leaf list work per leaf.
+- **Gap.** `question_stats` is keyed by `content_hash` alone, so leaves that generate identical questions share a statistics row (audit finding F1). Proposed fix: unique `(category_id, content_hash)` (TODO T1). Unresolved: whether the same question under two leaves should have two review histories.
+
+## D8. Mix of generated, curated and legacy questions (implemented)
+- **Evidence.** `services/questions.draw`: generator with probability 0.7 when one exists, otherwise or on failure the stored bank. The legacy pool (2,364 questions exported from the Artifact's JavaScript generators) keeps Numerical and Analytical leaves usable and Artifact parity.
+- **Reason (stated in STATUS.md).** General Information is fact recall and is expected to stay curated; fabricating facts is unsafe (`LEAF-GENERATOR-AUDIT.md`, section 8).
+
+## D9. Shared generator functions for similar leaves (implemented, **needs rework**)
+- **Evidence.** `fam()` can register one function for several leaf names; 32 functions serve more than one leaf. Some leaves therefore receive questions about a different objective (audit F2).
+- **Proposed (not implemented).** A `LeafSpec` with a validated per-leaf configuration (`LEAF-GENERATOR-AUDIT.md`, section 5).
+
+## D10. Hand-written tables for Verbal vocabulary, paragraph and reading categories (implemented)
+- **Context.** These need language data the repository cannot download at runtime.
+- **Evidence.** `verbal/vocab_data*.py`, `paragraph_data.py`, `reading_data.py`, each with data-consistency tests; homophones are checked against cmudict.
+- **Trade-off.** Auditable and offline, but the space of questions is small and Filipino content has not had expert review.
+
+## D11. WordNet generators only when the corpus is installed (implemented)
+- **Evidence.** `verbal.register_all()` returns false when `wordnet_status.available()` is false; the corpus is downloaded by setup, never at runtime; access is serialised with `WN_LOCK` because NLTK's reader is not thread-safe.
+
+## D12. Practice locks answers at once; timed and mock sessions defer scoring until submit (implemented)
+- **Evidence.** `services/exam.answer`, `repo.counted`, tests in `tests/test_exam.py` and `test_analytics.py`; a bug where unsubmitted timed answers counted toward progress was found and fixed.
+
+## D13. No importer for old Artifact progress (decision by omission, unresolved)
+- The Artifact identified questions differently, so matching old progress to new questions is not possible without a mapping. STATUS.md states starting fresh is the supported path. Revisit only if the owner has data worth carrying over.

@@ -27,25 +27,35 @@ and what is not finished.
 
 ## Question generation coverage
 
-Python generators exist for **84 of 473** categories:
+Python generators exist for **133 of 473** categories:
 
 | Subject | Categories | With a Python generator |
 |---|---|---|
 | A Verbal | 81 | 5 (Synonyms, Antonyms, three Context clues categories) via WordNet |
 | B Numerical | 85 | 79 (the 6 Number systems concept categories are curated) |
-| C Analytical | 88 | 0 |
+| C Analytical | 88 | 49 (C2 logic: 25, C3 number/symbol patterns and odd-one-out: 2, C6 data interpretation: 22) |
 | D General Information | 219 | 0 |
 
-Every category still has questions: the other 389 are served from the curated bank (~1,000 questions) and the
+Every category still has questions: the other 340 are served from the curated bank (~1,000 questions) and the
 legacy pool (~2,400 questions exported from the Artifact's own generators). Those categories repeat questions
-sooner than generated ones do. Analytical (truth tables, figures, charts) and the remaining Verbal categories
-(grammar, idioms, error recognition and others) are the next generators to write. General Information is mostly
-fact recall, so it is expected to stay curated.
+sooner than generated ones do.
+
+Not yet generated:
+- **C1 verbal analogies** (12 categories), **C4 critical reasoning** and **C5 inference** (17 categories): these need
+  written sentences or word-relation data, so they remain curated.
+- **C3 figure problems** (rotations, reflections, symmetry, figure analogies and the like, 10 categories): they need a
+  shape renderer; the number and symbol pattern and odd-one-out categories are done.
+- **Verbal** except Synonyms, Antonyms and Context clues (76 categories), and **General Information** (all 219, mostly
+  fact recall, expected to stay curated).
+
+Small logic categories (for example Modus ponens) have only a few dozen distinct generated questions, because the
+space of valid forms is small. The engine mixes them with curated questions and never repeats one inside a session.
 
 ## Verification
 
-- Backend: pytest suite, run with outbound network blocked. Covers seeding, migrations preserving data, backup and
-  restore, exam rules, scoring, timers, analytics, reset and export, numerical answer recomputation, WordNet generators.
+- Backend: pytest suite (244 tests), run with outbound network blocked. Covers seeding, migrations preserving data, backup and
+  restore, exam rules, scoring, timers, analytics, reset and export, independent recomputation of numerical, logic
+  (truth tables, equivalences, argument forms), data-interpretation and number-pattern answers, and WordNet generators.
 - Frontend: Vitest component and hook tests, type check, production build.
 - Browser: dashboard, practice flow, mock exam start, progress page, phone width, restart persistence.
 - Not covered by automated tests: a real full 150-item mock run in the browser, screen-reader checks.

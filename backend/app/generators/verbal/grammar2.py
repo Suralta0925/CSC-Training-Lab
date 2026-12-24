@@ -311,3 +311,13 @@ def subj_pred(r, d, leaf):
         return q(leaf, d, f"What is the complete subject of: “{sent}”", subj, [(w, why) for w, why in wr], "The complete subject names who or what the sentence is about.", "Subject and predicate", "Ask who or what the sentence is about.")
     wr = [(subj, "this is the subject."), (" ".join(pred.split()[1:]), "this leaves out the verb."), (pred.split()[0], "this is only the verb, not the whole predicate.")]
     return q(leaf, d, f"What is the complete predicate of: “{sent}”", pred, [(w, why) for w, why in wr], "The predicate says what the subject does.", "Subject and predicate", "The predicate says what the subject does or is.")
+
+
+# ------------------------------------------------------------------ the same rule-based items serve neighbouring categories
+from .grammar import correct_sentence_q, parallel, transitions  # noqa: E402
+
+fam("A5", "Paragraph coherence and cohesion", concept="Transitional words", tip="Transitions link sentences: decide the relationship first, then choose the signal word.")(transitions)
+fam("A4", "Parallel sentence construction", concept="Parallel structure", tip="Items in a list must share one grammatical form.")(
+    lambda r, d, leaf: correct_sentence_q(r, leaf, d, lambda rr: parallel(rr, d), "Parallel structure", "Items in a list must share one grammatical form: all adjectives, all -ing words, or all infinitives."))
+fam("A4", "Sentence transformation", concept="Sentence transformation", tip="Change the form, keep the meaning: voice, speech, or sentence type.")(voice)
+fam("A4", "Sentence transformation", concept="Sentence transformation", tip="Change the form, keep the meaning: voice, speech, or sentence type.")(reported)

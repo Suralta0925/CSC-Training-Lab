@@ -13,7 +13,7 @@ def register_grammar() -> None:
 
 def register_vocab() -> None:
     """Table-driven vocabulary, paragraph and reading generators; their data ships with the code, so they are always on."""
-    from . import vocab  # noqa: F401
+    from . import paragraph, reading, vocab  # noqa: F401
     from .bank import TableGenerator
     registry.register(TableGenerator())
 

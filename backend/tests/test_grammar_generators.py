@@ -37,10 +37,11 @@ def ok(q):
 
 
 def test_all_grammar_categories_registered_and_real():
-    assert len(keys()) == 32
+    assert len(keys()) == 35
     assert sum(k.startswith("A2/") for k in keys()) == 8
     assert sum(k.startswith("A3/") for k in keys()) == 15
-    assert sum(k.startswith("A4/") for k in keys()) == 9
+    assert sum(k.startswith("A4/") for k in keys()) == 11   # 9 plus two reused for Parallel sentence construction and Sentence transformation
+    assert sum(k.startswith("A5/") for k in keys()) == 1    # Paragraph coherence and cohesion reuses the transitions item
 
 
 def test_every_question_validates_at_every_difficulty_and_is_deterministic():

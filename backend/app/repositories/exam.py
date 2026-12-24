@@ -28,16 +28,18 @@ def stats_for(db: Session, category_id: int) -> dict[str, QuestionStat]:
     return {s.content_hash: s for s in db.scalars(select(QuestionStat).where(QuestionStat.category_id == category_id))}
 
 
-def stat(db: Session, content_hash: str) -> QuestionStat | None:
-    return db.scalar(select(QuestionStat).where(QuestionStat.content_hash == content_hash))
+def stat(db: Session, category_id: int, content_hash: str) -> QuestionStat | None:
+    return db.scalar(select(QuestionStat).where(QuestionStat.category_id == category_id,
+                                                QuestionStat.content_hash == content_hash))
 
 
 def missed_stats(db: Session) -> list[QuestionStat]:
     return list(db.scalars(select(QuestionStat).where(QuestionStat.ever_wrong.is_(True))))
 
 
-def latest_snapshot(db: Session, content_hash: str) -> SessionQuestion | None:
-    return db.scalar(select(SessionQuestion).where(SessionQuestion.content_hash == content_hash)
+def latest_snapshot(db: Session, category_id: int, content_hash: str) -> SessionQuestion | None:
+    return db.scalar(select(SessionQuestion).where(SessionQuestion.category_id == category_id,
+                                                   SessionQuestion.content_hash == content_hash)
                      .order_by(SessionQuestion.id.desc()).limit(1))
 
 

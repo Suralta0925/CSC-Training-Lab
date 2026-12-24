@@ -45,7 +45,7 @@ def progress_overview(db: Session = Depends(get_session)):
 def mistakes(db: Session = Depends(get_session)):
     out = []
     for s in repo.missed_stats(db):
-        snap = repo.latest_snapshot(db, s.content_hash)
+        snap = repo.latest_snapshot(db, s.category_id, s.content_hash)
         if not snap:
             continue
         d = snap.snapshot_json

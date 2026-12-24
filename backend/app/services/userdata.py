@@ -4,7 +4,7 @@ from datetime import datetime
 from sqlalchemy import delete, select
 from sqlalchemy.orm import Session
 
-from app.models import ExamSession, QuestionStat, SessionQuestion, StudyProgress, UserAnswer
+from app.models import ExamSession, QuestionCategory, QuestionStat, SessionQuestion, StudyProgress, UserAnswer
 
 EXPORT_VERSION = 1
 
@@ -23,7 +23,8 @@ def export_all(db: Session) -> dict:
         sessions.append({"id": s.id, "mode": s.mode, "label": s.label, "started_at": s.started_at.isoformat(),
                          "submitted_at": s.submitted_at.isoformat() if s.submitted_at else None, "score": s.score,
                          "total": s.total, "questions": qs})
-    stats = [{"content_hash": x.content_hash, "attempts": x.attempts, "correct": x.correct, "ever_wrong": x.ever_wrong,
+    leaf_by_id = {c.id: c.leaf_key for c in db.scalars(select(QuestionCategory))}
+    stats = [{"leaf": leaf_by_id.get(x.category_id), "content_hash": x.content_hash, "attempts": x.attempts, "correct": x.correct, "ever_wrong": x.ever_wrong,
               "streak": x.streak, "due_at": x.due_at.isoformat() if x.due_at else None}
              for x in db.scalars(select(QuestionStat))]
     return {"app": "csc-training-lab", "version": EXPORT_VERSION, "exported_at": datetime.now().isoformat(),

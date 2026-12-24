@@ -46,7 +46,7 @@ flowchart LR
 | Catalog | `GET /api/subjects`, `/api/progress`, `/api/mistakes`, `/api/error-categories`, `/api/analytics` |
 | Sessions | `POST /api/sessions`, `GET /api/sessions`, `GET /api/sessions/{sid}`, `PUT .../answers/{pos}`, `PUT .../answers/{pos}/reflection`, `PUT .../questions/{pos}/mark`, `POST .../submit` |
 
-## 4. Database (migrations `0001_initial_schema`, `0002_question_stats_history`)
+## 4. Database (migrations `0001_initial_schema`, `0002_question_stats_history`, `0003_question_stats_per_leaf`)
 
 | Table | Purpose | Notes |
 |---|---|---|
@@ -57,7 +57,7 @@ flowchart LR
 | `session_questions` | One row per shown question: `snapshot_json` (full question as shown), `content_hash` (index), `category_id` (index), optional `question_id` | Unique `(session_id, position)`; the snapshot is what reviews display |
 | `user_answers` | chosen position, correctness, time, error category, reflection | One per session question |
 | `study_progress` | Per leaf: attempts, correct, streak, `mastery_status`, last attempt | `category_id` unique |
-| `question_stats` | Per question memory: attempts, `ever_wrong`, `last_ok`, `streak`, `due_at` (index), `days_json` | **`content_hash` unique, so a statistic is shared by any leaves that produce identical content (audit F1)** |
+| `question_stats` | Per question memory: attempts, `ever_wrong`, `last_ok`, `streak`, `due_at` (index), `days_json` | Unique per `(category_id, content_hash)`: identical content under two leaves has two rows |
 | `application_settings` | key/value, including `seed_version` | |
 
 Migrations run on every start (`services/migrate.upgrade`), after a backup when a migration is pending. Seeding (`services/seed.ensure_seeded`) is add-only.

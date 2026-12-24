@@ -17,6 +17,6 @@ export function Notebook() {
     {err && <ErrorBox msg={err} />}
     {m.data.length === 0 ? <p className="muted">No mistakes recorded yet.</p> : <>
       <button className="btn" onClick={() => void review()}>Review these questions</button>
-      <div className="card">{m.data.map(x => <div className="item" key={x.hash}><span>{x.stem.slice(0, 110)}<small>{x.leaf.replaceAll('/', ' › ')} · {x.correct}/{x.attempts} correct</small></span>
+      <div className="card">{m.data.map(x => <div className="item" key={`${x.hash}-${x.leaf}`}><span>{x.stem.slice(0, 110)}<small>{x.leaf.replaceAll('/', ' › ')} · {x.correct}/{x.attempts} correct</small></span>
         <span className={'badge ' + (x.status === 'wrong' ? 'weak' : x.status === 'consistent' ? 'master' : 'dev')}>{LABEL[x.status]}</span></div>)}</div></>}</div>;
 }

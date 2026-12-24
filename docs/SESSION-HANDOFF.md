@@ -14,23 +14,19 @@ No application code was changed in this task.
 Before it: all 81 Verbal leaves got generators (A1 tables, A2/A3/A4 grammar, A5 paragraphs, A6 passages).
 
 ## Current task
-None in progress. The audit found problems that need a decision before code changes (see TODO T1 and the "unknowns" in the audit, section 15).
+None in progress. Last finished: TODO T1 (statistics per leaf, migration 0003).
 
 ## Next concrete action
-Ask the owner audit question 3, then do **TODO T1**:
-1. Add `backend/alembic/versions/0003_*.py` making `question_stats` unique on `(category_id, content_hash)`; drop the unique on `content_hash`; merge or keep existing rows without deleting data.
-2. Change `backend/app/repositories/exam.py::stat` and its callers (`services/progress.apply_attempt`, `services/questions.draw`) to pass the category.
-3. Add the failing test first: answer identical content under `B1/Fractions/Proper fractions` and `Improper fractions`, check both leaves' mistake lists and due dates.
-4. Run `cd backend && pytest`, then restore a pre-migration backup into a temporary data dir and open it.
+Do **TODO T2** (per-leaf rules for the 28 overlapping pairs; start with B1 Proper vs Improper fractions, Decimal operations vs place values, Discounts vs Markup and markdown), then T3 (stored questions for the 243 leaves with 3). Re-run `PYTHONPATH=backend .venv/bin/python scripts/audit_leaves.py --draws 100` after T2 and check each pair shares under 10 percent of questions.
 
 ## Known problems (details in the audit)
-- F1: leaves that share a generator can produce identical questions and share one `question_stats` row. F2: some shared functions ignore the leaf (Proper fractions get improper-fraction items).
+- F1 (statistics sharing) is fixed; leaves that share a generator can still produce identical questions (T2). F2: some shared functions ignore the leaf (Proper fractions get improper-fraction items).
 - 243 leaves have only 3 stored questions (all 219 General Information leaves). 39 generated leaves ignore difficulty. 27 have fewer than 40 distinct questions.
 - Filipino vocabulary, sawikain and passages are unreviewed by a Filipino speaker. Correctness of stored questions was not re-verified.
 - Failed tests: none known.
 
-## Tests run on `38e2354` (actual results)
-- `cd backend && pytest`: 287 passed, 1 warning (a Starlette deprecation about `httpx`).
+## Tests run on the T1 branch (actual results)
+- `cd backend && pytest`: 290 passed, 1 warning (a Starlette deprecation about `httpx`).
 - `cd frontend && npm test`: 7 files, 31 tests passed. `npm run build`: type check and production build succeeded.
 - `PYTHONPATH=backend .venv/bin/python scripts/audit_leaves.py`: 473 leaves, database and seed files agree, 0 probe failures.
 - Not run: a full 150-item mock in a browser, screen-reader checks, any macOS or Windows run. The cmudict tests only run when `backend/requirements-dev.txt` is installed (it was in the session's venv).

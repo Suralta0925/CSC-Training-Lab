@@ -11,9 +11,17 @@ def register_grammar() -> None:
     registry.register(gen)
 
 
+def register_vocab() -> None:
+    """Table-driven vocabulary, paragraph and reading generators; their data ships with the code, so they are always on."""
+    from . import vocab  # noqa: F401
+    from .bank import TableGenerator
+    registry.register(TableGenerator())
+
+
 def register_all() -> bool:
     """Enables WordNet-dependent generators only when the local corpus is installed."""
     register_grammar()
+    register_vocab()
     if not wordnet_status.available():
         return False
     from .wordnet_vocab import WordNetVocab

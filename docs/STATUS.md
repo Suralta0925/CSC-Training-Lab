@@ -27,6 +27,8 @@ and what is not finished.
 
 ## Question generation coverage
 
+A per-leaf audit with the known problems is in [LEAF-GENERATOR-AUDIT.md](LEAF-GENERATOR-AUDIT.md) and [LEAF-INVENTORY.md](LEAF-INVENTORY.md). Open work is in [TODO.md](TODO.md).
+
 Python generators exist for **209 of 473** categories:
 
 | Subject | Categories | With a Python generator |

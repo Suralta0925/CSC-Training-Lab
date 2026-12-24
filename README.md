@@ -72,10 +72,11 @@ Layout: `backend/app` (api, services, repositories, models, schemas, generators,
 
 - **Curated bank** (about 1,000 hand-written and concept-based questions) and **legacy generated pool**
   (about 2,400 questions exported from the original Artifact) are loaded into the database on first start.
-- **Python generators** create fresh questions every time: all Numerical arithmetic, sequence and word-problem
-  categories, and WordNet-based Synonyms, Antonyms and Context clues. Each generated question is validated
-  (one correct answer, no duplicate options) and stored as a snapshot inside the session, so reviews always show
-  exactly what you saw.
+- **Python generators** create fresh questions every time for 209 of the 473 categories: all of Verbal (grammar and
+  vocabulary from rules and tables, Synonyms, Antonyms and Context clues from WordNet, paragraph and reading items from
+  written passages), 79 Numerical categories, and 49 Analytical categories (logic, data interpretation, patterns). Each
+  generated question is validated (one correct answer, no duplicate options) and stored as a snapshot inside the session,
+  so reviews always show exactly what you saw.
 - WordNet questions are machine-generated and can occasionally be loose; the tip on each says so.
 - Categories without a generator yet are served from the curated and legacy pools. See
   [docs/STATUS.md](docs/STATUS.md) for the exact list.

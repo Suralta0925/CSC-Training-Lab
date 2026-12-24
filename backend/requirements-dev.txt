@@ -1,0 +1,1 @@
+cmudict>=1.0   # tests only: independent pronunciation check for a/an

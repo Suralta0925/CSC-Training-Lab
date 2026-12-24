@@ -8,7 +8,9 @@ from pathlib import Path
 
 import pytest
 
-from app.generators.numerical import FAMILIES, register_all
+from app.generators.numerical import FAMILIES as _ALL, register_all
+
+FAMILIES = {k: v for k, v in _ALL.items() if k.startswith("B")}   # the table is shared with other subjects
 from app.generators.numerical.helpers import FamilyGenerator
 from app.validators.question import validate
 

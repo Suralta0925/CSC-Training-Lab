@@ -12,13 +12,14 @@ from sqlalchemy.orm import Session
 from app.database.session import get_engine
 import threading
 
-from app.generators import numerical, verbal
+from app.generators import analytical, numerical, verbal
 from app.services import migrate, seed
 
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     numerical.register_all()
+    analytical.register_all()
     if verbal.register_all():   # WordNet generators only when the local corpus is installed
         threading.Thread(target=lambda: __import__('app.generators.verbal.lexicon', fromlist=['get']).get(), daemon=True).start()
     engine = get_engine()

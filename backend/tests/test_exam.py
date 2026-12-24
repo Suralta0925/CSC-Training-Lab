@@ -1,3 +1,4 @@
+import json
 from datetime import datetime, timedelta
 
 import pytest
@@ -166,5 +167,5 @@ def test_mock_exam_has_150_items_with_the_practice_distribution(client):
     for q in r["questions"]:
         by[q["leaf"][0]] = by.get(q["leaf"][0], 0) + 1
     assert by == {"A": 45, "B": 40, "C": 45, "D": 20}
-    keys = {(q["stem"], tuple(sorted(q["options"]))) for q in r["questions"]}
+    keys = {json.dumps({k: v for k, v in q.items() if k not in ("id", "position")}, sort_keys=True, default=str) for q in r["questions"]}   # stem alone is not enough: two tables can share a stem
     assert len(keys) == 150                                  # no duplicates inside the mock

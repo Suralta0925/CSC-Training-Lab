@@ -27,16 +27,16 @@ and what is not finished.
 
 ## Question generation coverage
 
-Python generators exist for **133 of 473** categories:
+Python generators exist for **165 of 473** categories:
 
 | Subject | Categories | With a Python generator |
 |---|---|---|
-| A Verbal | 81 | 5 (Synonyms, Antonyms, three Context clues categories) via WordNet |
+| A Verbal | 81 | 37 (Synonyms, Antonyms and three Context clues categories via WordNet; 32 grammar categories in A2, A3 and A4 from rules and checked word tables) |
 | B Numerical | 85 | 79 (the 6 Number systems concept categories are curated) |
 | C Analytical | 88 | 49 (C2 logic: 25, C3 number/symbol patterns and odd-one-out: 2, C6 data interpretation: 22) |
 | D General Information | 219 | 0 |
 
-Every category still has questions: the other 340 are served from the curated bank (~1,000 questions) and the
+Every category still has questions: the other 308 are served from the curated bank (~1,000 questions) and the
 legacy pool (~2,400 questions exported from the Artifact's own generators). Those categories repeat questions
 sooner than generated ones do.
 
@@ -45,7 +45,8 @@ Not yet generated:
   written sentences or word-relation data, so they remain curated.
 - **C3 figure problems** (rotations, reflections, symmetry, figure analogies and the like, 10 categories): they need a
   shape renderer; the number and symbol pattern and odd-one-out categories are done.
-- **Verbal** except Synonyms, Antonyms and Context clues (76 categories), and **General Information** (all 219, mostly
+- **Verbal vocabulary and reading** (44 categories): homonyms, idioms, prefixes and roots, Filipino vocabulary, paragraph organization (A5) and reading comprehension (A6) need word data or passages. A5 and A6 have only three curated questions each, so they repeat quickly. **General Information** (all 219, mostly
+  fact recall, expected to stay curated), and **General Information** (all 219, mostly
   fact recall, expected to stay curated).
 
 Small logic categories (for example Modus ponens) have only a few dozen distinct generated questions, because the
@@ -53,9 +54,9 @@ space of valid forms is small. The engine mixes them with curated questions and 
 
 ## Verification
 
-- Backend: pytest suite (244 tests), run with outbound network blocked. Covers seeding, migrations preserving data, backup and
+- Backend: pytest suite (264 tests), run with outbound network blocked. Covers seeding, migrations preserving data, backup and
   restore, exam rules, scoring, timers, analytics, reset and export, independent recomputation of numerical, logic
-  (truth tables, equivalences, argument forms), data-interpretation and number-pattern answers, and WordNet generators.
+  (truth tables, equivalences, argument forms), data-interpretation and number-pattern answers, WordNet generators and grammar generators (subject-verb agreement, a/an by pronunciation through cmudict, passive voice, sentence types and others).
 - Frontend: Vitest component and hook tests, type check, production build.
 - Browser: dashboard, practice flow, mock exam start, progress page, phone width, restart persistence.
 - Not covered by automated tests: a real full 150-item mock run in the browser, screen-reader checks.

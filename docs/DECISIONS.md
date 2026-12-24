@@ -30,9 +30,10 @@ where there is evidence of one. Status: **implemented**, **proposed**, **unresol
 - **Evidence.** `session_questions.snapshot_json` plus the seed on the draft; history and review read the snapshot.
 - **Reason.** Generated questions are not stored in `questions`, and generator changes must not alter past reviews.
 
-## D7. Leaves keep independent learning histories (implemented in progress, **partly undermined** for statistics)
-- **Evidence.** `study_progress.category_id` unique per leaf; mastery and the weakest-leaf list work per leaf.
-- **Gap.** `question_stats` is keyed by `content_hash` alone, so leaves that generate identical questions share a statistics row (audit finding F1). Proposed fix: unique `(category_id, content_hash)` (TODO T1). Unresolved: whether the same question under two leaves should have two review histories.
+## D7. Leaves keep independent learning histories (implemented, including per-question statistics)
+- **Evidence.** `study_progress.category_id` unique per leaf; `question_stats` unique on `(category_id, content_hash)` since migration 0003; mastery and the weakest-leaf list work per leaf.
+- **Decision (2026-12-25).** The same question content under two leaves has two review histories: a mistake in one leaf does not mark the other, and due dates are separate. Chosen because the leaf is the unit of progress (D7) and because the owner asked to continue without further questions; the audit had recommended this key.
+- **Consequence.** Overlapping leaves still show identical questions (TODO T2), but they no longer corrupt each other's statistics.
 
 ## D8. Mix of generated, curated and legacy questions (implemented)
 - **Evidence.** `services/questions.draw`: generator with probability 0.7 when one exists, otherwise or on failure the stored bank. The legacy pool (2,364 questions exported from the Artifact's JavaScript generators) keeps Numerical and Analytical leaves usable and Artifact parity.

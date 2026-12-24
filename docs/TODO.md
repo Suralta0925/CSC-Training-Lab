@@ -3,9 +3,7 @@
 Open work only. Completed items go to [CHANGELOG.md](CHANGELOG.md). Evidence for each item is in [LEAF-GENERATOR-AUDIT.md](LEAF-GENERATOR-AUDIT.md).
 
 ## Critical
-- **T1. Per-question statistics shared across leaves (audit F1).** `question_stats.content_hash` is unique and `progress.apply_attempt` finds rows by hash only, so two leaves that emit identical content share one row and one `category_id`.
-  Fix: Alembic migration 0003 with unique `(category_id, content_hash)`, update `repo.stat` and every caller to pass the category, migrate existing rows without loss.
-  Blocker: decision on audit question 3. Verify: a test that answers the same content under two leaves and checks both mistake lists and due dates; the full suite passes; a backup restores after the migration.
+None open. (T1, per-leaf statistics, is done: see CHANGELOG 2026-12-25.)
 
 ## High
 - **T2. Leaves with objectives that differ but share one function (F2).** `arithmetic.forms` (Proper/Improper fractions), `pct_apply` (Discounts vs Markup and markdown), decimal operations vs place values, B2 sequence leaves, B3 work leaves, A2 Articles vs A3 Incorrect article usage and others (28 pairs).

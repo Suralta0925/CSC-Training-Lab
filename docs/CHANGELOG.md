@@ -2,6 +2,9 @@
 
 Reconstructed from `git log` and the documents in `docs/`. Dates are commit dates. Types: **feature**, **fix**, **data**, **architecture**, **docs**.
 
+## 2026-12-25
+- **fix / architecture** Audit F1 resolved. `question_stats` is now unique per `(category_id, content_hash)` (migration `0003_question_stats_per_leaf`, table rebuilt, all rows kept). `repo.stat` and `repo.latest_snapshot` take the category; mistakes mode, `/mistakes`, and the Notebook list key use leaf plus hash. The JSON export now includes each statistic's leaf. 3 new tests (`test_stats_per_leaf.py`); 290 backend tests.
+
 ## 2026-12-24
 - **docs** Documentation system (`ARCHITECTURE`, `DECISIONS`, `CHANGELOG`, `TODO`, `SESSION-HANDOFF`), `LEAF-GENERATOR-AUDIT.md`, generated `LEAF-INVENTORY.md`, `scripts/audit_leaves.py`.
 - **feature** (`38e2354`, `031f79c`, `3cdf53f`) Verbal A1 vocabulary, A2 relationships and contextual vocabulary, A4 phrase identification and arrangement, A5 paragraph organization, and A6 reading generators. All 81 Verbal leaves now have a generator. 287 backend tests.

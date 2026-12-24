@@ -12,7 +12,7 @@ ERROR_CATEGORIES = ["Concept misunderstanding", "Forgot the rule or formula", "M
 
 
 def apply_attempt(db: Session, category_id: int, content_hash: str, difficulty: int, ok: bool, now: datetime) -> QuestionStat:
-    s = repo.stat(db, content_hash)
+    s = repo.stat(db, category_id, content_hash)
     if s is None:
         s = QuestionStat(content_hash=content_hash, category_id=category_id, attempts=0, correct=0, streak=0,
                          ever_wrong=False, last_ok=False, first_ok=ok, difficulty=difficulty, days_json=[])

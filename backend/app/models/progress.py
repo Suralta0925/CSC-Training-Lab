@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from sqlalchemy import JSON, Boolean, DateTime, ForeignKey, Integer, String
+from sqlalchemy import JSON, Boolean, DateTime, ForeignKey, Integer, String, UniqueConstraint
 from sqlalchemy.orm import Mapped, mapped_column
 
 from .base import Base
@@ -20,8 +20,9 @@ class StudyProgress(Base):
 class QuestionStat(Base):
     """Per-question memory that drives mistake review and spaced review."""
     __tablename__ = "question_stats"
+    __table_args__ = (UniqueConstraint("category_id", "content_hash", name="uq_question_stats_leaf_hash"),)
     id: Mapped[int] = mapped_column(primary_key=True)
-    content_hash: Mapped[str] = mapped_column(String(40), unique=True)
+    content_hash: Mapped[str] = mapped_column(String(40))
     category_id: Mapped[int] = mapped_column(ForeignKey("question_categories.id"), index=True)
     attempts: Mapped[int] = mapped_column(Integer, default=0)
     correct: Mapped[int] = mapped_column(Integer, default=0)

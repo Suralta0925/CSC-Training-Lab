@@ -124,15 +124,28 @@ def starts_with_vowel_sound(phrase: str) -> bool:
 
 @pytest.mark.skipif(CMU is None, reason="cmudict not installed (see requirements-dev.txt)")
 def test_a_an_follows_pronunciation():
-    for key in ("A2/Articles", "A3/Incorrect article usage"):
-        for s in range(300):
-            q = gen(key, 1, s)
-            art, rest = ok(q).split(" ", 1)
-            assert (art == "an") == starts_with_vowel_sound(rest), ok(q)
-            for o in q.options:
-                if o != ok(q):
-                    a2, r2 = o.split(" ", 1)
-                    assert (a2 == "an") != starts_with_vowel_sound(r2), o
+    for s in range(300):
+        q = gen("A2/Articles", 1, s)
+        art, rest = ok(q).split(" ", 1)
+        assert (art == "an") == starts_with_vowel_sound(rest), ok(q)
+        for o in q.options:
+            if o != ok(q):
+                a2, r2 = o.split(" ", 1)
+                assert (a2 == "an") != starts_with_vowel_sound(r2), o
+
+
+@pytest.mark.skipif(CMU is None, reason="cmudict not installed (see requirements-dev.txt)")
+def test_article_error_leaf_has_exactly_one_wrong_sentence():
+    for s in range(300):
+        q = gen("A3/Incorrect article usage", 1, s)
+        assert q.stem == "Which sentence uses the WRONG article?"
+        wrong = []
+        for o in q.options:
+            m = re.search(r"\b(a|an) (\S.*?)[ .]", o + " ")
+            art, rest = m[1], m[2]
+            if (art == "an") != starts_with_vowel_sound(rest):
+                wrong.append(o)
+        assert wrong == [ok(q)], (q.options, ok(q))
 
 
 # ---------------------------------------------------------------- tenses and pronouns

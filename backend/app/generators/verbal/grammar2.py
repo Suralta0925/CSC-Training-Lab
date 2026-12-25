@@ -313,11 +313,72 @@ def subj_pred(r, d, leaf):
     return q(leaf, d, f"What is the complete predicate of: “{sent}”", pred, [(w, why) for w, why in wr], "The predicate says what the subject does.", "Subject and predicate", "The predicate says what the subject does or is.")
 
 
-# ------------------------------------------------------------------ the same rule-based items serve neighbouring categories
-from .grammar import correct_sentence_q, parallel, transitions  # noqa: E402
+# ------------------------------------------------------------------ neighbouring categories get their own question formats
+from .grammar import REL_NAMES, TRANS, parallel  # noqa: E402
 
-fam("A5", "Paragraph coherence and cohesion", concept="Transitional words", tip="Transitions link sentences: decide the relationship first, then choose the signal word.")(transitions)
-fam("A4", "Parallel sentence construction", concept="Parallel structure", tip="Items in a list must share one grammatical form.")(
-    lambda r, d, leaf: correct_sentence_q(r, leaf, d, lambda rr: parallel(rr, d), "Parallel structure", "Items in a list must share one grammatical form: all adjectives, all -ing words, or all infinitives."))
-fam("A4", "Sentence transformation", concept="Sentence transformation", tip="Change the form, keep the meaning: voice, speech, or sentence type.")(voice)
-fam("A4", "Sentence transformation", concept="Sentence transformation", tip="Change the form, keep the meaning: voice, speech, or sentence type.")(reported)
+LEADS = ["Good record keeping is the foundation of an efficient office.", "Public offices serve people best when their routines are clear.",
+         "Small habits at work can change how a team performs.", "Every agency depends on staff who understand their duties."]
+
+
+@fam("A5", "Paragraph coherence and cohesion", concept="Cohesion within a paragraph", tip="Transitions link sentences: decide the relationship first, then choose the signal word.")
+def paragraph_cohesion(r, d, leaf):
+    rel = r.choice(["addition", "contrast", "result", "example"])
+    words, pairs = TRANS[rel]
+    a, b = r.choice(pairs)
+    lead = r.choice(LEADS)
+    ok = r.choice(words)
+    if r.random() < 0.5:
+        banned = {rel} | ({"example"} if rel == "addition" else {"addition"} if rel == "example" else set())
+        pool = [w for k in ("addition", "contrast", "result", "example") if k not in banned for w in TRANS[k][0]]
+        return q(leaf, d, f"Which transition best links the last two sentences of the paragraph? “{lead} {a} ___, {b[0].lower() + b[1:]}”", ok,
+                 [(w, "this word signals a different relationship between the two sentences.") for w in r.sample(pool, 3)],
+                 f"The last sentence {REL_NAMES[rel]}, so “{ok}” fits.", "Cohesion within a paragraph", "Decide how the sentences relate, then pick the signal word.")
+    names = list(REL_NAMES)
+    wr = [(f"It {REL_NAMES[n]}.", "the transition word signals a different relationship.") for n in names if n != rel]
+    return q(leaf, d, f"Read the paragraph. How does its last sentence relate to the sentence before it? “{lead} {a} {ok}, {b[0].lower() + b[1:]}”", f"It {REL_NAMES[rel]}.", wr,
+             f"“{ok}” signals that the last sentence {REL_NAMES[rel]}.", "Cohesion within a paragraph", "The transition word names the relationship between two sentences.")
+
+
+@fam("A4", "Parallel sentence construction", concept="Parallel structure", tip="Items in a list must share one grammatical form.")
+def parallel_revision(r, d, leaf):
+    t, ok, wr, rule = parallel(r, d)
+    faulty = wr[0][0]
+    rest = [w for w, _ in wr[1:]]
+    options = [(t.replace("___", w), "this revision still breaks the pattern of the list.") for w in rest]
+    options.append(("No change is needed.", "the sentence is not parallel, so it needs a change."))
+    return q(leaf, d, f"Which is the best revision of this sentence? “{t.replace('___', faulty)}”", t.replace("___", ok), options,
+             f"“{t.replace('___', ok)}” {rule}", "Parallel structure", "Make every item in a list the same grammatical form.")
+
+
+NEG = {"can": "cannot", "will": "will not", "must": "must not", "should": "should not"}
+
+
+@fam("A4", "Sentence transformation", concept="Sentence transformation", tip="Change the form, keep the meaning: a statement becomes a negative or a question using do/does/did or the helping verb.")
+def transform(r, d, leaf):
+    subj = r.choice(["The clerk", "Mr. Reyes", "The secretary", "Ms. Cruz", "The supervisor", "Our officer"])
+    base = r.choice(VOICE_VERBS); s3, past, pp, ing = VERBS[base]
+    obj = r.choice(OBJS_S)
+    lower = subj if subj.startswith(("Mr.", "Ms.")) else subj[0].lower() + subj[1:]
+    kind = r.choice(["present", "past", "modal"] if d > 1 else ["present", "past"])
+    ask = r.choice(["negative", "question"])
+    if kind == "present":
+        stmt = f"{subj} {s3} {obj}."
+        right = f"{subj} does not {base} {obj}." if ask == "negative" else f"Does {lower} {base} {obj}?"
+        wr = ([f"{subj} does not {s3} {obj}.", f"{subj} do not {base} {obj}.", f"{subj} not {base} {obj}."] if ask == "negative"
+              else [f"Does {lower} {s3} {obj}?", f"Do {lower} {base} {obj}?", f"{subj} does {base} {obj}?"])
+    elif kind == "past":
+        stmt = f"{subj} {past} {obj}."
+        right = f"{subj} did not {base} {obj}." if ask == "negative" else f"Did {lower} {base} {obj}?"
+        wr = ([f"{subj} did not {past} {obj}.", f"{subj} does not {base} {obj}.", f"{subj} not {past} {obj}."] if ask == "negative"
+              else [f"Did {lower} {past} {obj}?", f"Does {lower} {base} {obj}?", f"{subj} did {base} {obj}?"])
+    else:
+        m = r.choice(list(NEG))
+        stmt = f"{subj} {m} {base} {obj}."
+        right = f"{subj} {NEG[m]} {base} {obj}." if ask == "negative" else f"{cap1(m)} {lower} {base} {obj}?"
+        wr = ([f"{subj} {m} not {s3} {obj}.", f"{subj} does not {m} {base} {obj}.", f"{subj} {NEG[m]} {past} {obj}."] if ask == "negative"
+              else [f"Does {lower} {m} {base} {obj}?", f"{cap1(m)} {lower} {s3} {obj}?", f"{subj} {m} {base} {obj}?"])
+    why = "the helping verb or the verb form is not used correctly."
+    stem = (f"Which sentence is the negative form of: “{stmt}”" if ask == "negative" else f"Which sentence turns this statement into a yes/no question: “{stmt}”")
+    return q(leaf, d, stem, right, [(w, why) for w in wr if w != right],
+             "Use do/does/did (or the helping verb) with the base verb; in a question the helping verb comes first.", "Sentence transformation",
+             "Change the form, keep the meaning.")

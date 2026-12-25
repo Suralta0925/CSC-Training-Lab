@@ -14,19 +14,19 @@ No application code was changed in this task.
 Before it: all 81 Verbal leaves got generators (A1 tables, A2/A3/A4 grammar, A5 paragraphs, A6 passages).
 
 ## Current task
-None in progress. Last finished: TODO T1 (statistics per leaf, migration 0003).
+None in progress. Last finished: TODO T1 (statistics per leaf, migration 0003) and T2 (overlapping leaves; `scripts/probe_leaf_overlap.py` exits 0).
 
 ## Next concrete action
-Do **TODO T2** (per-leaf rules for the 28 overlapping pairs; start with B1 Proper vs Improper fractions, Decimal operations vs place values, Discounts vs Markup and markdown), then T3 (stored questions for the 243 leaves with 3). Re-run `PYTHONPATH=backend .venv/bin/python scripts/audit_leaves.py --draws 100` after T2 and check each pair shares under 10 percent of questions.
+Do **TODO T3** (stored questions for the 243 leaves that hold only 3; start with D1 and D2, 10 or more verified questions per leaf at difficulties 1 to 3, with sources), or T4 (difficulty on the 39 leaves that ignore it). Re-run `PYTHONPATH=backend .venv/bin/python scripts/audit_leaves.py --draws 100` and `scripts/probe_leaf_overlap.py` after any generator change.
 
 ## Known problems (details in the audit)
-- F1 (statistics sharing) is fixed; leaves that share a generator can still produce identical questions (T2). F2: some shared functions ignore the leaf (Proper fractions get improper-fraction items).
+- F1 and F2 are fixed (statistics per leaf; overlapping leaves reworked). A6 reading leaves still overlap on purpose.
 - 243 leaves have only 3 stored questions (all 219 General Information leaves). 39 generated leaves ignore difficulty. 27 have fewer than 40 distinct questions.
 - Filipino vocabulary, sawikain and passages are unreviewed by a Filipino speaker. Correctness of stored questions was not re-verified.
 - Failed tests: none known.
 
 ## Tests run on the T1 branch (actual results)
-- `cd backend && pytest`: 290 passed, 1 warning (a Starlette deprecation about `httpx`).
+- `cd backend && pytest`: 339 passed, 1 warning (a Starlette deprecation about `httpx`).
 - `cd frontend && npm test`: 7 files, 31 tests passed. `npm run build`: type check and production build succeeded.
 - `PYTHONPATH=backend .venv/bin/python scripts/audit_leaves.py`: 473 leaves, database and seed files agree, 0 probe failures.
 - Not run: a full 150-item mock in a browser, screen-reader checks, any macOS or Windows run. The cmudict tests only run when `backend/requirements-dev.txt` is installed (it was in the session's venv).

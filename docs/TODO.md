@@ -3,11 +3,9 @@
 Open work only. Completed items go to [CHANGELOG.md](CHANGELOG.md). Evidence for each item is in [LEAF-GENERATOR-AUDIT.md](LEAF-GENERATOR-AUDIT.md).
 
 ## Critical
-None open. (T1, per-leaf statistics, is done: see CHANGELOG 2026-12-25.)
+None open. (T1 per-leaf statistics and T2 overlapping leaves are done: see CHANGELOG 2026-12-25.)
 
 ## High
-- **T2. Leaves with objectives that differ but share one function (F2).** `arithmetic.forms` (Proper/Improper fractions), `pct_apply` (Discounts vs Markup and markdown), decimal operations vs place values, B2 sequence leaves, B3 work leaves, A2 Articles vs A3 Incorrect article usage and others (28 pairs).
-  Verify: re-run the overlap probe in the audit; each pair shares under 10 percent of questions.
 - **T3. 243 leaves have only 3 stored questions** (D 219, C1 and C3 partly, C4, C5, B1 Number systems). Write verified, referenced questions at difficulties 1 to 3, start with D1 and D2.
   Verify: `scripts/audit_leaves.py` flags clear (at least 10 stored questions, every difficulty present).
 - **T4. Difficulty has no real effect on 39 generated leaves (F3).** Either implement difficulty (A6 passages, grammar items) or show "no difficulty" in the UI for those leaves. Verify: probe overlap between difficulty 1 and 3 under 50 percent or the label removed.

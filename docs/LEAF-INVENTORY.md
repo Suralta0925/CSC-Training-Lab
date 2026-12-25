@@ -384,22 +384,22 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `D1/Constitutional Commissions/Commission on Audit (COA)` | curated | - | 3/4/3 | 0/0/0 | - | - |
 | `D1/Constitutional Commissions/Powers and responsibilities` | curated | - | 3/4/3 | 0/0/0 | - | - |
 | `D1/Constitutional Commissions/Independence of constitutional commissions` | curated | - | 3/4/3 | 0/0/0 | - | - |
-| `D1/Bill of Rights/Due process` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Bill of Rights/Equal protection` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Bill of Rights/Freedom of speech and expression` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Bill of Rights/Freedom of religion` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Bill of Rights/Freedom of the press` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Bill of Rights/Right to privacy` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Bill of Rights/Protection against unreasonable searches and seizures` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Bill of Rights/Right against self-incrimination` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Bill of Rights/Right to information` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Bill of Rights/Right to peaceful assembly` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Bill of Rights/Right to counsel` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Bill of Rights/Rights of persons under investigation` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Bill of Rights/Rights of the accused` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Bill of Rights/Double jeopardy` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Bill of Rights/Protection against cruel and unusual punishment` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Bill of Rights/Writ of habeas corpus` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
+| `D1/Bill of Rights/Due process` | curated | - | 3/6/2 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Equal protection` | curated | - | 3/4/4 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Freedom of speech and expression` | curated | - | 2/6/2 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Freedom of religion` | curated | - | 3/5/2 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Freedom of the press` | curated | - | 2/5/3 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Right to privacy` | curated | - | 3/5/2 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Protection against unreasonable searches and seizures` | curated | - | 3/6/1 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Right against self-incrimination` | curated | - | 2/5/3 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Right to information` | curated | - | 2/5/3 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Right to peaceful assembly` | curated | - | 3/3/4 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Right to counsel` | curated | - | 3/5/2 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Rights of persons under investigation` | curated | - | 2/6/2 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Rights of the accused` | curated | - | 3/6/2 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Double jeopardy` | curated | - | 2/5/3 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Protection against cruel and unusual punishment` | curated | - | 3/4/3 | 0/0/0 | - | - |
+| `D1/Bill of Rights/Writ of habeas corpus` | curated | - | 3/4/3 | 0/0/0 | - | - |
 | `D1/Other constitutional articles/Article IV: Citizenship` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
 | `D1/Other constitutional articles/Article V: Suffrage` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
 | `D1/Other constitutional articles/Article VI: Legislative Department` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |

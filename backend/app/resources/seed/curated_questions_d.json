@@ -6173,5 +6173,2880 @@
   "extra": {
    "ref": "Art. VI, Secs. 3 and 6"
   }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Due process#d0247",
+  "leaf": "D1/Bill of Rights/Due process",
+  "difficulty": 1,
+  "stem": "No person shall be deprived of life, liberty, or ___ without due process of law.",
+  "passage": null,
+  "options": [
+   "employment",
+   "reputation",
+   "property",
+   "education"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “property”. (Art. III, Sec. 1)",
+   "Not correct. The right answer is “property”. (Art. III, Sec. 1)",
+   "Correct. (Art. III, Sec. 1)",
+   "Not correct. The right answer is “property”. (Art. III, Sec. 1)"
+  ],
+  "concept": "Due process",
+  "tip": "Art. III, Sec. 1: property",
+  "extra": {
+   "ref": "Art. III, Sec. 1"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Due process#d0248",
+  "leaf": "D1/Bill of Rights/Due process",
+  "difficulty": 1,
+  "stem": "Which Article of the 1987 Constitution is the Bill of Rights?",
+  "passage": null,
+  "options": [
+   "Article III",
+   "Article VI",
+   "Article II",
+   "Article IV"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III)",
+   "Not correct. The right answer is “Article III”. (Art. III)",
+   "Not correct. The right answer is “Article III”. (Art. III)",
+   "Not correct. The right answer is “Article III”. (Art. III)"
+  ],
+  "concept": "Due process",
+  "tip": "Art. III: Article III",
+  "extra": {
+   "ref": "Art. III"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Due process#d0249",
+  "leaf": "D1/Bill of Rights/Due process",
+  "difficulty": 2,
+  "stem": "Procedural due process requires, at the least:",
+  "passage": null,
+  "options": [
+   "notice and an opportunity to be heard",
+   "approval by the President",
+   "a jury trial",
+   "a public vote"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Doctrine on Art. III, Sec. 1)",
+   "Not correct. The right answer is “notice and an opportunity to be heard”. (Doctrine on Art. III, Sec. 1)",
+   "Not correct. The right answer is “notice and an opportunity to be heard”. (Doctrine on Art. III, Sec. 1)",
+   "Not correct. The right answer is “notice and an opportunity to be heard”. (Doctrine on Art. III, Sec. 1)"
+  ],
+  "concept": "Due process",
+  "tip": "Doctrine on Art. III, Sec. 1: notice and an opportunity to be heard",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 1"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Due process#d0250",
+  "leaf": "D1/Bill of Rights/Due process",
+  "difficulty": 2,
+  "stem": "Private property shall not be taken for public use without:",
+  "passage": null,
+  "options": [
+   "a presidential decree",
+   "just compensation",
+   "a plebiscite",
+   "the owner's relatives' consent"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “just compensation”. (Art. III, Sec. 9)",
+   "Correct. (Art. III, Sec. 9)",
+   "Not correct. The right answer is “just compensation”. (Art. III, Sec. 9)",
+   "Not correct. The right answer is “just compensation”. (Art. III, Sec. 9)"
+  ],
+  "concept": "Due process",
+  "tip": "Art. III, Sec. 9: just compensation",
+  "extra": {
+   "ref": "Art. III, Sec. 9"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Due process#d0251",
+  "leaf": "D1/Bill of Rights/Due process",
+  "difficulty": 2,
+  "stem": "No law impairing the obligation of ___ shall be passed.",
+  "passage": null,
+  "options": [
+   "treaties",
+   "elections",
+   "taxes",
+   "contracts"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “contracts”. (Art. III, Sec. 10)",
+   "Not correct. The right answer is “contracts”. (Art. III, Sec. 10)",
+   "Not correct. The right answer is “contracts”. (Art. III, Sec. 10)",
+   "Correct. (Art. III, Sec. 10)"
+  ],
+  "concept": "Due process",
+  "tip": "Art. III, Sec. 10: contracts",
+  "extra": {
+   "ref": "Art. III, Sec. 10"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Due process#d0252",
+  "leaf": "D1/Bill of Rights/Due process",
+  "difficulty": 2,
+  "stem": "All persons have the right to a speedy disposition of their cases before:",
+  "passage": null,
+  "options": [
+   "all judicial, quasi-judicial, or administrative bodies",
+   "trial courts only",
+   "the Supreme Court only",
+   "criminal courts only"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 16)",
+   "Not correct. The right answer is “all judicial, quasi-judicial, or administrative bodies”. (Art. III, Sec. 16)",
+   "Not correct. The right answer is “all judicial, quasi-judicial, or administrative bodies”. (Art. III, Sec. 16)",
+   "Not correct. The right answer is “all judicial, quasi-judicial, or administrative bodies”. (Art. III, Sec. 16)"
+  ],
+  "concept": "Due process",
+  "tip": "Art. III, Sec. 16: all judicial, quasi-judicial, or administrative bodies",
+  "extra": {
+   "ref": "Art. III, Sec. 16"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Due process#d0253",
+  "leaf": "D1/Bill of Rights/Due process",
+  "difficulty": 3,
+  "stem": "No person shall be held to answer for a criminal offense without:",
+  "passage": null,
+  "options": [
+   "the President's approval",
+   "a written apology",
+   "due process of law",
+   "a public hearing in Manila"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “due process of law”. (Art. III, Sec. 14(1))",
+   "Not correct. The right answer is “due process of law”. (Art. III, Sec. 14(1))",
+   "Correct. (Art. III, Sec. 14(1))",
+   "Not correct. The right answer is “due process of law”. (Art. III, Sec. 14(1))"
+  ],
+  "concept": "Due process",
+  "tip": "Art. III, Sec. 14(1): due process of law",
+  "extra": {
+   "ref": "Art. III, Sec. 14(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Due process#d0254",
+  "leaf": "D1/Bill of Rights/Due process",
+  "difficulty": 3,
+  "stem": "Substantive due process asks whether a law is:",
+  "passage": null,
+  "options": [
+   "signed on a weekday",
+   "fair and reasonable in itself",
+   "approved by a majority of citizens",
+   "announced in the news"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “fair and reasonable in itself”. (Doctrine on Art. III, Sec. 1)",
+   "Correct. (Doctrine on Art. III, Sec. 1)",
+   "Not correct. The right answer is “fair and reasonable in itself”. (Doctrine on Art. III, Sec. 1)",
+   "Not correct. The right answer is “fair and reasonable in itself”. (Doctrine on Art. III, Sec. 1)"
+  ],
+  "concept": "Due process",
+  "tip": "Doctrine on Art. III, Sec. 1: fair and reasonable in itself",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 1"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Equal protection#d0255",
+  "leaf": "D1/Bill of Rights/Equal protection",
+  "difficulty": 1,
+  "stem": "No person shall be denied the equal protection of the:",
+  "passage": null,
+  "options": [
+   "courts",
+   "elections",
+   "laws",
+   "taxes"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “laws”. (Art. III, Sec. 1)",
+   "Not correct. The right answer is “laws”. (Art. III, Sec. 1)",
+   "Correct. (Art. III, Sec. 1)",
+   "Not correct. The right answer is “laws”. (Art. III, Sec. 1)"
+  ],
+  "concept": "Equal protection",
+  "tip": "Art. III, Sec. 1: laws",
+  "extra": {
+   "ref": "Art. III, Sec. 1"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Equal protection#d0256",
+  "leaf": "D1/Bill of Rights/Equal protection",
+  "difficulty": 1,
+  "stem": "The Bill of Rights guarantees equal protection of the laws to any:",
+  "passage": null,
+  "options": [
+   "person",
+   "government employee",
+   "voter",
+   "landowner"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 1)",
+   "Not correct. The right answer is “person”. (Art. III, Sec. 1)",
+   "Not correct. The right answer is “person”. (Art. III, Sec. 1)",
+   "Not correct. The right answer is “person”. (Art. III, Sec. 1)"
+  ],
+  "concept": "Equal protection",
+  "tip": "Art. III, Sec. 1: person",
+  "extra": {
+   "ref": "Art. III, Sec. 1"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Equal protection#d0257",
+  "leaf": "D1/Bill of Rights/Equal protection",
+  "difficulty": 2,
+  "stem": "Equal protection requires that all persons or things similarly situated be treated:",
+  "passage": null,
+  "options": [
+   "by the President's discretion",
+   "differently according to wealth",
+   "according to age only",
+   "alike, both in privileges conferred and liabilities imposed"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “alike, both in privileges conferred and liabilities imposed”. (Doctrine on Art. III, Sec. 1)",
+   "Not correct. The right answer is “alike, both in privileges conferred and liabilities imposed”. (Doctrine on Art. III, Sec. 1)",
+   "Not correct. The right answer is “alike, both in privileges conferred and liabilities imposed”. (Doctrine on Art. III, Sec. 1)",
+   "Correct. (Doctrine on Art. III, Sec. 1)"
+  ],
+  "concept": "Equal protection",
+  "tip": "Doctrine on Art. III, Sec. 1: alike, both in privileges conferred and liabilities imposed",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 1"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Equal protection#d0258",
+  "leaf": "D1/Bill of Rights/Equal protection",
+  "difficulty": 2,
+  "stem": "The State shall ensure the fundamental equality before the law of:",
+  "passage": null,
+  "options": [
+   "women and men",
+   "the rich and the poor only",
+   "employers and employees",
+   "citizens and foreigners"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. II, Sec. 14)",
+   "Not correct. The right answer is “women and men”. (Art. II, Sec. 14)",
+   "Not correct. The right answer is “women and men”. (Art. II, Sec. 14)",
+   "Not correct. The right answer is “women and men”. (Art. II, Sec. 14)"
+  ],
+  "concept": "Equal protection",
+  "tip": "Art. II, Sec. 14: women and men",
+  "extra": {
+   "ref": "Art. II, Sec. 14"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Equal protection#d0259",
+  "leaf": "D1/Bill of Rights/Equal protection",
+  "difficulty": 2,
+  "stem": "Free access to the courts and to adequate legal assistance shall not be denied to any person by reason of:",
+  "passage": null,
+  "options": [
+   "occupation",
+   "poverty",
+   "residence",
+   "age"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “poverty”. (Art. III, Sec. 11)",
+   "Correct. (Art. III, Sec. 11)",
+   "Not correct. The right answer is “poverty”. (Art. III, Sec. 11)",
+   "Not correct. The right answer is “poverty”. (Art. III, Sec. 11)"
+  ],
+  "concept": "Equal protection",
+  "tip": "Art. III, Sec. 11: poverty",
+  "extra": {
+   "ref": "Art. III, Sec. 11"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Equal protection#d0260",
+  "leaf": "D1/Bill of Rights/Equal protection",
+  "difficulty": 3,
+  "stem": "No literacy, property, or other substantive requirement shall be imposed on the exercise of:",
+  "passage": null,
+  "options": [
+   "property ownership",
+   "suffrage",
+   "holding a business permit",
+   "freedom of speech"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “suffrage”. (Art. V, Sec. 1)",
+   "Correct. (Art. V, Sec. 1)",
+   "Not correct. The right answer is “suffrage”. (Art. V, Sec. 1)",
+   "Not correct. The right answer is “suffrage”. (Art. V, Sec. 1)"
+  ],
+  "concept": "Equal protection",
+  "tip": "Art. V, Sec. 1: suffrage",
+  "extra": {
+   "ref": "Art. V, Sec. 1"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Equal protection#d0261",
+  "leaf": "D1/Bill of Rights/Equal protection",
+  "difficulty": 3,
+  "stem": "Congress shall give the highest priority to measures that reduce social, economic, and political:",
+  "passage": null,
+  "options": [
+   "boundaries",
+   "taxes",
+   "inequalities",
+   "elections"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “inequalities”. (Art. XIII, Sec. 1)",
+   "Not correct. The right answer is “inequalities”. (Art. XIII, Sec. 1)",
+   "Correct. (Art. XIII, Sec. 1)",
+   "Not correct. The right answer is “inequalities”. (Art. XIII, Sec. 1)"
+  ],
+  "concept": "Equal protection",
+  "tip": "Art. XIII, Sec. 1: inequalities",
+  "extra": {
+   "ref": "Art. XIII, Sec. 1"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Equal protection#d0262",
+  "leaf": "D1/Bill of Rights/Equal protection",
+  "difficulty": 3,
+  "stem": "No person shall be detained solely by reason of his:",
+  "passage": null,
+  "options": [
+   "place of birth",
+   "profession",
+   "age",
+   "political beliefs and aspirations"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “political beliefs and aspirations”. (Art. III, Sec. 18(1))",
+   "Not correct. The right answer is “political beliefs and aspirations”. (Art. III, Sec. 18(1))",
+   "Not correct. The right answer is “political beliefs and aspirations”. (Art. III, Sec. 18(1))",
+   "Correct. (Art. III, Sec. 18(1))"
+  ],
+  "concept": "Equal protection",
+  "tip": "Art. III, Sec. 18(1): political beliefs and aspirations",
+  "extra": {
+   "ref": "Art. III, Sec. 18(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of speech and expression#d0263",
+  "leaf": "D1/Bill of Rights/Freedom of speech and expression",
+  "difficulty": 1,
+  "stem": "No law shall be passed ___ the freedom of speech.",
+  "passage": null,
+  "options": [
+   "abridging",
+   "taxing",
+   "encouraging",
+   "recognizing"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “abridging”. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “abridging”. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “abridging”. (Art. III, Sec. 4)"
+  ],
+  "concept": "Freedom of speech and expression",
+  "tip": "Art. III, Sec. 4: abridging",
+  "extra": {
+   "ref": "Art. III, Sec. 4"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of speech and expression#d0264",
+  "leaf": "D1/Bill of Rights/Freedom of speech and expression",
+  "difficulty": 2,
+  "stem": "A restriction on speech imposed before it is made is called:",
+  "passage": null,
+  "options": [
+   "subsequent punishment",
+   "libel",
+   "prior restraint",
+   "sedition"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “prior restraint”. (Doctrine on Art. III, Sec. 4)",
+   "Not correct. The right answer is “prior restraint”. (Doctrine on Art. III, Sec. 4)",
+   "Correct. (Doctrine on Art. III, Sec. 4)",
+   "Not correct. The right answer is “prior restraint”. (Doctrine on Art. III, Sec. 4)"
+  ],
+  "concept": "Freedom of speech and expression",
+  "tip": "Doctrine on Art. III, Sec. 4: prior restraint",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 4"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of speech and expression#d0265",
+  "leaf": "D1/Bill of Rights/Freedom of speech and expression",
+  "difficulty": 2,
+  "stem": "Section 4 of the Bill of Rights also protects the right of the people to:",
+  "passage": null,
+  "options": [
+   "bear arms",
+   "petition the government for redress of grievances",
+   "refuse to pay taxes",
+   "ignore court orders"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “petition the government for redress of grievances”. (Art. III, Sec. 4)",
+   "Correct. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “petition the government for redress of grievances”. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “petition the government for redress of grievances”. (Art. III, Sec. 4)"
+  ],
+  "concept": "Freedom of speech and expression",
+  "tip": "Art. III, Sec. 4: petition the government for redress of grievances",
+  "extra": {
+   "ref": "Art. III, Sec. 4"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of speech and expression#d0266",
+  "leaf": "D1/Bill of Rights/Freedom of speech and expression",
+  "difficulty": 2,
+  "stem": "The right to form unions, associations, or societies for purposes not contrary to law:",
+  "passage": null,
+  "options": [
+   "shall not be abridged",
+   "is limited to citizens over 40",
+   "is reserved to government employees",
+   "needs a presidential permit"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 8)",
+   "Not correct. The right answer is “shall not be abridged”. (Art. III, Sec. 8)",
+   "Not correct. The right answer is “shall not be abridged”. (Art. III, Sec. 8)",
+   "Not correct. The right answer is “shall not be abridged”. (Art. III, Sec. 8)"
+  ],
+  "concept": "Freedom of speech and expression",
+  "tip": "Art. III, Sec. 8: shall not be abridged",
+  "extra": {
+   "ref": "Art. III, Sec. 8"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of speech and expression#d0267",
+  "leaf": "D1/Bill of Rights/Freedom of speech and expression",
+  "difficulty": 2,
+  "stem": "The test that allows speech to be restricted when it creates a substantive evil that the State has a right to prevent is the:",
+  "passage": null,
+  "options": [
+   "rational basis test",
+   "best evidence rule",
+   "strict scrutiny test",
+   "clear and present danger test"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “clear and present danger test”. (Doctrine on Art. III, Sec. 4)",
+   "Not correct. The right answer is “clear and present danger test”. (Doctrine on Art. III, Sec. 4)",
+   "Not correct. The right answer is “clear and present danger test”. (Doctrine on Art. III, Sec. 4)",
+   "Correct. (Doctrine on Art. III, Sec. 4)"
+  ],
+  "concept": "Freedom of speech and expression",
+  "tip": "Doctrine on Art. III, Sec. 4: clear and present danger test",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 4"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of speech and expression#d0268",
+  "leaf": "D1/Bill of Rights/Freedom of speech and expression",
+  "difficulty": 3,
+  "stem": "No Member of Congress shall be questioned or held liable in any other place for any:",
+  "passage": null,
+  "options": [
+   "public statement to the press",
+   "act outside the Session Hall",
+   "private conversation",
+   "speech or debate in Congress or in any committee"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “speech or debate in Congress or in any committee”. (Art. VI, Sec. 11)",
+   "Not correct. The right answer is “speech or debate in Congress or in any committee”. (Art. VI, Sec. 11)",
+   "Not correct. The right answer is “speech or debate in Congress or in any committee”. (Art. VI, Sec. 11)",
+   "Correct. (Art. VI, Sec. 11)"
+  ],
+  "concept": "Freedom of speech and expression",
+  "tip": "Art. VI, Sec. 11: speech or debate in Congress or in any committee",
+  "extra": {
+   "ref": "Art. VI, Sec. 11"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of speech and expression#d0269",
+  "leaf": "D1/Bill of Rights/Freedom of speech and expression",
+  "difficulty": 3,
+  "stem": "Which kind of expression is NOT protected by the guarantee of free speech?",
+  "passage": null,
+  "options": [
+   "Political criticism",
+   "Religious opinion",
+   "Obscenity",
+   "Satire about public officials"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “Obscenity”. (Doctrine on Art. III, Sec. 4)",
+   "Not correct. The right answer is “Obscenity”. (Doctrine on Art. III, Sec. 4)",
+   "Correct. (Doctrine on Art. III, Sec. 4)",
+   "Not correct. The right answer is “Obscenity”. (Doctrine on Art. III, Sec. 4)"
+  ],
+  "concept": "Freedom of speech and expression",
+  "tip": "Doctrine on Art. III, Sec. 4: Obscenity",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 4"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of religion#d0270",
+  "leaf": "D1/Bill of Rights/Freedom of religion",
+  "difficulty": 1,
+  "stem": "Congress may not make a law respecting an establishment of:",
+  "passage": null,
+  "options": [
+   "labor",
+   "religion",
+   "commerce",
+   "education"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “religion”. (Art. III, Sec. 5)",
+   "Correct. (Art. III, Sec. 5)",
+   "Not correct. The right answer is “religion”. (Art. III, Sec. 5)",
+   "Not correct. The right answer is “religion”. (Art. III, Sec. 5)"
+  ],
+  "concept": "Freedom of religion",
+  "tip": "Art. III, Sec. 5: religion",
+  "extra": {
+   "ref": "Art. III, Sec. 5"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of religion#d0271",
+  "leaf": "D1/Bill of Rights/Freedom of religion",
+  "difficulty": 1,
+  "stem": "Which of these is guaranteed by Section 5 of the Bill of Rights?",
+  "passage": null,
+  "options": [
+   "The free exercise and enjoyment of religious profession and worship",
+   "Religious instruction in every school",
+   "An official State religion",
+   "Tax exemption for every religious group"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 5)",
+   "Not correct. The right answer is “The free exercise and enjoyment of religious profession and worship”. (Art. III, Sec. 5)",
+   "Not correct. The right answer is “The free exercise and enjoyment of religious profession and worship”. (Art. III, Sec. 5)",
+   "Not correct. The right answer is “The free exercise and enjoyment of religious profession and worship”. (Art. III, Sec. 5)"
+  ],
+  "concept": "Freedom of religion",
+  "tip": "Art. III, Sec. 5: The free exercise and enjoyment of religious profession and worship",
+  "extra": {
+   "ref": "Art. III, Sec. 5"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of religion#d0272",
+  "leaf": "D1/Bill of Rights/Freedom of religion",
+  "difficulty": 2,
+  "stem": "What may NOT be required for the exercise of civil or political rights?",
+  "passage": null,
+  "options": [
+   "A religious test",
+   "A voter registration",
+   "An age requirement",
+   "A residence requirement"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 5)",
+   "Not correct. The right answer is “A religious test”. (Art. III, Sec. 5)",
+   "Not correct. The right answer is “A religious test”. (Art. III, Sec. 5)",
+   "Not correct. The right answer is “A religious test”. (Art. III, Sec. 5)"
+  ],
+  "concept": "Freedom of religion",
+  "tip": "Art. III, Sec. 5: A religious test",
+  "extra": {
+   "ref": "Art. III, Sec. 5"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of religion#d0273",
+  "leaf": "D1/Bill of Rights/Freedom of religion",
+  "difficulty": 2,
+  "stem": "Which clause stops the government from favoring one religion over others?",
+  "passage": null,
+  "options": [
+   "The equal protection clause",
+   "The non-establishment clause",
+   "The due process clause",
+   "The eminent domain clause"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “The non-establishment clause”. (Art. III, Sec. 5)",
+   "Correct. (Art. III, Sec. 5)",
+   "Not correct. The right answer is “The non-establishment clause”. (Art. III, Sec. 5)",
+   "Not correct. The right answer is “The non-establishment clause”. (Art. III, Sec. 5)"
+  ],
+  "concept": "Freedom of religion",
+  "tip": "Art. III, Sec. 5: The non-establishment clause",
+  "extra": {
+   "ref": "Art. III, Sec. 5"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of religion#d0274",
+  "leaf": "D1/Bill of Rights/Freedom of religion",
+  "difficulty": 2,
+  "stem": "Which of the following is NOT allowed by Section 5 of the Bill of Rights?",
+  "passage": null,
+  "options": [
+   "Religious profession",
+   "Free exercise of belief",
+   "Worship without discrimination",
+   "A law requiring a religious test for voting"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “A law requiring a religious test for voting”. (Art. III, Sec. 5)",
+   "Not correct. The right answer is “A law requiring a religious test for voting”. (Art. III, Sec. 5)",
+   "Not correct. The right answer is “A law requiring a religious test for voting”. (Art. III, Sec. 5)",
+   "Correct. (Art. III, Sec. 5)"
+  ],
+  "concept": "Freedom of religion",
+  "tip": "Art. III, Sec. 5: A law requiring a religious test for voting",
+  "extra": {
+   "ref": "Art. III, Sec. 5"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of religion#d0275",
+  "leaf": "D1/Bill of Rights/Freedom of religion",
+  "difficulty": 3,
+  "stem": "Under settled doctrine, freedom to believe is absolute, while freedom to act on one's belief:",
+  "passage": null,
+  "options": [
+   "is also absolute",
+   "is limited to Catholics",
+   "is subject to regulation for the protection of society",
+   "belongs only to registered churches"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “is subject to regulation for the protection of society”. (Doctrine on Art. III, Sec. 5)",
+   "Not correct. The right answer is “is subject to regulation for the protection of society”. (Doctrine on Art. III, Sec. 5)",
+   "Correct. (Doctrine on Art. III, Sec. 5)",
+   "Not correct. The right answer is “is subject to regulation for the protection of society”. (Doctrine on Art. III, Sec. 5)"
+  ],
+  "concept": "Freedom of religion",
+  "tip": "Doctrine on Art. III, Sec. 5: is subject to regulation for the protection of society",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 5"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of religion#d0276",
+  "leaf": "D1/Bill of Rights/Freedom of religion",
+  "difficulty": 3,
+  "stem": "Educational institutions established by religious groups and mission boards are exempt from the rule that educational institutions be:",
+  "passage": null,
+  "options": [
+   "registered with the Civil Service Commission",
+   "owned solely by Filipino citizens or by corporations at least 60 percent Filipino-owned",
+   "free of tuition",
+   "built by the Government"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “owned solely by Filipino citizens or by corporations at least 60 percent Filipino-owned”. (Art. XIV, Sec. 4(2))",
+   "Correct. (Art. XIV, Sec. 4(2))",
+   "Not correct. The right answer is “owned solely by Filipino citizens or by corporations at least 60 percent Filipino-owned”. (Art. XIV, Sec. 4(2))",
+   "Not correct. The right answer is “owned solely by Filipino citizens or by corporations at least 60 percent Filipino-owned”. (Art. XIV, Sec. 4(2))"
+  ],
+  "concept": "Freedom of religion",
+  "tip": "Art. XIV, Sec. 4(2): owned solely by Filipino citizens or by corporations at least 60 percent Filipino-owned",
+  "extra": {
+   "ref": "Art. XIV, Sec. 4(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of the press#d0277",
+  "leaf": "D1/Bill of Rights/Freedom of the press",
+  "difficulty": 1,
+  "stem": "No law shall be passed abridging the freedom of speech, of expression, or of the:",
+  "passage": null,
+  "options": [
+   "press",
+   "market",
+   "church",
+   "court"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “press”. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “press”. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “press”. (Art. III, Sec. 4)"
+  ],
+  "concept": "Freedom of the press",
+  "tip": "Art. III, Sec. 4: press",
+  "extra": {
+   "ref": "Art. III, Sec. 4"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of the press#d0278",
+  "leaf": "D1/Bill of Rights/Freedom of the press",
+  "difficulty": 2,
+  "stem": "Ownership and management of mass media are limited to citizens of the Philippines or to corporations:",
+  "passage": null,
+  "options": [
+   "owned by the Government",
+   "wholly owned and managed by such citizens",
+   "registered abroad",
+   "at least 40 percent Filipino-owned"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “wholly owned and managed by such citizens”. (Art. XVI, Sec. 11(1))",
+   "Correct. (Art. XVI, Sec. 11(1))",
+   "Not correct. The right answer is “wholly owned and managed by such citizens”. (Art. XVI, Sec. 11(1))",
+   "Not correct. The right answer is “wholly owned and managed by such citizens”. (Art. XVI, Sec. 11(1))"
+  ],
+  "concept": "Freedom of the press",
+  "tip": "Art. XVI, Sec. 11(1): wholly owned and managed by such citizens",
+  "extra": {
+   "ref": "Art. XVI, Sec. 11(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of the press#d0279",
+  "leaf": "D1/Bill of Rights/Freedom of the press",
+  "difficulty": 2,
+  "stem": "The State recognizes the vital role of ___ in nation-building.",
+  "passage": null,
+  "options": [
+   "tourism",
+   "banking",
+   "communication and information",
+   "sports"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “communication and information”. (Art. II, Sec. 24)",
+   "Not correct. The right answer is “communication and information”. (Art. II, Sec. 24)",
+   "Correct. (Art. II, Sec. 24)",
+   "Not correct. The right answer is “communication and information”. (Art. II, Sec. 24)"
+  ],
+  "concept": "Freedom of the press",
+  "tip": "Art. II, Sec. 24: communication and information",
+  "extra": {
+   "ref": "Art. II, Sec. 24"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of the press#d0280",
+  "leaf": "D1/Bill of Rights/Freedom of the press",
+  "difficulty": 2,
+  "stem": "Freedom of the press is protected together with the right of the people to:",
+  "passage": null,
+  "options": [
+   "hold public office",
+   "peaceably assemble and petition the government for redress of grievances",
+   "set tax rates",
+   "bear arms"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “peaceably assemble and petition the government for redress of grievances”. (Art. III, Sec. 4)",
+   "Correct. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “peaceably assemble and petition the government for redress of grievances”. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “peaceably assemble and petition the government for redress of grievances”. (Art. III, Sec. 4)"
+  ],
+  "concept": "Freedom of the press",
+  "tip": "Art. III, Sec. 4: peaceably assemble and petition the government for redress of grievances",
+  "extra": {
+   "ref": "Art. III, Sec. 4"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of the press#d0281",
+  "leaf": "D1/Bill of Rights/Freedom of the press",
+  "difficulty": 3,
+  "stem": "Foreign ownership in the advertising industry may not exceed what share of its capital?",
+  "passage": null,
+  "options": [
+   "30 percent",
+   "60 percent",
+   "49 percent",
+   "40 percent"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. XVI, Sec. 11(2))",
+   "Not correct. The right answer is “30 percent”. (Art. XVI, Sec. 11(2))",
+   "Not correct. The right answer is “30 percent”. (Art. XVI, Sec. 11(2))",
+   "Not correct. The right answer is “30 percent”. (Art. XVI, Sec. 11(2))"
+  ],
+  "concept": "Freedom of the press",
+  "tip": "Art. XVI, Sec. 11(2): 30 percent",
+  "extra": {
+   "ref": "Art. XVI, Sec. 11(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of the press#d0282",
+  "leaf": "D1/Bill of Rights/Freedom of the press",
+  "difficulty": 3,
+  "stem": "The advertising industry is impressed with:",
+  "passage": null,
+  "options": [
+   "foreign interest",
+   "private interest",
+   "public interest",
+   "party interest"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “public interest”. (Art. XVI, Sec. 11(2))",
+   "Not correct. The right answer is “public interest”. (Art. XVI, Sec. 11(2))",
+   "Correct. (Art. XVI, Sec. 11(2))",
+   "Not correct. The right answer is “public interest”. (Art. XVI, Sec. 11(2))"
+  ],
+  "concept": "Freedom of the press",
+  "tip": "Art. XVI, Sec. 11(2): public interest",
+  "extra": {
+   "ref": "Art. XVI, Sec. 11(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Freedom of the press#d0283",
+  "leaf": "D1/Bill of Rights/Freedom of the press",
+  "difficulty": 3,
+  "stem": "A requirement that a newspaper obtain government approval before publishing is a form of:",
+  "passage": null,
+  "options": [
+   "a mere business permit",
+   "prior restraint, which bears a heavy presumption of invalidity",
+   "a lawful tax",
+   "a protected exercise of press freedom"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “prior restraint, which bears a heavy presumption of invalidity”. (Doctrine on Art. III, Sec. 4)",
+   "Correct. (Doctrine on Art. III, Sec. 4)",
+   "Not correct. The right answer is “prior restraint, which bears a heavy presumption of invalidity”. (Doctrine on Art. III, Sec. 4)",
+   "Not correct. The right answer is “prior restraint, which bears a heavy presumption of invalidity”. (Doctrine on Art. III, Sec. 4)"
+  ],
+  "concept": "Freedom of the press",
+  "tip": "Doctrine on Art. III, Sec. 4: prior restraint, which bears a heavy presumption of invalidity",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 4"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to privacy#d0284",
+  "leaf": "D1/Bill of Rights/Right to privacy",
+  "difficulty": 1,
+  "stem": "The privacy of communication and correspondence shall be:",
+  "passage": null,
+  "options": [
+   "limited",
+   "inviolable",
+   "optional",
+   "conditional"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “inviolable”. (Art. III, Sec. 3(1))",
+   "Correct. (Art. III, Sec. 3(1))",
+   "Not correct. The right answer is “inviolable”. (Art. III, Sec. 3(1))",
+   "Not correct. The right answer is “inviolable”. (Art. III, Sec. 3(1))"
+  ],
+  "concept": "Right to privacy",
+  "tip": "Art. III, Sec. 3(1): inviolable",
+  "extra": {
+   "ref": "Art. III, Sec. 3(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to privacy#d0285",
+  "leaf": "D1/Bill of Rights/Right to privacy",
+  "difficulty": 1,
+  "stem": "Which of these is protected by the Bill of Rights as private?",
+  "passage": null,
+  "options": [
+   "Communication and correspondence",
+   "Court proceedings",
+   "Public records of government contracts",
+   "Votes cast in Congress"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 3(1))",
+   "Not correct. The right answer is “Communication and correspondence”. (Art. III, Sec. 3(1))",
+   "Not correct. The right answer is “Communication and correspondence”. (Art. III, Sec. 3(1))",
+   "Not correct. The right answer is “Communication and correspondence”. (Art. III, Sec. 3(1))"
+  ],
+  "concept": "Right to privacy",
+  "tip": "Art. III, Sec. 3(1): Communication and correspondence",
+  "extra": {
+   "ref": "Art. III, Sec. 3(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to privacy#d0286",
+  "leaf": "D1/Bill of Rights/Right to privacy",
+  "difficulty": 2,
+  "stem": "Privacy of communication may be intruded upon only upon:",
+  "passage": null,
+  "options": [
+   "lawful order of the court, or when public safety or order requires, as prescribed by law",
+   "a police officer's suspicion",
+   "request of a private person",
+   "order of the barangay"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 3(1))",
+   "Not correct. The right answer is “lawful order of the court, or when public safety or order requires, as prescribed by law”. (Art. III, Sec. 3(1))",
+   "Not correct. The right answer is “lawful order of the court, or when public safety or order requires, as prescribed by law”. (Art. III, Sec. 3(1))",
+   "Not correct. The right answer is “lawful order of the court, or when public safety or order requires, as prescribed by law”. (Art. III, Sec. 3(1))"
+  ],
+  "concept": "Right to privacy",
+  "tip": "Art. III, Sec. 3(1): lawful order of the court, or when public safety or order requires, as prescribed by law",
+  "extra": {
+   "ref": "Art. III, Sec. 3(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to privacy#d0287",
+  "leaf": "D1/Bill of Rights/Right to privacy",
+  "difficulty": 2,
+  "stem": "Evidence obtained in violation of the privacy of communication is:",
+  "passage": null,
+  "options": [
+   "inadmissible for any purpose in any proceeding",
+   "admissible in civil cases only",
+   "admissible with the judge's warning",
+   "admissible if it is true"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 3(2))",
+   "Not correct. The right answer is “inadmissible for any purpose in any proceeding”. (Art. III, Sec. 3(2))",
+   "Not correct. The right answer is “inadmissible for any purpose in any proceeding”. (Art. III, Sec. 3(2))",
+   "Not correct. The right answer is “inadmissible for any purpose in any proceeding”. (Art. III, Sec. 3(2))"
+  ],
+  "concept": "Right to privacy",
+  "tip": "Art. III, Sec. 3(2): inadmissible for any purpose in any proceeding",
+  "extra": {
+   "ref": "Art. III, Sec. 3(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to privacy#d0288",
+  "leaf": "D1/Bill of Rights/Right to privacy",
+  "difficulty": 2,
+  "stem": "The people have the right to be secure in their persons, houses, papers, and:",
+  "passage": null,
+  "options": [
+   "lands",
+   "titles",
+   "effects",
+   "businesses"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “effects”. (Art. III, Sec. 2)",
+   "Not correct. The right answer is “effects”. (Art. III, Sec. 2)",
+   "Correct. (Art. III, Sec. 2)",
+   "Not correct. The right answer is “effects”. (Art. III, Sec. 2)"
+  ],
+  "concept": "Right to privacy",
+  "tip": "Art. III, Sec. 2: effects",
+  "extra": {
+   "ref": "Art. III, Sec. 2"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to privacy#d0289",
+  "leaf": "D1/Bill of Rights/Right to privacy",
+  "difficulty": 3,
+  "stem": "The liberty of abode and of changing the same may be impaired only upon:",
+  "passage": null,
+  "options": [
+   "order of the mayor",
+   "lawful order of the court",
+   "order of the police chief",
+   "request of the barangay"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “lawful order of the court”. (Art. III, Sec. 6)",
+   "Correct. (Art. III, Sec. 6)",
+   "Not correct. The right answer is “lawful order of the court”. (Art. III, Sec. 6)",
+   "Not correct. The right answer is “lawful order of the court”. (Art. III, Sec. 6)"
+  ],
+  "concept": "Right to privacy",
+  "tip": "Art. III, Sec. 6: lawful order of the court",
+  "extra": {
+   "ref": "Art. III, Sec. 6"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to privacy#d0290",
+  "leaf": "D1/Bill of Rights/Right to privacy",
+  "difficulty": 3,
+  "stem": "The right to travel may be impaired in the interest of national security, public safety, or:",
+  "passage": null,
+  "options": [
+   "tourism",
+   "the budget",
+   "public taste",
+   "public health, as provided by law"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “public health, as provided by law”. (Art. III, Sec. 6)",
+   "Not correct. The right answer is “public health, as provided by law”. (Art. III, Sec. 6)",
+   "Not correct. The right answer is “public health, as provided by law”. (Art. III, Sec. 6)",
+   "Correct. (Art. III, Sec. 6)"
+  ],
+  "concept": "Right to privacy",
+  "tip": "Art. III, Sec. 6: public health, as provided by law",
+  "extra": {
+   "ref": "Art. III, Sec. 6"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against unreasonable searches and seizures#d0291",
+  "leaf": "D1/Bill of Rights/Protection against unreasonable searches and seizures",
+  "difficulty": 1,
+  "stem": "The right of the people to be secure against ___ searches and seizures shall be inviolable.",
+  "passage": null,
+  "options": [
+   "all",
+   "unreasonable",
+   "night",
+   "private"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “unreasonable”. (Art. III, Sec. 2)",
+   "Correct. (Art. III, Sec. 2)",
+   "Not correct. The right answer is “unreasonable”. (Art. III, Sec. 2)",
+   "Not correct. The right answer is “unreasonable”. (Art. III, Sec. 2)"
+  ],
+  "concept": "Protection against unreasonable searches and seizures",
+  "tip": "Art. III, Sec. 2: unreasonable",
+  "extra": {
+   "ref": "Art. III, Sec. 2"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against unreasonable searches and seizures#d0292",
+  "leaf": "D1/Bill of Rights/Protection against unreasonable searches and seizures",
+  "difficulty": 1,
+  "stem": "No search warrant or warrant of arrest shall issue except upon:",
+  "passage": null,
+  "options": [
+   "a prosecutor's guess",
+   "probable cause",
+   "a witness's rumor",
+   "a policeman's request"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “probable cause”. (Art. III, Sec. 2)",
+   "Correct. (Art. III, Sec. 2)",
+   "Not correct. The right answer is “probable cause”. (Art. III, Sec. 2)",
+   "Not correct. The right answer is “probable cause”. (Art. III, Sec. 2)"
+  ],
+  "concept": "Protection against unreasonable searches and seizures",
+  "tip": "Art. III, Sec. 2: probable cause",
+  "extra": {
+   "ref": "Art. III, Sec. 2"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against unreasonable searches and seizures#d0293",
+  "leaf": "D1/Bill of Rights/Protection against unreasonable searches and seizures",
+  "difficulty": 2,
+  "stem": "Probable cause for a warrant is determined personally by:",
+  "passage": null,
+  "options": [
+   "the Secretary of Justice",
+   "the prosecutor",
+   "the judge",
+   "the police"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “the judge”. (Art. III, Sec. 2)",
+   "Not correct. The right answer is “the judge”. (Art. III, Sec. 2)",
+   "Correct. (Art. III, Sec. 2)",
+   "Not correct. The right answer is “the judge”. (Art. III, Sec. 2)"
+  ],
+  "concept": "Protection against unreasonable searches and seizures",
+  "tip": "Art. III, Sec. 2: the judge",
+  "extra": {
+   "ref": "Art. III, Sec. 2"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against unreasonable searches and seizures#d0294",
+  "leaf": "D1/Bill of Rights/Protection against unreasonable searches and seizures",
+  "difficulty": 2,
+  "stem": "Before issuing a warrant, the judge examines the complainant and witnesses:",
+  "passage": null,
+  "options": [
+   "without a record",
+   "by telephone only",
+   "in public",
+   "under oath or affirmation"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “under oath or affirmation”. (Art. III, Sec. 2)",
+   "Not correct. The right answer is “under oath or affirmation”. (Art. III, Sec. 2)",
+   "Not correct. The right answer is “under oath or affirmation”. (Art. III, Sec. 2)",
+   "Correct. (Art. III, Sec. 2)"
+  ],
+  "concept": "Protection against unreasonable searches and seizures",
+  "tip": "Art. III, Sec. 2: under oath or affirmation",
+  "extra": {
+   "ref": "Art. III, Sec. 2"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against unreasonable searches and seizures#d0295",
+  "leaf": "D1/Bill of Rights/Protection against unreasonable searches and seizures",
+  "difficulty": 2,
+  "stem": "A search warrant must particularly describe the place to be searched and:",
+  "passage": null,
+  "options": [
+   "the reason for the complaint only",
+   "the persons or things to be seized",
+   "the lawyer of the owner",
+   "the police who will search"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “the persons or things to be seized”. (Art. III, Sec. 2)",
+   "Correct. (Art. III, Sec. 2)",
+   "Not correct. The right answer is “the persons or things to be seized”. (Art. III, Sec. 2)",
+   "Not correct. The right answer is “the persons or things to be seized”. (Art. III, Sec. 2)"
+  ],
+  "concept": "Protection against unreasonable searches and seizures",
+  "tip": "Art. III, Sec. 2: the persons or things to be seized",
+  "extra": {
+   "ref": "Art. III, Sec. 2"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against unreasonable searches and seizures#d0296",
+  "leaf": "D1/Bill of Rights/Protection against unreasonable searches and seizures",
+  "difficulty": 2,
+  "stem": "Evidence obtained in violation of the right against unreasonable searches is:",
+  "passage": null,
+  "options": [
+   "admissible if it proves guilt",
+   "admissible if the police acted in good faith",
+   "inadmissible for any purpose in any proceeding",
+   "admissible in civil cases only"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “inadmissible for any purpose in any proceeding”. (Art. III, Sec. 3(2))",
+   "Not correct. The right answer is “inadmissible for any purpose in any proceeding”. (Art. III, Sec. 3(2))",
+   "Correct. (Art. III, Sec. 3(2))",
+   "Not correct. The right answer is “inadmissible for any purpose in any proceeding”. (Art. III, Sec. 3(2))"
+  ],
+  "concept": "Protection against unreasonable searches and seizures",
+  "tip": "Art. III, Sec. 3(2): inadmissible for any purpose in any proceeding",
+  "extra": {
+   "ref": "Art. III, Sec. 3(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against unreasonable searches and seizures#d0297",
+  "leaf": "D1/Bill of Rights/Protection against unreasonable searches and seizures",
+  "difficulty": 3,
+  "stem": "Which is a recognized exception to the warrant requirement?",
+  "passage": null,
+  "options": [
+   "A search because the suspect refused to answer questions",
+   "A search ordered by a barangay captain",
+   "A search incidental to a lawful arrest",
+   "A search based only on an anonymous tip"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “A search incidental to a lawful arrest”. (Doctrine on Art. III, Sec. 2; Rule 126, Rules of Court)",
+   "Not correct. The right answer is “A search incidental to a lawful arrest”. (Doctrine on Art. III, Sec. 2; Rule 126, Rules of Court)",
+   "Correct. (Doctrine on Art. III, Sec. 2; Rule 126, Rules of Court)",
+   "Not correct. The right answer is “A search incidental to a lawful arrest”. (Doctrine on Art. III, Sec. 2; Rule 126, Rules of Court)"
+  ],
+  "concept": "Protection against unreasonable searches and seizures",
+  "tip": "Doctrine on Art. III, Sec. 2; Rule 126, Rules of Court: A search incidental to a lawful arrest",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 2; Rule 126, Rules of Court"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right against self-incrimination#d0298",
+  "leaf": "D1/Bill of Rights/Right against self-incrimination",
+  "difficulty": 1,
+  "stem": "No person shall be compelled to be a witness against:",
+  "passage": null,
+  "options": [
+   "his family",
+   "himself",
+   "the State",
+   "his employer"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “himself”. (Art. III, Sec. 17)",
+   "Correct. (Art. III, Sec. 17)",
+   "Not correct. The right answer is “himself”. (Art. III, Sec. 17)",
+   "Not correct. The right answer is “himself”. (Art. III, Sec. 17)"
+  ],
+  "concept": "Right against self-incrimination",
+  "tip": "Art. III, Sec. 17: himself",
+  "extra": {
+   "ref": "Art. III, Sec. 17"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right against self-incrimination#d0299",
+  "leaf": "D1/Bill of Rights/Right against self-incrimination",
+  "difficulty": 2,
+  "stem": "Which right is violated when torture is used to force a confession?",
+  "passage": null,
+  "options": [
+   "The right to suffrage",
+   "The right to travel",
+   "The right against self-incrimination",
+   "The right to information"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “The right against self-incrimination”. (Art. III, Secs. 12(2) and 17)",
+   "Not correct. The right answer is “The right against self-incrimination”. (Art. III, Secs. 12(2) and 17)",
+   "Correct. (Art. III, Secs. 12(2) and 17)",
+   "Not correct. The right answer is “The right against self-incrimination”. (Art. III, Secs. 12(2) and 17)"
+  ],
+  "concept": "Right against self-incrimination",
+  "tip": "Art. III, Secs. 12(2) and 17: The right against self-incrimination",
+  "extra": {
+   "ref": "Art. III, Secs. 12(2) and 17"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right against self-incrimination#d0300",
+  "leaf": "D1/Bill of Rights/Right against self-incrimination",
+  "difficulty": 2,
+  "stem": "A confession obtained in violation of the rights of a person under investigation is:",
+  "passage": null,
+  "options": [
+   "admissible if signed",
+   "inadmissible in evidence against him",
+   "admissible if the police were many",
+   "admissible if it is written"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “inadmissible in evidence against him”. (Art. III, Sec. 12(3))",
+   "Correct. (Art. III, Sec. 12(3))",
+   "Not correct. The right answer is “inadmissible in evidence against him”. (Art. III, Sec. 12(3))",
+   "Not correct. The right answer is “inadmissible in evidence against him”. (Art. III, Sec. 12(3))"
+  ],
+  "concept": "Right against self-incrimination",
+  "tip": "Art. III, Sec. 12(3): inadmissible in evidence against him",
+  "extra": {
+   "ref": "Art. III, Sec. 12(3)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right against self-incrimination#d0301",
+  "leaf": "D1/Bill of Rights/Right against self-incrimination",
+  "difficulty": 2,
+  "stem": "Which Section of the Bill of Rights declares that no person shall be compelled to be a witness against himself?",
+  "passage": null,
+  "options": [
+   "Section 17",
+   "Section 12",
+   "Section 2",
+   "Section 14"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 17)",
+   "Not correct. The right answer is “Section 17”. (Art. III, Sec. 17)",
+   "Not correct. The right answer is “Section 17”. (Art. III, Sec. 17)",
+   "Not correct. The right answer is “Section 17”. (Art. III, Sec. 17)"
+  ],
+  "concept": "Right against self-incrimination",
+  "tip": "Art. III, Sec. 17: Section 17",
+  "extra": {
+   "ref": "Art. III, Sec. 17"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right against self-incrimination#d0302",
+  "leaf": "D1/Bill of Rights/Right against self-incrimination",
+  "difficulty": 3,
+  "stem": "The right against self-incrimination does NOT protect an accused from:",
+  "passage": null,
+  "options": [
+   "being tortured",
+   "giving fingerprints or being photographed",
+   "being forced to sign a confession",
+   "being forced to testify"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “giving fingerprints or being photographed”. (Doctrine on Art. III, Sec. 17)",
+   "Correct. (Doctrine on Art. III, Sec. 17)",
+   "Not correct. The right answer is “giving fingerprints or being photographed”. (Doctrine on Art. III, Sec. 17)",
+   "Not correct. The right answer is “giving fingerprints or being photographed”. (Doctrine on Art. III, Sec. 17)"
+  ],
+  "concept": "Right against self-incrimination",
+  "tip": "Doctrine on Art. III, Sec. 17: giving fingerprints or being photographed",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 17"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right against self-incrimination#d0303",
+  "leaf": "D1/Bill of Rights/Right against self-incrimination",
+  "difficulty": 3,
+  "stem": "A witness who is not the accused may refuse to answer:",
+  "passage": null,
+  "options": [
+   "questions about his name",
+   "any question at all",
+   "questions from the judge only",
+   "a specific question that would incriminate him"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “a specific question that would incriminate him”. (Doctrine on Art. III, Sec. 17)",
+   "Not correct. The right answer is “a specific question that would incriminate him”. (Doctrine on Art. III, Sec. 17)",
+   "Not correct. The right answer is “a specific question that would incriminate him”. (Doctrine on Art. III, Sec. 17)",
+   "Correct. (Doctrine on Art. III, Sec. 17)"
+  ],
+  "concept": "Right against self-incrimination",
+  "tip": "Doctrine on Art. III, Sec. 17: a specific question that would incriminate him",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 17"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right against self-incrimination#d0304",
+  "leaf": "D1/Bill of Rights/Right against self-incrimination",
+  "difficulty": 3,
+  "stem": "The right to remain silent may be waived only:",
+  "passage": null,
+  "options": [
+   "by the arresting officer",
+   "in writing and in the presence of counsel",
+   "by the person's relatives",
+   "orally before the police"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “in writing and in the presence of counsel”. (Art. III, Sec. 12(1))",
+   "Correct. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “in writing and in the presence of counsel”. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “in writing and in the presence of counsel”. (Art. III, Sec. 12(1))"
+  ],
+  "concept": "Right against self-incrimination",
+  "tip": "Art. III, Sec. 12(1): in writing and in the presence of counsel",
+  "extra": {
+   "ref": "Art. III, Sec. 12(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to information#d0305",
+  "leaf": "D1/Bill of Rights/Right to information",
+  "difficulty": 1,
+  "stem": "The right of the people to information on matters of ___ concern shall be recognized.",
+  "passage": null,
+  "options": [
+   "public",
+   "family",
+   "private",
+   "business"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 7)",
+   "Not correct. The right answer is “public”. (Art. III, Sec. 7)",
+   "Not correct. The right answer is “public”. (Art. III, Sec. 7)",
+   "Not correct. The right answer is “public”. (Art. III, Sec. 7)"
+  ],
+  "concept": "Right to information",
+  "tip": "Art. III, Sec. 7: public",
+  "extra": {
+   "ref": "Art. III, Sec. 7"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to information#d0306",
+  "leaf": "D1/Bill of Rights/Right to information",
+  "difficulty": 2,
+  "stem": "Access to official records and to documents on official acts, transactions, or decisions is afforded to the:",
+  "passage": null,
+  "options": [
+   "citizen",
+   "journalist only",
+   "government employee only",
+   "foreign resident"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 7)",
+   "Not correct. The right answer is “citizen”. (Art. III, Sec. 7)",
+   "Not correct. The right answer is “citizen”. (Art. III, Sec. 7)",
+   "Not correct. The right answer is “citizen”. (Art. III, Sec. 7)"
+  ],
+  "concept": "Right to information",
+  "tip": "Art. III, Sec. 7: citizen",
+  "extra": {
+   "ref": "Art. III, Sec. 7"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to information#d0307",
+  "leaf": "D1/Bill of Rights/Right to information",
+  "difficulty": 2,
+  "stem": "The right to information is subject to:",
+  "passage": null,
+  "options": [
+   "a fee set by the press",
+   "the discretion of any clerk",
+   "limitations provided by law",
+   "the President's mood"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “limitations provided by law”. (Art. III, Sec. 7)",
+   "Not correct. The right answer is “limitations provided by law”. (Art. III, Sec. 7)",
+   "Correct. (Art. III, Sec. 7)",
+   "Not correct. The right answer is “limitations provided by law”. (Art. III, Sec. 7)"
+  ],
+  "concept": "Right to information",
+  "tip": "Art. III, Sec. 7: limitations provided by law",
+  "extra": {
+   "ref": "Art. III, Sec. 7"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to information#d0308",
+  "leaf": "D1/Bill of Rights/Right to information",
+  "difficulty": 2,
+  "stem": "Access covers government research data used as the basis for:",
+  "passage": null,
+  "options": [
+   "election campaigns",
+   "private research",
+   "policy development",
+   "religious teaching"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “policy development”. (Art. III, Sec. 7)",
+   "Not correct. The right answer is “policy development”. (Art. III, Sec. 7)",
+   "Correct. (Art. III, Sec. 7)",
+   "Not correct. The right answer is “policy development”. (Art. III, Sec. 7)"
+  ],
+  "concept": "Right to information",
+  "tip": "Art. III, Sec. 7: policy development",
+  "extra": {
+   "ref": "Art. III, Sec. 7"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to information#d0309",
+  "leaf": "D1/Bill of Rights/Right to information",
+  "difficulty": 3,
+  "stem": "Subject to reasonable conditions prescribed by law, the State adopts a policy of full ___ of all its transactions involving public interest.",
+  "passage": null,
+  "options": [
+   "public disclosure",
+   "secrecy",
+   "privatization",
+   "auditing only"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. II, Sec. 28)",
+   "Not correct. The right answer is “public disclosure”. (Art. II, Sec. 28)",
+   "Not correct. The right answer is “public disclosure”. (Art. II, Sec. 28)",
+   "Not correct. The right answer is “public disclosure”. (Art. II, Sec. 28)"
+  ],
+  "concept": "Right to information",
+  "tip": "Art. II, Sec. 28: public disclosure",
+  "extra": {
+   "ref": "Art. II, Sec. 28"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to information#d0310",
+  "leaf": "D1/Bill of Rights/Right to information",
+  "difficulty": 3,
+  "stem": "Members of Congress must, upon assumption of office, make a full disclosure of their:",
+  "passage": null,
+  "options": [
+   "travel plans",
+   "financial and business interests",
+   "family relations",
+   "religious beliefs"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “financial and business interests”. (Art. VI, Sec. 12)",
+   "Correct. (Art. VI, Sec. 12)",
+   "Not correct. The right answer is “financial and business interests”. (Art. VI, Sec. 12)",
+   "Not correct. The right answer is “financial and business interests”. (Art. VI, Sec. 12)"
+  ],
+  "concept": "Right to information",
+  "tip": "Art. VI, Sec. 12: financial and business interests",
+  "extra": {
+   "ref": "Art. VI, Sec. 12"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to information#d0311",
+  "leaf": "D1/Bill of Rights/Right to information",
+  "difficulty": 3,
+  "stem": "Declarations of assets, liabilities, and net worth of the President and other top officials are:",
+  "passage": null,
+  "options": [
+   "disclosed only to relatives",
+   "disclosed to the public in the manner provided by law",
+   "kept secret forever",
+   "disclosed only to the Ombudsman"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “disclosed to the public in the manner provided by law”. (Art. XI, Sec. 17)",
+   "Correct. (Art. XI, Sec. 17)",
+   "Not correct. The right answer is “disclosed to the public in the manner provided by law”. (Art. XI, Sec. 17)",
+   "Not correct. The right answer is “disclosed to the public in the manner provided by law”. (Art. XI, Sec. 17)"
+  ],
+  "concept": "Right to information",
+  "tip": "Art. XI, Sec. 17: disclosed to the public in the manner provided by law",
+  "extra": {
+   "ref": "Art. XI, Sec. 17"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to peaceful assembly#d0312",
+  "leaf": "D1/Bill of Rights/Right to peaceful assembly",
+  "difficulty": 1,
+  "stem": "The people have the right peaceably to assemble and petition the government for redress of:",
+  "passage": null,
+  "options": [
+   "debts",
+   "grievances",
+   "elections",
+   "taxes"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “grievances”. (Art. III, Sec. 4)",
+   "Correct. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “grievances”. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “grievances”. (Art. III, Sec. 4)"
+  ],
+  "concept": "Right to peaceful assembly",
+  "tip": "Art. III, Sec. 4: grievances",
+  "extra": {
+   "ref": "Art. III, Sec. 4"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to peaceful assembly#d0313",
+  "leaf": "D1/Bill of Rights/Right to peaceful assembly",
+  "difficulty": 1,
+  "stem": "The right of assembly is guaranteed together with the right to ___ the government.",
+  "passage": null,
+  "options": [
+   "elect",
+   "petition",
+   "audit",
+   "tax"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “petition”. (Art. III, Sec. 4)",
+   "Correct. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “petition”. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “petition”. (Art. III, Sec. 4)"
+  ],
+  "concept": "Right to peaceful assembly",
+  "tip": "Art. III, Sec. 4: petition",
+  "extra": {
+   "ref": "Art. III, Sec. 4"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to peaceful assembly#d0314",
+  "leaf": "D1/Bill of Rights/Right to peaceful assembly",
+  "difficulty": 2,
+  "stem": "The right to form unions, associations, or societies covers people employed in:",
+  "passage": null,
+  "options": [
+   "the public sector only",
+   "both the public and private sectors",
+   "foreign companies only",
+   "the private sector only"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “both the public and private sectors”. (Art. III, Sec. 8)",
+   "Correct. (Art. III, Sec. 8)",
+   "Not correct. The right answer is “both the public and private sectors”. (Art. III, Sec. 8)",
+   "Not correct. The right answer is “both the public and private sectors”. (Art. III, Sec. 8)"
+  ],
+  "concept": "Right to peaceful assembly",
+  "tip": "Art. III, Sec. 8: both the public and private sectors",
+  "extra": {
+   "ref": "Art. III, Sec. 8"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to peaceful assembly#d0315",
+  "leaf": "D1/Bill of Rights/Right to peaceful assembly",
+  "difficulty": 2,
+  "stem": "The right to self-organization of government employees:",
+  "passage": null,
+  "options": [
+   "requires a presidential permit",
+   "is limited to the military",
+   "shall not be denied",
+   "is limited to teachers"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “shall not be denied”. (Art. IX-B, Sec. 2(5))",
+   "Not correct. The right answer is “shall not be denied”. (Art. IX-B, Sec. 2(5))",
+   "Correct. (Art. IX-B, Sec. 2(5))",
+   "Not correct. The right answer is “shall not be denied”. (Art. IX-B, Sec. 2(5))"
+  ],
+  "concept": "Right to peaceful assembly",
+  "tip": "Art. IX-B, Sec. 2(5): shall not be denied",
+  "extra": {
+   "ref": "Art. IX-B, Sec. 2(5)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to peaceful assembly#d0316",
+  "leaf": "D1/Bill of Rights/Right to peaceful assembly",
+  "difficulty": 3,
+  "stem": "Under Batas Pambansa 880 (Public Assembly Act of 1985), authorities should observe:",
+  "passage": null,
+  "options": [
+   "maximum penalty",
+   "maximum tolerance",
+   "automatic dispersal",
+   "minimum notice"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “maximum tolerance”. (Doctrine on Art. III, Sec. 4)",
+   "Correct. (Doctrine on Art. III, Sec. 4)",
+   "Not correct. The right answer is “maximum tolerance”. (Doctrine on Art. III, Sec. 4)",
+   "Not correct. The right answer is “maximum tolerance”. (Doctrine on Art. III, Sec. 4)"
+  ],
+  "concept": "Right to peaceful assembly",
+  "tip": "Doctrine on Art. III, Sec. 4: maximum tolerance",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 4"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to peaceful assembly#d0317",
+  "leaf": "D1/Bill of Rights/Right to peaceful assembly",
+  "difficulty": 3,
+  "stem": "The Constitution guarantees workers the right to self-organization, collective bargaining, and peaceful concerted activities, including the right to strike:",
+  "passage": null,
+  "options": [
+   "without any limits",
+   "only with the President's consent",
+   "only in private companies",
+   "in accordance with law"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “in accordance with law”. (Art. XIII, Sec. 3)",
+   "Not correct. The right answer is “in accordance with law”. (Art. XIII, Sec. 3)",
+   "Not correct. The right answer is “in accordance with law”. (Art. XIII, Sec. 3)",
+   "Correct. (Art. XIII, Sec. 3)"
+  ],
+  "concept": "Right to peaceful assembly",
+  "tip": "Art. XIII, Sec. 3: in accordance with law",
+  "extra": {
+   "ref": "Art. XIII, Sec. 3"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to peaceful assembly#d0318",
+  "leaf": "D1/Bill of Rights/Right to peaceful assembly",
+  "difficulty": 3,
+  "stem": "The right to peaceable assembly is:",
+  "passage": null,
+  "options": [
+   "a right of the people, not a privilege granted by the State",
+   "limited to Manila",
+   "limited to election periods",
+   "a privilege of registered groups"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “a right of the people, not a privilege granted by the State”. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “a right of the people, not a privilege granted by the State”. (Art. III, Sec. 4)",
+   "Not correct. The right answer is “a right of the people, not a privilege granted by the State”. (Art. III, Sec. 4)"
+  ],
+  "concept": "Right to peaceful assembly",
+  "tip": "Art. III, Sec. 4: a right of the people, not a privilege granted by the State",
+  "extra": {
+   "ref": "Art. III, Sec. 4"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to counsel#d0319",
+  "leaf": "D1/Bill of Rights/Right to counsel",
+  "difficulty": 1,
+  "stem": "A person under investigation has the right to competent and independent counsel preferably of his own:",
+  "passage": null,
+  "options": [
+   "community",
+   "choice",
+   "department",
+   "relatives"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “choice”. (Art. III, Sec. 12(1))",
+   "Correct. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “choice”. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “choice”. (Art. III, Sec. 12(1))"
+  ],
+  "concept": "Right to counsel",
+  "tip": "Art. III, Sec. 12(1): choice",
+  "extra": {
+   "ref": "Art. III, Sec. 12(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to counsel#d0320",
+  "leaf": "D1/Bill of Rights/Right to counsel",
+  "difficulty": 1,
+  "stem": "If a person under investigation cannot afford counsel, he must be:",
+  "passage": null,
+  "options": [
+   "allowed to go without any",
+   "told to find a volunteer",
+   "provided with one",
+   "released"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “provided with one”. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “provided with one”. (Art. III, Sec. 12(1))",
+   "Correct. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “provided with one”. (Art. III, Sec. 12(1))"
+  ],
+  "concept": "Right to counsel",
+  "tip": "Art. III, Sec. 12(1): provided with one",
+  "extra": {
+   "ref": "Art. III, Sec. 12(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to counsel#d0321",
+  "leaf": "D1/Bill of Rights/Right to counsel",
+  "difficulty": 2,
+  "stem": "Counsel for a person under investigation must be competent and:",
+  "passage": null,
+  "options": [
+   "famous",
+   "a relative",
+   "independent",
+   "a government prosecutor"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “independent”. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “independent”. (Art. III, Sec. 12(1))",
+   "Correct. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “independent”. (Art. III, Sec. 12(1))"
+  ],
+  "concept": "Right to counsel",
+  "tip": "Art. III, Sec. 12(1): independent",
+  "extra": {
+   "ref": "Art. III, Sec. 12(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to counsel#d0322",
+  "leaf": "D1/Bill of Rights/Right to counsel",
+  "difficulty": 2,
+  "stem": "An accused has the right to be heard by himself and:",
+  "passage": null,
+  "options": [
+   "his relatives",
+   "his employer",
+   "counsel",
+   "a priest"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “counsel”. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “counsel”. (Art. III, Sec. 14(2))",
+   "Correct. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “counsel”. (Art. III, Sec. 14(2))"
+  ],
+  "concept": "Right to counsel",
+  "tip": "Art. III, Sec. 14(2): counsel",
+  "extra": {
+   "ref": "Art. III, Sec. 14(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to counsel#d0323",
+  "leaf": "D1/Bill of Rights/Right to counsel",
+  "difficulty": 2,
+  "stem": "Poverty may not bar a person's access to:",
+  "passage": null,
+  "options": [
+   "a government job",
+   "a driver's license",
+   "the courts and adequate legal assistance",
+   "a business loan"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “the courts and adequate legal assistance”. (Art. III, Sec. 11)",
+   "Not correct. The right answer is “the courts and adequate legal assistance”. (Art. III, Sec. 11)",
+   "Correct. (Art. III, Sec. 11)",
+   "Not correct. The right answer is “the courts and adequate legal assistance”. (Art. III, Sec. 11)"
+  ],
+  "concept": "Right to counsel",
+  "tip": "Art. III, Sec. 11: the courts and adequate legal assistance",
+  "extra": {
+   "ref": "Art. III, Sec. 11"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to counsel#d0324",
+  "leaf": "D1/Bill of Rights/Right to counsel",
+  "difficulty": 3,
+  "stem": "The right to counsel under Section 12 attaches when a person is:",
+  "passage": null,
+  "options": [
+   "on trial in court",
+   "appealing a conviction",
+   "filing a civil case",
+   "under investigation for the commission of an offense"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “under investigation for the commission of an offense”. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “under investigation for the commission of an offense”. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “under investigation for the commission of an offense”. (Art. III, Sec. 12(1))",
+   "Correct. (Art. III, Sec. 12(1))"
+  ],
+  "concept": "Right to counsel",
+  "tip": "Art. III, Sec. 12(1): under investigation for the commission of an offense",
+  "extra": {
+   "ref": "Art. III, Sec. 12(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Right to counsel#d0325",
+  "leaf": "D1/Bill of Rights/Right to counsel",
+  "difficulty": 3,
+  "stem": "A person under custodial investigation who waives counsel must do so:",
+  "passage": null,
+  "options": [
+   "through a relative",
+   "orally",
+   "in writing and in the presence of counsel",
+   "after one hour of silence"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “in writing and in the presence of counsel”. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “in writing and in the presence of counsel”. (Art. III, Sec. 12(1))",
+   "Correct. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “in writing and in the presence of counsel”. (Art. III, Sec. 12(1))"
+  ],
+  "concept": "Right to counsel",
+  "tip": "Art. III, Sec. 12(1): in writing and in the presence of counsel",
+  "extra": {
+   "ref": "Art. III, Sec. 12(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of persons under investigation#d0326",
+  "leaf": "D1/Bill of Rights/Rights of persons under investigation",
+  "difficulty": 1,
+  "stem": "A person under investigation must be informed of the right to remain silent and the right to:",
+  "passage": null,
+  "options": [
+   "a public trial",
+   "bail",
+   "a free pardon",
+   "competent and independent counsel"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “competent and independent counsel”. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “competent and independent counsel”. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “competent and independent counsel”. (Art. III, Sec. 12(1))",
+   "Correct. (Art. III, Sec. 12(1))"
+  ],
+  "concept": "Rights of persons under investigation",
+  "tip": "Art. III, Sec. 12(1): competent and independent counsel",
+  "extra": {
+   "ref": "Art. III, Sec. 12(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of persons under investigation#d0327",
+  "leaf": "D1/Bill of Rights/Rights of persons under investigation",
+  "difficulty": 2,
+  "stem": "Which form of detention is prohibited?",
+  "passage": null,
+  "options": [
+   "Detention by court order",
+   "Detention after a lawful arrest",
+   "Detention with the right to counsel",
+   "Secret, solitary, or incommunicado detention"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “Secret, solitary, or incommunicado detention”. (Art. III, Sec. 12(2))",
+   "Not correct. The right answer is “Secret, solitary, or incommunicado detention”. (Art. III, Sec. 12(2))",
+   "Not correct. The right answer is “Secret, solitary, or incommunicado detention”. (Art. III, Sec. 12(2))",
+   "Correct. (Art. III, Sec. 12(2))"
+  ],
+  "concept": "Rights of persons under investigation",
+  "tip": "Art. III, Sec. 12(2): Secret, solitary, or incommunicado detention",
+  "extra": {
+   "ref": "Art. III, Sec. 12(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of persons under investigation#d0328",
+  "leaf": "D1/Bill of Rights/Rights of persons under investigation",
+  "difficulty": 2,
+  "stem": "A confession obtained from a person under investigation without the required safeguards is:",
+  "passage": null,
+  "options": [
+   "admissible if it is true",
+   "inadmissible in evidence against him",
+   "admissible after a week",
+   "admissible in civil cases only"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “inadmissible in evidence against him”. (Art. III, Sec. 12(3))",
+   "Correct. (Art. III, Sec. 12(3))",
+   "Not correct. The right answer is “inadmissible in evidence against him”. (Art. III, Sec. 12(3))",
+   "Not correct. The right answer is “inadmissible in evidence against him”. (Art. III, Sec. 12(3))"
+  ],
+  "concept": "Rights of persons under investigation",
+  "tip": "Art. III, Sec. 12(3): inadmissible in evidence against him",
+  "extra": {
+   "ref": "Art. III, Sec. 12(3)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of persons under investigation#d0329",
+  "leaf": "D1/Bill of Rights/Rights of persons under investigation",
+  "difficulty": 2,
+  "stem": "A waiver of the rights of a person under investigation is valid only if made:",
+  "passage": null,
+  "options": [
+   "orally before the police",
+   "in writing and in the presence of counsel",
+   "after a night in custody",
+   "through the arresting officer"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “in writing and in the presence of counsel”. (Art. III, Sec. 12(1))",
+   "Correct. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “in writing and in the presence of counsel”. (Art. III, Sec. 12(1))",
+   "Not correct. The right answer is “in writing and in the presence of counsel”. (Art. III, Sec. 12(1))"
+  ],
+  "concept": "Rights of persons under investigation",
+  "tip": "Art. III, Sec. 12(1): in writing and in the presence of counsel",
+  "extra": {
+   "ref": "Art. III, Sec. 12(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of persons under investigation#d0330",
+  "leaf": "D1/Bill of Rights/Rights of persons under investigation",
+  "difficulty": 2,
+  "stem": "Which Section of the Bill of Rights contains the rights of persons under investigation?",
+  "passage": null,
+  "options": [
+   "Section 12",
+   "Section 14",
+   "Section 17",
+   "Section 2"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 12)",
+   "Not correct. The right answer is “Section 12”. (Art. III, Sec. 12)",
+   "Not correct. The right answer is “Section 12”. (Art. III, Sec. 12)",
+   "Not correct. The right answer is “Section 12”. (Art. III, Sec. 12)"
+  ],
+  "concept": "Rights of persons under investigation",
+  "tip": "Art. III, Sec. 12: Section 12",
+  "extra": {
+   "ref": "Art. III, Sec. 12"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of persons under investigation#d0331",
+  "leaf": "D1/Bill of Rights/Rights of persons under investigation",
+  "difficulty": 3,
+  "stem": "The law shall provide penal and civil sanctions for violations of these rights, and compensation and rehabilitation for:",
+  "passage": null,
+  "options": [
+   "lawyers",
+   "witnesses only",
+   "victims of torture or similar practices, and their families",
+   "police officers only"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “victims of torture or similar practices, and their families”. (Art. III, Sec. 12(4))",
+   "Not correct. The right answer is “victims of torture or similar practices, and their families”. (Art. III, Sec. 12(4))",
+   "Correct. (Art. III, Sec. 12(4))",
+   "Not correct. The right answer is “victims of torture or similar practices, and their families”. (Art. III, Sec. 12(4))"
+  ],
+  "concept": "Rights of persons under investigation",
+  "tip": "Art. III, Sec. 12(4): victims of torture or similar practices, and their families",
+  "extra": {
+   "ref": "Art. III, Sec. 12(4)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of persons under investigation#d0332",
+  "leaf": "D1/Bill of Rights/Rights of persons under investigation",
+  "difficulty": 3,
+  "stem": "Physical, psychological, or degrading punishment of any prisoner or detainee shall be:",
+  "passage": null,
+  "options": [
+   "approved by the mayor",
+   "allowed in serious cases",
+   "dealt with by law",
+   "left to prison wardens"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “dealt with by law”. (Art. III, Sec. 19(2))",
+   "Not correct. The right answer is “dealt with by law”. (Art. III, Sec. 19(2))",
+   "Correct. (Art. III, Sec. 19(2))",
+   "Not correct. The right answer is “dealt with by law”. (Art. III, Sec. 19(2))"
+  ],
+  "concept": "Rights of persons under investigation",
+  "tip": "Art. III, Sec. 19(2): dealt with by law",
+  "extra": {
+   "ref": "Art. III, Sec. 19(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of the accused#d0333",
+  "leaf": "D1/Bill of Rights/Rights of the accused",
+  "difficulty": 1,
+  "stem": "The accused is presumed ___ until the contrary is proved.",
+  "passage": null,
+  "options": [
+   "innocent",
+   "indebted",
+   "guilty",
+   "dangerous"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “innocent”. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “innocent”. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “innocent”. (Art. III, Sec. 14(2))"
+  ],
+  "concept": "Rights of the accused",
+  "tip": "Art. III, Sec. 14(2): innocent",
+  "extra": {
+   "ref": "Art. III, Sec. 14(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of the accused#d0334",
+  "leaf": "D1/Bill of Rights/Rights of the accused",
+  "difficulty": 1,
+  "stem": "The accused has the right to a speedy, impartial, and ___ trial.",
+  "passage": null,
+  "options": [
+   "secret",
+   "public",
+   "jury",
+   "private"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “public”. (Art. III, Sec. 14(2))",
+   "Correct. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “public”. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “public”. (Art. III, Sec. 14(2))"
+  ],
+  "concept": "Rights of the accused",
+  "tip": "Art. III, Sec. 14(2): public",
+  "extra": {
+   "ref": "Art. III, Sec. 14(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of the accused#d0335",
+  "leaf": "D1/Bill of Rights/Rights of the accused",
+  "difficulty": 2,
+  "stem": "The accused has the right to meet the witnesses against him:",
+  "passage": null,
+  "options": [
+   "through the police",
+   "after the trial",
+   "in writing only",
+   "face to face"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “face to face”. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “face to face”. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “face to face”. (Art. III, Sec. 14(2))",
+   "Correct. (Art. III, Sec. 14(2))"
+  ],
+  "concept": "Rights of the accused",
+  "tip": "Art. III, Sec. 14(2): face to face",
+  "extra": {
+   "ref": "Art. III, Sec. 14(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of the accused#d0336",
+  "leaf": "D1/Bill of Rights/Rights of the accused",
+  "difficulty": 2,
+  "stem": "The accused has the right to compulsory process to secure the attendance of witnesses and the production of:",
+  "passage": null,
+  "options": [
+   "evidence in his behalf",
+   "court funds",
+   "jury members",
+   "police reports"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “evidence in his behalf”. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “evidence in his behalf”. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “evidence in his behalf”. (Art. III, Sec. 14(2))"
+  ],
+  "concept": "Rights of the accused",
+  "tip": "Art. III, Sec. 14(2): evidence in his behalf",
+  "extra": {
+   "ref": "Art. III, Sec. 14(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of the accused#d0337",
+  "leaf": "D1/Bill of Rights/Rights of the accused",
+  "difficulty": 2,
+  "stem": "The accused has the right to be informed of the nature and cause of the:",
+  "passage": null,
+  "options": [
+   "prosecutor's name only",
+   "trial schedule",
+   "judge's salary",
+   "accusation against him"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “accusation against him”. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “accusation against him”. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “accusation against him”. (Art. III, Sec. 14(2))",
+   "Correct. (Art. III, Sec. 14(2))"
+  ],
+  "concept": "Rights of the accused",
+  "tip": "Art. III, Sec. 14(2): accusation against him",
+  "extra": {
+   "ref": "Art. III, Sec. 14(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of the accused#d0338",
+  "leaf": "D1/Bill of Rights/Rights of the accused",
+  "difficulty": 2,
+  "stem": "Before conviction, all persons are bailable except those charged with offenses punishable by:",
+  "passage": null,
+  "options": [
+   "any imprisonment",
+   "reclusion perpetua when evidence of guilt is strong",
+   "fines",
+   "arresto mayor"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “reclusion perpetua when evidence of guilt is strong”. (Art. III, Sec. 13)",
+   "Correct. (Art. III, Sec. 13)",
+   "Not correct. The right answer is “reclusion perpetua when evidence of guilt is strong”. (Art. III, Sec. 13)",
+   "Not correct. The right answer is “reclusion perpetua when evidence of guilt is strong”. (Art. III, Sec. 13)"
+  ],
+  "concept": "Rights of the accused",
+  "tip": "Art. III, Sec. 13: reclusion perpetua when evidence of guilt is strong",
+  "extra": {
+   "ref": "Art. III, Sec. 13"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of the accused#d0339",
+  "leaf": "D1/Bill of Rights/Rights of the accused",
+  "difficulty": 3,
+  "stem": "After arraignment, trial may proceed in the absence of the accused provided he has been duly notified and his failure to appear is:",
+  "passage": null,
+  "options": [
+   "voluntary but justified",
+   "unjustifiable",
+   "reported to the police",
+   "caused by illness"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “unjustifiable”. (Art. III, Sec. 14(2))",
+   "Correct. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “unjustifiable”. (Art. III, Sec. 14(2))",
+   "Not correct. The right answer is “unjustifiable”. (Art. III, Sec. 14(2))"
+  ],
+  "concept": "Rights of the accused",
+  "tip": "Art. III, Sec. 14(2): unjustifiable",
+  "extra": {
+   "ref": "Art. III, Sec. 14(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Rights of the accused#d0340",
+  "leaf": "D1/Bill of Rights/Rights of the accused",
+  "difficulty": 3,
+  "stem": "Excessive bail:",
+  "passage": null,
+  "options": [
+   "shall not be required",
+   "is waived by the accused",
+   "is fixed by the police",
+   "is allowed for heinous crimes"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 13)",
+   "Not correct. The right answer is “shall not be required”. (Art. III, Sec. 13)",
+   "Not correct. The right answer is “shall not be required”. (Art. III, Sec. 13)",
+   "Not correct. The right answer is “shall not be required”. (Art. III, Sec. 13)"
+  ],
+  "concept": "Rights of the accused",
+  "tip": "Art. III, Sec. 13: shall not be required",
+  "extra": {
+   "ref": "Art. III, Sec. 13"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Double jeopardy#d0341",
+  "leaf": "D1/Bill of Rights/Double jeopardy",
+  "difficulty": 1,
+  "stem": "No person shall be twice put in jeopardy of punishment for the same:",
+  "passage": null,
+  "options": [
+   "offense",
+   "witness",
+   "court",
+   "judge"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 21)",
+   "Not correct. The right answer is “offense”. (Art. III, Sec. 21)",
+   "Not correct. The right answer is “offense”. (Art. III, Sec. 21)",
+   "Not correct. The right answer is “offense”. (Art. III, Sec. 21)"
+  ],
+  "concept": "Double jeopardy",
+  "tip": "Art. III, Sec. 21: offense",
+  "extra": {
+   "ref": "Art. III, Sec. 21"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Double jeopardy#d0342",
+  "leaf": "D1/Bill of Rights/Double jeopardy",
+  "difficulty": 2,
+  "stem": "If an act is punished by a law and an ordinance, conviction or acquittal under either:",
+  "passage": null,
+  "options": [
+   "bars another prosecution for the same act",
+   "allows an appeal by the prosecution",
+   "allows a new trial",
+   "has no effect on the other"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 21)",
+   "Not correct. The right answer is “bars another prosecution for the same act”. (Art. III, Sec. 21)",
+   "Not correct. The right answer is “bars another prosecution for the same act”. (Art. III, Sec. 21)",
+   "Not correct. The right answer is “bars another prosecution for the same act”. (Art. III, Sec. 21)"
+  ],
+  "concept": "Double jeopardy",
+  "tip": "Art. III, Sec. 21: bars another prosecution for the same act",
+  "extra": {
+   "ref": "Art. III, Sec. 21"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Double jeopardy#d0343",
+  "leaf": "D1/Bill of Rights/Double jeopardy",
+  "difficulty": 2,
+  "stem": "Section 21 protects a person from being twice put in jeopardy of:",
+  "passage": null,
+  "options": [
+   "suspicion",
+   "investigation",
+   "arrest",
+   "punishment"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “punishment”. (Art. III, Sec. 21)",
+   "Not correct. The right answer is “punishment”. (Art. III, Sec. 21)",
+   "Not correct. The right answer is “punishment”. (Art. III, Sec. 21)",
+   "Correct. (Art. III, Sec. 21)"
+  ],
+  "concept": "Double jeopardy",
+  "tip": "Art. III, Sec. 21: punishment",
+  "extra": {
+   "ref": "Art. III, Sec. 21"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Double jeopardy#d0344",
+  "leaf": "D1/Bill of Rights/Double jeopardy",
+  "difficulty": 2,
+  "stem": "Which right protects an acquitted accused from being tried again for the same offense?",
+  "passage": null,
+  "options": [
+   "The right to bail",
+   "The right to information",
+   "The right against double jeopardy",
+   "The right to privacy"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “The right against double jeopardy”. (Art. III, Sec. 21)",
+   "Not correct. The right answer is “The right against double jeopardy”. (Art. III, Sec. 21)",
+   "Correct. (Art. III, Sec. 21)",
+   "Not correct. The right answer is “The right against double jeopardy”. (Art. III, Sec. 21)"
+  ],
+  "concept": "Double jeopardy",
+  "tip": "Art. III, Sec. 21: The right against double jeopardy",
+  "extra": {
+   "ref": "Art. III, Sec. 21"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Double jeopardy#d0345",
+  "leaf": "D1/Bill of Rights/Double jeopardy",
+  "difficulty": 3,
+  "stem": "Jeopardy attaches only after the accused has been:",
+  "passage": null,
+  "options": [
+   "charged in a complaint",
+   "investigated by the police",
+   "released on bail",
+   "arraigned and has entered a valid plea"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “arraigned and has entered a valid plea”. (Doctrine on Art. III, Sec. 21)",
+   "Not correct. The right answer is “arraigned and has entered a valid plea”. (Doctrine on Art. III, Sec. 21)",
+   "Not correct. The right answer is “arraigned and has entered a valid plea”. (Doctrine on Art. III, Sec. 21)",
+   "Correct. (Doctrine on Art. III, Sec. 21)"
+  ],
+  "concept": "Double jeopardy",
+  "tip": "Doctrine on Art. III, Sec. 21: arraigned and has entered a valid plea",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 21"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Double jeopardy#d0346",
+  "leaf": "D1/Bill of Rights/Double jeopardy",
+  "difficulty": 3,
+  "stem": "A judgment of acquittal in a criminal case is generally:",
+  "passage": null,
+  "options": [
+   "final and cannot be appealed by the prosecution",
+   "valid for one year only",
+   "subject to appeal by the prosecution",
+   "reviewable by the Ombudsman"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Doctrine on Art. III, Sec. 21)",
+   "Not correct. The right answer is “final and cannot be appealed by the prosecution”. (Doctrine on Art. III, Sec. 21)",
+   "Not correct. The right answer is “final and cannot be appealed by the prosecution”. (Doctrine on Art. III, Sec. 21)",
+   "Not correct. The right answer is “final and cannot be appealed by the prosecution”. (Doctrine on Art. III, Sec. 21)"
+  ],
+  "concept": "Double jeopardy",
+  "tip": "Doctrine on Art. III, Sec. 21: final and cannot be appealed by the prosecution",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 21"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Double jeopardy#d0347",
+  "leaf": "D1/Bill of Rights/Double jeopardy",
+  "difficulty": 3,
+  "stem": "Double jeopardy is a protection against repeated ___ prosecution for the same offense.",
+  "passage": null,
+  "options": [
+   "administrative",
+   "civil",
+   "tax",
+   "criminal"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “criminal”. (Art. III, Sec. 21)",
+   "Not correct. The right answer is “criminal”. (Art. III, Sec. 21)",
+   "Not correct. The right answer is “criminal”. (Art. III, Sec. 21)",
+   "Correct. (Art. III, Sec. 21)"
+  ],
+  "concept": "Double jeopardy",
+  "tip": "Art. III, Sec. 21: criminal",
+  "extra": {
+   "ref": "Art. III, Sec. 21"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against cruel and unusual punishment#d0348",
+  "leaf": "D1/Bill of Rights/Protection against cruel and unusual punishment",
+  "difficulty": 1,
+  "stem": "Excessive ___ shall not be imposed, nor cruel, degrading, or inhuman punishment inflicted.",
+  "passage": null,
+  "options": [
+   "bail",
+   "fines",
+   "taxes",
+   "benefits"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “fines”. (Art. III, Sec. 19(1))",
+   "Correct. (Art. III, Sec. 19(1))",
+   "Not correct. The right answer is “fines”. (Art. III, Sec. 19(1))",
+   "Not correct. The right answer is “fines”. (Art. III, Sec. 19(1))"
+  ],
+  "concept": "Protection against cruel and unusual punishment",
+  "tip": "Art. III, Sec. 19(1): fines",
+  "extra": {
+   "ref": "Art. III, Sec. 19(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against cruel and unusual punishment#d0349",
+  "leaf": "D1/Bill of Rights/Protection against cruel and unusual punishment",
+  "difficulty": 1,
+  "stem": "Cruel, degrading, or ___ punishment shall not be inflicted.",
+  "passage": null,
+  "options": [
+   "inhuman",
+   "lawful",
+   "public",
+   "swift"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 19(1))",
+   "Not correct. The right answer is “inhuman”. (Art. III, Sec. 19(1))",
+   "Not correct. The right answer is “inhuman”. (Art. III, Sec. 19(1))",
+   "Not correct. The right answer is “inhuman”. (Art. III, Sec. 19(1))"
+  ],
+  "concept": "Protection against cruel and unusual punishment",
+  "tip": "Art. III, Sec. 19(1): inhuman",
+  "extra": {
+   "ref": "Art. III, Sec. 19(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against cruel and unusual punishment#d0350",
+  "leaf": "D1/Bill of Rights/Protection against cruel and unusual punishment",
+  "difficulty": 2,
+  "stem": "The death penalty may be imposed only if Congress provides for it for:",
+  "passage": null,
+  "options": [
+   "tax crimes",
+   "compelling reasons involving heinous crimes",
+   "political crimes",
+   "any crime"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “compelling reasons involving heinous crimes”. (Art. III, Sec. 19(1))",
+   "Correct. Note: Republic Act 9346 (2006) prohibits the imposition of the death penalty today. (Art. III, Sec. 19(1))",
+   "Not correct. The right answer is “compelling reasons involving heinous crimes”. (Art. III, Sec. 19(1))",
+   "Not correct. The right answer is “compelling reasons involving heinous crimes”. (Art. III, Sec. 19(1))"
+  ],
+  "concept": "Protection against cruel and unusual punishment",
+  "tip": "Art. III, Sec. 19(1): compelling reasons involving heinous crimes",
+  "extra": {
+   "ref": "Art. III, Sec. 19(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against cruel and unusual punishment#d0351",
+  "leaf": "D1/Bill of Rights/Protection against cruel and unusual punishment",
+  "difficulty": 2,
+  "stem": "Any death penalty already imposed when the Constitution took effect was reduced to:",
+  "passage": null,
+  "options": [
+   "arresto mayor",
+   "life with parole",
+   "a fine",
+   "reclusion perpetua"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “reclusion perpetua”. (Art. III, Sec. 19(1))",
+   "Not correct. The right answer is “reclusion perpetua”. (Art. III, Sec. 19(1))",
+   "Not correct. The right answer is “reclusion perpetua”. (Art. III, Sec. 19(1))",
+   "Correct. (Art. III, Sec. 19(1))"
+  ],
+  "concept": "Protection against cruel and unusual punishment",
+  "tip": "Art. III, Sec. 19(1): reclusion perpetua",
+  "extra": {
+   "ref": "Art. III, Sec. 19(1)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against cruel and unusual punishment#d0352",
+  "leaf": "D1/Bill of Rights/Protection against cruel and unusual punishment",
+  "difficulty": 2,
+  "stem": "The use of substandard or inadequate penal facilities under subhuman conditions shall be:",
+  "passage": null,
+  "options": [
+   "allowed in emergencies",
+   "left to the wardens",
+   "approved by the mayor",
+   "dealt with by law"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “dealt with by law”. (Art. III, Sec. 19(2))",
+   "Not correct. The right answer is “dealt with by law”. (Art. III, Sec. 19(2))",
+   "Not correct. The right answer is “dealt with by law”. (Art. III, Sec. 19(2))",
+   "Correct. (Art. III, Sec. 19(2))"
+  ],
+  "concept": "Protection against cruel and unusual punishment",
+  "tip": "Art. III, Sec. 19(2): dealt with by law",
+  "extra": {
+   "ref": "Art. III, Sec. 19(2)"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against cruel and unusual punishment#d0353",
+  "leaf": "D1/Bill of Rights/Protection against cruel and unusual punishment",
+  "difficulty": 3,
+  "stem": "No person shall be imprisoned for debt or non-payment of a:",
+  "passage": null,
+  "options": [
+   "bond",
+   "contract of sale",
+   "fine",
+   "poll tax"
+  ],
+  "answer": 3,
+  "explanations": [
+   "Not correct. The right answer is “poll tax”. (Art. III, Sec. 20)",
+   "Not correct. The right answer is “poll tax”. (Art. III, Sec. 20)",
+   "Not correct. The right answer is “poll tax”. (Art. III, Sec. 20)",
+   "Correct. (Art. III, Sec. 20)"
+  ],
+  "concept": "Protection against cruel and unusual punishment",
+  "tip": "Art. III, Sec. 20: poll tax",
+  "extra": {
+   "ref": "Art. III, Sec. 20"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Protection against cruel and unusual punishment#d0354",
+  "leaf": "D1/Bill of Rights/Protection against cruel and unusual punishment",
+  "difficulty": 3,
+  "stem": "No ex post facto law or bill of ___ shall be enacted.",
+  "passage": null,
+  "options": [
+   "attainder",
+   "credit",
+   "rights",
+   "lading"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. III, Sec. 22)",
+   "Not correct. The right answer is “attainder”. (Art. III, Sec. 22)",
+   "Not correct. The right answer is “attainder”. (Art. III, Sec. 22)",
+   "Not correct. The right answer is “attainder”. (Art. III, Sec. 22)"
+  ],
+  "concept": "Protection against cruel and unusual punishment",
+  "tip": "Art. III, Sec. 22: attainder",
+  "extra": {
+   "ref": "Art. III, Sec. 22"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Writ of habeas corpus#d0355",
+  "leaf": "D1/Bill of Rights/Writ of habeas corpus",
+  "difficulty": 1,
+  "stem": "The privilege of the writ of habeas corpus shall not be suspended except in cases of invasion or:",
+  "passage": null,
+  "options": [
+   "strike",
+   "rebellion",
+   "election",
+   "typhoon"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “rebellion”. (Art. III, Sec. 15)",
+   "Correct. (Art. III, Sec. 15)",
+   "Not correct. The right answer is “rebellion”. (Art. III, Sec. 15)",
+   "Not correct. The right answer is “rebellion”. (Art. III, Sec. 15)"
+  ],
+  "concept": "Writ of habeas corpus",
+  "tip": "Art. III, Sec. 15: rebellion",
+  "extra": {
+   "ref": "Art. III, Sec. 15"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Writ of habeas corpus#d0356",
+  "leaf": "D1/Bill of Rights/Writ of habeas corpus",
+  "difficulty": 1,
+  "stem": "The writ of habeas corpus is used to:",
+  "passage": null,
+  "options": [
+   "challenge the legality of a person's detention",
+   "register land",
+   "recover property",
+   "collect a debt"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Doctrine on Art. III, Sec. 15)",
+   "Not correct. The right answer is “challenge the legality of a person's detention”. (Doctrine on Art. III, Sec. 15)",
+   "Not correct. The right answer is “challenge the legality of a person's detention”. (Doctrine on Art. III, Sec. 15)",
+   "Not correct. The right answer is “challenge the legality of a person's detention”. (Doctrine on Art. III, Sec. 15)"
+  ],
+  "concept": "Writ of habeas corpus",
+  "tip": "Doctrine on Art. III, Sec. 15: challenge the legality of a person's detention",
+  "extra": {
+   "ref": "Doctrine on Art. III, Sec. 15"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Writ of habeas corpus#d0357",
+  "leaf": "D1/Bill of Rights/Writ of habeas corpus",
+  "difficulty": 2,
+  "stem": "The privilege of the writ may be suspended only when:",
+  "passage": null,
+  "options": [
+   "a court so advises",
+   "Congress is in recess",
+   "public safety requires it",
+   "the President is absent"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “public safety requires it”. (Art. III, Sec. 15)",
+   "Not correct. The right answer is “public safety requires it”. (Art. III, Sec. 15)",
+   "Correct. (Art. III, Sec. 15)",
+   "Not correct. The right answer is “public safety requires it”. (Art. III, Sec. 15)"
+  ],
+  "concept": "Writ of habeas corpus",
+  "tip": "Art. III, Sec. 15: public safety requires it",
+  "extra": {
+   "ref": "Art. III, Sec. 15"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Writ of habeas corpus#d0358",
+  "leaf": "D1/Bill of Rights/Writ of habeas corpus",
+  "difficulty": 2,
+  "stem": "Suspension of the privilege of the writ does not impair the right to:",
+  "passage": null,
+  "options": [
+   "vote",
+   "bail",
+   "travel abroad",
+   "hold office"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “bail”. (Art. III, Sec. 13)",
+   "Correct. (Art. III, Sec. 13)",
+   "Not correct. The right answer is “bail”. (Art. III, Sec. 13)",
+   "Not correct. The right answer is “bail”. (Art. III, Sec. 13)"
+  ],
+  "concept": "Writ of habeas corpus",
+  "tip": "Art. III, Sec. 13: bail",
+  "extra": {
+   "ref": "Art. III, Sec. 13"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Writ of habeas corpus#d0359",
+  "leaf": "D1/Bill of Rights/Writ of habeas corpus",
+  "difficulty": 3,
+  "stem": "During the suspension of the privilege, a person arrested must be judicially charged within:",
+  "passage": null,
+  "options": [
+   "three days",
+   "thirty days",
+   "seven days",
+   "twenty-four hours"
+  ],
+  "answer": 0,
+  "explanations": [
+   "Correct. (Art. VII, Sec. 18)",
+   "Not correct. The right answer is “three days”. (Art. VII, Sec. 18)",
+   "Not correct. The right answer is “three days”. (Art. VII, Sec. 18)",
+   "Not correct. The right answer is “three days”. (Art. VII, Sec. 18)"
+  ],
+  "concept": "Writ of habeas corpus",
+  "tip": "Art. VII, Sec. 18: three days",
+  "extra": {
+   "ref": "Art. VII, Sec. 18"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Writ of habeas corpus#d0360",
+  "leaf": "D1/Bill of Rights/Writ of habeas corpus",
+  "difficulty": 3,
+  "stem": "Who may suspend the privilege of the writ of habeas corpus?",
+  "passage": null,
+  "options": [
+   "Congress alone",
+   "The Secretary of Justice",
+   "The President, as Commander-in-Chief",
+   "The Supreme Court"
+  ],
+  "answer": 2,
+  "explanations": [
+   "Not correct. The right answer is “The President, as Commander-in-Chief”. (Art. VII, Sec. 18)",
+   "Not correct. The right answer is “The President, as Commander-in-Chief”. (Art. VII, Sec. 18)",
+   "Correct. (Art. VII, Sec. 18)",
+   "Not correct. The right answer is “The President, as Commander-in-Chief”. (Art. VII, Sec. 18)"
+  ],
+  "concept": "Writ of habeas corpus",
+  "tip": "Art. VII, Sec. 18: The President, as Commander-in-Chief",
+  "extra": {
+   "ref": "Art. VII, Sec. 18"
+  }
+ },
+ {
+  "external_id": "D1/Bill of Rights/Writ of habeas corpus#d0361",
+  "leaf": "D1/Bill of Rights/Writ of habeas corpus",
+  "difficulty": 3,
+  "stem": "A suspension of the privilege applies only to persons judicially charged for rebellion or offenses:",
+  "passage": null,
+  "options": [
+   "of any kind",
+   "inherent in, or directly connected with, the invasion",
+   "against property",
+   "against the State only"
+  ],
+  "answer": 1,
+  "explanations": [
+   "Not correct. The right answer is “inherent in, or directly connected with, the invasion”. (Art. VII, Sec. 18)",
+   "Correct. (Art. VII, Sec. 18)",
+   "Not correct. The right answer is “inherent in, or directly connected with, the invasion”. (Art. VII, Sec. 18)",
+   "Not correct. The right answer is “inherent in, or directly connected with, the invasion”. (Art. VII, Sec. 18)"
+  ],
+  "concept": "Writ of habeas corpus",
+  "tip": "Art. VII, Sec. 18: inherent in, or directly connected with, the invasion",
+  "extra": {
+   "ref": "Art. VII, Sec. 18"
+  }
  }
 ]

@@ -6,8 +6,9 @@ Open work only. Completed items go to [CHANGELOG.md](CHANGELOG.md). Evidence for
 None open. (T1 per-leaf statistics and T2 overlapping leaves are done: see CHANGELOG 2026-12-25.)
 
 ## High
-- **T3. 243 leaves have only 3 stored questions** (D 219, C1 and C3 partly, C4, C5, B1 Number systems). Write verified, referenced questions at difficulties 1 to 3, start with D1 and D2.
-  Verify: `scripts/audit_leaves.py` flags clear (at least 10 stored questions, every difficulty present).
+- **T3. Stored questions for the General Information and other thin leaves (in progress).** Done 2026-12-25: 35 D1 leaves (Articles II, VI, VII, VIII, IX) have 10 to 11 sourced questions. Still at 3 stored questions: D1 Bill of Rights (16), D1 Other constitutional articles (15), D1 Government structure (11), all of D2 (38), D3 (50) and D4 (54), and C1, C3, C4, C5 and B1 Number systems partly. Next: D1 Bill of Rights (the text is already fetched and cross-checked; see `docs/CONTENT-SOURCES.md`), then Articles IV, V, X, XI, XIV to XVIII, then D2 (RA 6713 and civil service law, which need sources fetched first).
+  Rules: every question cites its source, facts are cross-checked against a fetched text, and `docs/CONTENT-SOURCES.md` says what was and was not verified. Verify: `scripts/audit_leaves.py` flags clear (at least 10 stored, every difficulty present); `backend/tests/test_curated_d.py` passes. A human review of the questions is still needed (T3b).
+- **T3b. Human review of the new General Information questions.** Nobody has checked them but the assistant; ask the owner or a reviewer to spot-check a sample against the Constitution.
 - **T4. Difficulty has no real effect on 39 generated leaves (F3).** Either implement difficulty (A6 passages, grammar items) or show "no difficulty" in the UI for those leaves. Verify: probe overlap between difficulty 1 and 3 under 50 percent or the label removed.
 
 ## Medium

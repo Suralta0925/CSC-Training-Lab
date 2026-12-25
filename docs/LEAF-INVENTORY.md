@@ -349,41 +349,41 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `D1/Fundamental principles/Nature of the Philippine State` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Fundamental principles/Sovereignty of the people` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Fundamental principles/Republican and democratic principles` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Fundamental principles/Civilian supremacy over the military` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Fundamental principles/Separation of Church and State` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Fundamental principles/National territory` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Fundamental principles/Public accountability` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Legislative Branch/Congress of the Philippines` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Legislative Branch/Senate` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Legislative Branch/House of Representatives` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Legislative Branch/Qualifications of senators and representatives` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Legislative Branch/Legislative powers` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Legislative Branch/Lawmaking process` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Legislative Branch/Impeachment powers` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Legislative Branch/Congressional investigations` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Executive Branch/President and Vice President` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Executive Branch/Qualifications and terms of office` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Executive Branch/Powers of the President` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Executive Branch/Executive departments` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Executive Branch/Appointment powers` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Executive Branch/Veto powers` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Executive Branch/Commander-in-Chief powers` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Executive Branch/Pardoning powers` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Judicial Branch/Supreme Court` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Judicial Branch/Lower courts` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Judicial Branch/Judicial power` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Judicial Branch/Judicial review` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Judicial Branch/Qualifications of justices` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Judicial Branch/Independence of the judiciary` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Judicial Branch/Constitutional interpretation` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Constitutional Commissions/Civil Service Commission (CSC)` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Constitutional Commissions/Commission on Elections (COMELEC)` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Constitutional Commissions/Commission on Audit (COA)` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Constitutional Commissions/Powers and responsibilities` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Constitutional Commissions/Independence of constitutional commissions` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
+| `D1/Fundamental principles/Nature of the Philippine State` | curated | - | 3/4/3 | 0/0/0 | - | - |
+| `D1/Fundamental principles/Sovereignty of the people` | curated | - | 3/4/3 | 0/0/0 | - | - |
+| `D1/Fundamental principles/Republican and democratic principles` | curated | - | 4/5/1 | 0/0/0 | - | - |
+| `D1/Fundamental principles/Civilian supremacy over the military` | curated | - | 4/3/3 | 0/0/0 | - | - |
+| `D1/Fundamental principles/Separation of Church and State` | curated | - | 2/5/3 | 0/0/0 | - | - |
+| `D1/Fundamental principles/National territory` | curated | - | 3/5/2 | 0/0/0 | - | - |
+| `D1/Fundamental principles/Public accountability` | curated | - | 3/4/3 | 0/0/0 | - | - |
+| `D1/Legislative Branch/Congress of the Philippines` | curated | - | 2/5/3 | 0/0/0 | - | - |
+| `D1/Legislative Branch/Senate` | curated | - | 3/5/2 | 0/0/0 | - | - |
+| `D1/Legislative Branch/House of Representatives` | curated | - | 2/6/2 | 0/0/0 | - | - |
+| `D1/Legislative Branch/Qualifications of senators and representatives` | curated | - | 3/5/2 | 0/0/0 | - | - |
+| `D1/Legislative Branch/Legislative powers` | curated | - | 1/6/3 | 0/0/0 | - | - |
+| `D1/Legislative Branch/Lawmaking process` | curated | - | 3/5/2 | 0/0/0 | - | - |
+| `D1/Legislative Branch/Impeachment powers` | curated | - | 3/5/3 | 0/0/0 | - | - |
+| `D1/Legislative Branch/Congressional investigations` | curated | - | 2/4/4 | 0/0/0 | - | - |
+| `D1/Executive Branch/President and Vice President` | curated | - | 3/5/2 | 0/0/0 | - | - |
+| `D1/Executive Branch/Qualifications and terms of office` | curated | - | 3/4/3 | 0/0/0 | - | - |
+| `D1/Executive Branch/Powers of the President` | curated | - | 3/5/2 | 0/0/0 | - | - |
+| `D1/Executive Branch/Executive departments` | curated | - | 2/5/3 | 0/0/0 | - | - |
+| `D1/Executive Branch/Appointment powers` | curated | - | 2/3/5 | 0/0/0 | - | - |
+| `D1/Executive Branch/Veto powers` | curated | - | 3/4/3 | 0/0/0 | - | - |
+| `D1/Executive Branch/Commander-in-Chief powers` | curated | - | 2/4/4 | 0/0/0 | - | - |
+| `D1/Executive Branch/Pardoning powers` | curated | - | 2/5/3 | 0/0/0 | - | - |
+| `D1/Judicial Branch/Supreme Court` | curated | - | 2/4/4 | 0/0/0 | - | - |
+| `D1/Judicial Branch/Lower courts` | curated | - | 3/4/3 | 0/0/0 | - | - |
+| `D1/Judicial Branch/Judicial power` | curated | - | 2/5/3 | 0/0/0 | - | - |
+| `D1/Judicial Branch/Judicial review` | curated | - | 2/4/4 | 0/0/0 | - | - |
+| `D1/Judicial Branch/Qualifications of justices` | curated | - | 3/4/3 | 0/0/0 | - | - |
+| `D1/Judicial Branch/Independence of the judiciary` | curated | - | 3/5/2 | 0/0/0 | - | - |
+| `D1/Judicial Branch/Constitutional interpretation` | curated | - | 3/5/2 | 0/0/0 | - | - |
+| `D1/Constitutional Commissions/Civil Service Commission (CSC)` | curated | - | 3/5/3 | 0/0/0 | - | - |
+| `D1/Constitutional Commissions/Commission on Elections (COMELEC)` | curated | - | 3/4/3 | 0/0/0 | - | - |
+| `D1/Constitutional Commissions/Commission on Audit (COA)` | curated | - | 3/4/3 | 0/0/0 | - | - |
+| `D1/Constitutional Commissions/Powers and responsibilities` | curated | - | 3/4/3 | 0/0/0 | - | - |
+| `D1/Constitutional Commissions/Independence of constitutional commissions` | curated | - | 3/4/3 | 0/0/0 | - | - |
 | `D1/Bill of Rights/Due process` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
 | `D1/Bill of Rights/Equal protection` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
 | `D1/Bill of Rights/Freedom of speech and expression` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |

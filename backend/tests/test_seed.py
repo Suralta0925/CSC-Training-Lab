@@ -23,7 +23,7 @@ def test_seed_does_not_touch_existing_user_edits(engine):
 
 def test_every_seed_question_passes_the_validator():
     bad = {}
-    for q in seed.load_curated() + seed.load_curated("legacy_generated_questions.json", "legacy"):
+    for q in seed.load_curated() + seed.load_curated("curated_questions_d.json") + seed.load_curated("legacy_generated_questions.json", "legacy"):
         probs = validate(q)
         if probs:
             bad[q.stem[:60]] = probs

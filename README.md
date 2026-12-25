@@ -13,7 +13,7 @@ no network calls while running.
 
 ## Requirements
 
-Python 3.11 or newer, Node.js 18 or newer with npm, and internet for the one-time setup only.
+Python 3.11 or newer, Node.js 18 or newer with pnpm (setup enables it through Corepack if it is missing), and internet for the one-time setup only.
 Developed on Kali Linux; any Linux or macOS shell with these tools works.
 
 ## Setup (from a clean clone)
@@ -59,8 +59,8 @@ database, history, answers and settings are never deleted by an update.
 ```bash
 . .venv/bin/activate
 (cd backend && pytest)                         # backend tests
-(cd frontend && npm test && npm run build)     # frontend tests, type check and production build
-(cd frontend && npm run dev)                   # dev server on :5173, proxies /api to :8000
+(cd frontend && pnpm test && pnpm build)     # frontend tests, type check and production build
+(cd frontend && pnpm dev)                   # dev server on :5173, proxies /api to :8000
 (cd backend && uvicorn app.main:app --reload)  # API on :8000
 ```
 

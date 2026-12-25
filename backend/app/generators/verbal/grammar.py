@@ -216,7 +216,26 @@ def article_q(r, d, leaf):
 
 
 fam(A2, "Articles", concept="Articles: a and an", tip="Use “an” before a vowel SOUND (hour, MBA) and “a” before a consonant sound (university, one-peso).")(article_q)
-fam(A3, "Incorrect article usage", concept="Articles: a and an", tip="Use “an” before a vowel SOUND (hour, MBA) and “a” before a consonant sound (university, one-peso).")(article_q)
+
+ARTICLE_FRAMES = ["Please hand me ___ {w}.", "He is looking for ___ {w}.", "We need ___ {w} by Friday.", "She bought ___ {w} yesterday.", "They talked about ___ {w} at the meeting.",
+                  "I saw ___ {w} near the gate."]
+
+
+@fam(A3, "Incorrect article usage", concept="Articles: a and an", tip="Use “an” before a vowel SOUND (hour, MBA) and “a” before a consonant sound (university, one-peso).")
+def article_error_q(r, d, leaf):
+    """A3 style: three sentences use the right article and one uses the wrong one; the examinee finds the error."""
+    words = r.sample(ARTICLE_WORDS, 4)
+    frames = r.sample(ARTICLE_FRAMES, 4)
+    bad = r.randrange(4)
+    sents = []
+    for i, ((w, vowel), fr) in enumerate(zip(words, frames)):
+        art = ("a" if vowel else "an") if i == bad else ("an" if vowel else "a")
+        sents.append(cap1(fill(fr, art).replace("{w}", w)) if fr.startswith("___") else fill(fr, art).replace("{w}", w))
+    wrong_sentence = sents[bad]
+    others = [(s, "the article in this sentence is correct for the sound of the next word.") for i, s in enumerate(sents) if i != bad]
+    return mk(leaf, d, "Which sentence uses the WRONG article?", wrong_sentence, others,
+              f"“{wrong_sentence}” pairs the noun with the article for the opposite first sound.", concept="Articles: a and an",
+              tip="Use “an” before a vowel SOUND (hour, MBA) and “a” before a consonant sound (university, one-peso).", show=str)
 
 # ------------------------------------------------------------------ conjunctions and transitions
 CONJ = [

@@ -37,9 +37,9 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `A2/Verb tense consistency` | generated+curated | `verbal.grammar.<lambda>` ×13 | 1/1/1 | 0/0/0 | 293 (100/100/97) | - |
 | `A2/Pronoun agreement` | generated+curated | `verbal.grammar.<lambda>` ×13 | 1/1/1 | 0/0/0 | 91 (45/50/51) | - |
 | `A2/Prepositions` | generated+curated | `verbal.grammar.<lambda>` ×13 | 1/1/1 | 0/0/0 | 291 (98/100/98) | - |
-| `A2/Articles` | generated+curated | `verbal.grammar.article_q` ×2 | 1/1/1 | 0/0/0 | 298 (100/100/100) | - |
+| `A2/Articles` | generated+curated | `verbal.grammar.article_q` | 1/1/1 | 0/0/0 | 298 (100/100/100) | - |
 | `A2/Conjunctions` | generated+curated | `verbal.grammar.<lambda>` ×13 | 1/1/1 | 0/0/0 | 77 (55/52/53) | difficulty barely changes the questions |
-| `A2/Transitional words` | generated+curated | `verbal.grammar.transitions` ×2 | 1/1/1 | 0/0/0 | 261 (95/97/96) | - |
+| `A2/Transitional words` | generated+curated | `verbal.grammar.transitions` | 1/1/1 | 0/0/0 | 261 (95/97/96) | - |
 | `A2/Parallel structure` | generated+curated | `verbal.grammar.<lambda>` ×13 | 1/1/1 | 0/0/0 | 254 (94/93/94) | - |
 | `A2/Logical sentence relationships` | generated+curated | `verbal.paragraph.relationship` | 1/1/1 | 0/0/0 | 172 (85/84/81) | - |
 
@@ -51,7 +51,7 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `A3/Pronoun reference errors` | generated+curated | `verbal.grammar.<lambda>` ×13 | 1/1/1 | 0/0/0 | 94 (68/65/63) | difficulty barely changes the questions |
 | `A3/Incorrect verb tenses` | generated+curated | `verbal.grammar.<lambda>` ×13 | 1/1/1 | 0/0/0 | 293 (100/100/97) | - |
 | `A3/Incorrect preposition usage` | generated+curated | `verbal.grammar.<lambda>` ×13 | 1/1/1 | 0/0/0 | 291 (98/100/98) | - |
-| `A3/Incorrect article usage` | generated+curated | `verbal.grammar.article_q` ×2 | 1/1/1 | 0/0/0 | 298 (100/100/100) | - |
+| `A3/Incorrect article usage` | generated+curated | `verbal.grammar.article_error_q` | 1/1/1 | 0/0/0 | 300 (100/100/100) | - |
 | `A3/Faulty parallelism` | generated+curated | `verbal.grammar.<lambda>` ×13 | 1/1/1 | 0/0/0 | 254 (94/93/94) | - |
 | `A3/Misplaced modifiers` | generated+curated | `verbal.grammar2.misplaced` | 1/1/1 | 0/0/0 | 30 (30/29/28) | low variety (30 distinct in 300 draws); difficulty barely changes the questions |
 | `A3/Dangling modifiers` | generated+curated | `verbal.grammar2.dangling` | 1/1/1 | 0/0/0 | 8 (8/8/8) | low variety (8 distinct in 300 draws); difficulty barely changes the questions |
@@ -75,10 +75,10 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `A4/Independent clauses` | generated+curated | `verbal.grammar2.indep_clauses` | 1/1/1 | 0/0/0 | 237 (94/91/90) | - |
 | `A4/Dependent clauses` | generated+curated | `verbal.grammar2.dep_clauses` | 1/1/1 | 0/0/0 | 254 (92/95/93) | - |
 | `A4/Phrase identification` | generated+curated | `verbal.paragraph.phrase_id` | 1/1/1 | 0/0/0 | 95 (70/57/64) | difficulty barely changes the questions |
-| `A4/Active and passive voice` | generated+curated | `verbal.grammar2.voice` ×2 | 1/1/1 | 0/0/0 | 291 (100/98/100) | - |
-| `A4/Direct and indirect speech` | generated+curated | `verbal.grammar2.reported` ×2 | 1/1/1 | 0/0/0 | 63 (46/49/46) | difficulty barely changes the questions |
-| `A4/Parallel sentence construction` | generated+curated | `verbal.grammar2.<lambda>` | 1/1/1 | 0/0/0 | 254 (94/93/94) | - |
-| `A4/Sentence transformation` | generated+curated | `verbal.grammar2.voice` ×2<br>`verbal.grammar2.reported` ×2 | 1/1/1 | 0/0/0 | 210 (83/81/81) | - |
+| `A4/Active and passive voice` | generated+curated | `verbal.grammar2.voice` | 1/1/1 | 0/0/0 | 291 (100/98/100) | - |
+| `A4/Direct and indirect speech` | generated+curated | `verbal.grammar2.reported` | 1/1/1 | 0/0/0 | 63 (46/49/46) | difficulty barely changes the questions |
+| `A4/Parallel sentence construction` | generated+curated | `verbal.grammar2.parallel_revision` | 1/1/1 | 0/0/0 | 254 (94/93/94) | - |
+| `A4/Sentence transformation` | generated+curated | `verbal.grammar2.transform` | 1/1/1 | 0/0/0 | 288 (97/98/100) | - |
 | `A4/Logical arrangement of sentence components` | generated+curated | `verbal.paragraph.arrange` | 1/1/1 | 0/0/0 | 59 (47/50/48) | difficulty barely changes the questions |
 
 ### A5 Paragraph Organization
@@ -96,7 +96,7 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `A5/Problem-and-solution organization` | generated+curated | `verbal.paragraph.fn` ×6 | 1/1/1 | 0/0/0 | 188 (69/76/77) | - |
 | `A5/Identifying irrelevant sentences` | generated+curated | `verbal.paragraph.irrelevant` | 1/1/1 | 0/0/0 | 294 (100/97/99) | - |
 | `A5/Sentence sequencing` | generated+curated | `verbal.paragraph.sequencing` | 1/1/1 | 0/0/0 | 300 (100/100/100) | - |
-| `A5/Paragraph coherence and cohesion` | generated+curated | `verbal.grammar.transitions` ×2 | 1/1/1 | 0/0/0 | 261 (95/97/96) | - |
+| `A5/Paragraph coherence and cohesion` | generated+curated | `verbal.grammar2.paragraph_cohesion` | 1/1/1 | 0/0/0 | 241 (92/94/92) | - |
 
 ### A6 Reading Comprehension
 
@@ -136,28 +136,28 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `B1/Number systems/Rational numbers` | legacy | - | 0/0/0 | 3/0/0 | - | only 3 stored questions; no stored question at difficulty [2, 3] |
 | `B1/Number systems/Irrational numbers` | legacy | - | 0/0/0 | 3/0/0 | - | only 3 stored questions; no stored question at difficulty [2, 3] |
 | `B1/Number systems/Real numbers` | legacy | - | 0/0/0 | 3/0/0 | - | only 3 stored questions; no stored question at difficulty [2, 3] |
-| `B1/Fractions/Proper fractions` | generated+legacy | `numerical.arithmetic.forms` ×3 | 0/0/0 | 5/5/4 | 181 (61/79/93) | - |
-| `B1/Fractions/Improper fractions` | generated+legacy | `numerical.arithmetic.forms` ×3 | 0/0/0 | 5/5/4 | 181 (61/79/93) | - |
-| `B1/Fractions/Mixed numbers` | generated+legacy | `numerical.arithmetic.forms` ×3 | 0/0/0 | 5/5/5 | 224 (76/87/96) | - |
+| `B1/Fractions/Proper fractions` | generated+legacy | `numerical.arithmetic.forms` ×3 | 0/0/0 | 5/5/4 | 220 (91/85/91) | - |
+| `B1/Fractions/Improper fractions` | generated+legacy | `numerical.arithmetic.forms` ×3 | 0/0/0 | 5/5/4 | 250 (84/91/96) | - |
+| `B1/Fractions/Mixed numbers` | generated+legacy | `numerical.arithmetic.forms` ×3 | 0/0/0 | 5/5/5 | 260 (84/94/98) | - |
 | `B1/Fractions/Simplifying fractions` | generated+legacy | `numerical.arithmetic.simplify` ×2 | 0/0/0 | 5/5/5 | 182 (69/78/92) | - |
 | `B1/Fractions/Equivalent fractions` | generated+legacy | `numerical.arithmetic.simplify` ×2 | 0/0/0 | 5/5/5 | 186 (79/77/90) | - |
 | `B1/Fractions/Comparing fractions` | generated+legacy | `numerical.arithmetic.compare` | 0/0/0 | 5/5/5 | 250 (87/96/96) | - |
 | `B1/Fractions/Addition and subtraction of fractions` | generated+legacy | `numerical.arithmetic.fadd` | 0/0/0 | 3/5/5 | 260 (88/94/99) | - |
 | `B1/Fractions/Multiplication and division of fractions` | generated+legacy | `numerical.arithmetic.fmul` | 0/0/0 | 5/5/5 | 269 (90/95/99) | - |
 | `B1/Fractions/Converting fractions to decimals` | generated+legacy | `numerical.arithmetic.f2d` | 0/0/0 | 5/5/5 | 58 (43/40/45) | difficulty barely changes the questions |
-| `B1/Decimals/Decimal place values` | generated+legacy | `numerical.arithmetic.decops` ×2 | 0/0/0 | 4/4/5 | 300 (100/100/100) | - |
-| `B1/Decimals/Decimal operations` | generated+legacy | `numerical.arithmetic.decops` ×2 | 0/0/0 | 5/5/5 | 300 (100/100/100) | - |
+| `B1/Decimals/Decimal place values` | generated+legacy | `numerical.arithmetic.place_value` | 0/0/0 | 4/4/5 | 299 (99/100/100) | - |
+| `B1/Decimals/Decimal operations` | generated+legacy | `numerical.arithmetic.decops` | 0/0/0 | 5/5/5 | 300 (100/100/100) | - |
 | `B1/Decimals/Rounding` | generated+legacy | `numerical.arithmetic.rounding` | 0/0/0 | 5/5/5 | 300 (100/100/100) | - |
 | `B1/Decimals/Decimal-to-fraction conversion` | generated+legacy | `numerical.arithmetic.d2f` ×2 | 0/0/0 | 5/5/5 | 38 (28/25/28) | low variety (38 distinct in 300 draws); difficulty barely changes the questions |
 | `B1/Decimals/Comparing decimal values` | generated+legacy | `numerical.arithmetic.d2f` ×2 | 0/0/0 | 4/4/5 | 300 (100/100/100) | - |
 | `B1/Percentages/Percentage, base, and rate` | generated+legacy | `numerical.arithmetic.pct_of` | 0/0/0 | 5/5/5 | 288 (98/99/100) | - |
-| `B1/Percentages/Percentage increase and decrease` | generated+legacy | `numerical.arithmetic.pct_change` ×2 | 0/0/0 | 5/5/5 | 267 (91/96/94) | - |
-| `B1/Percentages/Percentage change` | generated+legacy | `numerical.arithmetic.pct_change` ×2 | 0/0/0 | 4/5/5 | 282 (92/98/98) | - |
-| `B1/Percentages/Discounts` | generated+legacy | `numerical.arithmetic.pct_apply` ×5 | 0/0/0 | 4/4/5 | 282 (98/95/99) | - |
-| `B1/Percentages/Markup and markdown` | generated+legacy | `numerical.arithmetic.pct_apply` ×5 | 0/0/0 | 4/3/4 | 282 (98/95/99) | - |
-| `B1/Percentages/Commission` | generated+legacy | `numerical.arithmetic.pct_apply` ×5 | 0/0/0 | 4/5/5 | 261 (94/94/93) | - |
-| `B1/Percentages/Tax calculations` | generated+legacy | `numerical.arithmetic.pct_apply` ×5 | 0/0/0 | 5/4/5 | 261 (94/94/93) | - |
-| `B1/Percentages/Simple interest` | generated+legacy | `numerical.arithmetic.pct_apply` ×5 | 0/0/0 | 5/5/5 | 292 (98/98/100) | - |
+| `B1/Percentages/Percentage increase and decrease` | generated+legacy | `numerical.arithmetic.pct_change` | 0/0/0 | 5/5/5 | 281 (95/97/97) | - |
+| `B1/Percentages/Percentage change` | generated+legacy | `numerical.arithmetic.pct_change_from_to` | 0/0/0 | 4/5/5 | 284 (93/99/98) | - |
+| `B1/Percentages/Discounts` | generated+legacy | `numerical.arithmetic.discounts` | 0/0/0 | 4/4/5 | 271 (91/93/97) | - |
+| `B1/Percentages/Markup and markdown` | generated+legacy | `numerical.arithmetic.markup_markdown` | 0/0/0 | 4/3/4 | 265 (92/95/95) | - |
+| `B1/Percentages/Commission` | generated+legacy | `numerical.arithmetic.pct_apply` ×3 | 0/0/0 | 4/5/5 | 229 (86/88/90) | - |
+| `B1/Percentages/Tax calculations` | generated+legacy | `numerical.arithmetic.pct_apply` ×3 | 0/0/0 | 5/4/5 | 229 (86/88/90) | - |
+| `B1/Percentages/Simple interest` | generated+legacy | `numerical.arithmetic.pct_apply` ×3 | 0/0/0 | 5/5/5 | 281 (95/96/99) | - |
 | `B1/Ratio and proportion/Simplifying ratios` | generated+legacy | `numerical.arithmetic.ratio` ×2 | 0/0/0 | 4/5/3 | 175 (68/65/79) | - |
 | `B1/Ratio and proportion/Equivalent ratios` | generated+legacy | `numerical.arithmetic.ratio` ×2 | 0/0/0 | 4/5/5 | 167 (67/64/70) | - |
 | `B1/Ratio and proportion/Direct proportion` | generated+legacy | `numerical.arithmetic.proportion` ×3 | 0/0/0 | 5/5/5 | 226 (94/89/92) | - |
@@ -177,15 +177,15 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `B2/Arithmetic sequences` | generated+legacy | `numerical.sequences.arithmetic` ×5 | 0/0/0 | 5/5/5 | 233 (75/91/95) | - |
-| `B2/Geometric sequences` | generated+legacy | `numerical.sequences.geometric` ×2 | 0/0/0 | 3/2/2 | 20 (10/20/19) | low variety (20 distinct in 300 draws) |
-| `B2/Increasing patterns` | generated+legacy | `numerical.sequences.arithmetic` ×5 | 0/0/0 | 5/5/5 | 233 (75/91/95) | - |
-| `B2/Decreasing patterns` | generated+legacy | `numerical.sequences.arithmetic` ×5 | 0/0/0 | 5/5/5 | 233 (75/91/95) | - |
+| `B2/Arithmetic sequences` | generated+legacy | `numerical.sequences.arithmetic_seq` | 0/0/0 | 5/5/5 | 272 (88/95/99) | - |
+| `B2/Geometric sequences` | generated+legacy | `numerical.sequences.geometric` | 0/0/0 | 3/2/2 | 88 (41/51/53) | - |
+| `B2/Increasing patterns` | generated+legacy | `numerical.sequences.increasing` | 0/0/0 | 5/5/5 | 233 (75/91/95) | - |
+| `B2/Decreasing patterns` | generated+legacy | `numerical.sequences.decreasing` | 0/0/0 | 5/5/5 | 233 (75/91/95) | - |
 | `B2/Alternating sequences` | generated+legacy | `numerical.sequences.recursive` ×3 | 0/0/0 | 5/5/5 | 288 (99/99/98) | - |
-| `B2/Missing-number problems` | generated+legacy | `numerical.sequences.arithmetic` ×5 | 0/0/0 | 5/5/5 | 276 (92/99/96) | - |
-| `B2/Difference patterns` | generated+legacy | `numerical.sequences.arithmetic` ×5 | 0/0/0 | 4/5/5 | 233 (75/91/95) | - |
+| `B2/Missing-number problems` | generated+legacy | `numerical.sequences.missing` | 0/0/0 | 5/5/5 | 276 (92/99/96) | - |
+| `B2/Difference patterns` | generated+legacy | `numerical.sequences.difference_q` | 0/0/0 | 4/5/5 | 266 (84/99/97) | - |
 | `B2/Second-difference patterns` | generated+legacy | `numerical.sequences.quadratic` ×2 | 0/0/0 | 5/5/5 | 127 (77/73/72) | - |
-| `B2/Multiplication and division patterns` | generated+legacy | `numerical.sequences.geometric` ×2 | 0/0/0 | 5/4/1 | 20 (10/20/19) | low variety (20 distinct in 300 draws) |
+| `B2/Multiplication and division patterns` | generated+legacy | `numerical.sequences.mult_div` | 0/0/0 | 5/4/1 | 75 (35/55/51) | - |
 | `B2/Combined operations` | generated+legacy | `numerical.sequences.recursive` ×3 | 0/0/0 | 5/3/4 | 40 (34/35/37) | difficulty barely changes the questions |
 | `B2/Square and cube number patterns` | generated+legacy | `numerical.sequences.quadratic` ×2 | 0/0/0 | 3/5/3 | 29 (14/21/26) | low variety (29 distinct in 300 draws) |
 | `B2/Fibonacci-type sequences` | generated+legacy | `numerical.sequences.recursive` ×3 | 0/0/0 | 5/5/2 | 24 (24/24/23) | low variety (24 distinct in 300 draws); difficulty barely changes the questions |
@@ -203,9 +203,9 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `B3/Distance, rate, and time/Travel time` | generated+legacy | `numerical.word_problems.motion` ×3 | 0/0/0 | 4/5/5 | 109 (44/62/68) | - |
 | `B3/Distance, rate, and time/Meeting problems` | generated+legacy | `numerical.word_problems.relative` ×2 | 0/0/0 | 4/5/5 | 110 (64/70/68) | - |
 | `B3/Distance, rate, and time/Catching-up problems` | generated+legacy | `numerical.word_problems.relative` ×2 | 0/0/0 | 3/4/1 | 89 (57/62/62) | - |
-| `B3/Work problems/Individual work rates` | generated+legacy | `numerical.word_problems.work` ×3 | 0/0/0 | 4/5/4 | 157 (68/72/82) | - |
-| `B3/Work problems/Combined work rates` | generated+legacy | `numerical.word_problems.work` ×3 | 0/0/0 | 2/2/2 | 103 (50/67/70) | - |
-| `B3/Work problems/Time required to complete a task` | generated+legacy | `numerical.word_problems.work` ×3 | 0/0/0 | 4/4/4 | 103 (50/67/70) | - |
+| `B3/Work problems/Individual work rates` | generated+legacy | `numerical.word_problems.work_individual` | 0/0/0 | 4/5/4 | 167 (70/81/87) | - |
+| `B3/Work problems/Combined work rates` | generated+legacy | `numerical.word_problems.work_combined` | 0/0/0 | 2/2/2 | 103 (50/67/70) | - |
+| `B3/Work problems/Time required to complete a task` | generated+legacy | `numerical.word_problems.work_time_required` | 0/0/0 | 4/4/4 | 123 (55/69/65) | - |
 | `B3/Financial problems/Buying and selling` | generated+legacy | `numerical.word_problems.finance` ×5 | 0/0/0 | 5/5/5 | 239 (88/94/92) | - |
 | `B3/Financial problems/Profit and loss` | generated+legacy | `numerical.word_problems.finance` ×5 | 0/0/0 | 4/5/5 | 239 (88/94/92) | - |
 | `B3/Financial problems/Discounts` | generated+legacy | `numerical.word_problems.finance` ×5 | 0/0/0 | 5/4/5 | 239 (88/94/92) | - |

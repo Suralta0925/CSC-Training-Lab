@@ -54,17 +54,33 @@ def relative(r, d, k):
 W = "B3/Work problems"
 
 
-@fam(W, "Individual work rates", "Combined work rates", "Time required to complete a task", concept="Work rates", tip="A job done in n hours has rate 1/n per hour; add rates, never times.")
-def work(r, d, k):
+def _pair(r, d):
     while True:
         a, b = r.randint(2, 12 + 6 * d), r.randint(2, 12 + 6 * d)
         both = Fraction(a * b, a + b)
         if a != b and both.denominator <= 6:
-            break
-    if k.endswith("Individual work rates"):
-        a = r.randint(4, 12 + 6 * d); h = r.randint(2, a - 1)
-        return mk(k, d, f"A worker finishes a job in {a} hours. What fraction of the job is done in {h if h < a else 1} hour{'s' if h < a and h > 1 else ''}?", Fraction(h if h < a else 1, a), [(Fraction(a, h if h < a else 1), "Inverted."), (Fraction(1, a * (h if h < a else 1)), "Wrong rate."), (Fraction(1, a) + 1, "Added the whole job.")], "Fraction = time worked ÷ time for the whole job.")
+            return a, b, both
+
+
+@fam(W, "Individual work rates", concept="Work rates", tip="A job done in n hours has rate 1/n per hour.")
+def work_individual(r, d, k):
+    a = r.randint(4, 12 + 6 * d); h = r.randint(2, a - 1)
+    return mk(k, d, f"A worker finishes a job in {a} hours. What fraction of the job is done in {h if h < a else 1} hour{'s' if h < a and h > 1 else ''}?", Fraction(h if h < a else 1, a), [(Fraction(a, h if h < a else 1), "Inverted."), (Fraction(1, a * (h if h < a else 1)), "Wrong rate."), (Fraction(1, a) + 1, "Added the whole job.")], "Fraction = time worked ÷ time for the whole job.")
+
+
+@fam(W, "Combined work rates", concept="Work rates", tip="Add rates, never times.")
+def work_combined(r, d, k):
+    a, b, both = _pair(r, d)
     return mk(k, d, f"One worker can finish a job in {a} hours and another in {b} hours. Working together, how many hours do they need?", both, [(Fraction(a + b, 2), "Averaged the times."), (a + b, "Added the times."), (abs(a - b) or 1, "Subtracted the times.")], f"1/{a} + 1/{b} = 1/t.")
+
+
+@fam(W, "Time required to complete a task", concept="Time to complete a task", tip="Convert the information to rates: 1/time, then solve for the missing time.")
+def work_time_required(r, d, k):
+    if r.random() < 0.5:
+        a, b, both = _pair(r, d)
+        return mk(k, d, f"Working alone, Ana can finish a task in {a} hours. Working together, Ana and Ben finish it in {fmt(both)} hours. How long would Ben need alone?", b, [(Fraction(a * both, a + both), "The times were added instead of the rates."), (a - both if a > both else a + both, "The times were subtracted."), (a, "This is Ana's time.")], "Ben's rate = 1/together − 1/Ana's time.", show=lambda v: f"{fmt(v)} hours")
+    m = r.randint(2, 6); t = r.randint(2, 6 + 2 * d); a = m * t
+    return mk(k, d, f"One worker alone needs {a} hours to finish a task. How many hours do {m} workers of the same speed need?", t, [(a * m, "Multiplied; more workers take less time."), (a - m, "Subtracted the number of workers."), (a + m, "Added the number of workers.")], f"{a} hours ÷ {m} workers = {t} hours.", show=lambda v: f"{fmt(v)} hours")
 
 
 F = "B3/Financial problems"

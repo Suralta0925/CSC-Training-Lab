@@ -169,7 +169,7 @@ per question in `question_stats`):
 
 ## 10. Question-quality, duplication and difficulty issues
 
-**F1 (Verified, High).** Cross-leaf identical questions. The probe (150 draws per leaf and difficulty, then compare hash sets across leaves) found 28
+**F1 (Verified, High; resolved 2026-12-25 for every pair except the intentional A6 mixes, see CHANGELOG and `scripts/probe_leaf_overlap.py`).** Cross-leaf identical questions. The probe (150 draws per leaf and difficulty, then compare hash sets across leaves) found 28
 leaf pairs that produce identical questions. Fully identical spaces: `B1/Decimals/Decimal operations` and `Decimal place values` (449 of 449),
 `A2/Articles` and `A3/Incorrect article usage` (444 of 444, a different question format would be needed), `B1/Percentages/Discounts` and
 `Markup and markdown` (406), `A2/Transitional words` and `A5/Paragraph coherence and cohesion` (379), `A3/Faulty parallelism` and
@@ -179,7 +179,7 @@ Consequence: `question_stats.content_hash` is unique (`models/progress.py`) and 
 second leaf's attempt updates the first leaf's row, which keeps the first leaf's `category_id`. Mistake and due lists filtered by category can
 then show a question under the wrong leaf. Per-leaf `study_progress` is unaffected because it is derived from answers by category.
 
-**F2 (Verified, High).** One function for leaves with different objectives. Example: `arithmetic.forms` (lines 66 to 72) branches on `k.endswith("Mixed numbers")`
+**F2 (Verified, High; resolved 2026-12-25 for the leaves listed in F1).** One function for leaves with different objectives. Example: `arithmetic.forms` (lines 66 to 72) branches on `k.endswith("Mixed numbers")`
 only; Proper and Improper fractions get the same "write as improper fraction" item, so "Proper fractions" never tests proper fractions.
 
 **F3 (Verified, Medium).** Difficulty has no effect on 39 generated leaves (A 26, B 7, C 6): the probe's difficulty 1 and difficulty 3 question sets

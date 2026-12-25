@@ -65,11 +65,55 @@ def _frac(r, d):
 
 @fam(R, "Proper fractions", "Improper fractions", "Mixed numbers", concept="Fraction forms", tip="Mixed to improper: whole × denominator + numerator.")
 def forms(r, d, k):
+    """One function, three different objectives: each leaf has its own question types (audit F1/F2)."""
+    leaf = k.split("/")[-1]
+    if leaf == "Proper fractions":
+        return _proper(r, d, k)
+    if leaf == "Improper fractions":
+        return _improper(r, d, k)
+    return _mixed(r, d, k)
+
+
+def _proper(r, d, k):
+    if r.random() < 0.5:
+        q = r.randint(3, 9 + 3 * d); p = r.randint(1, q - 1)
+        wrongs = [(f"{q + 1}/{q}", "The numerator is larger than the denominator, so this is improper."),
+                  (f"{q}/{q}", "The numerator equals the denominator, so this is not a proper fraction."),
+                  (f"{q + 2}/{q}", "The numerator is larger than the denominator, so this is improper.")]
+        return mk(k, d, "Which of these is a proper fraction?", f"{p}/{q}", wrongs, "A proper fraction has a numerator smaller than its denominator.", show=str)
+    q = r.randint(5, 10 + 4 * d)
+    nums = r.sample(range(1, q), 4)
+    big_ = max(nums)
+    wrongs = [(f"{n}/{q}", "With the same denominator, the larger numerator is the greater fraction.") for n in nums if n != big_]
+    listed = ", ".join(f"{n}/{q}" for n in nums)
+    return mk(k, d, f"Which is the greatest of these proper fractions: {listed}?", f"{big_}/{q}", wrongs, "Same denominator: compare the numerators.", show=str)
+
+
+def _improper(r, d, k):
     q = r.randint(3, 9); w = r.randint(2, 4 * d); p = r.randint(1, q - 1)
-    if k.endswith("Mixed numbers") and r.random() < 0.5:
+    if r.random() < 0.6:
+        return mk(k, d, f"Write {w} {p}/{q} as an improper fraction.", f"{w * q + p}/{q}", [(f"{w + p}/{q}", "The whole number was added instead of multiplied."), (f"{w * p + q}/{q}", "Numerator and denominator were mixed up."), (f"{w * q - p}/{q}", "The fraction part was subtracted.")], f"{w} × {q} + {p} = {w * q + p}.", show=str)
+    top = q + r.randint(0, 4 + 2 * d)
+    wrongs = [(f"{p}/{q}", "The numerator is smaller than the denominator, so this is proper."),
+              (f"{p}/{q + 1}", "The numerator is smaller than the denominator, so this is proper."),
+              (f"{w} {p}/{q}", "This is a mixed number, not an improper fraction.")]  # p < q, so all three differ and nothing is auto-padded
+    return mk(k, d, "Which of these is an improper fraction?", f"{top}/{q}", wrongs, "An improper fraction has a numerator greater than or equal to its denominator.", show=str)
+
+
+def _mixed(r, d, k):
+    q = r.randint(3, 9); w = r.randint(2, 4 * d); p = r.randint(1, q - 1)
+    if r.random() < 0.5:
         n = w * q + p
         return mk(k, d, f"Write {n}/{q} as a mixed number.", f"{w} {p}/{q}", [(f"{p} {w}/{q}", "Quotient and remainder were swapped."), (f"{w + 1} {p}/{q}", "The whole part is one too large."), (f"{w} {q}/{p}", "Numerator and denominator of the fraction part were swapped.")], f"{n} ÷ {q} = {w} remainder {p}.", show=str)
-    return mk(k, d, f"Write {w} {p}/{q} as an improper fraction.", f"{w * q + p}/{q}", [(f"{w + p}/{q}", "The whole number was added instead of multiplied."), (f"{w * p + q}/{q}", "Numerator and denominator were mixed up."), (f"{w * q - p}/{q}", "The fraction part was subtracted.")], f"{w} × {q} + {p} = {w * q + p}.", show=str)
+    while True:
+        w1, w2 = r.randint(1, 3 + d), r.randint(1, 3 + d)
+        p1, p2 = r.randint(1, q - 1), r.randint(1, q - 1)
+        if (p1 + p2) % q:
+            break
+    whole, rem = w1 + w2 + (p1 + p2) // q, (p1 + p2) % q
+    wrongs = [(f"{whole + 1} {rem}/{q}", "The whole part is one too large."), (f"{whole - 1} {rem}/{q}", "The whole part is one too small."),
+              (f"{whole} {rem}/{2 * q}", "The denominators were added.")]
+    return mk(k, d, f"{w1} {p1}/{q} + {w2} {p2}/{q} = ?", f"{whole} {rem}/{q}", wrongs, "Add the wholes, add the fractions, then carry if the fraction part reaches 1.", show=str)
 
 
 @fam(R, "Simplifying fractions", "Equivalent fractions", concept="Greatest common divisor", tip="Divide or multiply both parts by the same number.")
@@ -121,12 +165,36 @@ def f2d(r, d, k):
 D = "B1/Decimals"
 
 
-@fam(D, "Decimal place values", "Decimal operations", concept="Decimal arithmetic", tip="Align points to add; count decimal places to multiply.")
+@fam(D, "Decimal operations", concept="Decimal arithmetic", tip="Align points to add; count decimal places to multiply.")
 def decops(r, d, k):
     a = Decimal(r.randint(10, 99 * d)) / 10 ** r.randint(1, 2); b = Decimal(r.randint(10, 99 * d)) / 10 ** r.randint(1, 2)
     if r.random() < 0.5:
         return mk(k, d, f"{fmt(a)} + {fmt(b)} = ?", a + b, [((a + b) * 10, "Decimal point misaligned."), ((a + b) / 10, "Decimal point misaligned."), (a + b + Decimal("0.1"), "Carrying error.")], "Line up the decimal points.")
     return mk(k, d, f"{fmt(a)} × {fmt(b)} = ?", a * b, [(a * b * 10, "Too few decimal places."), (a * b / 10, "Too many decimal places."), (a + b, "Added instead of multiplying.")], "Multiply as whole numbers, then place the point.")
+
+
+PLACE_NAMES = {2: "hundreds", 1: "tens", 0: "ones", -1: "tenths", -2: "hundredths", -3: "thousandths"}
+
+
+@fam(D, "Decimal place values", concept="Place value", tip="Tenths, hundredths and thousandths are the first three places after the decimal point.")
+def place_value(r, d, k):
+    n_int, n_dec = (2, 2) if d == 1 else (2, 3) if d == 2 else (3, 3)
+    while True:
+        digits = r.sample(range(10), n_int + n_dec)  # all different, so the digit names exactly one place
+        if digits[0] != 0 and digits[-1] != 0:  # a trailing zero would vanish from the printed number
+            break
+    exps = list(range(n_int - 1, -n_dec - 1, -1))  # exponent of each digit: n_int-1 ... 0, then -1 ... -n_dec
+    number = Decimal("".join(map(str, digits[:n_int])) + "." + "".join(map(str, digits[n_int:])))
+    i = r.randrange(1, n_int + n_dec)
+    dig, exp = digits[i], exps[i]
+    if r.random() < 0.5 or dig == 0:  # the value of a zero digit is not an interesting question
+        names = [PLACE_NAMES[e] for e in exps]
+        wrongs = [(n, "This is a different place.") for n in r.sample([x for x in names if x != PLACE_NAMES[exp]], 3)]
+        return mk(k, d, f"In {fmt(number)}, what is the place value of the digit {dig}?", PLACE_NAMES[exp], wrongs, f"The digit {dig} is in the {PLACE_NAMES[exp]} place.", show=str)
+    value = Decimal(dig).scaleb(exp)
+    cands = [Decimal(dig).scaleb(e) for e in exps if Decimal(dig).scaleb(e) != value]
+    wrongs = [(v, "The digit was read in a different place.") for v in r.sample(cands, 3)]
+    return mk(k, d, f"In {fmt(number)}, what is the value of the digit {dig}?", value, wrongs, f"The digit {dig} is in the {PLACE_NAMES[exp]} place, so its value is {fmt(value)}.")
 
 
 @fam(D, "Rounding", concept="Rounding rules", tip="Look at the next digit: 5 or more rounds up.")
@@ -156,7 +224,7 @@ P = "B1/Percentages"
 
 @fam(P, "Percentage, base, and rate", concept="P = R × B", tip="Identify which of part, rate and base is unknown.")
 def pct_of(r, d, k):
-    rate = r.choice([5, 10, 12, 15, 20, 25, 30, 40, 45, 60, 75]); base = r.randint(4, 40 * d) * 20
+    rate = r.choice([5, 10, 12, 15, 20, 25, 30, 40, 45, 60, 75]); base = r.randint(4, 40 * d) * 100  # a multiple of 100 keeps rate × base ÷ 100 exact
     kind = r.randint(0, 2)
     if kind == 0:
         part = base * rate // 100
@@ -168,25 +236,61 @@ def pct_of(r, d, k):
     return mk(k, d, f"{num(part)} is what percent of {num(base)}?", rate, [(100 - rate, "This is the complement."), (rate * 10, "Decimal slip."), (part * 100 // (base + 100) + 1, "Used the wrong base.")], "Rate = part ÷ base × 100.", show=lambda v: f"{fmt(v)}%")
 
 
-@fam(P, "Percentage increase and decrease", "Percentage change", concept="Percent multipliers", tip="Increase: × (1 + r). Decrease: × (1 − r).")
+@fam(P, "Percentage increase and decrease", concept="Percent multipliers", tip="Increase: × (1 + r). Decrease: × (1 − r).")
 def pct_change(r, d, k):
+    old = r.randint(5, 40 * d) * 20; rate = r.choice([5, 10, 15, 20, 25, 30, 40, 50])  # old is a multiple of 20, rate of 5: every result is exact
+    up = r.random() < 0.5
+    v = old * (100 + rate) // 100 if up else old * (100 - rate) // 100
+    if r.random() < 0.65:
+        return mk(k, d, f"A quantity of {num(old)} is {'increased' if up else 'decreased'} by {rate}%. What is the new quantity?", v, [(old * (100 - rate) // 100 if up else old * (100 + rate) // 100, "The wrong direction was used."), (old + rate if up else old - rate, "The percent was treated as an amount."), (old * rate // 100, "This is only the change.")], "Multiply by 1 ± rate.")
+    return mk(k, d, f"After a {rate}% {'increase' if up else 'decrease'}, a price is {peso(v)}. What was the original price?", old, [(v - rate if up else v + rate, "The percent was treated as an amount."), (v * (100 - rate) // 100 if up else v * (100 + rate) // 100, "The percent was applied to the new price instead of dividing by the multiplier."), (v, "This is the new price.")], "Original = new ÷ (1 ± rate).", show=peso)
+
+
+@fam(P, "Percentage change", concept="Percentage change", tip="Percentage change = change ÷ original × 100.")
+def pct_change_from_to(r, d, k):
     old = r.randint(5, 40 * d) * 20; rate = r.choice([5, 10, 15, 20, 25, 30, 40, 50])
-    if k.endswith("Percentage change") and r.random() < 0.6:
-        new = old * (100 + rate) // 100 if r.random() < 0.5 else old * (100 - rate) // 100
-        ch = Fraction(new - old, old) * 100
+    up = r.random() < 0.5
+    new = old * (100 + rate) // 100 if up else old * (100 - rate) // 100
+    ch = Fraction(new - old, old) * 100
+    if r.random() < 0.5:
         return mk(k, d, f"A value changes from {num(old)} to {num(new)}. What is the percentage change?", ch, [(-ch, "The sign is reversed."), (Fraction(new - old, new) * 100, "The new value was used as the base."), (new - old, "Raw change, not a percentage.")], "Change ÷ original × 100.", show=lambda v: f"{fmt(v)}%")
-    up = r.random() < 0.5; v = old * (100 + rate) // 100 if up else old * (100 - rate) // 100
-    return mk(k, d, f"A quantity of {num(old)} is {'increased' if up else 'decreased'} by {rate}%. What is the new quantity?", v, [(old * (100 - rate) // 100 if up else old * (100 + rate) // 100, "The wrong direction was used."), (old + rate if up else old - rate, "The percent was treated as an amount."), (old * rate // 100, "This is only the change.")], "Multiply by 1 ± rate.")
+    return mk(k, d, f"The number of enrollees {'rose' if up else 'fell'} from {num(old)} to {num(new)}. By what percent did it {'rise' if up else 'fall'}?", abs(ch), [(100 - abs(ch), "This is the complement."), (Fraction(abs(new - old), new) * 100 if new else 0, "The new value was used as the base."), (abs(new - old), "Raw change, not a percentage.")], "Change ÷ original × 100.", show=lambda v: f"{fmt(v)}%")
 
 
-@fam(P, "Discounts", "Markup and markdown", "Commission", "Tax calculations", "Simple interest",
+def _amt(r, d):
+    return r.randint(5, 40 * d) * 100  # a multiple of 100 keeps every percent of it a whole number of pesos
+
+
+@fam(P, "Discounts", concept="Discounts", tip="Sale price = price × (1 − discount rate).")
+def discounts(r, d, k):
+    amt = _amt(r, d)
+    kind = r.random()
+    if kind < 0.4:
+        rate = r.choice([5, 10, 12, 15, 20, 25, 30]); dis = amt * rate // 100
+        return mk(k, d, f"A bag priced at {peso(amt)} is sold at a {rate}% discount. What is the sale price?", amt - dis, [(amt + dis, "The discount was added."), (dis, "This is the discount, not the price."), (amt - rate, "The percent was subtracted as a peso amount.")], "Sale price = price × (1 − rate).", show=peso)
+    if kind < 0.7 or d == 1:
+        rate = r.choice([5, 10, 12, 15, 20, 25, 30]); dis = amt * rate // 100
+        return mk(k, d, f"A pair of shoes costs {peso(amt)}. How much money is saved with a {rate}% discount?", dis, [(amt - dis, "This is the sale price, not the savings."), (amt + dis, "The discount was added."), (dis * 10, "Decimal slip.")], "Savings = rate × price.", show=peso)
+    r1, r2 = r.sample([10, 20, 25, 50], 2); amt = r.randint(2, 20 * d) * 400
+    first = amt * (100 - r1) // 100; final = first * (100 - r2) // 100
+    return mk(k, d, f"A jacket priced at {peso(amt)} is discounted {r1}%, then {r2}% off the reduced price. What is the final price?", final, [(amt * (100 - r1 - r2) // 100, "The two rates were added instead of applied in turn."), (first, "Only the first discount was applied."), (amt - amt * r1 // 100 - amt * r2 // 100 + 1, "The second rate was applied to the original price.")], "Apply the first discount, then take the second off the new price.", show=peso)
+
+
+@fam(P, "Markup and markdown", concept="Markup and markdown", tip="Markup is a percent of the cost; markdown is a percent of the marked price.")
+def markup_markdown(r, d, k):
+    cost = _amt(r, d)
+    if r.random() < 0.5:
+        rate = r.choice([10, 15, 20, 25, 30, 40, 50]); mu = cost * rate // 100
+        return mk(k, d, f"A store buys a lamp for {peso(cost)} and marks it up by {rate}%. What is the selling price?", cost + mu, [(mu, "This is the markup only."), (cost - mu, "The markup was subtracted."), (cost + rate, "The percent was added as a peso amount.")], "Selling price = cost × (1 + markup rate).", show=peso)
+    rate = r.choice([5, 10, 15, 20, 25, 30, 40]); sale = cost * (100 - rate) // 100
+    return mk(k, d, f"An item marked at {peso(cost)} is marked down to {peso(sale)}. What is the percent markdown?", rate, [(100 - rate, "This is the percent of the marked price that remains."), (rate + 10, "Off by ten."), (cost - sale, "Raw peso difference, not a percent.")], "Markdown % = (marked price − new price) ÷ marked price × 100.", show=lambda v: f"{fmt(v)}%")
+
+
+@fam(P, "Commission", "Tax calculations", "Simple interest",
      concept="Percent applications", tip="Apply the rate to the right base: price, cost, sales or principal.")
 def pct_apply(r, d, k):
-    rate = r.choice([5, 10, 12, 15, 20, 25, 30]); amt = r.randint(10, 80 * d) * 50
+    rate = r.choice([5, 10, 12, 15, 20, 25, 30]); amt = _amt(r, d)
     leaf = k.split("/")[-1]
-    if leaf in ("Discounts", "Markup and markdown") and r.random() < 0.7:
-        dis = amt * rate // 100
-        return mk(k, d, f"A bag priced at {peso(amt)} is sold at a {rate}% discount. What is the sale price?", amt - dis, [(amt + dis, "The discount was added."), (dis, "This is the discount, not the price."), (amt - rate, "The percent was subtracted as a peso amount.")], "Sale price = price × (1 − rate).")
     if leaf == "Commission":
         c = amt * rate // 100
         return mk(k, d, f"An agent earns a {rate}% commission on sales of {peso(amt)}. How much is the commission?", c, [(amt - c, "This is the remainder after commission."), (amt + c, "The commission was added to the sales."), (c * 10, "Decimal slip.")], "Commission = rate × sales.", show=peso)

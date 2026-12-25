@@ -125,9 +125,22 @@ def test_arithmetic_sequences_next_term():
 
 
 def test_geometric_and_fibonacci_next_term():
+    kinds = set()
     for q in run("B2/Geometric sequences", 2, 100):
-        seq = [int(x.replace(",", "")) for x in re.match(r"What comes next\? ([^?]+), \?", q.stem)[1].split(", ")]
-        assert int(correct(q).replace(",", "")) == seq[-1] * (seq[1] // seq[0])
+        m = re.match(r"What comes next\? ([^?]+), \?", q.stem)
+        if m:
+            seq = [int(x.replace(",", "")) for x in m[1].split(", ")]
+            assert int(correct(q).replace(",", "")) == seq[-1] * (seq[1] // seq[0]); kinds.add("next")
+            continue
+        m = re.match(r"What is the common ratio of ([^?]+)\?", q.stem)
+        if m:
+            seq = [int(x.replace(",", "")) for x in m[1].split(", ")]
+            assert int(correct(q)) * seq[0] == seq[1] and seq[2] == seq[1] * int(correct(q)); kinds.add("ratio")
+            continue
+        m = re.match(r"A geometric sequence starts at (\d+) with common ratio (\d+)\. What is term number (\d+)\?", q.stem)
+        assert m, q.stem
+        assert int(correct(q).replace(",", "")) == int(m[1]) * int(m[2]) ** (int(m[3]) - 1); kinds.add("nth")
+    assert kinds == {"next", "ratio", "nth"}
     for q in run("B2/Fibonacci-type sequences", 2, 100):
         m = re.match(r"Each term is the sum of the two before it: ([^?]+), \?", q.stem)
         if m:

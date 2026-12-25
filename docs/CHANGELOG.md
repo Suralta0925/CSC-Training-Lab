@@ -2,6 +2,9 @@
 
 Reconstructed from `git log` and the documents in `docs/`. Dates are commit dates. Types: **feature**, **fix**, **data**, **architecture**, **docs**.
 
+## 2026-12-26
+- **data** T3 third increment. 120 sourced questions for the 15 D1 "Other constitutional articles" leaves (Articles IV to XVIII); each leaf now has 10 to 11 stored questions. 482 hand-written questions in total for 66 leaves. Leaves with audit flags: 249 to 234. One fact from a source summary (a limit on sequestration orders) disagreed with my reading of Article XVIII, Sec. 26, so it was left out.
+
 ## 2026-12-25
 - **data** T3 second increment. 115 sourced questions for the 16 D1 Bill of Rights leaves (Article III and related provisions); each leaf now has 10 to 11 stored questions. 362 hand-written questions in total for 51 leaves. Questions resting on doctrine (not constitutional text) say so in their reference. The death-penalty question notes that RA 9346 prohibits it today.
 - **data** T3 first increment. 247 hand-written, sourced questions for 35 D1 leaves (Fundamental principles, Legislative, Executive, Judicial, Constitutional Commissions); each leaf now has 10 to 11 stored questions at all three difficulties. New seed file `curated_questions_d.json` built by `scripts/build_curated_d.py` from `scripts/content/d1_*.py`; seed version 3 delivers it to existing databases without touching history. Every question cites a constitutional section in `extra.ref`. New `docs/CONTENT-SOURCES.md` (what was and was not verified; no human review yet). 4 new tests; 343 backend tests. Leaves with audit flags: 300 to 265.

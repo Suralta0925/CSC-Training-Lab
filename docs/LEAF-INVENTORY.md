@@ -400,21 +400,21 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `D1/Bill of Rights/Double jeopardy` | curated | - | 2/5/3 | 0/0/0 | - | - |
 | `D1/Bill of Rights/Protection against cruel and unusual punishment` | curated | - | 3/4/3 | 0/0/0 | - | - |
 | `D1/Bill of Rights/Writ of habeas corpus` | curated | - | 3/4/3 | 0/0/0 | - | - |
-| `D1/Other constitutional articles/Article IV: Citizenship` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Other constitutional articles/Article V: Suffrage` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Other constitutional articles/Article VI: Legislative Department` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Other constitutional articles/Article VII: Executive Department` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Other constitutional articles/Article VIII: Judicial Department` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Other constitutional articles/Article IX: Constitutional Commissions` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Other constitutional articles/Article X: Local Government` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Other constitutional articles/Article XI: Accountability of Public Officers` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Other constitutional articles/Article XII: National Economy and Patrimony` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Other constitutional articles/Article XIII: Social Justice and Human Rights` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Other constitutional articles/Article XIV: Education, Science, Technology, Arts, Culture and Sports` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Other constitutional articles/Article XV: The Family` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Other constitutional articles/Article XVI: General Provisions` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Other constitutional articles/Article XVII: Amendments or Revisions` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D1/Other constitutional articles/Article XVIII: Transitory Provisions` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
+| `D1/Other constitutional articles/Article IV: Citizenship` | curated | - | 3/6/2 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article V: Suffrage` | curated | - | 3/5/3 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article VI: Legislative Department` | curated | - | 3/5/3 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article VII: Executive Department` | curated | - | 2/6/3 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article VIII: Judicial Department` | curated | - | 2/4/4 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article IX: Constitutional Commissions` | curated | - | 2/6/3 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article X: Local Government` | curated | - | 2/7/2 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article XI: Accountability of Public Officers` | curated | - | 2/3/5 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article XII: National Economy and Patrimony` | curated | - | 2/6/3 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article XIII: Social Justice and Human Rights` | curated | - | 3/6/2 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article XIV: Education, Science, Technology, Arts, Culture and Sports` | curated | - | 3/6/2 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article XV: The Family` | curated | - | 3/5/3 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article XVI: General Provisions` | curated | - | 2/6/3 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article XVII: Amendments or Revisions` | curated | - | 2/4/5 | 0/0/0 | - | - |
+| `D1/Other constitutional articles/Article XVIII: Transitory Provisions` | curated | - | 2/5/4 | 0/0/0 | - | - |
 | `D1/Government structure/National government` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
 | `D1/Government structure/Local government units` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
 | `D1/Government structure/Provinces` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |

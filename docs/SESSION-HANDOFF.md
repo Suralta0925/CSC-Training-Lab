@@ -14,10 +14,10 @@ No application code was changed in this task.
 Before it: all 81 Verbal leaves got generators (A1 tables, A2/A3/A4 grammar, A5 paragraphs, A6 passages).
 
 ## Current task
-None in progress. Last finished: T3 second increment (D1 Bill of Rights; 51 D1 leaves, 362 sourced questions in total).
+None in progress. Last finished: T3 third increment (D1 Articles IV to XVIII; 66 D1 leaves, 482 sourced questions in total).
 
 ## Next concrete action
-Continue **TODO T3**: write `scripts/content/d1_other_articles.py` for the 15 "Other constitutional articles" leaves and `d1_government_structure.py` for the 11 "Government structure" leaves (re-fetch Articles IV, V, X, XI, XII, XIV to XVIII and the local government and administrative structure sources with WebFetch, cross-check against your own knowledge, drop disagreements), add the module names to `PARTS` in `scripts/build_curated_d.py`, run `python3 scripts/build_curated_d.py`, then the tests and the audit. Same rules: a reference on every question, 10 or more per leaf, all three difficulties. Then D2 (needs sources fetched first), T3b human review, T4 onward.
+Continue **TODO T3**: write `scripts/content/d1_government_structure.py` for the 11 "Government structure" leaves (fetch RA 7160 with WebFetch from offset 100000 onward for Secs. 284 and 384 to 470; the first 100000 characters, Secs. 2 to 89, are already read, cross-check against your own knowledge, drop disagreements), add the module names to `PARTS` in `scripts/build_curated_d.py`, run `python3 scripts/build_curated_d.py`, then the tests and the audit. Same rules: a reference on every question, 10 or more per leaf, all three difficulties. Then D2 (needs sources fetched first), T3b human review, T4 onward.
 
 ## Known problems (details in the audit)
 - F1 and F2 are fixed (statistics per leaf; overlapping leaves reworked). A6 reading leaves still overlap on purpose.

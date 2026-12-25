@@ -3,6 +3,7 @@
 Reconstructed from `git log` and the documents in `docs/`. Dates are commit dates. Types: **feature**, **fix**, **data**, **architecture**, **docs**.
 
 ## 2026-12-26
+- **architecture** Frontend package manager changed from npm to pnpm 10.28 (`packageManager` field, `pnpm-lock.yaml` imported from `package-lock.json` so versions are unchanged, `onlyBuiltDependencies: [esbuild]`). `setup.sh` and `run.sh` use `pnpm install --frozen-lockfile` and enable pnpm through Corepack if it is missing. `package-lock.json` removed.
 - **data** T3 third increment. 120 sourced questions for the 15 D1 "Other constitutional articles" leaves (Articles IV to XVIII); each leaf now has 10 to 11 stored questions. 482 hand-written questions in total for 66 leaves. Leaves with audit flags: 249 to 234. One fact from a source summary (a limit on sequestration orders) disagreed with my reading of Article XVIII, Sec. 26, so it was left out.
 
 ## 2026-12-25

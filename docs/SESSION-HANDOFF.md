@@ -27,7 +27,7 @@ Continue **TODO T3**: write `scripts/content/d1_government_structure.py` for the
 
 ## Tests run on the T1 branch (actual results)
 - `cd backend && pytest`: 343 passed, 1 warning (a Starlette deprecation about `httpx`).
-- `cd frontend && npm test`: 7 files, 31 tests passed. `npm run build`: type check and production build succeeded.
+- `cd frontend && pnpm test`: 7 files, 31 tests passed. `pnpm build`: type check and production build succeeded.
 - `PYTHONPATH=backend .venv/bin/python scripts/audit_leaves.py`: 473 leaves, database and seed files agree, 0 probe failures.
 - Not run: a full 150-item mock in a browser, screen-reader checks, any macOS or Windows run. The cmudict tests only run when `backend/requirements-dev.txt` is installed (it was in the session's venv).
 

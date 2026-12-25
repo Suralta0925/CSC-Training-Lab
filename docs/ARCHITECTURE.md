@@ -13,7 +13,7 @@ Plans live in [PHASE-1-extraction-architecture-plan.md](PHASE-1-extraction-archi
 | Language data | NLTK WordNet (downloaded once by `scripts/setup.sh`), `wordfreq` (bundled data); `cmudict` only for tests (`backend/requirements-dev.txt`) |
 | Scripts | `scripts/setup.sh`, `run.sh`, `stop.sh`, `backup.sh`, `audit_leaves.py` (read-only), `export_artifact_seed.mjs` (one-time export from the Artifact) |
 
-Runtime network use: none. Setup downloads Python and npm packages and the WordNet corpus. Licences: [LICENSES.md](LICENSES.md).
+Runtime network use: none. Setup downloads Python and pnpm packages and the WordNet corpus. Licences: [LICENSES.md](LICENSES.md).
 
 ## 2. Structure
 
@@ -117,8 +117,8 @@ flowchart TD
 | Command | Covers |
 |---|---|
 | `cd backend && pytest` | 343 tests: seed, migrations, exam rules, analytics, userdata, 171 numerical, analytical, grammar, vocabulary, paragraph/reading, WordNet |
-| `cd frontend && npm test` | 31 tests in 7 files |
-| `cd frontend && npm run build` | `tsc --noEmit` and the production build |
+| `cd frontend && pnpm test` | 31 tests in 7 files |
+| `cd frontend && pnpm build` | `tsc --noEmit` and the production build |
 | `PYTHONPATH=backend .venv/bin/python scripts/audit_leaves.py` | Cross-check of syllabus, seed files, database and generators; rewrites `docs/LEAF-INVENTORY.md` |
 
 Not automated: a complete 150-item mock in a browser, screen-reader checks, macOS and Windows runs.

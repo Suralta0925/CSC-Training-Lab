@@ -76,5 +76,5 @@ space of valid forms is small. The engine mixes them with curated questions and 
 ## Known limits
 
 - WordNet questions are machine-generated. Adjective distractors can occasionally be near-synonyms of the answer.
-- `scripts/setup.sh` needs internet once (pip, npm, WordNet). The app does not need it afterwards.
+- `scripts/setup.sh` needs internet once (pip, pnpm, WordNet). The app does not need it afterwards.
 - Tested on Linux only.

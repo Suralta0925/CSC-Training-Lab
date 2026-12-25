@@ -10,7 +10,7 @@ from app.models import Question, QuestionCategory, QuestionOption, Subject
 from app.repositories import settings as settings_repo
 
 SEED_DIR = Path(__file__).resolve().parents[1] / "resources" / "seed"
-SEED_VERSION = 2   # 2: adds the legacy generated pool
+SEED_VERSION = 3   # 2: adds the legacy generated pool; 3: adds curated_questions_d.json (General Information, built by scripts/build_curated_d.py)
 
 
 def load_curated(file: str = "curated_questions.json", source: str = "curated") -> list[QuestionDraft]:
@@ -39,7 +39,7 @@ def seed(db: Session) -> dict:
                 db.add(c); cats[leaf["key"]] = c; added["categories"] += 1
     db.flush()
     have = set(db.scalars(select(Question.content_hash)))
-    for q in load_curated() + load_curated("legacy_generated_questions.json", "legacy"):
+    for q in load_curated() + load_curated("curated_questions_d.json") + load_curated("legacy_generated_questions.json", "legacy"):
         h = q.content_hash()
         if h in have or q.leaf_key not in cats:
             continue

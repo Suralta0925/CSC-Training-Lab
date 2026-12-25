@@ -44,7 +44,7 @@ def main(draws: int, write: bool) -> None:
     # seed files, counted by source and difficulty without touching a database
     file_counts: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
     unknown_leaf = collections.Counter()
-    for name, src in (("curated_questions.json", "curated"), ("legacy_generated_questions.json", "legacy")):
+    for name, src in (("curated_questions.json", "curated"), ("curated_questions_d.json", "curated"), ("legacy_generated_questions.json", "legacy")):
         seen = set()
         for q in seed_mod.load_curated(name, src):
             if q.leaf_key not in keys:

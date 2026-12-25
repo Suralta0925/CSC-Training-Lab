@@ -58,7 +58,7 @@ flowchart LR
 | `user_answers` | chosen position, correctness, time, error category, reflection | One per session question |
 | `study_progress` | Per leaf: attempts, correct, streak, `mastery_status`, last attempt | `category_id` unique |
 | `question_stats` | Per question memory: attempts, `ever_wrong`, `last_ok`, `streak`, `due_at` (index), `days_json` | Unique per `(category_id, content_hash)`: identical content under two leaves has two rows |
-| `application_settings` | key/value, including `seed_version` | |
+| `application_settings` | key/value, including `seed_version` (3: also loads `curated_questions_d.json`) | |
 
 Migrations run on every start (`services/migrate.upgrade`), after a backup when a migration is pending. Seeding (`services/seed.ensure_seeded`) is add-only.
 

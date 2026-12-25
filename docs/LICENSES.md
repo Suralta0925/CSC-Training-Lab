@@ -13,6 +13,7 @@ This is a summary, not legal advice; check each project for the full text.
 | uvicorn | Server | BSD-3-Clause |
 | React, React DOM, React Router | Frontend | MIT |
 | Vite, Vitest, Testing Library | Build and tests | MIT |
+| 1987 Constitution of the Philippines | Facts behind the D1 questions (text not copied; questions are original) | Public document of the Philippine government |
 | Inter (via @fontsource) | UI font, bundled so the app works offline | SIL Open Font License 1.1 |
 | Source Serif 4 (via @fontsource) | Headings font, bundled | SIL Open Font License 1.1 |
 

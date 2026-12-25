@@ -1,6 +1,6 @@
 # Project status
 
-Last updated 2026-12-24. This lists what the standalone app covers compared with the original Artifact,
+Last updated 2026-12-26. This lists what the standalone app covers compared with the original Artifact,
 and what is not finished.
 
 ## Artifact feature parity
@@ -38,9 +38,15 @@ Python generators exist for **209 of 473** categories:
 | C Analytical | 88 | 49 (C2 logic: 25, C3 number/symbol patterns and odd-one-out: 2, C6 data interpretation: 22) |
 | D General Information | 219 | 0 |
 
-Every category still has questions: the other 264 are served from the curated bank (~1,000 questions) and the
-legacy pool (~2,400 questions exported from the Artifact's own generators). Those categories repeat questions
-sooner than generated ones do.
+Every category still has questions: the other 264 are served from the curated bank (1,056 questions from the Artifact, plus
+482 sourced General Information questions added since 2026-12-25) and the legacy pool (2,364 questions exported from the
+Artifact's own generators). Those categories repeat questions sooner than generated ones do.
+
+Recent changes to coverage (details in [CHANGELOG.md](CHANGELOG.md)):
+- Statistics are kept per leaf (migration 0003), so the same question in two leaves no longer shares one record.
+- Overlapping leaves (fractions, percent, sequences, work problems, article errors, paragraph tasks) now ask different things; the overlap probe reports 0 pairs over the limit.
+- General Information: 66 of the 77 D1 leaves (Articles II to XVIII and all of the Bill of Rights) hold 10 to 11 sourced questions, each with a constitutional reference. Not yet done: the 11 D1 Government structure leaves, and all of D2, D3 and D4. About 177 of 473 leaves still hold only 3 stored questions, mostly in D2 to D4.
+- No human has reviewed the new General Information questions yet (TODO T3b). See [CONTENT-SOURCES.md](CONTENT-SOURCES.md).
 
 Not yet generated:
 - **C1 verbal analogies** (12 categories), **C4 critical reasoning** and **C5 inference** (17 categories): these need
@@ -59,11 +65,12 @@ space of valid forms is small. The engine mixes them with curated questions and 
 
 ## Verification
 
-- Backend: pytest suite (287 tests), run with outbound network blocked. Covers seeding, migrations preserving data, backup and
+- Backend: pytest suite (343 tests), run with outbound network blocked. Covers seeding, migrations preserving data, backup and
   restore, exam rules, scoring, timers, analytics, reset and export, independent recomputation of numerical, logic
   (truth tables, equivalences, argument forms), data-interpretation and number-pattern answers, WordNet generators and grammar, vocabulary, paragraph and reading generators (subject-verb agreement, a/an by pronunciation through cmudict, passive voice, sentence types and others).
-- Frontend: Vitest component and hook tests, type check, production build.
+- Frontend: Vitest component and hook tests (31 tests), type check, production build. Last run before the 2026-12-25 changes; nothing in the frontend changed since except the notebook key (checked then).
 - Browser: dashboard, practice flow, mock exam start, progress page, phone width, restart persistence.
+- Not rechecked in a browser since 2026-12-24: the UI after migration 0003. Restoring a real user backup after migration 0003 has not been tried.
 - Not covered by automated tests: a real full 150-item mock run in the browser, screen-reader checks.
 
 ## Known limits

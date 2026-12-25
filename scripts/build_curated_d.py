@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "content"))
 SEED = ROOT / "backend/app/resources/seed"
-PARTS = ["d1_principles_legislative", "d1_executive_judicial_commissions", "d1_topups"]
+PARTS = ["d1_principles_legislative", "d1_executive_judicial_commissions", "d1_topups", "d1_bill_of_rights"]
 
 syllabus = json.loads((SEED / "syllabus.json").read_text())
 LEAVES = {l["key"]: l for s in syllabus for l in s["leaves"]}

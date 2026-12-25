@@ -10,5 +10,6 @@ How the hand-written General Information questions are produced and what has and
 - **Licence.** The text of the Constitution is a public document of the Philippine government. The questions and explanations are original work.
 
 ## Status of the General Information leaves
-- D1: 35 leaves (Fundamental principles, Legislative, Executive, Judicial, Constitutional Commissions) now hold 10 or more stored questions at all three difficulties.
-- Still at 3 stored questions: the D1 Bill of Rights, Other constitutional articles and Government structure leaves, and all of D2, D3 and D4.
+- D1: 51 leaves (Fundamental principles, Legislative, Executive, Judicial, Constitutional Commissions, and all 16 Bill of Rights leaves) now hold 10 or more stored questions at all three difficulties.
+- Still at 3 stored questions: the D1 Other constitutional articles and Government structure leaves, and all of D2, D3 and D4.
+- Some Bill of Rights questions rest on jurisprudence or statute rather than constitutional text (prior restraint, clear and present danger, warrantless-search exceptions, the scope of double jeopardy, BP 880). Their reference starts with "Doctrine". These are the ones most worth a human check.

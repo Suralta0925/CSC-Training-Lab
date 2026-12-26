@@ -29,20 +29,21 @@ and what is not finished.
 
 A per-leaf audit with the known problems is in [LEAF-GENERATOR-AUDIT.md](LEAF-GENERATOR-AUDIT.md) and [LEAF-INVENTORY.md](LEAF-INVENTORY.md). Open work is in [TODO.md](TODO.md).
 
-Python generators exist for **225 of 473** categories:
+Python generators exist for **237 of 473** categories:
 
 | Subject | Categories | With a Python generator |
 |---|---|---|
 | A Verbal | 81 | 81. Synonyms, Antonyms and Context clues via WordNet; grammar (A2, A3, A4) from rules and checked tables; A1 vocabulary, A5 paragraph organization and A6 reading from hand-written tables and passages |
 | B Numerical | 85 | 85. The 6 Number systems categories are generated from a classifier that re-derives each answer; the audit shows no flags for B |
-| C Analytical | 88 | 59 (C2 logic: 25, C3 figures, number patterns and odd-one-out: 12, C6 data interpretation: 22) |
+| C Analytical | 88 | 71 (C1 analogies: 12, C2 logic: 25, C3 figures, number patterns and odd-one-out: 12, C6 data interpretation: 22) |
 | D General Information | 219 | 0 |
 
-Every category still has questions: the other 248 are served from the curated bank (1,056 questions from the Artifact, plus
+Every category still has questions: the other 236 are served from the curated bank (1,056 questions from the Artifact, plus
 482 sourced General Information questions added since 2026-12-25) and the legacy pool (2,364 questions exported from the
 Artifact's own generators). Those categories repeat questions sooner than generated ones do.
 
 Recent changes to coverage (details in [CHANGELOG.md](CHANGELOG.md)):
+- C1 verbal analogies (12 leaves) are generated from hand-written word-pair tables (about 20 to 28 pairs per relationship; 13 chains and 20 scales for order and degree). Each leaf gives about 360 distinct questions in the audit probe. The word lists are small, so they will repeat over many sessions; they have not been reviewed by a second person.
 - Numerical (B) is complete: the 6 Number systems leaves have generators, and fractions to decimals, decimal to fraction, direct, inverse and unit-rate problems, exponents, square roots, square and cube patterns, Fibonacci-type and combined-operation sequences were rewritten so difficulty changes the questions and variety is higher. The audit reports no flags on any B leaf.
 - Statistics are kept per leaf (migration 0003), so the same question in two leaves no longer shares one record.
 - C3 figure problems (rotations, reflections, symmetry, figure sequences, patterns, grids, classification, analogies, spatial relationships, visual transformations) are generated, using the figure renderer that was already in the frontend. Rotation and reflection answers are checked against the renderer's own coordinates. Spatial relationships and symmetry are text questions (compass turns, rows, dice, lines of symmetry, letters).
@@ -51,8 +52,7 @@ Recent changes to coverage (details in [CHANGELOG.md](CHANGELOG.md)):
 - No human has reviewed the new General Information questions yet (TODO T3b). See [CONTENT-SOURCES.md](CONTENT-SOURCES.md).
 
 Not yet generated:
-- **C1 verbal analogies** (12 categories), **C4 critical reasoning** and **C5 inference** (17 categories): these need
-  written sentences or word-relation data, so they remain curated.
+- **C4 critical reasoning** and **C5 inference** (17 categories): these need written arguments or rule-based sentences, so they remain curated.
 - **General Information** (all 219, mostly fact recall, expected to stay curated).
 
 Verbal is generated in all 81 categories, but several rest on small hand-written tables, so they repeat sooner than the rule-based ones:

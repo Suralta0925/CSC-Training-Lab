@@ -2,7 +2,7 @@ export interface Leaf { key: string; name: string; group: string | null; curated
 export interface Topic { code: string; name: string; leaves: Leaf[] }
 export interface Subject { code: string; name: string; description: string; topics: Topic[] }
 
-export interface QuestionExtra { figs?: string[]; table?: { head: string[]; rows: string[][] }; chart?: { type: string; labels: string[]; values: number[] }; steps?: string[] }
+export interface QuestionExtra { figs?: string[]; cols?: number; table?: { head: string[]; rows: string[][] }; chart?: { type: string; labels: string[]; values: number[] }; steps?: string[] }
 export interface QuestionView {
   position: number; leaf: string; stem: string; passage: string | null; extra: QuestionExtra; options: string[]; difficulty: number;
   marked: boolean; chosen: number | null; locked: boolean; revealed: boolean; answer: number | null; is_correct: boolean | null;

@@ -35,7 +35,7 @@ export function SessionPage() {
     {s.error && <ErrorBox msg={s.error} />}
     <div className="card">
       <p className="small muted">{q.leaf.replaceAll('/', ' › ')}</p>
-      <Stimulus passage={q.passage} extra={q.extra} />
+      <Stimulus passage={q.passage} extra={q.extra} stem={q.stem} />
       <p className="stem">{q.stem}</p>
       <Options q={q} disabled={s.busy} onPick={i => void s.answer(q.position, i)} />
       <div className="row">

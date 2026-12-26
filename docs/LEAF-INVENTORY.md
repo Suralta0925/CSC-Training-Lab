@@ -275,16 +275,16 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `C3/Shape sequences` | legacy | - | 0/0/0 | 3/2/3 | - | only 8 stored questions |
-| `C3/Pattern recognition` | legacy | - | 0/0/0 | 5/4/4 | - | - |
-| `C3/Missing figures` | legacy | - | 0/0/0 | 3/5/2 | - | - |
-| `C3/Figure classification` | legacy | - | 0/0/0 | 3/1/1 | - | only 5 stored questions |
-| `C3/Figure analogy` | legacy | - | 0/0/0 | 4/5/3 | - | - |
-| `C3/Rotations` | legacy | - | 0/0/0 | 4/3/4 | - | - |
-| `C3/Reflections` | legacy | - | 0/0/0 | 2/0/1 | - | only 3 stored questions; no stored question at difficulty [2] |
-| `C3/Symmetry` | legacy | - | 0/0/0 | 3/1/1 | - | only 5 stored questions |
-| `C3/Spatial relationships` | legacy | - | 0/0/0 | 3/3/2 | - | only 8 stored questions |
-| `C3/Visual transformations` | legacy | - | 0/0/0 | 3/1/1 | - | only 5 stored questions |
+| `C3/Shape sequences` | generated+legacy | `analytical.figures.shape_seq` | 0/0/0 | 3/2/3 | 118 (46/40/56) | - |
+| `C3/Pattern recognition` | generated+legacy | `analytical.figures.pat_interleaved`<br>`analytical.figures.pat_middle`<br>`analytical.figures.pat_breaker` | 0/0/0 | 5/4/4 | 154 (62/63/64) | - |
+| `C3/Missing figures` | generated+legacy | `analytical.figures.grid_latin`<br>`analytical.figures.grid_sum`<br>`analytical.figures.grid_counts` | 0/0/0 | 3/5/2 | 226 (90/86/89) | - |
+| `C3/Figure classification` | generated+legacy | `analytical.figures.cls_odd`<br>`analytical.figures.cls_group` | 0/0/0 | 3/1/1 | 300 (100/100/100) | - |
+| `C3/Figure analogy` | generated+legacy | `analytical.figures.fig_analogy` | 0/0/0 | 4/5/3 | 254 (99/85/86) | - |
+| `C3/Rotations` | generated+legacy | `analytical.figures.rot_which`<br>`analytical.figures.rot_degrees` | 0/0/0 | 4/3/4 | 139 (35/64/76) | - |
+| `C3/Reflections` | generated+legacy | `analytical.figures.refl_which`<br>`analytical.figures.refl_line`<br>`analytical.figures.refl_letter` | 0/0/0 | 2/0/1 | 74 (29/46/51) | - |
+| `C3/Symmetry` | generated+legacy | `analytical.figures.sym_lines`<br>`analytical.figures.sym_order`<br>`analytical.figures.sym_letters` | 0/0/0 | 3/1/1 | 241 (86/93/96) | - |
+| `C3/Spatial relationships` | generated+legacy | `analytical.figures.spa_turns`<br>`analytical.figures.spa_row`<br>`analytical.figures.spa_die` | 0/0/0 | 3/3/2 | 260 (75/92/95) | - |
+| `C3/Visual transformations` | generated+legacy | `analytical.figures.vis_steps` | 0/0/0 | 3/1/1 | 121 (35/34/77) | - |
 | `C3/Number and symbol patterns` | generated+legacy | `analytical.patterns.n_next`<br>`analytical.patterns.n_missing`<br>`analytical.patterns.n_symbol` | 0/0/0 | 5/5/5 | 251 (86/97/96) | - |
 | `C3/Odd-one-out problems` | generated+legacy | `analytical.patterns.o_numbers`<br>`analytical.patterns.o_words` | 0/0/0 | 4/3/3 | 300 (100/100/100) | - |
 

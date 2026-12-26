@@ -116,8 +116,8 @@ flowchart TD
 
 | Command | Covers |
 |---|---|
-| `cd backend && pytest` | 343 tests: seed, migrations, exam rules, analytics, userdata, 171 numerical, analytical, grammar, vocabulary, paragraph/reading, WordNet |
-| `cd frontend && pnpm test` | 31 tests in 7 files |
+| `cd backend && pytest` | 392 tests: seed, migrations, exam rules, analytics, userdata, 171 numerical, analytical, grammar, vocabulary, paragraph/reading, WordNet |
+| `cd frontend && pnpm test` | 32 tests in 7 files |
 | `cd frontend && pnpm build` | `tsc --noEmit` and the production build |
 | `PYTHONPATH=backend .venv/bin/python scripts/audit_leaves.py` | Cross-check of syllabus, seed files, database and generators; rewrites `docs/LEAF-INVENTORY.md` |
 

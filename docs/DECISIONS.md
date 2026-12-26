@@ -56,3 +56,8 @@ where there is evidence of one. Status: **implemented**, **proposed**, **unresol
 
 ## D13. No importer for old Artifact progress (decision by omission, unresolved)
 - The Artifact identified questions differently, so matching old progress to new questions is not possible without a mapping. STATUS.md states starting fresh is the supported path. Revisit only if the owner has data worth carrying over.
+
+## D14. Figure questions use the existing figure renderer, verified by geometry (implemented 2026-12-26)
+- A figure is a small spec (shape, count, shading, turn, mirror) drawn by `Stimulus.tsx`. No new renderer was needed. Only the flag, triangle and pentagon show a turn, and only the flag shows a mirror image, so rotation and reflection questions use those shapes.
+- Each question's options must look different (`vkey`). Tests compute the rendered coordinates and compare them with the answer, rather than trusting the generator's own algebra.
+- Spatial relationships and symmetry are text questions, because the renderer draws no regular polygons or cubes. Letter symmetry leaves out letters whose symmetry depends on the font (B, E, I, K, N, S, Z).

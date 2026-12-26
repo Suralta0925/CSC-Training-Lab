@@ -14,10 +14,10 @@ No application code was changed in this task.
 Before it: all 81 Verbal leaves got generators (A1 tables, A2/A3/A4 grammar, A5 paragraphs, A6 passages).
 
 ## Current task
-None in progress. Last finished: T3 third increment (D1 Articles IV to XVIII; 66 D1 leaves, 482 sourced questions in total).
+Owner's order (2026-12-26): finish the Analytical category (C) before more General Information (D). Done so far: C3 figure problems (10 leaves, 2026-12-26). In progress: none. Left in C: C1 analogies (12 leaves, TODO T6), C4 critical reasoning (8) and C5 inference (9) (17 leaves at 3 stored questions each), thin spots in C2 (low variety: contrapositive, converse and inverse, modus ponens, modus tollens; difficulty has little effect).
 
 ## Next concrete action
-Continue **TODO T3**: write `scripts/content/d1_government_structure.py` for the 11 "Government structure" leaves (fetch RA 7160 with WebFetch from offset 100000 onward for Secs. 284 and 384 to 470; the first 100000 characters, Secs. 2 to 89, are already read, cross-check against your own knowledge, drop disagreements), add the module names to `PARTS` in `scripts/build_curated_d.py`, run `python3 scripts/build_curated_d.py`, then the tests and the audit. Same rules: a reference on every question, 10 or more per leaf, all three difficulties. Then D2 (needs sources fetched first), T3b human review, T4 onward.
+Write C1 analogies: a table of word pairs per relationship (synonym, antonym, part-whole, function, cause-effect, tool-user, category-example, degree, worker-workplace, characteristic, sequence), a generator that builds "A : B :: C : ?" with distractors taken from other relationships, and tests that recompute each answer from the table. Then C4/C5 (rule-based syllogisms and conditionals for C5, hand-written arguments with a verified answer key for C4), then the C2 variety fixes. D1 Government structure (RA 7160) and D2 to D4 wait until C is done (`d1_government_structure.py`; RA 7160 fetched only up to Sec. 89).
 
 ## Known problems (details in the audit)
 - F1 and F2 are fixed (statistics per leaf; overlapping leaves reworked). A6 reading leaves still overlap on purpose.
@@ -26,8 +26,8 @@ Continue **TODO T3**: write `scripts/content/d1_government_structure.py` for the
 - Failed tests: none known.
 
 ## Tests run on the T1 branch (actual results)
-- `cd backend && pytest`: 343 passed, 1 warning (a Starlette deprecation about `httpx`).
-- `cd frontend && pnpm test`: 7 files, 31 tests passed. `pnpm build`: type check and production build succeeded.
+- `cd backend && pytest`: 392 passed, 1 warning (a Starlette deprecation about `httpx`).
+- `cd frontend && pnpm test`: 7 files, 32 tests passed. `pnpm build`: type check and production build succeeded.
 - `PYTHONPATH=backend .venv/bin/python scripts/audit_leaves.py`: 473 leaves, database and seed files agree, 0 probe failures.
 - Not run: a full 150-item mock in a browser, screen-reader checks, any macOS or Windows run. The cmudict tests only run when `backend/requirements-dev.txt` is installed (it was in the session's venv).
 

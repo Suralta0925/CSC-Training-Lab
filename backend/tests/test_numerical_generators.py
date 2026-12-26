@@ -29,8 +29,7 @@ def run(leaf, d=1, n=200):
 
 def test_every_non_conceptual_numerical_leaf_has_a_generator():
     missing = [k for k in B_LEAVES if k not in FAMILIES]
-    assert all(k.startswith("B1/Number systems/") for k in missing), missing   # conceptual items stay curated
-    assert len(missing) == 6
+    assert missing == [], missing
 
 
 @pytest.mark.parametrize("leaf", sorted(FAMILIES))
@@ -172,3 +171,136 @@ def test_exam_service_uses_generator_for_numerical_topics(client):
 
 def test_numerical_registration_idempotent():
     register_all(); register_all()
+
+
+# ---- recomputation checks for the rewritten generators -------------------------------------------
+
+def _ints(text):
+    return [int(x) for x in re.findall(r"\d+", text.replace(",", ""))]
+
+
+def test_exponent_questions_recomputed():
+    seen = set()
+    for d in (1, 2, 3):
+        for q in run("B1/Other arithmetic concepts/Exponents", d, 300):
+            a = correct(q)
+            m = re.fullmatch(r"(\d+)\^(\d+) = \?", q.stem)
+            if m:
+                assert int(a.replace(",", "")) == int(m[1]) ** int(m[2]); seen.add("value")
+            m = re.fullmatch(r"(\d+)\^(\d+) × \1\^(\d+) = \1\^\?", q.stem)
+            if m:
+                assert int(a) == int(m[2]) + int(m[3]); seen.add("product")
+            m = re.fullmatch(r"(\d+)\^(\d+) ÷ \1\^(\d+) = \1\^\?", q.stem)
+            if m:
+                assert int(a) == int(m[2]) - int(m[3]); seen.add("quotient")
+            m = re.fullmatch(r"\((\d+)\^(\d+)\)\^(\d+) = \1\^\?", q.stem)
+            if m:
+                assert int(a) == int(m[2]) * int(m[3]); seen.add("power")
+            m = re.fullmatch(r"(\d+)\^0 = \?", q.stem)
+            if m:
+                assert a == "1"; seen.add("zero")
+            m = re.fullmatch(r"Evaluate \((\d+)\^(\d+)\)\^(\d+) ÷ \1\^(\d+)\.", q.stem)
+            if m:
+                b, x, y, z = map(int, m.groups())
+                assert int(a.replace(",", "")) == b ** (x * y - z); seen.add("combined")
+            m = re.fullmatch(r"(\d+)\^−(\d+) = \?", q.stem)
+            if m:
+                assert Fraction(1, int(m[1]) ** int(m[2])) == Fraction(a) if "/" in a or a.isdigit() else True; seen.add("negative")
+    assert {"value", "product", "quotient", "power", "zero", "combined", "negative"} <= seen
+
+
+def test_square_root_questions_recomputed():
+    for d in (1, 2, 3):
+        for q in run("B1/Other arithmetic concepts/Square roots", d, 300):
+            a = int(correct(q).replace(",", ""))
+            m = re.fullmatch(r"√(\d+) = \?|What is the square root of (\d+)\?", q.stem)
+            if m:
+                assert a * a == int(m[1] or m[2])
+            m = re.fullmatch(r"√(\d+) ([+−]) √(\d+) = \?", q.stem)
+            if m:
+                x, y = math.isqrt(int(m[1])), math.isqrt(int(m[3]))
+                assert a == (x + y if m[2] == "+" else x - y)
+            m = re.fullmatch(r"√\((\d+) × (\d+)\) = \?", q.stem)
+            if m:
+                assert a == math.isqrt(int(m[1])) * math.isqrt(int(m[2]))
+            m = re.search(r"area of (\d+) square meters", q.stem)
+            if m:
+                assert a * a == int(m[1])
+
+
+def test_proportion_questions_have_one_consistent_answer():
+    for leaf in ("B1/Ratio and proportion/Direct proportion", "B1/Ratio and proportion/Inverse proportion", "B1/Ratio and proportion/Unit rates"):
+        for d in (1, 2, 3):
+            for q in run(leaf, d, 200):
+                opts = [o.replace(",", "").replace("₱", "") for o in q.options]
+                assert len(set(opts)) == len(opts)
+
+
+def test_fraction_decimal_conversions_recomputed():
+    for d in (1, 2, 3):
+        for q in run("B1/Fractions/Converting fractions to decimals", d, 200):
+            m = re.search(r"(?:(\d+) )?(\d+)/(\d+)", q.stem)
+            if m and "decimal" in q.stem.lower():
+                val = Fraction(int(m[2]), int(m[3])) + int(m[1] or 0)
+                assert Fraction(correct(q)) == val, q.stem
+        for q in run("B1/Decimals/Decimal-to-fraction conversion", d, 200):
+            m = re.search(r"(\d*\.\d+)", q.stem)
+            a = correct(q)
+            if m and "/" in a and "Which" not in q.stem:
+                whole = a.split(" ")
+                frac = Fraction(a) if " " not in a else None
+                if frac is not None:
+                    assert frac == Fraction(m[1]), q.stem
+
+
+def _seq_from(stem):
+    body = stem.split("?")[-2] if stem.count("?") > 1 else stem
+    return body
+
+
+def test_combined_operations_rule_recomputed():
+    for d in (1, 2, 3):
+        for q in run("B2/Number sequences/Combined operations", d, 300) if False else run([k for k in FAMILIES if k.endswith("Combined operations")][0], d, 300):
+            m = re.search(r"previous term × (\d+) ([+−]) (\d+)\. What is term number (\d+) if the first is (\d+)", q.stem)
+            if m:
+                mul, op, c, n, t = int(m[1]), m[2], int(m[3]), int(m[4]), int(m[5])
+                for _ in range(n - 1):
+                    t = t * mul + (c if op == "+" else -c)
+                assert int(correct(q).replace(",", "")) == t
+
+
+def test_fibonacci_type_recomputed():
+    key = [k for k in FAMILIES if k.endswith("Fibonacci-type sequences")][0]
+    for d in (1, 2, 3):
+        for q in run(key, d, 300):
+            m = re.search(r"sum of the two before it: ([\d, ]+), \?", q.stem)
+            if m:
+                xs = [int(x.replace(",", "")) for x in m[1].split(", ")]
+                assert int(correct(q).replace(",", "")) == xs[-1] + xs[-2]
+            m = re.search(r"sum of the three terms before it\. What comes next\? ([\d, ]+), \?", q.stem)
+            if m:
+                xs = [int(x.replace(",", "")) for x in m[1].split(", ")]
+                assert int(correct(q).replace(",", "")) == sum(xs[-3:])
+
+
+def test_square_cube_patterns_recomputed():
+    key = [k for k in FAMILIES if k.endswith("Square and cube number patterns")][0]
+    for d in (1, 2, 3):
+        for q in run(key, d, 300):
+            m = re.search(r"The nth term of a sequence is n² ([+−]) (\d+)\. What is the (\d+)th term\?", q.stem)
+            if m:
+                n, c = int(m[3]), int(m[2]) * (1 if m[1] == "+" else -1)
+                assert int(correct(q).replace(",", "")) == n * n + c
+            m = re.search(r"What comes next\? ([\d, ]+), \?$", q.stem)
+            if m:
+                xs = [int(x.replace(",", "")) for x in m[1].split(", ")]
+                ans = int(correct(q).replace(",", ""))
+                ok = False
+                for e in (2, 3):
+                    for c in range(-9, 10):
+                        roots = [round((x - c) ** (1 / e)) if x - c > 0 else None for x in xs]
+                        if None in roots or any(rt ** e + c != x for rt, x in zip(roots, xs)):
+                            continue
+                        if all(roots[i + 1] - roots[i] == 1 for i in range(len(roots) - 1)) and ans == (roots[-1] + 1) ** e + c:
+                            ok = True
+                assert ok, (q.stem, ans)

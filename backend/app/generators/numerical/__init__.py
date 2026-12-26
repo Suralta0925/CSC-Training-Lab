@@ -1,6 +1,6 @@
 from app.generators import registry
 
-from . import arithmetic, sequences, word_problems  # noqa: F401  (registers the families)
+from . import arithmetic, number_systems, sequences, word_problems  # noqa: F401  (registers the families)
 from .helpers import FAMILIES, FamilyGenerator
 
 

@@ -83,9 +83,7 @@ def mult_div(r, d, k):
 @fam(B2, "Second-difference patterns", "Square and cube number patterns", concept="Second differences", tip="If the differences themselves change evenly, look at the second difference.")
 def quadratic(r, d, k):
     if k.endswith("Square and cube number patterns"):
-        cube = r.random() < 0.4; s = r.randint(1, 3 + 4 * d)
-        seq = [(s + i) ** (3 if cube else 2) for i in range(5)]
-        return mk(k, d, f"What comes next? {_show(seq)}, ?", (s + 5) ** (3 if cube else 2), [((s + 5) ** (3 if cube else 2) - 1, "Off by one."), (seq[-1] + (seq[-1] - seq[-2]), "The last difference was repeated."), ((s + 4) * (3 if cube else 2) + seq[-1], "Wrong rule.")], f"These are {'cubes' if cube else 'squares'} of {s}, {s + 1}, ...")
+        return _powers_seq(r, d, k)
     a, step, inc = r.randint(1, 10), r.randint(1, 5), r.randint(1, 3)
     seq = [a]
     diffs = [step + inc * i for i in range(6)]
@@ -102,13 +100,82 @@ def recursive(r, d, k):
         ans = a + 3 * sa
         return mk(k, d, f"What comes next? {_show(seq)}, ?", ans, [(b - 3 * sb, "This belongs to the other interleaved pattern."), (seq[-1] + sa, "The wrong sequence was continued."), (ans + sa, "Skipped ahead.")], "Two sequences are interleaved; continue the one that is next in turn.")
     if k.endswith("Combined operations"):
-        a, m, c = r.randint(1, 5), r.randint(2, 3), r.randint(1, 4)
-        seq = [a]
-        for _ in range(5):
-            seq.append(seq[-1] * m + c)
-        return mk(k, d, f"Each term is the previous term × {m} + {c}. What is the 6th term if the first is {a}?", seq[5], [(seq[4], "That is the 5th term."), (seq[5] + c, "Added {c} twice."), (seq[4] * m, "The addition was skipped.")], "Apply the rule repeatedly.")
-    a, b = r.randint(1, 4), r.randint(1, 6)
+        return _combined(r, d, k)
+    return _fib(r, d, k)
+
+
+def _powers_seq(r, d, k):
+    kind = r.choice({1: ["sq", "sq", "cube"], 2: ["sq", "cube", "missing", "offset"], 3: ["offset", "nth", "missing", "cube", "cube_off"]}[d])
+    s0 = r.randint(1, 3 + 4 * d)
+    e = 3 if kind in ("cube", "cube_off") else 2
+    word = "cubes" if e == 3 else "squares"
+    if kind in ("sq", "cube"):
+        seq = [(s0 + i) ** e for i in range(5)]
+        ans = (s0 + 5) ** e
+        return mk(k, d, f"What comes next? {_show(seq)}, ?", ans, [(ans - 1, "Off by one."), (seq[-1] + (seq[-1] - seq[-2]), "The last difference was repeated."), ((s0 + 6) ** e, "One term too far.")], f"These are {word} of {s0}, {s0 + 1}, ... so the next is {s0 + 5}^{e} = {ans}.")
+    if kind == "missing":
+        i = r.randint(1, 3)
+        seq = [(s0 + j) ** 2 for j in range(5)]
+        shown = seq[:i] + ["?"] + seq[i + 1:]
+        ans = seq[i]
+        return mk(k, d, f"Find the missing number: {_show(shown)}", ans, [((s0 + i + 1) ** 2, "One square too far."), ((s0 + i - 1) ** 2, "One square too early."), (ans + 1, "Off by one.")], f"The numbers are squares of {s0}, {s0 + 1}, ...; the gap is {s0 + i}^2.")
+    c = r.randint(1, 9) * r.choice([1, -1])
+    sign = "+" if c > 0 else "−"
+    if kind == "offset":
+        seq = [(s0 + i) ** 2 + c for i in range(5)]
+        ans = (s0 + 5) ** 2 + c
+        return mk(k, d, f"What comes next? {_show(seq)}, ?", ans, [((s0 + 5) ** 2, f"The {abs(c)} was left out."), (seq[-1] + (seq[-1] - seq[-2]), "The last difference was repeated."), ((s0 + 5) ** 2 - c, "The sign of the adjustment was reversed.")], f"Each term is a square {sign} {abs(c)}: {s0 + 5}^2 {sign} {abs(c)} = {ans}.")
+    if kind == "cube_off":
+        seq = [(s0 + i) ** 3 + c for i in range(4)]
+        ans = (s0 + 4) ** 3 + c
+        return mk(k, d, f"What comes next? {_show(seq)}, ?", ans, [((s0 + 4) ** 3, f"The {abs(c)} was left out."), ((s0 + 4) ** 3 - c, "The sign of the adjustment was reversed."), ((s0 + 5) ** 3 + c, "One term too far.")], f"Each term is a cube {sign} {abs(c)}: {s0 + 4}^3 {sign} {abs(c)} = {ans}.")
+    n = r.randint(6, 12)
+    return mk(k, d, f"The nth term of a sequence is n² {sign} {abs(c)}. What is the {n}th term?", n * n + c, [(n * n, f"The {abs(c)} was left out."), (n * 2 + c, "n² was read as 2n."), (n * n - c, "The sign of the adjustment was reversed.")], f"{n}² {sign} {abs(c)} = {n * n + c}.")
+
+
+def _combined(r, d, k):
+    kind = r.choice({1: ["nth", "nth", "next"], 2: ["nth", "next", "rule"], 3: ["rule", "back", "nth", "rule"]}[d])
+    m, c = r.randint(2, 3 if d < 3 else 4), r.randint(1, 4 + 2 * d)
+    op = r.choice(["+", "−"]) if d > 1 else "+"
+    cc = c if op == "+" else -c
+    lo = 1 if op == "+" else c // (m - 1) + 1   # keeps every term positive and increasing
+    a = r.randint(lo, lo + 3 + d)
+    seq = [a]
+    for _ in range(8):
+        seq.append(seq[-1] * m + cc)
+    if kind == "next":
+        return mk(k, d, f"Each term is found by the same two steps. What comes next? {_show(seq[:4])}, ?", seq[4], [(seq[3] * m, "Only the multiplication was applied."), (seq[3] + (seq[3] - seq[2]), "The last difference was repeated."), (seq[3] * m - cc, "The adjustment had the wrong sign.")], f"Each term is the previous × {m} {op} {c}: {seq[3]} × {m} {op} {c} = {seq[4]}.")
+    if kind == "nth":
+        n = r.randint(4, 4 + d)
+        return mk(k, d, f"Each term is the previous term × {m} {op} {c}. What is term number {n} if the first is {a}?", seq[n - 1], [(seq[n - 2], f"That is term {n - 1}."), (seq[n], f"That is term {n + 1}."), (seq[n - 2] * m, "The addition was skipped in the last step.")], "Apply the rule repeatedly: " + ", ".join(fmt(x) for x in seq[:n]) + ".")
+    if kind == "back":
+        t = seq[3]
+        return mk(k, d, f"Each term is the previous term × {m} {op} {c}. The 4th term is {t}. What is the 3rd term?", seq[2], [((t - cc) * m, "The steps were undone in the wrong order."), (t * m + cc, "The rule was applied again instead of reversed."), (t // m - cc if t % m == 0 else t - cc, "The inverse of only one step was applied.")], f"Undo the steps in reverse: ({t} {'−' if cc > 0 else '+'} {c}) ÷ {m} = {seq[2]}.")
+    wrong_m = m + 1
+    ans = f"× {m} {op} {c}"
+    return mk(k, d, f"Which rule produces each term from the one before it? {_show(seq[:4])}, ...", ans, [(f"× {wrong_m} {op} {c}", "The multiplier does not fit."), (f"× {m} {'−' if op == '+' else '+'} {c}", "The sign of the second step is reversed."), (f"+ {seq[1] - seq[0]}", "A constant difference does not fit; the gaps grow.")], f"{seq[0]} × {m} {op} {c} = {seq[1]}, and {seq[1]} × {m} {op} {c} = {seq[2]}.", show=str)
+
+
+def _fib(r, d, k):
+    kind = r.choice({1: ["next", "next", "missing"], 2: ["next", "missing", "nth"], 3: ["tribo", "nth", "missing", "back"]}[d])
+    hi = 4 + 4 * d
+    a, b = r.randint(1, hi), r.randint(1, hi)
+    if kind == "tribo":
+        c0 = r.randint(1, 5)
+        seq = [a, b, c0]
+        while len(seq) < 9:
+            seq.append(seq[-1] + seq[-2] + seq[-3])
+        return mk(k, d, f"Each term is the sum of the three terms before it. What comes next? {_show(seq[:6])}, ?", seq[6], [(seq[5] + seq[4], "Only two terms were added."), (seq[5] * 2, "The last term was doubled."), (seq[6] + 1, "Off by one.")], f"{seq[3]} + {seq[4]} + {seq[5]} = {seq[6]}.")
     seq = [a, b]
-    while len(seq) < 8:
+    while len(seq) < 10:
         seq.append(seq[-1] + seq[-2])
-    return mk(k, d, f"Each term is the sum of the two before it: {_show(seq[:6])}, ?", seq[6], [(seq[5] * 2, "Doubled the last term."), (seq[5] + seq[3], "Skipped a term."), (seq[5] + 1, "Off by one.")], f"{seq[4]} + {seq[5]} = {seq[6]}.")
+    if kind == "next":
+        return mk(k, d, f"Each term is the sum of the two before it: {_show(seq[:6])}, ?", seq[6], [(seq[5] * 2, "Doubled the last term."), (seq[5] + seq[3], "Skipped a term."), (seq[5] + 1, "Off by one.")], f"{seq[4]} + {seq[5]} = {seq[6]}.")
+    if kind == "missing":
+        i = r.randint(2, 4)
+        shown = seq[:i] + ["?"] + seq[i + 1:7]
+        return mk(k, d, f"Each term is the sum of the two before it. Find the missing number: {_show(shown)}", seq[i], [(seq[i] + 1, "Off by one."), (seq[i - 1] * 2, "The previous term was doubled."), (seq[i + 1] - seq[i - 2], "The wrong two terms were subtracted.")], f"{seq[i - 2]} + {seq[i - 1]} = {seq[i]}.")
+    if kind == "nth":
+        n = r.randint(7, 8)
+        return mk(k, d, f"A sequence starts {a}, {b} and each later term is the sum of the two before it. What is term number {n}?", seq[n - 1], [(seq[n - 2], f"That is term {n - 1}."), (seq[n], f"That is term {n + 1}."), (seq[n - 1] + 1, "Off by one.")], "Terms: " + _show(seq[:n]) + ".")
+    return mk(k, d, f"Each term is the sum of the two before it. The 5th and 6th terms are {seq[4]} and {seq[5]}. What is the 4th term?", seq[3], [(seq[4], "That is the 5th term, already given."), (seq[4] - 1, "Off by one."), (seq[3] + seq[2], "That gives the 5th term.")], f"{seq[5]} − {seq[4]} = {seq[3]}.")

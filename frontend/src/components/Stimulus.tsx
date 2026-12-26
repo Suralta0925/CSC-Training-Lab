@@ -40,12 +40,14 @@ export function Chart({ chart }: { chart: NonNullable<QuestionExtra['chart']> })
   </svg>;
 }
 
-export function Stimulus({ passage, extra }: { passage: string | null; extra: QuestionExtra }) {
+export function Stimulus({ passage, extra, stem }: { passage: string | null; extra: QuestionExtra; stem?: string }) {
+  // generated grids say how many columns they need; stored grid questions only say "rows of three" in the stem
+  const cols = extra.cols ?? (stem && /rows of three/i.test(stem) ? 3 : undefined);
   return <>
     {passage && <blockquote>{passage}</blockquote>}
     {extra.table && <div className="scroll"><table><thead><tr>{extra.table.head.map(h => <th key={h}>{h}</th>)}</tr></thead>
       <tbody>{extra.table.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody></table></div>}
     {extra.chart && <Chart chart={extra.chart} />}
-    {extra.figs && <div className="figrow">{extra.figs.map((f, i) => <Fig key={i} spec={f} />)}</div>}
+    {extra.figs && <div className="figrow" style={cols ? { display: 'grid', gridTemplateColumns: `repeat(${cols}, max-content)` } : undefined}>{extra.figs.map((f, i) => <Fig key={i} spec={f} />)}</div>}
   </>;
 }

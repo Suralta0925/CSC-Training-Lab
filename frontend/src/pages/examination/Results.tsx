@@ -26,7 +26,7 @@ export function Results({ session, categories, onReflect }: Props) {
         <button className="item" aria-expanded={open === i} onClick={() => setOpen(open === i ? null : i)}>
           <span><b>{i + 1}.</b> {q.stem.slice(0, 90)}{q.stem.length > 90 ? '…' : ''}</span>
           <span className={q.is_correct ? 'ok-text' : 'bad-text'}>{q.chosen === null ? 'Skipped' : q.is_correct ? 'Correct' : 'Incorrect'}</span></button>
-        {open === i && <div><Stimulus passage={q.passage} extra={q.extra} /><p className="stem">{q.stem}</p>
+        {open === i && <div><Stimulus passage={q.passage} extra={q.extra} stem={q.stem} /><p className="stem">{q.stem}</p>
           <Feedback key={i} q={q} categories={categories} onReflect={(c, t) => onReflect(q.position, c, t)} /></div>}
       </div>)}
     </div>

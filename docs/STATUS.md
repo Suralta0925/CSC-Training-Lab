@@ -29,13 +29,13 @@ and what is not finished.
 
 A per-leaf audit with the known problems is in [LEAF-GENERATOR-AUDIT.md](LEAF-GENERATOR-AUDIT.md) and [LEAF-INVENTORY.md](LEAF-INVENTORY.md). Open work is in [TODO.md](TODO.md).
 
-Python generators exist for **209 of 473** categories:
+Python generators exist for **219 of 473** categories:
 
 | Subject | Categories | With a Python generator |
 |---|---|---|
 | A Verbal | 81 | 81. Synonyms, Antonyms and Context clues via WordNet; grammar (A2, A3, A4) from rules and checked tables; A1 vocabulary, A5 paragraph organization and A6 reading from hand-written tables and passages |
 | B Numerical | 85 | 79 (the 6 Number systems concept categories are curated) |
-| C Analytical | 88 | 49 (C2 logic: 25, C3 number/symbol patterns and odd-one-out: 2, C6 data interpretation: 22) |
+| C Analytical | 88 | 59 (C2 logic: 25, C3 figures, number patterns and odd-one-out: 12, C6 data interpretation: 22) |
 | D General Information | 219 | 0 |
 
 Every category still has questions: the other 264 are served from the curated bank (1,056 questions from the Artifact, plus
@@ -44,6 +44,7 @@ Artifact's own generators). Those categories repeat questions sooner than genera
 
 Recent changes to coverage (details in [CHANGELOG.md](CHANGELOG.md)):
 - Statistics are kept per leaf (migration 0003), so the same question in two leaves no longer shares one record.
+- C3 figure problems (rotations, reflections, symmetry, figure sequences, patterns, grids, classification, analogies, spatial relationships, visual transformations) are generated, using the figure renderer that was already in the frontend. Rotation and reflection answers are checked against the renderer's own coordinates. Spatial relationships and symmetry are text questions (compass turns, rows, dice, lines of symmetry, letters).
 - Overlapping leaves (fractions, percent, sequences, work problems, article errors, paragraph tasks) now ask different things; the overlap probe reports 0 pairs over the limit.
 - General Information: 66 of the 77 D1 leaves (Articles II to XVIII and all of the Bill of Rights) hold 10 to 11 sourced questions, each with a constitutional reference. Not yet done: the 11 D1 Government structure leaves, and all of D2, D3 and D4. About 177 of 473 leaves still hold only 3 stored questions, mostly in D2 to D4.
 - No human has reviewed the new General Information questions yet (TODO T3b). See [CONTENT-SOURCES.md](CONTENT-SOURCES.md).
@@ -51,8 +52,6 @@ Recent changes to coverage (details in [CHANGELOG.md](CHANGELOG.md)):
 Not yet generated:
 - **C1 verbal analogies** (12 categories), **C4 critical reasoning** and **C5 inference** (17 categories): these need
   written sentences or word-relation data, so they remain curated.
-- **C3 figure problems** (rotations, reflections, symmetry, figure analogies and the like, 10 categories): they need a
-  shape renderer; the number and symbol pattern and odd-one-out categories are done.
 - **General Information** (all 219, mostly fact recall, expected to stay curated).
 
 Verbal is generated in all 81 categories, but several rest on small hand-written tables, so they repeat sooner than the rule-based ones:
@@ -65,10 +64,10 @@ space of valid forms is small. The engine mixes them with curated questions and 
 
 ## Verification
 
-- Backend: pytest suite (343 tests), run with outbound network blocked. Covers seeding, migrations preserving data, backup and
+- Backend: pytest suite (392 tests), run with outbound network blocked. Covers seeding, migrations preserving data, backup and
   restore, exam rules, scoring, timers, analytics, reset and export, independent recomputation of numerical, logic
   (truth tables, equivalences, argument forms), data-interpretation and number-pattern answers, WordNet generators and grammar, vocabulary, paragraph and reading generators (subject-verb agreement, a/an by pronunciation through cmudict, passive voice, sentence types and others).
-- Frontend: Vitest component and hook tests (31 tests), type check, production build. Last run before the 2026-12-25 changes; nothing in the frontend changed since except the notebook key (checked then).
+- Frontend: Vitest component and hook tests (32 tests), type check, production build. Last run before the 2026-12-25 changes; nothing in the frontend changed since except the notebook key (checked then).
 - Browser: dashboard, practice flow, mock exam start, progress page, phone width, restart persistence.
 - Not rechecked in a browser since 2026-12-24: the UI after migration 0003. Restoring a real user backup after migration 0003 has not been tried.
 - Not covered by automated tests: a real full 150-item mock run in the browser, screen-reader checks.

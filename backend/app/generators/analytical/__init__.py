@@ -1,9 +1,9 @@
 from app.generators import registry
 from app.generators.numerical.helpers import FAMILIES, FamilyGenerator
 
-from . import analogies, data_interp, figures, logic, patterns  # noqa: F401  (registers the families)
+from . import analogies, data_interp, figures, inference, logic, patterns  # noqa: F401  (registers the families)
 
-PREFIXES = ("C6/", "C2/", "C3/", "C1/")
+PREFIXES = ("C6/", "C2/", "C3/", "C1/", "C5/")
 
 
 def register_all() -> None:

@@ -54,7 +54,7 @@ def correct(q):
 
 def test_every_registered_key_is_a_real_syllabus_category():
     assert set(registry.registered()) <= set(syllabus_keys())
-    assert len(c_keys()) == 71
+    assert len(c_keys()) == 80
 
 
 def test_all_analytical_questions_validate_at_every_difficulty():

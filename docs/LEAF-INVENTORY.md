@@ -305,15 +305,15 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `C5/Deductive reasoning` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C5/Inductive reasoning` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C5/Inference` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C5/Logical deductions` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C5/Syllogistic reasoning` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C5/Conditional reasoning` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C5/Cause-and-effect conclusions` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C5/Identifying conclusions supported by evidence` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C5/Identifying conclusions that cannot be established` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
+| `C5/Deductive reasoning` | generated+curated | `analytical.inference.deductive` | 1/1/1 | 0/0/0 | 290 (95/100/99) | - |
+| `C5/Inductive reasoning` | generated+curated | `analytical.inference.inductive` | 1/1/1 | 0/0/0 | 270 (93/97/93) | - |
+| `C5/Inference` | generated+curated | `analytical.inference.inference` | 1/1/1 | 0/0/0 | 299 (99/100/100) | - |
+| `C5/Logical deductions` | generated+curated | `analytical.inference.logical_deductions` | 1/1/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C5/Syllogistic reasoning` | generated+curated | `analytical.inference.syllogism` | 1/1/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C5/Conditional reasoning` | generated+curated | `analytical.inference.conditional` | 1/1/1 | 0/0/0 | 280 (98/98/92) | - |
+| `C5/Cause-and-effect conclusions` | generated+curated | `analytical.inference.cause_effect` | 1/1/1 | 0/0/0 | 288 (99/99/96) | - |
+| `C5/Identifying conclusions supported by evidence` | generated+curated | `analytical.inference.supported` | 1/1/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C5/Identifying conclusions that cannot be established` | generated+curated | `analytical.inference.unestablished` | 1/1/1 | 0/0/0 | 300 (100/100/100) | - |
 
 ### C6 Data Interpretation
 

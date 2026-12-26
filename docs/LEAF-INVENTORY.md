@@ -228,18 +228,18 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `C1/Synonym relationships` | curated | - | 2/2/1 | 0/0/0 | - | only 5 stored questions |
-| `C1/Antonym relationships` | curated | - | 2/2/1 | 0/0/0 | - | only 5 stored questions |
-| `C1/Part-to-whole relationships` | curated | - | 2/2/1 | 0/0/0 | - | only 5 stored questions |
-| `C1/Whole-to-part relationships` | curated | - | 2/2/1 | 0/0/0 | - | only 5 stored questions |
-| `C1/Object-to-function relationships` | curated | - | 2/2/1 | 0/0/0 | - | only 5 stored questions |
-| `C1/Cause-and-effect relationships` | curated | - | 2/2/1 | 0/0/0 | - | only 5 stored questions |
-| `C1/Tool-to-user relationships` | curated | - | 2/2/1 | 0/0/0 | - | only 5 stored questions |
-| `C1/Category-to-example relationships` | curated | - | 2/2/1 | 0/0/0 | - | only 5 stored questions |
-| `C1/Degree and intensity relationships` | curated | - | 2/2/1 | 0/0/0 | - | only 5 stored questions |
-| `C1/Worker-to-workplace relationships` | curated | - | 2/2/1 | 0/0/0 | - | only 5 stored questions |
-| `C1/Object-to-characteristic relationships` | curated | - | 2/2/1 | 0/0/0 | - | only 5 stored questions |
-| `C1/Sequence and order relationships` | curated | - | 2/2/1 | 0/0/0 | - | only 5 stored questions |
+| `C1/Synonym relationships` | generated+curated | `analytical.analogies.analogy_synonym` | 2/2/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C1/Antonym relationships` | generated+curated | `analytical.analogies.analogy_antonym` | 2/2/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C1/Part-to-whole relationships` | generated+curated | `analytical.analogies.analogy_part_to_whole` | 2/2/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C1/Whole-to-part relationships` | generated+curated | `analytical.analogies.analogy_whole_to_part` | 2/2/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C1/Object-to-function relationships` | generated+curated | `analytical.analogies.analogy_object_to_function` | 2/2/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C1/Cause-and-effect relationships` | generated+curated | `analytical.analogies.analogy_cause_and_effect` | 2/2/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C1/Tool-to-user relationships` | generated+curated | `analytical.analogies.analogy_tool_to_user` | 2/2/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C1/Category-to-example relationships` | generated+curated | `analytical.analogies.analogy_category_to_example` | 2/2/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C1/Degree and intensity relationships` | generated+curated | `analytical.analogies.analogy_degree_and_intensity` | 2/2/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C1/Worker-to-workplace relationships` | generated+curated | `analytical.analogies.analogy_worker_to_workplace` | 2/2/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C1/Object-to-characteristic relationships` | generated+curated | `analytical.analogies.analogy_object_to_characteristic` | 2/2/1 | 0/0/0 | 300 (100/100/100) | - |
+| `C1/Sequence and order relationships` | generated+curated | `analytical.analogies.analogy_sequence_and_order` | 2/2/1 | 0/0/0 | 300 (100/100/100) | - |
 
 ### C2 Symbolic Logic
 

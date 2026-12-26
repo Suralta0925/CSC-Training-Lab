@@ -3,6 +3,8 @@ import math
 from decimal import ROUND_HALF_UP, Decimal
 from fractions import Fraction
 
+from app.generators.base import GenerationError
+
 from .helpers import big, fam, fmt, mk, num, peso
 
 F = "B1/Fundamental operations"
@@ -157,9 +159,21 @@ def fmul(r, d, k):
 
 @fam(R, "Converting fractions to decimals", concept="Fraction as division", tip="a/b means a ÷ b.")
 def f2d(r, d, k):
-    q = r.choice([2, 4, 5, 8, 10, 20, 25]); p = r.randint(1, q - 1)
-    v = Decimal(p) / Decimal(q)
-    return mk(k, d, f"Express {p}/{q} as a decimal.", v, [(Decimal(q) / Decimal(p), "The division was inverted."), (v * 10, "Decimal point misplaced."), (v / 10, "Decimal point misplaced.")], f"{p} ÷ {q} = {fmt(v)}.")
+    q = r.choice({1: [2, 4, 5, 10], 2: [8, 20, 25, 40, 50], 3: [16, 32, 80, 125, 200]}[d])
+    fr = Fraction(r.randint(1, q - 1), q)
+    p, q = fr.numerator, fr.denominator              # in lowest terms, so the question reads naturally
+    whole = r.randint(1, 9) if d == 3 and r.random() < 0.5 else 0
+    v = Decimal(p) / Decimal(q) + whole
+    text = f"{whole} {p}/{q}" if whole else f"{p}/{q}"
+    stem = r.choice([f"Express {text} as a decimal.", f"What is {text} in decimal form?", f"Which decimal is equal to {text}?"])
+    wrongs = [(v * 10, "The decimal point is one place too far to the right."), (v / 10, "The decimal point is one place too far to the left."),
+              (Decimal(f"0.{p}"), "The numerator was used as the decimal digits instead of dividing by the denominator.")]
+    if whole:
+        wrongs.append((v - whole, "The whole-number part was dropped."))
+    else:
+        wrongs.append(((Decimal(q) / Decimal(p)).quantize(Decimal("0.01")), "The division was inverted (denominator ÷ numerator)."))
+    wrongs.append((v.quantize(Decimal("0.1")), "The answer was rounded to one decimal place."))
+    return mk(k, d, stem, v, wrongs, f"{p} ÷ {q} = {fmt(v - whole)}" + (f", and the whole part {whole} is added: {fmt(v)}." if whole else "."))
 
 
 D = "B1/Decimals"
@@ -209,14 +223,37 @@ def rounding(r, d, k):
 @fam(D, "Decimal-to-fraction conversion", "Comparing decimal values", concept="Decimals and fractions", tip="Write over a power of ten, then reduce.")
 def d2f(r, d, k):
     if k.endswith("Comparing decimal values"):
-        a, b = Decimal(r.randint(100, 999)) / 1000, Decimal(r.randint(10, 99)) / 100
-        if a == b:
-            b += Decimal("0.01")
-        big_, small = (a, b) if a > b else (b, a)
-        return mk(k, d, f"Which is greater: {fmt(a)} or {fmt(b)}?", big_, [(small, "More digits does not mean a larger number.")], "Pad with zeros so both have the same number of places.")
-    p = r.choice([2, 4, 5, 8, 10, 20, 25]); n = r.randint(1, p - 1)
-    v = Fraction(n, p)
-    return mk(k, d, f"Write {fmt(Decimal(n) / Decimal(p))} as a fraction in lowest terms.", v, [(Fraction(v.numerator, 10 * v.denominator), "Wrong power of ten."), (Fraction(v.denominator, v.numerator), "The fraction was inverted."), (Fraction(v.numerator + 1, v.denominator), "Off by one in the numerator.")], "Write the decimal over a power of ten and reduce.")
+        if d == 3:                                   # close values with different lengths
+            lead = Decimal(r.randint(1, 8)) / 10
+            vals = set()
+            while len(vals) < 4:
+                vals.add(lead + Decimal(r.randint(1, 99)) / 1000 * r.choice([1, Decimal("0.1")]))
+        else:
+            places = (1, 2) if d == 1 else (2, 3)
+            vals = set()
+            while len(vals) < 4:
+                pl = r.choice(places)
+                vals.add(Decimal(r.randint(1, 10 ** pl - 1)) / 10 ** pl)
+        vals = sorted(vals)
+        want = r.choice(["greatest", "least"])
+        ans = vals[-1] if want == "greatest" else vals[0]
+        shown = list(vals)
+        r.shuffle(shown)
+        others = [(v, f"{fmt(v)} is {'less' if want == 'greatest' else 'greater'} than {fmt(ans)}; compare place by place, not by length.") for v in vals if v != ans]
+        return mk(k, d, f"Which of these decimals is the {want}? {', '.join(fmt(v) for v in shown)}", ans, others, f"Comparing digit by digit from the left, {fmt(ans)} is the {want}.")
+    places = d
+    whole = r.randint(1, 5) if d == 3 and r.random() < 0.6 else 0
+    n = r.randint(1, 10 ** places - 1)
+    while n % 10 == 0:
+        n = r.randint(1, 10 ** places - 1)
+    total = whole * 10 ** places + n
+    v = Fraction(total, 10 ** places)
+    dec = Decimal(total) / Decimal(10 ** places)
+    wrongs = [(f"{total}/{10 ** places}", "The fraction was not reduced to lowest terms."), (f"{v.denominator}/{v.numerator}", "The fraction was inverted."),
+              (f"{v.numerator}/{v.denominator * 10}", "The power of ten is one too big."), (f"{v.numerator + 1}/{v.denominator}", "Off by one in the numerator.")]
+    ans = f"{v.numerator}/{v.denominator}" if v.denominator > 1 else str(v.numerator)
+    form = "an improper fraction" if whole else "a fraction"
+    return mk(k, d, f"Write {fmt(dec)} as {form} in lowest terms.", ans, wrongs, f"{fmt(dec)} = {total}/{10 ** places}, and dividing both parts by their greatest common divisor gives {ans}.", show=str)
 
 
 P = "B1/Percentages"
@@ -317,17 +354,116 @@ def ratio(r, d, k):
     return mk(k, d, f"Simplify the ratio {a * m}:{b * m}.", f"{a}:{b}", [(f"{b}:{a}", "The ratio was reversed."), (f"{a * m}:{b}", "Only one term was reduced."), (f"{a}:{b * m}", "Only one term was reduced.")], f"Divide both terms by {m}.", show=str)
 
 
+ITEMS = ["rice", "sugar", "flour", "cooking oil", "dried fish", "coffee"]
+
+
+def _divisors(n, lo=2, hi=40):
+    return [x for x in range(lo, min(n, hi) + 1) if n % x == 0]
+
+
+def _inverse_pair(r, a_lo, a_hi, b_lo, b_hi):
+    """(a1, b1, a2, b2) with a1 × b1 = a2 × b2, all whole numbers, a1 ≠ a2."""
+    for _ in range(100):
+        a2, b2 = r.randint(a_lo, a_hi), r.randint(b_lo, b_hi)
+        ds = [x for x in _divisors(a2 * b2, a_lo, a_hi * 3) if x != a2]
+        if ds:
+            a1 = r.choice(ds)
+            return a1, (a2 * b2) // a1, a2, b2
+    raise GenerationError("no pair")
+
+
 @fam(Q, "Direct proportion", "Inverse proportion", "Unit rates", concept="Proportion", tip="Direct: quotient constant. Inverse: product constant.")
 def proportion(r, d, k):
-    a, b, c = r.randint(2, 9), r.randint(2, 9) * 2, r.randint(2, 9)
     if k.endswith("Inverse proportion"):
-        w, days = r.choice([4, 6, 8, 12]), r.choice([6, 9, 12, 18]); w2 = w * r.choice([2, 3])
-        ans = Fraction(w * days, w2)
-        return mk(k, d, f"{w} workers finish a job in {days} days. How many days would {w2} workers need at the same pace?", ans, [(Fraction(w2 * days, w), "Direct proportion was used."), (days + (w2 - w), "Added instead of using a constant product."), (days * 2, "Guessed doubling.")], "Workers × days stays constant.")
-    price = a * b; qty = c
+        return _inverse(r, d, k)
     if k.endswith("Unit rates"):
-        return mk(k, d, f"{b} notebooks cost {peso(a * b * 2)}. How much does one notebook cost?", a * 2, [(b * a * 2, "Multiplied instead of dividing."), (a, "Half the unit price."), (a * 2 + b, "Added the quantity.")], "Unit rate = total ÷ quantity.", show=peso)
-    return mk(k, d, f"If {a} kg of rice costs {peso(price)}, how much do {a + qty} kg cost?", (a + qty) * b, [(price + qty, "Added instead of scaling."), (price * (a + qty), "Multiplied by the weight twice."), (qty * b, "Only the extra weight was priced.")], "Price per kg is constant.", show=peso)
+        return _unit_rate(r, d, k)
+    return _direct(r, d, k)
+
+
+def _direct(r, d, k):
+    kind = r.choice({1: ["cost", "distance", "output"], 2: ["cost", "distance", "output", "reverse"], 3: ["reverse", "joint", "cost", "output"]}[d])
+    hi = {1: 6, 2: 10, 3: 16}[d]
+    a = r.randint(2, hi)
+    c = a + r.randint(1, hi)
+    if kind == "cost":
+        u, item = r.randint(8, 30 * d + 20), r.choice(ITEMS)
+        return mk(k, d, f"If {a} kg of {item} costs {peso(a * u)}, how much do {c} kg cost?", c * u, [(a * u + (c - a), "The extra kilograms were added to the price instead of priced."), (a * u * c, "The price was multiplied by the weight."), ((c - a) * u, "Only the extra kilograms were priced.")], f"One kilogram costs {peso(u)}, so {c} kg cost {c} × {u}.", show=peso)
+    if kind == "distance":
+        u = r.randint(6, 12 + 4 * d)
+        return mk(k, d, f"A jeepney travels {a * u} km on {a} liters of diesel. How far can it go on {c} liters at the same rate?", c * u, [(a * u + (c - a), "The extra liters were added to the distance."), (a * u * c, "The distance was multiplied by the liters."), ((c - a) * u, "Only the extra liters were counted.")], f"It travels {u} km per liter, so {c} × {u} km.")
+    if kind == "output":
+        u = r.randint(12, 30 + 15 * d)
+        return mk(k, d, f"A machine makes {a * u} bottles in {a} minutes. How many bottles can it make in {c} minutes at the same rate?", c * u, [(a * u + (c - a), "The extra minutes were added to the bottles."), (a * u * c, "The total was multiplied by the minutes."), ((c - a) * u, "Only the extra minutes were counted.")], f"It makes {u} bottles per minute, so {c} × {u} bottles.")
+    if kind == "reverse":
+        u = r.randint(8, 25 * d + 20)
+        return mk(k, d, f"{a} notebooks cost {peso(a * u)}. How many notebooks can be bought for {peso(c * u)} at the same price?", c, [(c - a, "The two quantities were subtracted."), (a * c, "The numbers were multiplied."), (c * u, "That is the amount of money, not the number of notebooks.")], f"One notebook costs {peso(u)}, so {peso(c * u)} buys {c}.")
+    per, w1, h1 = r.randint(2, 9), r.randint(2, 8), r.randint(2, 8)
+    w2, h2 = r.choice([x for x in range(2, 12) if x != w1]), r.choice([x for x in range(2, 12) if x != h1])
+    return mk(k, d, f"{w1} workers pack {per * w1 * h1} boxes in {h1} hours. At the same rate per worker, how many boxes can {w2} workers pack in {h2} hours?", per * w2 * h2,
+              [(per * w1 * h1 * w2 // w1, "The change in hours was ignored."), (per * w1 * h1 * h2 // h1, "The change in workers was ignored."), (per * w1 * h1 + per * (w2 * h2 - w1 * h1), "Only one worker-hour rate was used; scale both workers and hours.")],
+              f"Each worker packs {per} boxes per hour, so {w2} × {h2} × {per} boxes.")
+
+
+def _inverse(r, d, k):
+    kind = r.choice({1: ["workers", "pumps"], 2: ["workers", "pumps", "supply", "speed"], 3: ["supply", "speed", "leave"]}[d])
+    if kind == "leave":
+        for _ in range(200):
+            w, y = r.randint(6, 20), r.randint(1, 5)
+            total, x = r.randint(8, 24), r.randint(2, 6)
+            rest = w * (total - x)
+            if y < w and x < total and rest % (w - y) == 0:
+                t = rest // (w - y)
+                return mk(k, d, f"{w} workers can finish a job in {total} days. After {x} days, {y} of them leave. In how many more days do the remaining workers finish the job?", t,
+                          [(total - x, "The workers who left were ignored."), (t + y, "The workers who left were added to the days."), (t - 1, "One day too few.")],
+                          f"The whole job is {w} × {total} worker-days. After {x} days {w * (total - x)} worker-days remain, shared by {w - y} workers: {t} days.")
+        raise GenerationError("no values")
+    if kind == "speed":
+        v1, t1, v2, t2 = _inverse_pair(r, 20, 90, 2, 8)
+        return mk(k, d, f"A trip takes {t1} hours at {v1} km/h. How many hours would it take at {v2} km/h?", t2, [(Fraction(v2 * t1, v1), "Direct proportion was used."), (t1 + (v2 - v1), "The speeds were subtracted and added to the time."), (t1 * 2, "The time was simply doubled.")], f"Speed × time = distance stays constant: {v1} × {t1} = {v2} × {t2}.")
+    lo, hi = (3, 9) if d == 1 else (4, 14) if d == 2 else (6, 24)
+    a1, b1, a2, b2 = _inverse_pair(r, lo, hi, lo, hi + 6)
+    if kind == "workers":
+        stem, unit = f"{a1} workers finish a job in {b1} days. How many days would {a2} workers need, working at the same pace?", "days"
+    elif kind == "pumps":
+        stem = f"A tank is filled in {b1} hours by {a1} identical pumps. How many hours would {a2} of these pumps need?"
+    else:
+        stem = f"A food supply lasts {a1} people {b1} days. How many days would it last {a2} people eating at the same rate?"
+    wrongs = [(Fraction(a2 * b1, a1), "Direct proportion was used."), (b1 + (a2 - a1), "The change in the first quantity was added to the second."), (b1 * 2, "The time was doubled without checking the change.")]
+    wrongs = [w for w in wrongs if w[0] > 0]
+    return mk(k, d, stem, b2, wrongs, f"The product stays constant: {a1} × {b1} = {a2} × {b2}.")
+
+
+def _unit_rate(r, d, k):
+    kind = r.choice({1: ["price", "speed", "pay"], 2: ["price", "speed", "pay", "better"], 3: ["better", "grams", "speed"]}[d])
+    n = r.randint(3, 8 + 4 * d)
+    u = r.randint(5, 20 * d + 10)
+    if kind == "price":
+        item = r.choice(["notebooks", "pencils", "eggs", "pieces of candy", "ballpens"])
+        return mk(k, d, f"{n} {item} cost {peso(n * u)}. How much does one cost?", u, [(n * u * n, "The total was multiplied by the quantity."), (n * u + n, "The quantity was added to the total."), (Fraction(u, 2), "Only half of the unit price.")], "Unit rate = total ÷ quantity.", show=peso)
+    if kind == "pay":
+        return mk(k, d, f"A worker earns {peso(n * u)} for {n} hours of work. How much is the pay for one hour?", u, [(n * u * n, "The total was multiplied by the hours."), (n * u - n, "The hours were subtracted from the total."), (u * 2, "Double the hourly pay.")], "Pay per hour = total ÷ hours.", show=peso)
+    if kind == "speed":
+        v = r.randint(30, 60 + 20 * d)
+        return mk(k, d, f"A bus travels {n * v} km in {n} hours at a steady speed. What is its speed in km per hour?", v, [(n * v * n, "The distance was multiplied by the time."), (Fraction(n, v * n), "The division was inverted (time ÷ distance)."), (v + n, "The time was added to the speed.")], "Speed = distance ÷ time.")
+    if kind == "grams":
+        price = 4 * r.randint(6, 20 + 5 * d)
+        g = r.choice([250, 500, 750, 1500, 2500])
+        ans = Fraction(price * g, 1000)
+        return mk(k, d, f"Sugar costs {peso(price)} per kilogram. How much do {g} grams cost?", ans, [(price * g, "The grams were not converted to kilograms."), (Fraction(price, g), "The price was divided by the grams."), (Fraction(price * g, 100), "Divided by 100 instead of 1,000 grams per kilogram.")], f"{g} g = {g}/1000 kg, so the cost is {price} × {g}/1000.", show=peso)
+    q1, q2 = r.randint(2, 6), r.randint(7, 14)
+    for _ in range(100):
+        p1, p2 = r.randint(20, 120), r.randint(40, 240)
+        if Fraction(p1, q1) != Fraction(p2, q2):
+            break
+    ua, ub = Fraction(p1, q1), Fraction(p2, q2)
+    a_wins = ua < ub
+    pick = "Pack A" if a_wins else "Pack B"
+    cheap = float(min(ua, ub))
+    dear = float(max(ua, ub))
+    return mk(k, d, f"Pack A has {q1} pieces for {peso(p1)}. Pack B has {q2} pieces for {peso(p2)}. Which pack costs less per piece?", pick,
+              [("Pack B" if a_wins else "Pack A", f"This pack costs about ₱{dear:.2f} per piece, which is more."), ("Both cost the same per piece", "The unit prices are different."), ("It cannot be decided without more information", "Dividing each price by its quantity decides it.")],
+              f"Pack A is about ₱{float(ua):.2f} per piece and Pack B about ₱{float(ub):.2f}, so {pick} is cheaper (₱{cheap:.2f} per piece).", show=str)
 
 
 @fam(Q, "Sharing quantities proportionally", concept="Sharing in a ratio", tip="Total ÷ sum of parts = value of one part.")
@@ -377,12 +513,54 @@ def primes(r, d, k):
 @fam(O, "Exponents", "Square roots", concept="Exponents and roots", tip="Same base: add exponents when multiplying. √n² = n.")
 def powers(r, d, k):
     if k.endswith("Square roots"):
-        n = r.randint(3, 10 + 12 * d)
-        return mk(k, d, f"√{n * n} = ?", n, [(n * 2, "Doubled instead of rooting."), (n * n // 2, "Halved instead of rooting."), (n + 1, "Off by one.")], f"{n} × {n} = {n * n}.")
-    b, m, n = r.randint(2, 5), r.randint(2, 5), r.randint(2, 4)
-    if r.random() < 0.5:
-        return mk(k, d, f"{b}^{m} × {b}^{n} = {b}^?", m + n, [(m * n, "Exponents were multiplied."), (m - n if m > n else m + n + 1, "Exponents were subtracted."), (m + n + 1, "Off by one.")], "Same base: add the exponents.")
-    return mk(k, d, f"{b}^{m} = ?", b ** m, [(b * m, "Multiplied the base by the exponent."), (b ** (m - 1), "One factor of the base is missing."), (b ** (m + 1), "One extra factor of the base.")], f"Multiply {b} by itself {m} times.")
+        return _sqrt(r, d, k)
+    return _exponent(r, d, k)
+
+
+def _sqrt(r, d, k):
+    kind = r.choice({1: ["plain", "plain", "word"], 2: ["plain", "word", "sum"], 3: ["sum", "product", "difference", "word"]}[d])
+    hi = {1: 12, 2: 30, 3: 25}[d]
+    n = r.randint(3 if d == 1 else 11, hi)
+    if kind == "plain":
+        return mk(k, d, r.choice([f"√{n * n} = ?", f"What is the square root of {n * n}?"]), n, [(n * 2, "Doubled instead of rooting."), (n * n // 2, "Halved instead of rooting."), (n + 1, "Off by one.")], f"{n} × {n} = {n * n}.")
+    if kind == "word":
+        return mk(k, d, f"A square lot has an area of {n * n} square meters. How long is one side?", n, [(n * 4, "That is the perimeter."), (n * n // 2, "The area was halved."), (n * n, "That is the area, not the side.")], f"Side = √{n * n} = {n}.")
+    m = r.randint(2, 15)
+    if m == n:
+        m += 1
+    if kind == "sum":
+        return mk(k, d, f"√{n * n} + √{m * m} = ?", n + m, [(math.isqrt((n + m) ** 2 + 1) if False else n * n + m * m, "The squares were added without rooting."), (n * m, "The roots were multiplied."), (math.isqrt(n * n + m * m) if math.isqrt(n * n + m * m) ** 2 == n * n + m * m else n + m + 1, "The numbers were added under one root.")], f"{n} + {m} = {n + m}.")
+    if kind == "difference":
+        a, b = max(n, m), min(n, m)
+        return mk(k, d, f"√{a * a} − √{b * b} = ?", a - b, [(math.isqrt(a * a - b * b) if math.isqrt(a * a - b * b) ** 2 == a * a - b * b else a + b, "The numbers were subtracted under one root."), (a * a - b * b, "The squares were subtracted without rooting."), (a + b, "The roots were added.")], f"{a} − {b} = {a - b}.")
+    return mk(k, d, f"√({n * n} × {m * m}) = ?", n * m, [(n + m, "The roots were added."), (n * n * m * m, "The product was not rooted."), (n * m * 2, "The root was doubled.")], f"√({n * n} × {m * m}) = √{n * n} × √{m * m} = {n} × {m}.")
+
+
+def _exponent(r, d, k):
+    kind = r.choice({1: ["value", "product"], 2: ["product", "quotient", "power", "zero", "value"], 3: ["negative", "combined", "quotient", "power", "value"]}[d])
+    b = r.randint(2, 5 if d < 3 else 9)
+    if kind == "value":
+        m = r.randint(2, 4 if b > 3 else 5)
+        return mk(k, d, f"{b}^{m} = ?", b ** m, [(b * m, "The base was multiplied by the exponent."), (b ** (m - 1), "One factor of the base is missing."), (b ** (m + 1), "One extra factor of the base.")], f"Multiply {b} by itself {m} times.")
+    m, n = r.randint(2, 7 + 3 * d), r.randint(2, 6)
+    if kind == "product":
+        return mk(k, d, f"{b}^{m} × {b}^{n} = {b}^?", m + n, [(m * n, "The exponents were multiplied."), (abs(m - n), "The exponents were subtracted."), (m + n + 1, "Off by one.")], "Same base: add the exponents.")
+    if kind == "quotient":
+        m, n = max(m, n) + 1, min(m, n)
+        return mk(k, d, f"{b}^{m} ÷ {b}^{n} = {b}^?", m - n, [(m + n, "The exponents were added."), (m * n, "The exponents were multiplied."), (m - n + 1, "Off by one.")], "Same base: subtract the exponents.")
+    if kind == "power":
+        n = r.randint(2, 4)
+        return mk(k, d, f"({b}^{m})^{n} = {b}^?", m * n, [(m + n, "The exponents were added."), (m ** n, "The first exponent was raised to the second."), (m * n + 1, "Off by one.")], "A power of a power: multiply the exponents.")
+    if kind == "zero":
+        return mk(k, d, f"{b}^0 = ?", 1, [(0, "Any number to the power 0 is 1, not 0."), (b, "The exponent 0 does not leave the base unchanged."), (b * b, "The exponent was treated as 2.")], "Any non-zero number to the power 0 equals 1.")
+    if kind == "negative":
+        e = r.randint(1, 3)
+        b = r.randint(2, 6)
+        return mk(k, d, f"{b}^−{e} = ?", Fraction(1, b ** e), [(-(b ** e), "A negative exponent does not make the answer negative."), (Fraction(1, b * e), "The base was multiplied by the exponent."), (b ** e, "The negative exponent was ignored; it means the reciprocal.")], f"{b}^−{e} = 1 ÷ {b}^{e} = 1/{b ** e}.")
+    b = r.choice([2, 3])
+    m, n = r.randint(2, 4), r.randint(2, 3)
+    p = r.randint(1, m * n - 1)
+    return mk(k, d, f"Evaluate ({b}^{m})^{n} ÷ {b}^{p}.", b ** (m * n - p), [(b ** (m + n - p) if m + n > p else b ** (m * n + p), "The first exponents were added instead of multiplied."), (b ** (m * n + p), "The exponents were added instead of subtracted."), (b ** (m * n) // p, "The power was divided by the exponent.")], f"({b}^{m})^{n} = {b}^{m * n}; dividing by {b}^{p} leaves {b}^{m * n - p} = {b ** (m * n - p)}.")
 
 
 @fam(O, "Signed-number operations", concept="Signed numbers", tip="Like signs multiply to positive; unlike signs to negative.")

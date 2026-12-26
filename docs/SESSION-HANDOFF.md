@@ -14,7 +14,7 @@ No application code was changed in this task.
 Before it: all 81 Verbal leaves got generators (A1 tables, A2/A3/A4 grammar, A5 paragraphs, A6 passages).
 
 ## Current task
-Owner's order (2026-12-26): finish the Analytical category (C) before more General Information (D). Done so far: C3 figure problems (10 leaves, 2026-12-26). In progress: none. Left in C: C1 analogies (12 leaves, TODO T6), C4 critical reasoning (8) and C5 inference (9) (17 leaves at 3 stored questions each), thin spots in C2 (low variety: contrapositive, converse and inverse, modus ponens, modus tollens; difficulty has little effect).
+Owner's order (2026-12-26): finish the Analytical category (C) before more General Information (D). Done so far: B Numerical completed (85 of 85 leaves generated, no audit flags) and C3 figure problems (10 leaves), both 2026-12-26. In progress: none. Left in C: C1 analogies (12 leaves, TODO T6), C4 critical reasoning (8) and C5 inference (9) (17 leaves at 3 stored questions each), thin spots in C2 (low variety: contrapositive, converse and inverse, modus ponens, modus tollens; difficulty has little effect).
 
 ## Next concrete action
 Write C1 analogies: a table of word pairs per relationship (synonym, antonym, part-whole, function, cause-effect, tool-user, category-example, degree, worker-workplace, characteristic, sequence), a generator that builds "A : B :: C : ?" with distractors taken from other relationships, and tests that recompute each answer from the table. Then C4/C5 (rule-based syllogisms and conditionals for C5, hand-written arguments with a verified answer key for C4), then the C2 variety fixes. D1 Government structure (RA 7160) and D2 to D4 wait until C is done (`d1_government_structure.py`; RA 7160 fetched only up to Sec. 89).

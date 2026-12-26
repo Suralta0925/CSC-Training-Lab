@@ -130,12 +130,12 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `B1/Fundamental operations/Multiplication` | generated+legacy | `numerical.arithmetic.multiplication` | 0/0/0 | 5/5/5 | 296 (99/99/99) | - |
 | `B1/Fundamental operations/Division` | generated+legacy | `numerical.arithmetic.division` | 0/0/0 | 5/5/5 | 282 (93/98/99) | - |
 | `B1/Fundamental operations/Order of operations (PEMDAS)` | generated+legacy | `numerical.arithmetic.pemdas` | 0/0/0 | 5/5/5 | 295 (99/99/100) | - |
-| `B1/Number systems/Natural numbers` | legacy | - | 0/0/0 | 3/0/0 | - | only 3 stored questions; no stored question at difficulty [2, 3] |
-| `B1/Number systems/Whole numbers` | legacy | - | 0/0/0 | 3/0/0 | - | only 3 stored questions; no stored question at difficulty [2, 3] |
-| `B1/Number systems/Integers` | legacy | - | 0/0/0 | 3/0/0 | - | only 3 stored questions; no stored question at difficulty [2, 3] |
-| `B1/Number systems/Rational numbers` | legacy | - | 0/0/0 | 3/0/0 | - | only 3 stored questions; no stored question at difficulty [2, 3] |
-| `B1/Number systems/Irrational numbers` | legacy | - | 0/0/0 | 3/0/0 | - | only 3 stored questions; no stored question at difficulty [2, 3] |
-| `B1/Number systems/Real numbers` | legacy | - | 0/0/0 | 3/0/0 | - | only 3 stored questions; no stored question at difficulty [2, 3] |
+| `B1/Number systems/Natural numbers` | generated+legacy | `numerical.number_systems.natural_members`<br>`numerical.number_systems.natural_counting` | 0/0/0 | 3/0/0 | 262 (94/91/82) | - |
+| `B1/Number systems/Whole numbers` | generated+legacy | `numerical.number_systems.whole_members` | 0/0/0 | 3/0/0 | 239 (81/84/85) | - |
+| `B1/Number systems/Integers` | generated+legacy | `numerical.number_systems.integer_members`<br>`numerical.number_systems.integer_order` | 0/0/0 | 3/0/0 | 242 (83/91/78) | - |
+| `B1/Number systems/Rational numbers` | generated+legacy | `numerical.number_systems.rational_members`<br>`numerical.number_systems.rational_between` | 0/0/0 | 3/0/0 | 255 (94/93/93) | - |
+| `B1/Number systems/Irrational numbers` | generated+legacy | `numerical.number_systems.irrational_members`<br>`numerical.number_systems.irrational_facts` | 0/0/0 | 3/0/0 | 253 (86/90/98) | - |
+| `B1/Number systems/Real numbers` | generated+legacy | `numerical.number_systems.real_members`<br>`numerical.number_systems.real_classify` | 0/0/0 | 3/0/0 | 282 (88/98/100) | - |
 | `B1/Fractions/Proper fractions` | generated+legacy | `numerical.arithmetic.forms` ×3 | 0/0/0 | 5/5/4 | 220 (91/85/91) | - |
 | `B1/Fractions/Improper fractions` | generated+legacy | `numerical.arithmetic.forms` ×3 | 0/0/0 | 5/5/4 | 250 (84/91/96) | - |
 | `B1/Fractions/Mixed numbers` | generated+legacy | `numerical.arithmetic.forms` ×3 | 0/0/0 | 5/5/5 | 260 (84/94/98) | - |
@@ -144,11 +144,11 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `B1/Fractions/Comparing fractions` | generated+legacy | `numerical.arithmetic.compare` | 0/0/0 | 5/5/5 | 250 (87/96/96) | - |
 | `B1/Fractions/Addition and subtraction of fractions` | generated+legacy | `numerical.arithmetic.fadd` | 0/0/0 | 3/5/5 | 260 (88/94/99) | - |
 | `B1/Fractions/Multiplication and division of fractions` | generated+legacy | `numerical.arithmetic.fmul` | 0/0/0 | 5/5/5 | 269 (90/95/99) | - |
-| `B1/Fractions/Converting fractions to decimals` | generated+legacy | `numerical.arithmetic.f2d` | 0/0/0 | 5/5/5 | 58 (43/40/45) | difficulty barely changes the questions |
+| `B1/Fractions/Converting fractions to decimals` | generated+legacy | `numerical.arithmetic.f2d` | 0/0/0 | 5/5/5 | 177 (29/79/98) | - |
 | `B1/Decimals/Decimal place values` | generated+legacy | `numerical.arithmetic.place_value` | 0/0/0 | 4/4/5 | 299 (99/100/100) | - |
 | `B1/Decimals/Decimal operations` | generated+legacy | `numerical.arithmetic.decops` | 0/0/0 | 5/5/5 | 300 (100/100/100) | - |
 | `B1/Decimals/Rounding` | generated+legacy | `numerical.arithmetic.rounding` | 0/0/0 | 5/5/5 | 300 (100/100/100) | - |
-| `B1/Decimals/Decimal-to-fraction conversion` | generated+legacy | `numerical.arithmetic.d2f` ×2 | 0/0/0 | 5/5/5 | 38 (28/25/28) | low variety (38 distinct in 300 draws); difficulty barely changes the questions |
+| `B1/Decimals/Decimal-to-fraction conversion` | generated+legacy | `numerical.arithmetic.d2f` ×2 | 0/0/0 | 5/5/5 | 168 (9/60/99) | - |
 | `B1/Decimals/Comparing decimal values` | generated+legacy | `numerical.arithmetic.d2f` ×2 | 0/0/0 | 4/4/5 | 300 (100/100/100) | - |
 | `B1/Percentages/Percentage, base, and rate` | generated+legacy | `numerical.arithmetic.pct_of` | 0/0/0 | 5/5/5 | 288 (98/99/100) | - |
 | `B1/Percentages/Percentage increase and decrease` | generated+legacy | `numerical.arithmetic.pct_change` | 0/0/0 | 5/5/5 | 281 (95/97/97) | - |
@@ -160,17 +160,17 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `B1/Percentages/Simple interest` | generated+legacy | `numerical.arithmetic.pct_apply` ×3 | 0/0/0 | 5/5/5 | 281 (95/96/99) | - |
 | `B1/Ratio and proportion/Simplifying ratios` | generated+legacy | `numerical.arithmetic.ratio` ×2 | 0/0/0 | 4/5/3 | 175 (68/65/79) | - |
 | `B1/Ratio and proportion/Equivalent ratios` | generated+legacy | `numerical.arithmetic.ratio` ×2 | 0/0/0 | 4/5/5 | 167 (67/64/70) | - |
-| `B1/Ratio and proportion/Direct proportion` | generated+legacy | `numerical.arithmetic.proportion` ×3 | 0/0/0 | 5/5/5 | 226 (94/89/92) | - |
-| `B1/Ratio and proportion/Inverse proportion` | generated+legacy | `numerical.arithmetic.proportion` ×3 | 0/0/0 | 4/5/5 | 32 (32/30/29) | low variety (32 distinct in 300 draws); difficulty barely changes the questions |
+| `B1/Ratio and proportion/Direct proportion` | generated+legacy | `numerical.arithmetic.proportion` ×3 | 0/0/0 | 5/5/5 | 298 (100/100/100) | - |
+| `B1/Ratio and proportion/Inverse proportion` | generated+legacy | `numerical.arithmetic.proportion` ×3 | 0/0/0 | 4/5/5 | 283 (91/98/99) | - |
 | `B1/Ratio and proportion/Sharing quantities proportionally` | generated+legacy | `numerical.arithmetic.share` | 0/0/0 | 5/4/3 | 273 (94/100/98) | - |
-| `B1/Ratio and proportion/Unit rates` | generated+legacy | `numerical.arithmetic.proportion` ×3 | 0/0/0 | 5/5/5 | 64 (48/51/50) | difficulty barely changes the questions |
+| `B1/Ratio and proportion/Unit rates` | generated+legacy | `numerical.arithmetic.proportion` ×3 | 0/0/0 | 5/5/5 | 283 (95/100/90) | - |
 | `B1/Other arithmetic concepts/Factors and multiples` | generated+legacy | `numerical.arithmetic.gcdlcm` ×3 | 0/0/0 | 5/4/5 | 125 (45/67/72) | - |
 | `B1/Other arithmetic concepts/Prime and composite numbers` | generated+legacy | `numerical.arithmetic.primes` ×2 | 0/0/0 | 4/3/3 | 299 (100/99/100) | - |
 | `B1/Other arithmetic concepts/Divisibility rules` | generated+legacy | `numerical.arithmetic.primes` ×2 | 0/0/0 | 5/5/5 | 299 (100/100/100) | - |
 | `B1/Other arithmetic concepts/Greatest common divisor (GCD)` | generated+legacy | `numerical.arithmetic.gcdlcm` ×3 | 0/0/0 | 3/3/4 | 206 (79/87/92) | - |
 | `B1/Other arithmetic concepts/Least common multiple (LCM)` | generated+legacy | `numerical.arithmetic.gcdlcm` ×3 | 0/0/0 | 5/4/3 | 206 (79/87/92) | - |
-| `B1/Other arithmetic concepts/Exponents` | generated+legacy | `numerical.arithmetic.powers` ×2 | 0/0/0 | 5/3/4 | 63 (47/43/49) | difficulty barely changes the questions |
-| `B1/Other arithmetic concepts/Square roots` | generated+legacy | `numerical.arithmetic.powers` ×2 | 0/0/0 | 4/5/5 | 43 (20/31/39) | - |
+| `B1/Other arithmetic concepts/Exponents` | generated+legacy | `numerical.arithmetic.powers` ×2 | 0/0/0 | 5/3/4 | 179 (62/64/79) | - |
+| `B1/Other arithmetic concepts/Square roots` | generated+legacy | `numerical.arithmetic.powers` ×2 | 0/0/0 | 4/5/5 | 162 (28/71/76) | - |
 | `B1/Other arithmetic concepts/Signed-number operations` | generated+legacy | `numerical.arithmetic.signed` | 0/0/0 | 5/5/5 | 270 (85/95/99) | - |
 
 ### B2 Number Sequences
@@ -186,9 +186,9 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `B2/Difference patterns` | generated+legacy | `numerical.sequences.difference_q` | 0/0/0 | 4/5/5 | 266 (84/99/97) | - |
 | `B2/Second-difference patterns` | generated+legacy | `numerical.sequences.quadratic` ×2 | 0/0/0 | 5/5/5 | 127 (77/73/72) | - |
 | `B2/Multiplication and division patterns` | generated+legacy | `numerical.sequences.mult_div` | 0/0/0 | 5/4/1 | 75 (35/55/51) | - |
-| `B2/Combined operations` | generated+legacy | `numerical.sequences.recursive` ×3 | 0/0/0 | 5/3/4 | 40 (34/35/37) | difficulty barely changes the questions |
-| `B2/Square and cube number patterns` | generated+legacy | `numerical.sequences.quadratic` ×2 | 0/0/0 | 3/5/3 | 29 (14/21/26) | low variety (29 distinct in 300 draws) |
-| `B2/Fibonacci-type sequences` | generated+legacy | `numerical.sequences.recursive` ×3 | 0/0/0 | 5/5/2 | 24 (24/24/23) | low variety (24 distinct in 300 draws); difficulty barely changes the questions |
+| `B2/Combined operations` | generated+legacy | `numerical.sequences.recursive` ×3 | 0/0/0 | 5/3/4 | 259 (77/95/100) | - |
+| `B2/Square and cube number patterns` | generated+legacy | `numerical.sequences.quadratic` ×2 | 0/0/0 | 3/5/3 | 126 (13/64/80) | - |
+| `B2/Fibonacci-type sequences` | generated+legacy | `numerical.sequences.recursive` ×3 | 0/0/0 | 5/5/2 | 252 (72/94/99) | - |
 
 ### B3 Mathematical Word Problems
 
@@ -276,7 +276,7 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
 | `C3/Shape sequences` | generated+legacy | `analytical.figures.shape_seq` | 0/0/0 | 3/2/3 | 118 (46/40/56) | - |
-| `C3/Pattern recognition` | generated+legacy | `analytical.figures.pat_interleaved`<br>`analytical.figures.pat_middle`<br>`analytical.figures.pat_breaker` | 0/0/0 | 5/4/4 | 154 (62/63/64) | - |
+| `C3/Pattern recognition` | generated+legacy | `analytical.figures.pat_interleaved`<br>`analytical.figures.pat_middle`<br>`analytical.figures.pat_breaker` | 0/0/0 | 5/4/4 | 129 (60/57/59) | - |
 | `C3/Missing figures` | generated+legacy | `analytical.figures.grid_latin`<br>`analytical.figures.grid_sum`<br>`analytical.figures.grid_counts` | 0/0/0 | 3/5/2 | 226 (90/86/89) | - |
 | `C3/Figure classification` | generated+legacy | `analytical.figures.cls_odd`<br>`analytical.figures.cls_group` | 0/0/0 | 3/1/1 | 300 (100/100/100) | - |
 | `C3/Figure analogy` | generated+legacy | `analytical.figures.fig_analogy` | 0/0/0 | 4/5/3 | 254 (99/85/86) | - |

@@ -2,6 +2,8 @@
 import ast
 import json
 import operator
+import re
+from decimal import ROUND_HALF_UP, Decimal
 from fractions import Fraction
 
 import pytest
@@ -37,7 +39,7 @@ def db(engine):
 
 
 def test_there_are_lessons_and_ids_are_unique():
-    assert len(ALL) >= 4
+    assert len(ALL) >= 12
     ids = [x["id"] for x in ALL]
     assert len(ids) == len(set(ids))
 
@@ -61,23 +63,44 @@ def test_each_leaf_has_at_most_one_lesson():
     assert len(seen) == len(set(seen))
 
 
+NUM = re.compile(r"\d+(?:\.\d+)? \d+/\d+|\d+(?:\.\d+)?/\d+(?:\.\d+)?|\d+(?:\.\d+)?")
+
+
+def numbers_in(answer: str) -> set[Fraction]:
+    """Every number written in a printed answer: 1,800, 0.375, 3/5, 2 2/5 (mixed), 25%."""
+    out = set()
+    for tok in NUM.findall(answer.replace(",", "")):
+        if " " in tok:
+            whole, frac = tok.split(" ")
+            out.add(Fraction(whole) + calc(frac))
+        else:
+            out.add(calc(tok))
+    return out
+
+
 @pytest.mark.parametrize("lesson", ALL, ids=lambda x: x["id"])
 def test_every_worked_example_and_exercise_is_recomputed(lesson):
+    n = 0
     for item in lesson["examples"] + lesson["exercises"]:
         if "check" in item:
+            n += 1
             assert calc(item["check"]) == calc(item["expect"]), f"{item['problem']}: {item['check']} != {item['expect']}"
-    # the printed answer must contain the checked number
-    for item in lesson["examples"] + lesson["exercises"]:
-        if "expect" in item:
-            digits = item["answer"].replace(",", "")
-            assert any(tok.strip("%") == item["expect"] for tok in digits.replace(";", " ").split()) or item["expect"] in digits, item["problem"]
+            # the answer printed to the student must contain the value that was recomputed
+            assert calc(item["expect"]) in numbers_in(item["answer"]), f"{item['problem']}: answer {item['answer']!r} lacks {item['expect']}"
+        if "round" in item:
+            n += 1
+            value, places, expect = item["round"]
+            got = Decimal(value).quantize(Decimal(1).scaleb(-places), rounding=ROUND_HALF_UP)
+            assert got == Decimal(expect), f"{item['problem']}: rounds to {got}"
+            assert Fraction(expect) in numbers_in(item["answer"]), f"{item['problem']}: answer lacks {expect}"
+    assert n >= len(lesson["examples"]), "every worked example needs a recomputed check"
 
 
 def test_examples_state_numbers_the_steps_use():
-    """Each worked example has at least two steps with an intermediate calculation (contains = or ×/÷)."""
+    """Each worked example has at least two steps with an intermediate calculation (contains an operator, comparison or rounding sign)."""
     for lesson in ALL:
         for e in lesson["examples"]:
-            assert any(c in "".join(e["steps"]) for c in "=×÷"), e["problem"]
+            assert any(c in "".join(e["steps"]) for c in "=×÷+−<>≈"), e["problem"]
 
 
 def test_lookup_by_any_covered_leaf():

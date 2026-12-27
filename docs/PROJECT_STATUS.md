@@ -27,11 +27,11 @@ All open items in [TODO.md](TODO.md) (T3 D-content, T3b, T4, T5, T8-T10, L1-L4) 
 
 ## Phase 1 status
 - Done: `?` button on every category (subject page rows, category page), side panel with the full lesson layout, "Learn and search" in the navigation, offline search by name, alias, keyword and formula, honest "no lesson yet" state, prerequisites and related links that open other lessons.
-- Content written: 4 Numerical lessons (Percentage base and rate; change; discounts, markup, commission and tax; simple interest). Covers 10 of 473 leaves. Status `authored`: arithmetic is recomputed by tests, wording has not been reviewed by a teacher.
-- Missing content (not invented): lessons for the other 463 leaves. Priority order: rest of B1 (fractions, decimals, ratio, other arithmetic: 37 leaves), B2 sequences (12), B3 word problems (24 remaining), then Verbal grammar (A2 to A4) and vocabulary through Phase 2/3, then Analytical, then General Information.
+- Content written: 12 Numerical lessons (Percentages 4, Fractions 5, Decimals 3). Covers 24 of 473 leaves. Status `authored`: arithmetic is recomputed by tests, wording has not been reviewed by a teacher.
+- Missing content (not invented): lessons for the other 449 leaves. Priority order: rest of B1 (fundamental operations, number systems, ratio and proportion, other arithmetic: 33 leaves), B2 sequences (12), B3 word problems (24 remaining), then Verbal grammar (A2 to A4) and vocabulary through Phase 2/3, then Analytical, then General Information.
 
 ## Next exact action
-Write the next Numerical lesson batch (B1 Fractions and Decimals), following `resources/lessons/b1_percentages.json` (every example needs `check` and `expect` so the test recomputes it). Then B1 ratio and other arithmetic, B2, B3. Interleave Phase 3 (sentence-correction feedback) when lesson writing needs a pause.
+Write the next Numerical lesson batch (B1 ratio and proportion, then other arithmetic, fundamental operations, number systems), following `resources/lessons/b1_percentages.json` (every example needs `check` and `expect` so the test recomputes it). Then B1 ratio and other arithmetic, B2, B3. Interleave Phase 3 (sentence-correction feedback) when lesson writing needs a pause.
 
 ## Files created or modified (Phase 1 first slice)
 `backend/app/services/lessons.py`, `backend/app/resources/lessons/b1_percentages.json`, `backend/app/api/routes/catalog.py`, `backend/tests/test_lessons.py`, `frontend/src/components/Lesson.tsx` and `.test.tsx`, `layouts/Shell.tsx`, `pages/subjects/*`, `services/api.ts`, `types/api.ts`, `style.css`.

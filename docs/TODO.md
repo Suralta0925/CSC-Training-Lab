@@ -29,7 +29,7 @@ None open. (T1 per-leaf statistics and T2 overlapping leaves are done: see CHANG
 - **L4. WordNet distractor quality** (loose distractors are documented, not fixed).
 
 ## Overhaul backlog (owner brief of 2026-12-27; see PROJECT_STATUS.md)
-- **P1c. Write lessons for the remaining 463 leaves**, in the order listed in PROJECT_STATUS.md. A lesson is not complete without `check`/`expect` on numeric examples. A second person should review the `authored` lessons.
+- **P1c. Write lessons for the remaining 449 leaves**, in the order listed in PROJECT_STATUS.md. A lesson is not complete without `check`/`expect` on numeric examples. A second person should review the `authored` lessons.
 - **P2. Vocabulary etymology** (needs an offline dataset and a licence check first).
 - **P3. Sentence-correction feedback** (rule, corrected sentence, second example, "why your answer is wrong").
 - **P4. UI redesign and gamification.**

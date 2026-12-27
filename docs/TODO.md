@@ -1,6 +1,6 @@
 # TODO
 
-Open work only. Completed items go to [CHANGELOG.md](CHANGELOG.md). Evidence for each item is in [LEAF-GENERATOR-AUDIT.md](LEAF-GENERATOR-AUDIT.md).
+Open work only. A ranked view with scores and a phased plan is in [TECH-DEBT.md](TECH-DEBT.md). Completed items go to [CHANGELOG.md](CHANGELOG.md). Evidence for each item is in [LEAF-GENERATOR-AUDIT.md](LEAF-GENERATOR-AUDIT.md).
 
 ## Critical
 None open. (T1 per-leaf statistics and T2 overlapping leaves are done: see CHANGELOG 2026-12-25.)

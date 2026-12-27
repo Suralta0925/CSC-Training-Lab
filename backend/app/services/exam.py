@@ -6,12 +6,11 @@ from sqlalchemy.orm import Session
 
 from app.generators.base import QuestionDraft
 from app.models import ExamSession, SessionQuestion, UserAnswer
+from app.repositories import examinations
 from app.repositories import exam as repo
 from app.schemas.exam import SessionCreate
 from app.services import progress, questions
 
-MOCK_DISTRIBUTION = {"A": 45, "B": 40, "C": 45, "D": 20}   # practice distribution (150 items)
-MOCK_MINUTES = 190
 GRACE_S = 5
 
 
@@ -21,13 +20,22 @@ class ExamError(Exception):
         self.status = status
 
 
+def mock_structure(db: Session) -> dict:
+    """Mock examination layout of the current examination: {items, minutes, distribution}."""
+    cur = examinations.current(db)
+    mock = ((cur.settings_json or {}).get("mock") if cur else None)
+    if not mock:
+        raise ExamError("This examination has no mock examination.", 409)
+    return mock
+
+
 def _select(db: Session, req: SessionCreate, rng: random.Random):
     cats = repo.categories(db)
     subj_by_id = {s.id: s.code for s in repo.subjects(db)}
     seen: set[str] = set()
     if req.mode == "mock":
         picked = []
-        for code, n in MOCK_DISTRIBUTION.items():
+        for code, n in mock_structure(db)["distribution"].items():
             picked += questions.spread(db, [c for c in cats if subj_by_id[c.subject_id] == code], n, None, rng, seen)
         return picked
     if req.mode == "mistakes":
@@ -66,7 +74,7 @@ def create(db: Session, req: SessionCreate, now: datetime | None = None) -> Exam
     seed = req.seed if req.seed is not None else random.SystemRandom().getrandbits(31)
     rng = random.Random(seed)
     picked = _select(db, req, rng)
-    minutes = MOCK_MINUTES if req.mode == "mock" else req.minutes
+    minutes = mock_structure(db)["minutes"] if req.mode == "mock" else req.minutes
     sess = ExamSession(mode=req.mode, label=req.label or req.mode.title(), seed=seed, started_at=now,
                        deadline_at=now + timedelta(minutes=minutes) if minutes else None, total=len(picked),
                        scope_json=req.model_dump(exclude={"seed"}))

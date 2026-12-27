@@ -1,0 +1,12 @@
+{
+  "manifest": {"pack_id": "csc_professional", "examination_key": "csc_professional", "version": "1", "schema_version": 1},
+  "examination": {
+    "name": "Civil Service Examination (Professional)",
+    "description": "Career Service Examination, Professional level.",
+    "exam_type": "certification",
+    "is_active": true,
+    "sort_order": 0,
+    "settings": {"mock": {"items": 150, "minutes": 190, "distribution": {"A": 45, "B": 40, "C": 45, "D": 20}}}
+  },
+  "prerequisites": []
+}

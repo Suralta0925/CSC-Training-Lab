@@ -9,7 +9,7 @@ In scope now: Civil Service Examination (Professional). **Future scope, not to b
 | # | Phase | Depends on | Size |
 |---|---|---|---|
 | 0 | Audit and roadmap | none | done |
-| 0.1 | Extensible architecture: `examinations`, subject scope, concept prerequisites, content-pack validator, hidden test exam | 0 | small, one migration |
+| 0.1 | Extensible architecture: `examinations`, subject scope, concept prerequisites, content-pack validator, hidden test exam | 0 | done 2026-12-27 |
 | 1 | Concept help panel: `concept_lessons` content, `?` icon on every leaf, offline search | 0.1 | large (content) |
 | 2 | Vocabulary etymology: licensed offline dataset, word panel, word families, roots and affixes | 0.1; licence check | medium |
 | 3 | Grammar feedback: structured rule, corrected sentence, second example, "your answer" line, for A2/A3 first | 0 | medium |

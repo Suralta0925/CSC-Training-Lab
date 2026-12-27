@@ -6,11 +6,12 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.generators.base import QuestionDraft
-from app.models import Question, QuestionCategory, QuestionOption, Subject
+from app.models import Question, QuestionCategory, QuestionOption
 from app.repositories import settings as settings_repo
+from app.services import content_pack
 
 SEED_DIR = Path(__file__).resolve().parents[1] / "resources" / "seed"
-SEED_VERSION = 3   # 2: adds the legacy generated pool; 3: adds curated_questions_d.json (General Information, built by scripts/build_curated_d.py)
+SEED_VERSION = 4   # 2: adds the legacy generated pool; 3: adds curated_questions_d.json (General Information, built by scripts/build_curated_d.py); 4: examinations and content packs
 
 
 def load_curated(file: str = "curated_questions.json", source: str = "curated") -> list[QuestionDraft]:
@@ -24,20 +25,11 @@ def load_curated(file: str = "curated_questions.json", source: str = "curated") 
 
 
 def seed(db: Session) -> dict:
-    added = {"subjects": 0, "categories": 0, "questions": 0}
-    subjects = {s.code: s for s in db.scalars(select(Subject))}
+    pack = json.loads((SEED_DIR / "csc_professional.json").read_text())
+    added = content_pack.install(db, pack, subjects=json.loads((SEED_DIR / "syllabus.json").read_text()))
+    added.pop("prerequisites")
+    added["questions"] = 0
     cats = {c.leaf_key: c for c in db.scalars(select(QuestionCategory))}
-    for s in json.loads((SEED_DIR / "syllabus.json").read_text()):
-        subj = subjects.get(s["code"])
-        if not subj:
-            subj = Subject(code=s["code"], name=s["name"], description=s["description"])
-            db.add(subj); db.flush(); subjects[s["code"]] = subj; added["subjects"] += 1
-        for leaf in s["leaves"]:
-            if leaf["key"] not in cats:
-                c = QuestionCategory(subject_id=subj.id, topic_code=leaf["topic_code"], topic_name=leaf["topic_name"],
-                                     group_name=leaf["group"], name=leaf["name"], leaf_key=leaf["key"])
-                db.add(c); cats[leaf["key"]] = c; added["categories"] += 1
-    db.flush()
     have = set(db.scalars(select(Question.content_hash)))
     for q in load_curated() + load_curated("curated_questions_d.json") + load_curated("legacy_generated_questions.json", "legacy"):
         h = q.content_hash()

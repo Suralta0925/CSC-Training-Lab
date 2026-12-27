@@ -4,12 +4,27 @@ from sqlalchemy.orm import Mapped, mapped_column, relationship
 from .base import Base
 
 
+class Examination(Base):
+    """An examination programme. `key` is the stable identifier; `is_active` controls whether students can see it."""
+    __tablename__ = "examinations"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    key: Mapped[str] = mapped_column(String(64), unique=True)
+    name: Mapped[str] = mapped_column(String(200))
+    description: Mapped[str] = mapped_column(Text, default="")
+    exam_type: Mapped[str] = mapped_column(String(40), default="certification")
+    content_version: Mapped[str] = mapped_column(String(32), default="0")
+    is_active: Mapped[bool] = mapped_column(Boolean, default=True)
+    sort_order: Mapped[int] = mapped_column(Integer, default=0)
+    settings_json: Mapped[dict | None] = mapped_column(JSON)
+
+
 class Subject(Base):
     __tablename__ = "subjects"
     id: Mapped[int] = mapped_column(primary_key=True)
     code: Mapped[str] = mapped_column(String(4), unique=True)
     name: Mapped[str] = mapped_column(String(100))
     description: Mapped[str] = mapped_column(Text, default="")
+    examination_id: Mapped[int | None] = mapped_column(ForeignKey("examinations.id"), index=True)
 
 
 class QuestionCategory(Base):
@@ -50,3 +65,10 @@ class QuestionOption(Base):
     text: Mapped[str] = mapped_column(Text)
     is_correct: Mapped[bool] = mapped_column(Boolean, default=False)
     explanation: Mapped[str] = mapped_column(Text, default="")
+
+
+class ConceptPrerequisite(Base):
+    """`prerequisite_id` should be understood before `concept_id` (many per concept, not a linear sequence)."""
+    __tablename__ = "concept_prerequisites"
+    concept_id: Mapped[int] = mapped_column(ForeignKey("question_categories.id"), primary_key=True)
+    prerequisite_id: Mapped[int] = mapped_column(ForeignKey("question_categories.id"), primary_key=True)

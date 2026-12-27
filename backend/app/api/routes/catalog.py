@@ -6,10 +6,20 @@ from sqlalchemy.orm import Session
 from app.database.session import get_session
 from app.generators import registry
 from app.repositories import exam as repo
+from app.repositories import examinations as exam_repo
 from app.services import analytics, progress
 
 router = APIRouter(prefix="/api")
 EXAM_DATE = date(2027, 3, 14)
+
+
+@router.get("/examinations")
+def examinations_list(db: Session = Depends(get_session)):
+    """Examinations students can see (active only)."""
+    cur = exam_repo.current(db)
+    return [{"key": e.key, "name": e.name, "description": e.description, "exam_type": e.exam_type,
+             "content_version": e.content_version, "current": cur is not None and e.id == cur.id,
+             "mock": (e.settings_json or {}).get("mock")} for e in exam_repo.active(db)]
 
 
 @router.get("/subjects")

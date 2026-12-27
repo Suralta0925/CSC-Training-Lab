@@ -248,7 +248,7 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `C2/Propositions/Statements and non-statements` | generated+curated | `analytical.logic.p_statement` | 1/1/1 | 0/0/0 | 300 (100/100/100) | - |
 | `C2/Propositions/True and false propositions` | generated+curated | `analytical.logic.p_truth` | 1/1/1 | 0/0/0 | 300 (100/100/100) | - |
 | `C2/Propositions/Simple propositions` | generated+curated | `analytical.logic.p_simple` | 1/1/1 | 0/0/0 | 299 (100/100/100) | - |
-| `C2/Propositions/Compound propositions` | generated+curated | `analytical.logic.p_compound` | 1/1/1 | 0/0/0 | 47 (38/40/41) | difficulty barely changes the questions |
+| `C2/Propositions/Compound propositions` | generated+curated | `analytical.logic.p_compound` | 1/1/1 | 0/0/0 | 231 (43/95/97) | - |
 | `C2/Logical connectives/AND (conjunction)` | generated+legacy | `analytical.logic.c_and` | 0/0/0 | 2/4/0 | 300 (100/100/100) | - |
 | `C2/Logical connectives/OR (disjunction)` | generated+legacy | `analytical.logic.c_or` | 0/0/0 | 3/3/1 | 300 (100/100/100) | - |
 | `C2/Logical connectives/NOT (negation)` | generated+legacy | `analytical.logic.c_not` | 0/0/0 | 2/1/0 | 240 (89/90/90) | - |
@@ -262,13 +262,13 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 | `C2/Logical equivalences/De Morgan's laws` | generated+curated | `analytical.logic.<lambda>` ×7 | 1/1/1 | 0/0/0 | 275 (97/96/97) | - |
 | `C2/Logical equivalences/Double negation` | generated+curated | `analytical.logic.v_double`<br>`analytical.logic.v_double_verbal` | 1/1/1 | 0/0/0 | 187 (78/77/71) | - |
 | `C2/Logical equivalences/Conditional equivalence` | generated+curated | `analytical.logic.<lambda>` ×7<br>`analytical.logic.v_cond_verbal` | 1/1/1 | 0/0/0 | 168 (66/72/67) | - |
-| `C2/Logical equivalences/Contrapositive` | generated+curated | `analytical.logic.v_contra` | 1/1/1 | 0/0/0 | 18 (18/18/17) | low variety (18 distinct in 300 draws); difficulty barely changes the questions |
-| `C2/Logical equivalences/Converse and inverse` | generated+curated | `analytical.logic.v_conv` | 1/1/1 | 0/0/0 | 36 (34/35/34) | low variety (36 distinct in 300 draws); difficulty barely changes the questions |
+| `C2/Logical equivalences/Contrapositive` | generated+curated | `analytical.logic.v_contra` | 1/1/1 | 0/0/0 | 185 (18/89/95) | - |
+| `C2/Logical equivalences/Converse and inverse` | generated+curated | `analytical.logic.v_conv` | 1/1/1 | 0/0/0 | 209 (34/92/99) | - |
 | `C2/Argument validity/Valid and invalid arguments` | generated+curated | `analytical.logic.a_valid` | 1/1/1 | 0/0/0 | 72 (49/54/57) | - |
 | `C2/Argument validity/Premises and conclusions` | generated+curated | `analytical.logic.a_pc` | 1/1/1 | 0/0/0 | 127 (70/70/71) | - |
-| `C2/Argument validity/Modus ponens` | generated+curated | `analytical.logic.a_mp` | 1/1/1 | 0/0/0 | 18 (18/18/17) | low variety (18 distinct in 300 draws); difficulty barely changes the questions |
-| `C2/Argument validity/Modus tollens` | generated+curated | `analytical.logic.a_mt` | 1/1/1 | 0/0/0 | 18 (18/18/17) | low variety (18 distinct in 300 draws); difficulty barely changes the questions |
-| `C2/Argument validity/Syllogisms` | generated+curated | `analytical.logic.a_syl` | 1/1/1 | 0/0/0 | 42 (37/35/36) | difficulty barely changes the questions |
+| `C2/Argument validity/Modus ponens` | generated+curated | `analytical.logic.a_mp` | 1/1/1 | 0/0/0 | 214 (18/97/100) | - |
+| `C2/Argument validity/Modus tollens` | generated+curated | `analytical.logic.a_mt` | 1/1/1 | 0/0/0 | 214 (18/97/100) | - |
+| `C2/Argument validity/Syllogisms` | generated+curated | `analytical.logic.a_syl` | 1/1/1 | 0/0/0 | 155 (37/35/100) | - |
 | `C2/Argument validity/Logical fallacies` | generated+curated | `analytical.logic.a_fallacy` | 1/1/1 | 0/0/0 | 241 (90/92/95) | - |
 
 ### C3 Abstract Reasoning

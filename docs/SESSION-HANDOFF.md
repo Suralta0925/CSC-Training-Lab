@@ -14,10 +14,10 @@ No application code was changed in this task.
 Before it: all 81 Verbal leaves got generators (A1 tables, A2/A3/A4 grammar, A5 paragraphs, A6 passages).
 
 ## Current task
-Owner's order (2026-12-26): finish the Analytical category (C) before more General Information (D). Done so far: B Numerical completed (85 of 85 leaves generated, no audit flags), C3 figure problems (10 leaves), C1 analogies (12), C5 inference (9) and C4 critical reasoning (8), all 2026-12-26; every C leaf now has a generator. In progress: none. Left in C: only the thin spots in C2 (low variety: contrapositive, converse and inverse, modus ponens, modus tollens; difficulty has little effect).
+Owner's order (2026-12-26): finish the Analytical category (C) before more General Information (D). Done so far: B Numerical completed (85 of 85 leaves generated, no audit flags), C3 figure problems (10 leaves), C1 analogies (12), C5 inference (9) and C4 critical reasoning (8), all 2026-12-26; every C leaf now has a generator. The six C2 audit flags are fixed too, so the Analytical category (C) is finished: all 88 leaves generated and no audit flags on B or C. Owner's order is satisfied; D work may resume. In progress: none.
 
 ## Next concrete action
-Fix the 6 remaining C2 audit flags (low variety and little difficulty effect in contrapositive, converse and inverse, modus ponens, modus tollens; difficulty effect in compound propositions and syllogisms). Then D1 Government structure. D1 Government structure (RA 7160) and D2 to D4 wait until C is done (`d1_government_structure.py`; RA 7160 fetched only up to Sec. 89).
+Resume General Information (D): D1 Government structure (11 leaves, `d1_government_structure.py`; RA 7160 fetched only up to Sec. 89, so Sec. 284 and Secs. 384 to 470 still need the rest of the text), then D2 to D4.
 
 ## Known problems (details in the audit)
 - F1 and F2 are fixed (statistics per leaf; overlapping leaves reworked). A6 reading leaves still overlap on purpose.

@@ -1,6 +1,6 @@
 # Architecture (current implementation)
 
-Describes what the repository at `38e2354` does today. Status tags: **implemented**, **partial**, **not implemented**.
+Describes what `main` does today (verified against commit `e781508` plus the 2026-12-27 review fixes; the remote and local `main` matched). Status tags: **implemented**, **partial**, **not implemented**.
 Plans live in [PHASE-1-extraction-architecture-plan.md](PHASE-1-extraction-architecture-plan.md) (historical). Decisions and reasons: [DECISIONS.md](DECISIONS.md).
 
 ## 1. Stack
@@ -35,7 +35,7 @@ flowchart LR
   (all `fetch` calls), `types/api.ts`. No business rules in components: scoring, mastery and scheduling happen in the backend.
 - **Backend** (`backend/app`, implemented): `api/routes` (HTTP only), `services` (rules and orchestration), `repositories` (all SQL; `repositories/exam.py`, `settings.py`),
   `models` (ORM), `schemas` (Pydantic), `generators` (question builders, no SQL), `validators` (separate from generators), `resources/seed` (JSON).
-  Note: `services/analytics.py`, `userdata.py` and `progress.py` also query through the session; SQL is not confined to `repositories/` in those three (**partial** against the stated rule).
+  Note: SQL is not confined to `repositories/` in `services/progress.py`, `analytics.py` and `userdata.py` (**partial** against the stated rule, TODO L1). `services/seed.py` and `services/content_pack.py` also query, as installer code (accepted exception, D16); `api/routes/system.py` runs one `SELECT 1` for the health check.
 - **Serving**: if `frontend/dist/index.html` exists, FastAPI serves it with an SPA fallback; `/api/*` unknown paths return a JSON 404; path traversal is guarded (`main._serve_frontend`).
 
 ### Content packs (Phase 0.1, implemented)
@@ -43,6 +43,9 @@ flowchart LR
 
 ### Concept lessons (Phase 1, partial)
 `resources/lessons/*.json` hold lessons keyed by leaf key (one lesson may serve several leaves). `services/lessons` loads them, resolves prerequisite and related names, and ranks search results; `components/Lesson.tsx` is the panel, with no rules in it. Each lesson has `status`: `authored` (written here, arithmetic verified by tests) or `reviewed` (a person checked it). Coverage today: 24 of 473 leaves.
+
+### Scoping rule (added after the 2026-12-27 review)
+Only `repositories/exam.categories()` and `subjects()` are scoped to the current examination (the first active one). Anything that reads student rows by category id (progress, mistakes, mistake-review sessions) must first filter to those categories; two such places did not and crashed once a second examination became current (fixed, `test_switching_the_current_examination_keeps_other_endpoints_working`). Session history, the export and the streak are deliberately across all examinations.
 
 ## 3. API routes (verified from the route files)
 
@@ -66,7 +69,7 @@ flowchart LR
 | `study_progress` | Per leaf: attempts, correct, streak, `mastery_status`, last attempt | `category_id` unique |
 | `question_stats` | Per question memory: attempts, `ever_wrong`, `last_ok`, `streak`, `due_at` (index), `days_json` | Unique per `(category_id, content_hash)`: identical content under two leaves has two rows |
 | `concept_prerequisites` | (concept, prerequisite) pairs between leaves | Empty for CSC; filled by content packs |
-| `application_settings` | key/value, including `seed_version` (3: also loads `curated_questions_d.json`) | |
+| `application_settings` | key/value, including `seed_version` (4: examinations and content packs; 3 added `curated_questions_d.json`) | |
 
 Migrations run on every start (`services/migrate.upgrade`), after a backup when a migration is pending. Seeding (`services/seed.ensure_seeded`) is add-only.
 
@@ -120,7 +123,10 @@ flowchart TD
 - The generators use only local data (WordNet in `~/nltk_data` after setup, wordfreq's bundled data, tables in the repository).
 - The test suite also passed with outbound connections blocked (a socket-guard plugin, last run during the Analytical work).
 
-## 10. Tests and verification commands
+## 10. Design review (2026-12-27)
+Verified: the layering holds (routes call services, generators and validators contain no SQL, services reach the database through the session or repositories); nothing in `services/`, `repositories/`, `models/` or `validators/` names CSC apart from export and backup labels; no Science or DOST text reaches the frontend or the CSC pack; snapshots protect history from content changes; migrations 0001 to 0004 are tested with data. Open limits are recorded in D16 and [TODO.md](TODO.md) (A1 to A4).
+
+## 11. Tests and verification commands
 
 | Command | Covers |
 |---|---|

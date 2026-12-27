@@ -58,11 +58,12 @@ def progress_overview(db: Session = Depends(get_session)):
     cats = {c.id: c for c in repo.categories(db)}
     counts = repo.counts_by_category(db)
     leaves = {}
-    for p in repo.all_progress(db):
+    mine = [p for p in repo.all_progress(db) if p.category_id in cats]      # only the current examination's categories
+    for p in mine:
         c = cats[p.category_id]
         leaves[c.leaf_key] = progress.leaf_status(db, c.id, counts.get(c.id, 0) or 5)
-    attempts = sum(p.attempts for p in repo.all_progress(db))
-    correct = sum(p.correct for p in repo.all_progress(db))
+    attempts = sum(p.attempts for p in mine)
+    correct = sum(p.correct for p in mine)
     return {"days_left": (EXAM_DATE - date.today()).days, "exam_date": EXAM_DATE.isoformat(), "attempts": attempts,
             "correct": correct, "accuracy": round(correct / attempts, 3) if attempts else None, "leaves": leaves}
 
@@ -70,7 +71,10 @@ def progress_overview(db: Session = Depends(get_session)):
 @router.get("/mistakes")
 def mistakes(db: Session = Depends(get_session)):
     out = []
+    current = {c.id for c in repo.categories(db)}
     for s in repo.missed_stats(db):
+        if s.category_id not in current:
+            continue
         snap = repo.latest_snapshot(db, s.category_id, s.content_hash)
         if not snap:
             continue

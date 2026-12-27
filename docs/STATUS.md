@@ -1,6 +1,6 @@
 # Project status
 
-Last updated 2026-12-26. This lists what the standalone app covers compared with the original Artifact,
+Last updated 2026-12-27. For the learning overhaul (architecture, concept help, etymology, feedback, UI) see [PROJECT_STATUS.md](PROJECT_STATUS.md). This lists what the standalone app covers compared with the original Artifact,
 and what is not finished.
 
 ## Artifact feature parity
@@ -67,10 +67,10 @@ space of valid forms is small. The engine mixes them with curated questions and 
 
 ## Verification
 
-- Backend: pytest suite (392 tests), run with outbound network blocked. Covers seeding, migrations preserving data, backup and
+- Backend: pytest suite (560 tests as of 2026-12-27; 392 when this line was first written), run with outbound network blocked. Covers seeding, migrations preserving data, backup and
   restore, exam rules, scoring, timers, analytics, reset and export, independent recomputation of numerical, logic
   (truth tables, equivalences, argument forms), data-interpretation and number-pattern answers, WordNet generators and grammar, vocabulary, paragraph and reading generators (subject-verb agreement, a/an by pronunciation through cmudict, passive voice, sentence types and others).
-- Frontend: Vitest component and hook tests (32 tests), type check, production build. Last run before the 2026-12-25 changes; nothing in the frontend changed since except the notebook key (checked then).
+- Frontend: Vitest component and hook tests (39 tests; 6 added for the lesson panel 2026-12-27), type check, production build. Run again on 2026-12-27 after the lesson panel was added.
 - Browser: dashboard, practice flow, mock exam start, progress page, phone width, restart persistence.
 - Not rechecked in a browser since 2026-12-24: the UI after migration 0003. Restoring a real user backup after migration 0003 has not been tried.
 - Not covered by automated tests: a real full 150-item mock run in the browser, screen-reader checks.

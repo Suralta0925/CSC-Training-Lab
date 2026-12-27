@@ -33,3 +33,6 @@ None open. (T1 per-leaf statistics and T2 overlapping leaves are done: see CHANG
 - **P2. Vocabulary etymology** (needs an offline dataset and a licence check first).
 - **P3. Sentence-correction feedback** (rule, corrected sentence, second example, "why your answer is wrong").
 - **P4. UI redesign and gamification.**
+- **A1. One source for prerequisites**: load lesson prerequisites into `concept_prerequisites` at seed time (before the Phase 4 learning path).
+- **A2. Stable question ids** so edited questions keep their statistics (D16).
+- **A4. Examination chooser, and scoped export** if a second examination is ever activated.

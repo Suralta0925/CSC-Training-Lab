@@ -8,6 +8,13 @@ extend-exclude = ["frontend", ".venv", "backend/alembic/versions"]
 select = ["E", "F", "I", "B", "UP", "SIM"]
 ignore = ["E501"]   # line length is enforced by the formatter, not the linter
 
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends", "fastapi.Query", "fastapi.Body"]   # FastAPI's dependency-injection idiom
+
+[tool.ruff.lint.per-file-ignores]
+# Test helpers are lambdas and generators that run inside the loop iteration that defines them, so late binding cannot bite.
+"backend/tests/**" = ["B023"]
+
 [tool.mypy]
 python_version = "3.12"
 ignore_missing_imports = true

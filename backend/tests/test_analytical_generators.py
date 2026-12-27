@@ -187,7 +187,10 @@ def test_equivalence_answers_recomputed_and_unique():
                 continue
             f = fn_of(m[1])
             if key.endswith("Double negation"):
-                f1 = lambda p, qq, e=m[1]: ev(re.sub(r"[pqrst]", "p", e), p, qq)
+
+                def f1(p, qq, e=m[1]):
+                    return ev(re.sub(r"[pqrst]", "p", e), p, qq)
+
                 same = [
                     o for o in q.options if all(ev(re.sub(r"[pqrst]", "p", o), p, qq) == f1(p, qq) for p, qq in ROWS)
                 ]
@@ -214,9 +217,10 @@ def test_argument_labels_match_the_premise_pattern():
         label = correct(q)
         m = re.search(r"Premises: If (.+?), then (.+?)\. (.+?)\. Conclusion: (.+?)\. Which", q.stem)
         ante, cons, second, concl = (g.lower() for g in m.groups())
-        negated = lambda x, y: (
-            x != y and (" not " in f" {x} " or x.endswith(("available",)) or "does not" in x or "do not" in x)
-        )
+
+        def negated(x, y):
+            return x != y and (" not " in f" {x} " or x.endswith(("available",)) or "does not" in x or "do not" in x)
+
         if "modus ponens" in label:
             assert second == ante and concl == cons
         elif "modus tollens" in label:
@@ -342,7 +346,10 @@ def continuations(seq):
     # two interleaved arithmetic sequences: odd and even positions each have a constant step
     if n >= 5:
         odd, even = seq[0::2], seq[1::2]
-        step = lambda xs: {xs[i + 1] - xs[i] for i in range(len(xs) - 1)}
+
+        def step(xs):
+            return {xs[i + 1] - xs[i] for i in range(len(xs) - 1)}
+
         if len(step(odd)) == 1 and len(step(even)) == 1 and n % 2 == 1:
             out.add(even[-1] + step(even).copy().pop())
     return out

@@ -9,15 +9,12 @@ from __future__ import annotations
 
 from app.generators.base import GenerationError
 from app.generators.numerical.helpers import fam, mk
+from app.generators.textutil import cap
 
 from . import inference as I
 from .reasoning_data import ARGS
 
 C4 = "C4"
-
-
-def cap(s):
-    return s[0].upper() + s[1:]
 
 
 def plain(conclusion):
@@ -477,10 +474,12 @@ def hidden_premise(r, d, k):
         given, concl, hidden, rest = ["NONE"], "notB", "inA", ["notA", "hasB", "OTHER"]
     else:
         given, concl, hidden, rest = ["notB"], "notA", "ALL", ["CONV", "NONE", "SOME"]
-    options = [hidden] + rest
     if not entails(given + [hidden], concl) or any(entails(given + [o], concl) for o in rest) or entails(given, concl):
         raise GenerationError("option set is not unique")
-    t = lambda kind: other if kind == "OTHER" else text[kind]
+
+    def t(kind):
+        return other if kind == "OTHER" else text[kind]
+
     sentences = " ".join(text[g] for g in given)
     stem = f"Argument: {sentences} Therefore, {text[concl]} Which statement is the hidden premise that must be added for the conclusion to follow?"
     wrongs = [(t(o), "Even with this added, the conclusion still does not have to be true.") for o in rest]

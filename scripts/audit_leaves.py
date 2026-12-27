@@ -37,8 +37,8 @@ def qualname(fn) -> str:
 
 def main(draws: int, write: bool) -> None:
     syllabus = json.loads((SEED / "syllabus.json").read_text())
-    leaves = [dict(l, subject=s["code"], subject_name=s["name"]) for s in syllabus for l in s["leaves"]]
-    keys = [l["key"] for l in leaves]
+    leaves = [dict(lf, subject=s["code"], subject_name=s["name"]) for s in syllabus for lf in s["leaves"]]
+    keys = [lf["key"] for lf in leaves]
     assert len(keys) == len(set(keys)), "duplicate leaf keys"
 
     # seed files, counted by source and difficulty without touching a database
@@ -142,8 +142,8 @@ def main(draws: int, write: bool) -> None:
         )
 
     rows = []
-    for l in leaves:
-        k = l["key"]
+    for lf in leaves:
+        k = lf["key"]
         c = file_counts[k]
         cur = {d: c.get(("curated", d), 0) for d in (1, 2, 3)}
         leg = {d: c.get(("legacy", d), 0) for d in (1, 2, 3)}
@@ -167,12 +167,12 @@ def main(draws: int, write: bool) -> None:
             missing = [d for d in (1, 2, 3) if cur[d] + leg[d] == 0]
             if missing:
                 flags.append(f"no stored question at difficulty {missing}")
-        rows.append(dict(l, source=source, impl=impl.get(k, []), cur=cur, leg=leg, probe=p, flags=flags))
+        rows.append(dict(lf, source=source, impl=impl.get(k, []), cur=cur, leg=leg, probe=p, flags=flags))
 
     # summary
     by_src = collections.Counter(r["source"] for r in rows)
     print(
-        f"syllabus: {len(syllabus)} subjects, {len({(l['subject'], l['topic_code']) for l in leaves})} topics, {len(leaves)} leaves; database categories: {n_cat}"
+        f"syllabus: {len(syllabus)} subjects, {len({(lf['subject'], lf['topic_code']) for lf in leaves})} topics, {len(leaves)} leaves; database categories: {n_cat}"
     )
     print("seed questions whose leaf is not in the syllabus:", dict(unknown_leaf) or "none")
     print("file vs database question-count mismatches:", mismatch or "none", "| wordnet generators on:", wordnet_on)
@@ -180,18 +180,15 @@ def main(draws: int, write: bool) -> None:
     print("generated leaves:", len(impl), "| by subject:", dict(collections.Counter(k[0] for k in impl)))
     print("leaves with flags:", sum(1 for r in rows if r["flags"]))
     print("functions shared by more than one leaf:", sum(1 for v in shared.values() if len(v) > 1), "of", len(shared))
-    json.dump(
-        dict(
-            rows=rows,
-            shared={k: sorted(v) for k, v in shared.items()},
-            unknown_leaf=dict(unknown_leaf),
-            mismatch=mismatch,
-            wordnet=wordnet_on,
-        ),
-        open(Path(os.environ["CSC_DATA_DIR"]) / "audit.json", "w"),
-        default=str,
-        indent=1,
+    report = dict(
+        rows=rows,
+        shared={k: sorted(v) for k, v in shared.items()},
+        unknown_leaf=dict(unknown_leaf),
+        mismatch=mismatch,
+        wordnet=wordnet_on,
     )
+    with open(Path(os.environ["CSC_DATA_DIR"]) / "audit.json", "w") as fh:
+        json.dump(report, fh, default=str, indent=1)
     if write:
         write_inventory(rows, shared, draws)
 

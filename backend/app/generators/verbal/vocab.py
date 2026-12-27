@@ -312,7 +312,6 @@ def root_q(r, d, key):
 @leaf("A1/Word knowledge/Denotation and connotation")
 def connotation(r, d, key):
     neu, pos, neg = r.choice(D2.CONNOTE)
-    others = [x for g in D2.CONNOTE if g[0] != neu for x in g]
     kind = r.choice(["positive", "negative", "neutral"])
     ok = {"positive": pos, "negative": neg, "neutral": neu}[kind]
     siblings = [x for x in (neu, pos, neg) if x != ok]

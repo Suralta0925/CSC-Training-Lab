@@ -10,10 +10,10 @@ from pathlib import Path
 import pytest
 from app.generators.numerical import FAMILIES as _ALL
 from app.generators.numerical import register_all
-
-FAMILIES = {k: v for k, v in _ALL.items() if k.startswith("B")}  # the table is shared with other subjects
 from app.generators.numerical.helpers import FamilyGenerator
 from app.validators.question import validate
+
+FAMILIES = {k: v for k, v in _ALL.items() if k.startswith("B")}  # the table is shared with other subjects
 
 SEED = Path(__file__).resolve().parents[1] / "app" / "resources" / "seed" / "syllabus.json"
 B_LEAVES = [leaf["key"] for s in json.loads(SEED.read_text()) if s["code"] == "B" for leaf in s["leaves"]]
@@ -274,7 +274,6 @@ def test_fraction_decimal_conversions_recomputed():
             m = re.search(r"(\d*\.\d+)", q.stem)
             a = correct(q)
             if m and "/" in a and "Which" not in q.stem:
-                whole = a.split(" ")
                 frac = Fraction(a) if " " not in a else None
                 if frac is not None:
                     assert frac == Fraction(m[1]), q.stem
@@ -332,7 +331,7 @@ def test_square_cube_patterns_recomputed():
                 for e in (2, 3):
                     for c in range(-9, 10):
                         roots = [round((x - c) ** (1 / e)) if x - c > 0 else None for x in xs]
-                        if None in roots or any(rt**e + c != x for rt, x in zip(roots, xs)):
+                        if None in roots or any(rt**e + c != x for rt, x in zip(roots, xs, strict=False)):
                             continue
                         if (
                             all(roots[i + 1] - roots[i] == 1 for i in range(len(roots) - 1))

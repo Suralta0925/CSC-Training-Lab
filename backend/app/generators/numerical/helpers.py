@@ -51,7 +51,8 @@ def pad(correct, k: int):
     if isinstance(correct, Fraction):
         return correct + Fraction(k, correct.denominator or 1)
     if isinstance(correct, Decimal):
-        return correct + Decimal(k) / Decimal(10) ** max(0, -correct.as_tuple().exponent)
+        exp = correct.as_tuple().exponent
+        return correct + Decimal(k) / Decimal(10) ** max(0, -exp if isinstance(exp, int) else 0)
     if isinstance(correct, float):
         return round(correct + 0.5 * k, 4)
     return correct + k
@@ -96,6 +97,7 @@ def mk(
             if m1:
                 s = f"{int(m1[1]) + sign * k}/{m1[2]}"
             else:
+                assert m2 is not None
                 s = f"{int(m2[1]) + sign * k} {m2[2]}/{m2[3]}"
             if len(opts) < 4 and s not in seen and not s.startswith(("0/", "-")):
                 seen.add(s)

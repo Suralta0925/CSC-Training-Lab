@@ -121,7 +121,7 @@ def order_q(r, d, key, sents, concept, tip, stem):
     shown = [sents[i] for i in idx]  # shown[k] is original sentence idx[k]
     pos_of = {orig: k + 1 for k, orig in enumerate(idx)}
     correct = "-".join(str(pos_of[o]) for o in range(n))
-    wrongs = set()
+    wrongs: set[str] = set()
     while len(wrongs) < 3:
         p = list(range(n))
         r.shuffle(p)

@@ -1,11 +1,11 @@
 """A6 reading-comprehension generators built from the passages in reading_data."""
 
-
-
 from . import reading_data as R
 from .bank import leaf, mcq
 
-OTHER_TITLES = lambda p: [x["title"] for x in R.PASSAGES if x is not p]
+
+def OTHER_TITLES(p):
+    return [x["title"] for x in R.PASSAGES if x is not p]
 
 
 def _p(r):

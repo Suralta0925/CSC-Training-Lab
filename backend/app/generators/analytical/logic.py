@@ -1,9 +1,11 @@
 """C2 Logical reasoning. Truth values, equivalences and argument validity are computed by brute force, never assumed."""
 
 import random
+from typing import Any
 
 from app.generators.base import GenerationError
 from app.generators.numerical.helpers import fam, mk
+from app.generators.textutil import cap
 
 from . import inference as _inf
 
@@ -108,7 +110,7 @@ def p_statement(r, d, leaf):
 )
 def p_truth(r, d, leaf):
     s, _ = statement(r, True)
-    fs = []
+    fs: list[str] = []
     for _ in range(3):
         fs.append(statement(r, False, set(fs) | {s})[0])
     return mk(
@@ -152,7 +154,7 @@ def p_simple(r, d, leaf):
         lambda x, y: f"{x} or {y.lower()}",
         lambda x, y: f"If {x.lower()}, then {y.lower()}",
     ]
-    comp = [w(x, y) for w, (x, y) in zip(words, pairs)]
+    comp = [w(x, y) for w, (x, y) in zip(words, pairs, strict=False)]
     return mk(
         leaf,
         d,
@@ -173,7 +175,7 @@ KINDS = [
 
 
 ATOM_SENTENCES = [a[0] for a in _inf.ATOMS]
-CONNECTIVE_FORMS = {
+CONNECTIVE_FORMS: dict[str, Any] = {
     # kind: wording per difficulty tier (1 = plain, 2 = common alternatives, 3 = disguised)
     "conjunction": [
         lambda x, y: f"{cap(x)} and {y}.",
@@ -215,7 +217,7 @@ def p_compound(r, d, leaf):
     x, y = (lower_first(t) for t in (r.choice(SIMPLE) if r.random() < 0.3 else tuple(r.sample(ATOM_SENTENCES, 2))))
     if d == 1:
         x, y = (lower_first(t) for t in r.choice(SIMPLE))
-    tier = {1: 0, 2: r.choice([0, 1]), 3: r.choice([1, 2])}[d]
+    tier: int = {1: 0, 2: r.choice([0, 1]), 3: r.choice([1, 2])}[d]
     if kind == "negation":
         tier = max(tier, 1)
     text = CONNECTIVE_FORMS[kind][tier](x, y)
@@ -354,7 +356,8 @@ FUNCS = {
 def table_q(r, d, leaf, name):
     correct = vec(FUNCS[name])
     pool = [(n, vec(f)) for n, f in FUNCS.items() if vec(f) != correct]
-    seen, wr = {correct}, []
+    seen: set[Any] = {correct}
+    wr: list[Any] = []
     r.shuffle(pool)
     for n, v in pool:
         if v not in seen and len(wr) < 3:
@@ -469,11 +472,17 @@ def v_double(r, d, leaf):
     k = r.choice([2, 3, 4, 5])
     expr = "¬" * k + v
     base = v if k % 2 == 0 else "¬" + v
-    sub = lambda t: t.replace("p", v)
+
+    def sub(t):
+        return t.replace("p", v)
+
     cands = ["p", "¬p", "p ∧ ¬p", "p ∨ ¬p", "¬¬¬p"]
-    truth = lambda t: tuple(
-        eval(t.replace("¬", " not ").replace("∧", " and ").replace("∨", " or "), {"p": x}) for x in (True, False)
-    )
+
+    def truth(t):
+        return tuple(
+            eval(t.replace("¬", " not ").replace("∧", " and ").replace("∨", " or "), {"p": x}) for x in (True, False)
+        )
+
     target = tuple(eval(" ".join(["not"] * k) + " p", {"p": x}) for x in (True, False))
     wr = [c for c in cands if truth(c) != target and sub(c) != base]
     if truth(base.replace(v, "p")) != target:
@@ -553,10 +562,6 @@ PHRASES += [
         ("the battery is empty", "the phone turns off", "the battery is not empty", "the phone does not turn off"),
     ]
 ]
-
-
-def cap(s):
-    return s[0].upper() + s[1:]
 
 
 ARBITRARY = [
@@ -710,12 +715,14 @@ CPAIRS = [
     ("the exam is passed", "the certificate is awarded", "the exam is not passed", "the certificate is not awarded"),
     ("the battery is empty", "the phone turns off", "the battery is not empty", "the phone does not turn off"),
 ]
-cap = lambda s: s[0].upper() + s[1:]
 
 
 def arg(form, pair):
     p, q, np_, nq = pair
-    c = lambda x: cap(x) + "."
+
+    def c(x):
+        return cap(x) + "."
+
     return {
         "modus ponens": ([f"If {p}, then {q}.", c(p)], c(q), True),
         "modus tollens": ([f"If {p}, then {q}.", c(nq)], c(np_), True),

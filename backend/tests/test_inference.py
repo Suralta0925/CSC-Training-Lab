@@ -43,7 +43,6 @@ def test_valid_varied_and_difficulty_matters(leaf):
 
 # ---- deductive: enumerate the four possible worlds again, from the printed text ----
 def test_deductive_recomputed():
-    groups = [g[1] for g in I.GROUPS]
     preds = [(p[0], p[1]) for p in I.PREDS]
     kinds = set()
     for d in (1, 2, 3):
@@ -51,7 +50,6 @@ def test_deductive_recomputed():
             body = q.stem.removeprefix("Statements: ").removesuffix(" Which conclusion must be true?")
             rule, fact = re.match(r"((?:Every|No) [^.]+\.) (.+)", body).groups()
             univ = "ALL" if rule.startswith("Every") else "NONE"
-            grp = next(g for g in groups if g in rule)
             p3 = next(p[0] for p in preds if rule.endswith(p[0] + "."))
 
             def world_ok(w):  # w = (in group, has property)
@@ -180,7 +178,7 @@ def test_puzzles_have_one_solution_matching_the_key():
             assert len(people) == 4 and len(items) == 4 and clues
             sols = []
             for perm in itertools.permutations(items):
-                give = dict(zip(people, perm))
+                give = dict(zip(people, perm, strict=False))
                 if all((give[p] == it) if v == "has" else (give[p] != it) for p, v, it in clues):
                     sols.append(give)
             assert len(sols) == 1, (q.stem, len(sols))
@@ -235,7 +233,6 @@ def test_syllogisms_recomputed():
             assert len(subj_pred) == 1
             S, P = next(iter(subj_pred))
             assert {S, P} == set(others)
-            idx = {t: i for i, t in enumerate([S, mid, P])}
             prem = [read_stmt(s1, [S, mid, P]), read_stmt(s2, [S, mid, P])]
             valid = [o for o in cands if syl_valid(prem, read_stmt(o, [S, mid, P]))]
             if correct(q) == NONE:
@@ -285,7 +282,9 @@ def test_conditionals_recomputed():
             used = sorted(
                 {a for a, (pos, neg) in enumerate(I.ATOMS) if any(pos in t.lower() or neg in t.lower() for t in texts)}
             )
-            models = [dict(zip(used, bits)) for bits in itertools.product((True, False), repeat=len(used))]
+            models = [
+                dict(zip(used, bits, strict=False)) for bits in itertools.product((True, False), repeat=len(used))
+            ]
             models = [m for m in models if all(p(m) for p in prem)]
             assert models
 
@@ -343,7 +342,7 @@ def read_series(stem):
 
 def evaluate(text, P, V):
     """True/False for statements the numbers decide, None when the numbers cannot decide."""
-    val = dict(zip(P, V))
+    val = dict(zip(P, V, strict=False))
     m = re.search(r"was highest in (\w+)\.", text)
     if m and "of the whole" not in text:
         return val[m[1]] == max(V)
@@ -359,10 +358,10 @@ def evaluate(text, P, V):
         return val[m[1]] + val[m[2]] == int(m[3])
     m = re.search(r"(rose|fell) in every period shown", text)
     if m:
-        pairs = list(zip(V, V[1:]))
+        pairs = list(zip(V, V[1:], strict=False))
         return all(b > a for a, b in pairs) if m[1] == "rose" else all(b < a for a, b in pairs)
     if "did not move in the same direction" in text:
-        pairs = list(zip(V, V[1:]))
+        pairs = list(zip(V, V[1:], strict=False))
         return not (all(b > a for a, b in pairs) or all(b < a for a, b in pairs))
     return None
 

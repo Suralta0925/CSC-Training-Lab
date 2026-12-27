@@ -12,7 +12,203 @@ WN_LOCK = threading.RLock()
 
 # Words never used as an answer or option (offensive, sexual, violent or otherwise unsuitable for study material).
 BLOCKED = set(
-    ["slut", "whore", "bitch", "bastard", "fuck", "shit", "damn", "crap", "crappy", "piss", "ass", "asinine", "sex", "sexy", "porn", "nude", "naked", "gay", "queer", "retarded", "lame", "crippled", "handicapped", "dumb", "moron", "idiot", "imbecile", "savage", "primitive", "nasty", "stupid", "fatty", "skinny", "ugly", "hell", "hellish", "damned", "bloody", "drunk", "drunken", "boozy", "stoned", "tipsy", "sauced", "pissed", "horny", "kinky", "erotic", "lustful", "lewd", "boob", "breast", "homosexual", "booty", "mating", "pistol", "gun", "rifle", "bomb", "weapon", "sperm", "semen", "urine", "feces", "vomit", "corpse", "cadaver", "casino", "gambling", "alcohol", "beer", "liquor", "wine", "whiskey", "vodka", "cigarette", "tobacco", "marijuana", "abortion", "pregnant", "pregnancy", "bosom", "nipple", "buttocks", "rectum", "anus", "bowel", "intercourse", "prostitute", "brothel", "mistress", "lover", "affair", "devil", "satan", "demon", "heaven", "god", "lord", "jackass", "twat", "cuckoo", "goof", "dork", "nerd", "geek", "jerk", "creep", "wimp", "sissy", "loser", "freak", "bum", "tramp", "hussy", "skank", "thug", "punk", "dope", "dopey", "bimbo", "hick", "yokel", "redneck", "honky", "chink", "spic", "wop", "kike", "dyke", "fag", "faggot", "homo", "tranny", "cripple", "gimp", "spaz", "lunatic", "psycho", "maniac", "crazy", "insane", "nuts", "nutty", "loony", "deranged", "demented", "mad", "murder", "rape", "suicide", "kill", "torture", "slave", "nazi", "terrorist", "genital", "genitals", "sexual", "erotic", "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety", "hundred", "thousand", "million", "billion", "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"]
+    [
+        "slut",
+        "whore",
+        "bitch",
+        "bastard",
+        "fuck",
+        "shit",
+        "damn",
+        "crap",
+        "crappy",
+        "piss",
+        "ass",
+        "asinine",
+        "sex",
+        "sexy",
+        "porn",
+        "nude",
+        "naked",
+        "gay",
+        "queer",
+        "retarded",
+        "lame",
+        "crippled",
+        "handicapped",
+        "dumb",
+        "moron",
+        "idiot",
+        "imbecile",
+        "savage",
+        "primitive",
+        "nasty",
+        "stupid",
+        "fatty",
+        "skinny",
+        "ugly",
+        "hell",
+        "hellish",
+        "damned",
+        "bloody",
+        "drunk",
+        "drunken",
+        "boozy",
+        "stoned",
+        "tipsy",
+        "sauced",
+        "pissed",
+        "horny",
+        "kinky",
+        "erotic",
+        "lustful",
+        "lewd",
+        "boob",
+        "breast",
+        "homosexual",
+        "booty",
+        "mating",
+        "pistol",
+        "gun",
+        "rifle",
+        "bomb",
+        "weapon",
+        "sperm",
+        "semen",
+        "urine",
+        "feces",
+        "vomit",
+        "corpse",
+        "cadaver",
+        "casino",
+        "gambling",
+        "alcohol",
+        "beer",
+        "liquor",
+        "wine",
+        "whiskey",
+        "vodka",
+        "cigarette",
+        "tobacco",
+        "marijuana",
+        "abortion",
+        "pregnant",
+        "pregnancy",
+        "bosom",
+        "nipple",
+        "buttocks",
+        "rectum",
+        "anus",
+        "bowel",
+        "intercourse",
+        "prostitute",
+        "brothel",
+        "mistress",
+        "lover",
+        "affair",
+        "devil",
+        "satan",
+        "demon",
+        "heaven",
+        "god",
+        "lord",
+        "jackass",
+        "twat",
+        "cuckoo",
+        "goof",
+        "dork",
+        "nerd",
+        "geek",
+        "jerk",
+        "creep",
+        "wimp",
+        "sissy",
+        "loser",
+        "freak",
+        "bum",
+        "tramp",
+        "hussy",
+        "skank",
+        "thug",
+        "punk",
+        "dope",
+        "dopey",
+        "bimbo",
+        "hick",
+        "yokel",
+        "redneck",
+        "honky",
+        "chink",
+        "spic",
+        "wop",
+        "kike",
+        "dyke",
+        "fag",
+        "faggot",
+        "homo",
+        "tranny",
+        "cripple",
+        "gimp",
+        "spaz",
+        "lunatic",
+        "psycho",
+        "maniac",
+        "crazy",
+        "insane",
+        "nuts",
+        "nutty",
+        "loony",
+        "deranged",
+        "demented",
+        "mad",
+        "murder",
+        "rape",
+        "suicide",
+        "kill",
+        "torture",
+        "slave",
+        "nazi",
+        "terrorist",
+        "genital",
+        "genitals",
+        "sexual",
+        "erotic",
+        "zero",
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "ten",
+        "eleven",
+        "twelve",
+        "twenty",
+        "thirty",
+        "forty",
+        "fifty",
+        "sixty",
+        "seventy",
+        "eighty",
+        "ninety",
+        "hundred",
+        "thousand",
+        "million",
+        "billion",
+        "first",
+        "second",
+        "third",
+        "fourth",
+        "fifth",
+        "sixth",
+        "seventh",
+        "eighth",
+        "ninth",
+        "tenth",
+    ]
 )
 GLOSS_BAD = re.compile(
     r"\b(?:slang|vulgar|offensive|derogatory|obscene|sex\w*|genital\w*|racial|ethnic|disparag\w*|insulting|pejorative|religio\w*|"
@@ -86,7 +282,7 @@ class Lexicon:
         # base form only (no plurals or verb forms) and not a proper noun (WordNet keeps proper names capitalised)
         if (
             self.wn.morphy(w, pos if pos != "a" else "a") != w
-            or not any(l.name() == w for l in s.lemmas())
+            or not any(lf.name() == w for lf in s.lemmas())
             or not self._dominant(w, pos)
         ):
             return None
@@ -123,22 +319,22 @@ class Lexicon:
                         and self._dominant(n, pos)
                     ):
                         ant.append(n)
-        rel = {l.name() for l in s.lemmas()} | set(syn) | set(ant)
+        rel = {lf.name() for lf in s.lemmas()} | set(syn) | set(ant)
         for other in self.wn.synsets(
             w
         ):  # every sense of the word, so a secondary meaning cannot make a distractor correct
-            rel |= {l.name() for l in other.lemmas()}
+            rel |= {lf.name() for lf in other.lemmas()}
             for r2 in other.similar_tos() + other.also_sees():
-                rel |= {l.name() for l in r2.lemmas()}
+                rel |= {lf.name() for lf in r2.lemmas()}
         for rs in s.hypernyms() + s.hyponyms() + s.similar_tos() + s.also_sees() + s.hypernyms():
-            rel |= {l.name() for l in rs.lemmas()}
+            rel |= {lf.name() for lf in rs.lemmas()}
         for a in ant:  # everything near the antonym is also off limits as a distractor
             for sa in self.wn.synsets(a):
-                rel |= {l.name() for l in sa.lemmas()}
+                rel |= {lf.name() for lf in sa.lemmas()}
         for sy in syn:
             fs = self._first(sy, pos)
             if fs:
-                rel |= {l.name() for l in fs.lemmas()}
+                rel |= {lf.name() for lf in fs.lemmas()}
         return Entry(
             w, pos, tier_of(z), gloss, list(dict.fromkeys(syn))[:4], list(dict.fromkeys(ant))[:2], frozenset(rel)
         )

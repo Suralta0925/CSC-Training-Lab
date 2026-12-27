@@ -4,6 +4,7 @@ Invalid generator output is rejected and regenerated; failures never reach the l
 import logging
 import random
 from datetime import datetime
+from typing import Any
 
 from sqlalchemy.orm import Session
 
@@ -47,6 +48,7 @@ def draw(
         curated_pool = curated
     use_gen = gen is not None and (not curated_pool or rng.random() < 0.7)
     if use_gen:
+        assert gen is not None
         for _ in range(MAX_ATTEMPTS):
             d = difficulty or rng.choice((1, 2, 3))
             seed = rng.getrandbits(31)
@@ -85,7 +87,7 @@ def spread(
     by_topic: dict[str, list] = {}
     for c in categories:
         by_topic.setdefault(c.topic_code, []).append(c)
-    out = []
+    out: list[Any] = []
     order = list(by_topic)
     rng.shuffle(order)
     while len(out) < count and by_topic:

@@ -1,11 +1,12 @@
 """C3 number and symbol patterns and odd-one-out problems. The rule is applied to build the sequence and again to check options."""
 
 from math import isqrt
+from typing import Any
 
 from app.generators.base import GenerationError
 from app.generators.numerical.helpers import fam, mk
 
-N = O = "C3"
+N = OTHER = "C3"
 SYMS = "▲●■◆★"
 
 
@@ -61,7 +62,7 @@ def n_next(r, d, leaf):
     g = r.choice(GENS[:3] if d == 1 else GENS[:5] if d == 2 else GENS)
     seq, rule = g(r, d)
     shown, ans = seq[:5], seq[5]
-    wr = [(ans + k, None) for k in (-2, 2, shown[-1] - shown[-2], 5) if ans + k != ans]
+    wr: list[tuple[Any, str | None]] = [(ans + k, None) for k in (-2, 2, shown[-1] - shown[-2], 5) if ans + k != ans]
     wr = [(shown[-1] + (shown[-1] - shown[-2]), "That repeats the last difference, but the rule is different.")] + wr
     return mk(
         leaf,
@@ -136,7 +137,7 @@ def pick_diff(r, same_pool, diff_pool):
 
 
 @fam(
-    O,
+    OTHER,
     "Odd-one-out problems",
     concept="Odd one out (numbers)",
     tip="Test each number against a property (even, prime, square, multiple) and see which one breaks it.",
@@ -179,7 +180,7 @@ WORDS = {
 
 
 @fam(
-    O,
+    OTHER,
     "Odd-one-out problems",
     concept="Odd one out (categories)",
     tip="Name the group the three words share, then find the word outside it.",

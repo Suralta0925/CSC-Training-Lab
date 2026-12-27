@@ -230,7 +230,7 @@ def test_smallest_set_questions():
                 for c in cls
             )
             contains = [SETS.index(o) >= need for o in q.options]
-            smallest = min(SETS.index(o) for o, ok in zip(q.options, contains) if ok)
+            smallest = min(SETS.index(o) for o, ok in zip(q.options, contains, strict=False) if ok)
             assert SETS.index(q.options[q.answer]) == smallest == need
             n += 1
     assert n > 40

@@ -3,6 +3,7 @@
 import math
 from decimal import ROUND_HALF_UP, Decimal
 from fractions import Fraction
+from typing import Any
 
 from app.generators.base import GenerationError
 
@@ -618,7 +619,7 @@ def d2f(r, d, k):
     if k.endswith("Comparing decimal values"):
         if d == 3:  # close values with different lengths
             lead = Decimal(r.randint(1, 8)) / 10
-            vals = set()
+            vals: Any = set()
             while len(vals) < 4:
                 vals.add(lead + Decimal(r.randint(1, 99)) / 1000 * r.choice([1, Decimal("0.1")]))
         else:
@@ -1170,9 +1171,8 @@ def _inverse(r, d, k):
     lo, hi = (3, 9) if d == 1 else (4, 14) if d == 2 else (6, 24)
     a1, b1, a2, b2 = _inverse_pair(r, lo, hi, lo, hi + 6)
     if kind == "workers":
-        stem, unit = (
-            f"{a1} workers finish a job in {b1} days. How many days would {a2} workers need, working at the same pace?",
-            "days",
+        stem = (
+            f"{a1} workers finish a job in {b1} days. How many days would {a2} workers need, working at the same pace?"
         )
     elif kind == "pumps":
         stem = f"A tank is filled in {b1} hours by {a1} identical pumps. How many hours would {a2} of these pumps need?"
@@ -1303,11 +1303,11 @@ def share(r, d, k):
     )
 
 
-O = "B1/Other arithmetic concepts"
+OTHER = "B1/Other arithmetic concepts"
 
 
 @fam(
-    O,
+    OTHER,
     "Greatest common divisor (GCD)",
     "Least common multiple (LCM)",
     "Factors and multiples",
@@ -1359,7 +1359,7 @@ def gcdlcm(r, d, k):
 
 
 @fam(
-    O,
+    OTHER,
     "Prime and composite numbers",
     "Divisibility rules",
     concept="Primes and divisibility",
@@ -1369,7 +1369,7 @@ def primes(r, d, k):
     if k.endswith("Divisibility rules"):
         div = r.choice([3, 4, 6, 9])
         yes = div * r.randint(10, 99 * d + 20)
-        no = []
+        no: list[int] = []
         while len(no) < 3:
             n = yes + r.choice([-2, -1, 1, 2, div + 1, div - 1, 2 * div + 1]) * r.randint(1, 3)
             if n > 10 and n % div and n not in no:
@@ -1410,7 +1410,7 @@ def primes(r, d, k):
 
 
 @fam(
-    O,
+    OTHER,
     "Exponents",
     "Square roots",
     concept="Exponents and roots",
@@ -1618,7 +1618,7 @@ def _exponent(r, d, k):
 
 
 @fam(
-    O,
+    OTHER,
     "Signed-number operations",
     concept="Signed numbers",
     tip="Like signs multiply to positive; unlike signs to negative.",

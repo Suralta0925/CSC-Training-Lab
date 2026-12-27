@@ -342,15 +342,26 @@ def test_letter_questions_have_exactly_one_right_option():
             if "capital letter" not in q.stem:
                 continue
             if "both" in q.stem:
-                ok = lambda c: LETTERS[c] == (1, 1)
+
+                def ok(c):
+                    return LETTERS[c] == (1, 1)
             elif "but not a horizontal" in q.stem:
-                ok = lambda c: LETTERS[c] == (1, 0)
+
+                def ok(c):
+                    return LETTERS[c] == (1, 0)
             elif "but not a vertical" in q.stem:
-                ok = lambda c: LETTERS[c] == (0, 1)
+
+                def ok(c):
+                    return LETTERS[c] == (0, 1)
             elif "a vertical line" in q.stem:
-                ok = lambda c: LETTERS[c][0] == 1
+
+                def ok(c):
+                    return LETTERS[c][0] == 1
             else:
-                ok = lambda c: LETTERS[c][1] == 1
+
+                def ok(c):
+                    return LETTERS[c][1] == 1
+
             right = [c for c in q.options if ok(c)]
             assert right == [q.options[q.answer]], (q.stem, q.options)
             n += 1
@@ -451,9 +462,11 @@ def test_missing_figure_in_a_pattern_fits_its_gap_and_distractors_do_not():
         for q in drawn("C3/Pattern recognition", d, 120):
             figs = q.extra["figs"]
             if q.stem.startswith("Which figure is missing"):
-                gap = figs.index("?")
                 row = [as_fig(parse(f)) if f != "?" else None for f in figs]
-                fill = lambda o: [o if x is None else x for x in row]
+
+                def fill(o):
+                    return [o if x is None else x for x in row]
+
                 assert sequence_fits(fill(as_fig(parse(q.options[q.answer]))))
                 for i, o in enumerate(q.options):
                     if i != q.answer:
@@ -487,7 +500,7 @@ def test_analogy_answer_repeats_the_change_from_first_to_second():
                     ("lr", lr),
                     ("same", lambda p: p),
                 ):
-                    if fn(pa) == pb and (name != "same" or True):
+                    if fn(pa) == pb and True:
                         # the same change applied to the third figure gives the answer
                         assert fn(pc) == pans, (name, q.extra["figs"])
                         break

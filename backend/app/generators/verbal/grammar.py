@@ -11,7 +11,10 @@ from app.generators.numerical.helpers import fam, mk
 
 Item = tuple[str, str, list[tuple[str, str]], str]  # template, correct, [(wrong, why)], rule
 A2, A3 = "A2", "A3"
-cap1 = lambda s: s[0].upper() + s[1:]
+
+
+def cap1(s):
+    return s[0].upper() + s[1:]
 
 
 def fill(template: str, word: str) -> str:
@@ -221,7 +224,7 @@ def tense(r: random.Random, d: int) -> Item:
     t, ok, rule = frames[kind]
     forms = {"base": base, "s3": s3, "past": past, "pp": pp, "ing": ing}
     names = {"base": "base form", "s3": "-s form", "past": "past form", "pp": "past participle", "ing": "-ing form"}
-    wrong = []
+    wrong: list[tuple[str, str]] = []
     for k, v in forms.items():
         if k != kind and v != ok and v not in [w for w, _ in wrong]:
             wrong.append((v, f"this is the {names[k]}, which does not fit the sentence."))
@@ -456,7 +459,7 @@ def article_error_q(r, d, leaf):
     frames = r.sample(ARTICLE_FRAMES, 4)
     bad = r.randrange(4)
     sents = []
-    for i, ((w, vowel), fr) in enumerate(zip(words, frames)):
+    for i, ((w, vowel), fr) in enumerate(zip(words, frames, strict=False)):
         art = ("a" if vowel else "an") if i == bad else ("an" if vowel else "a")
         sents.append(cap1(fill(fr, art).replace("{w}", w)) if fr.startswith("___") else fill(fr, art).replace("{w}", w))
     wrong_sentence = sents[bad]
@@ -774,7 +777,6 @@ RED_FULL = {
 def redundancy(r, d, leaf):
     good, _ = r.choice(RED)
     bad = r.sample([RED_FULL[p] for _, p in RED if RED_FULL[p] != good], 3)
-    items = [x for x in RED if x[0] == good]
     return mk(
         leaf,
         d,

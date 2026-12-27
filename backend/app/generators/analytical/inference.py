@@ -10,9 +10,11 @@ Every key is computed, never typed in:
 from __future__ import annotations
 
 import itertools
+from typing import Any
 
 from app.generators.base import GenerationError
 from app.generators.numerical.helpers import fam, mk
+from app.generators.textutil import cap
 
 C5 = "C5"
 NAMES = ["Ana", "Ben", "Carlo", "Dina", "Eli", "Faye", "Gino", "Hana", "Iris", "Jun", "Kara", "Luis", "Mara", "Nico"]
@@ -332,7 +334,8 @@ def logical_deductions(r, d, k):
     neg = [t for t in pool if "does not" in t[0]]
     pos = [t for t in pool if "does not" not in t[0]]
     pool = pos + neg if d == 1 else neg + pos
-    chosen, fns = [], []
+    chosen: list[Any] = []
+    fns: list[Any] = []
     count = len(solutions(people, items, fns))
     for text, fn in pool:
         if count == 1:
@@ -491,10 +494,6 @@ ATOMS = [
 ]
 
 
-def cap(s):
-    return s[0].upper() + s[1:]
-
-
 def lit(atom, positive):
     return ATOMS[atom][0 if positive else 1]
 
@@ -515,7 +514,10 @@ def conditional(r, d, k):
     kind = r.choice(kinds)
     P, Q, R = (lit(x, True) for x in (a, b, c))
     nP, nQ, nR = (lit(x, False) for x in (a, b, c))
-    IF = lambda x, y: f"If {x}, then {y}."
+
+    def IF(x, y):
+        return f"If {x}, then {y}."
+
     if kind == "ponens":
         stem = f"{IF(P, Q)} {cap(P)}. Which conclusion must be true?"
         return mk(
@@ -666,9 +668,9 @@ def cause_effect(r, d, k):
         r1 = r.choice([0.3, 0.4, 0.5, 0.6, 0.7, 0.8])
         r2 = r1 if (d >= 2 and r.random() < 0.25) else r.choice([0.3, 0.4, 0.5, 0.6, 0.7, 0.8])
         k1, k2 = round(n1 * r1), round(n2 * r2)
-        if d == 3 and not ((k1 - k2) * (k1 / n1 - k2 / n2) < 0):  # raw counts point the wrong way
-            if r.random() < 0.8:
-                continue
+        raw_counts_wrong_way = d == 3 and not ((k1 - k2) * (k1 / n1 - k2 / n2) < 0)
+        if raw_counts_wrong_way and r.random() < 0.8:
+            continue
         if d == 1 and k1 / n1 == k2 / n2:
             continue
         break
@@ -749,7 +751,7 @@ class Series:
     def intro(self):
         return (
             f"{self.title} (first {len(self.periods)} periods): "
-            + ", ".join(f"{p} {v}" for p, v in zip(self.periods, self.vals))
+            + ", ".join(f"{p} {v}" for p, v in zip(self.periods, self.vals, strict=False))
             + "."
         )
 

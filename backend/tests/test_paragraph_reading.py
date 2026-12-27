@@ -117,7 +117,7 @@ def test_sentence_relationship_and_phrase_tables():
         a, b = re.search(r"“(.+?\.) (.+?\.)”", q.stem).groups()
         assert (a, b) in P.RELATIONS[ok(q)]
         assert all((a, b) not in P.RELATIONS[o] for o in q.options if o != ok(q))
-    for sent, phrase, typ in P.PHRASES:
+    for sent, phrase, _typ in P.PHRASES:
         assert phrase in sent
     for s in range(150):
         q = gen("A4/Phrase identification", 1, s)
@@ -143,7 +143,7 @@ def test_reading_data_is_internally_consistent():
         assert p["vocab"][0] in text and p["vocab"][1] not in p["vocab"][2]
         assert p["purpose"] in R.PURPOSES
         assert p["main"] not in p["main_wrong"] and len(p["main_wrong"]) == 3 and len(p["facts"]) >= 1
-        for q, a, w in p["details"]:
+        for _q, a, w in p["details"]:
             assert a not in w and len(w) == 3
         for a, w in p["infer"]:
             assert a not in w and len(w) == 3

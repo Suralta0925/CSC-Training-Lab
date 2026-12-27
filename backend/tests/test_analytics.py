@@ -87,7 +87,7 @@ def test_repeat_attempt_does_not_change_first_attempt_accuracy(client):
     s = _session(client, n=1)
     first = client.put(f"/api/sessions/{s['id']}/answers/0", json={"chosen": 0}).json()["questions"][0]
     s2 = _session(client, n=1)  # same seed, same question again
-    q = client.put(f"/api/sessions/{s2['id']}/answers/0", json={"chosen": first["answer"]}).json()["questions"][0]
+    client.put(f"/api/sessions/{s2['id']}/answers/0", json={"chosen": first["answer"]}).json()["questions"][0]
     leaf = client.get("/api/analytics").json()["leaves"][0]
     assert leaf["attempts"] == 2
     assert leaf["first_attempt_accuracy"] == (1.0 if first["is_correct"] else 0.0)

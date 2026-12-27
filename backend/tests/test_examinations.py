@@ -9,6 +9,7 @@ from app.repositories import examinations as exam_repo
 from app.services import content_pack, migrate, seed
 from app.services import exam as exam_svc
 from sqlalchemy import select, text
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 FIXTURE_PACK = {
@@ -234,7 +235,7 @@ def test_prerequisite_rows_reject_self_reference(seeded):
     with Session(seeded) as s:
         cid = s.scalar(select(QuestionCategory.id).limit(1))
         s.add(ConceptPrerequisite(concept_id=cid, prerequisite_id=cid))
-        with pytest.raises(Exception):
+        with pytest.raises(IntegrityError):
             s.commit()
 
 

@@ -677,7 +677,7 @@ def irrational_facts(r, d, k):
         )
     m, t = r.choice([2, 3, 5, 6, 7, 10]), r.choice([2, 3, 4])
     a, b = (m, m * t * t) if r.random() < 0.5 else (m * t * t, m)  # a × b is a perfect square, neither is
-    irr_pairs = []
+    irr_pairs: list[tuple[int, int]] = []
     while len(irr_pairs) < 3:
         x, y = r.sample(range(2, 40), 2)
         if math.isqrt(x * y) ** 2 != x * y and (x, y) not in irr_pairs:

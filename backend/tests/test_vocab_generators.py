@@ -101,7 +101,7 @@ def test_homophone_wrong_options_do_not_sound_alike():
 
 def test_confused_word_sentences_have_exactly_the_listed_answer():
     seen = set()
-    for sent, correct, wrongs, why in D1.CONFUSED:
+    for sent, correct, wrongs, _why in D1.CONFUSED:
         assert correct not in wrongs and len(set(wrongs)) == 3 and sent.count("___") == 1
         assert (sent, correct) not in seen
         seen.add((sent, correct))
@@ -113,9 +113,9 @@ def test_confused_word_sentences_have_exactly_the_listed_answer():
 
 
 def test_prefix_and_suffix_examples_really_have_the_affix():
-    for af, (m, words) in D2.PREFIXES.items():
+    for af, (_m, words) in D2.PREFIXES.items():
         assert all(w.lstrip("ex-").startswith(af.strip("-")) or w.startswith(af.strip("-")) for w in words), af
-    for af, (m, words) in D2.SUFFIXES.items():
+    for af, (_m, words) in D2.SUFFIXES.items():
         assert all(w.endswith(af.strip("-")) for w in words), af
     for s in range(300):
         q = gen("A1/Word knowledge/Prefixes and suffixes", 1, s)
@@ -161,7 +161,7 @@ def test_root_meanings_in_distractors_do_not_overlap_the_answer():
 def test_sense_sentences_use_the_word_and_only_the_listed_sense():
     for w, senses in D1.SENSES.items():
         assert len(senses) >= 2 and len({m for m, _ in senses}) == len(senses)
-        for m, sent in senses:
+        for _m, sent in senses:
             assert re.search(rf"\b{w}\b", sent, re.I), (w, sent)
     for s in range(200):
         q = gen("A1/Homonyms", 1, s)
@@ -213,6 +213,6 @@ def test_idiom_and_clue_tables_have_unique_meanings():
     ms = [m for _, m, _ in D1.IDIOMS]
     assert len(ms) == len(set(ms))
     assert len({m for _, m, _, _ in D2.CLUES}) == len(D2.CLUES)
-    for w, m, ex, inf in D2.CLUES:
+    for w, _m, ex, inf in D2.CLUES:
         assert w in ex.lower() or w in inf.lower()
         assert w in inf.lower() and (w in ex.lower())

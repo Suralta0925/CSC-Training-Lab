@@ -601,7 +601,12 @@ IND2 = [
     "The staff attended the seminar",
     "The cashier counted the money",
 ]
-IND_LOWER = lambda s: s if s.split()[0] in ("Ana", "Mr.", "Ms.") else s[0].lower() + s[1:]
+
+
+def IND_LOWER(s):
+    return s if s.split()[0] in ("Ana", "Mr.", "Ms.") else s[0].lower() + s[1:]
+
+
 SIMPLE_EXTRA = [
     "The clerk and the cashier checked and signed the form.",
     "The tired staff left the office quietly.",
@@ -645,7 +650,7 @@ def type_leaf(kind: str, leaf_name: str):
             ok,
             [
                 (w, f"this is a {k} sentence, not a {kind} one.")
-                for w, k in zip(wrongs, [k for k in TYPES if k != kind])
+                for w, k in zip(wrongs, [k for k in TYPES if k != kind], strict=False)
             ],
             f"A {kind} sentence has {DEF[kind]}.",
             "Sentence types",
@@ -745,7 +750,6 @@ def subj_pred(r, d, leaf):
     subj, pred = r.choice(SP)
     sent = f"{subj} {pred}."
     ask = r.choice(["subject", "predicate"])
-    other = r.choice([x for x in SP if x[0] != subj])
     if ask == "subject":
         wr = [
             (pred, "this is the predicate."),

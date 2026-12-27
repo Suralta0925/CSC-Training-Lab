@@ -114,11 +114,7 @@ def test_decimal_place_value_recomputed():
             number, kind, dig = m[1], m[2], m[3]
             assert number.count(dig) == 1
             ip, fp = number.split(".")
-            names = {0: "ones", 1: "tens", 2: "hundreds"}
-            if dig in ip:
-                exp = len(ip) - 1 - ip.index(dig)
-            else:
-                exp = -(fp.index(dig) + 1)
+            exp = len(ip) - 1 - ip.index(dig) if dig in ip else -(fp.index(dig) + 1)
             name = {2: "hundreds", 1: "tens", 0: "ones", -1: "tenths", -2: "hundredths", -3: "thousandths"}[exp]
             if kind == "place value":
                 assert ok(q) == name

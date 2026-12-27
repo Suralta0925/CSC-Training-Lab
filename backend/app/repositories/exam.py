@@ -89,8 +89,8 @@ def counted():
     return or_(ExamSession.deadline_at.is_(None), ExamSession.submitted_at.is_not(None))
 
 
-def category_answers(db: Session, category_id: int) -> list[tuple[bool | None, datetime, str]]:
-    """(is_correct, answered_at, difficulty-tag) for every answered question in a category, oldest first."""
+def category_answers(db: Session, category_id: int) -> list[tuple[bool | None, datetime, int]]:
+    """(is_correct, answered_at, difficulty) for every answered question in a category, oldest first."""
     rows = db.execute(
         select(UserAnswer.is_correct, UserAnswer.answered_at, SessionQuestion.snapshot_json)
         .join(SessionQuestion, SessionQuestion.id == UserAnswer.session_question_id)

@@ -186,9 +186,6 @@ def test_irregular_verb_table_matches_known_forms():
 def test_tense_questions_use_the_form_the_signal_word_requires():
     from app.generators.verbal.grammar import VERBS
 
-    by_form = {}
-    for base, (s3, past, pp, ing) in VERBS.items():
-        by_form.update({})
     for s in range(200):
         q = gen("A2/Verb tense consistency", 1, s)
         stem = q.stem

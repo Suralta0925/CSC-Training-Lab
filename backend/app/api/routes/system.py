@@ -43,9 +43,9 @@ def restore(body: RestoreIn):
     try:
         safety = backup.restore_backup(body.name)
     except FileNotFoundError:
-        raise HTTPException(404, "Backup not found")
+        raise HTTPException(404, "Backup not found") from None
     except ValueError as e:
-        raise HTTPException(400, str(e))
+        raise HTTPException(400, str(e)) from None
     return {"restored": body.name, "safety_copy": safety.name}
 
 

@@ -131,7 +131,7 @@ def figq(leaf, d, stem, figs, ans, wrongs, why, reason, *, concept, tip, cols=No
 def textq(leaf, d, stem, ans, wrongs, why, *, concept, tip, figs=None, reasons=None) -> QuestionDraft:
     seen = {ans}
     opts = [(ans, why)]
-    for i, w in enumerate(wrongs):
+    for _i, w in enumerate(wrongs):
         if w not in seen and len(opts) < 4:
             seen.add(w)
             opts.append((w, (reasons or {}).get(w) or f"This is not correct; the right answer is {ans}."))
@@ -524,7 +524,7 @@ def _fits(vals):
     step = (
         all(vals[i + 1] - vals[i] == vals[1] - vals[0] for i in range(n - 1))
         if ints
-        else all(a == b for a, b in zip(vals, vals[1:]))
+        else all(a == b for a, b in zip(vals, vals[1:], strict=False))
     )
     return (
         step
@@ -612,7 +612,7 @@ def pat_interleaved(r, d, leaf):
     else:
         b = [fig(shapes[1], n=3 - i, f=1) for i in range(3)]
         rule_b = f"the shaded {shapes[1]}s lose one shape each time"
-    seq = [x for p in zip(a, b) for x in p]  # a1 b1 a2 b2 a3 b3
+    seq = [x for p in zip(a, b, strict=False) for x in p]  # a1 b1 a2 b2 a3 b3
     ans = seq[5]
     wrongs = [w for w in single_slips(ans, "") + [seq[4], seq[3]] if not b_fits([seq[1], seq[3], w])]
     return figq(
@@ -702,7 +702,10 @@ GRID_T = "Look along each row and down each column for what stays the same and w
 def grid_latin(r, d, leaf):
     shapes = r.sample(["square", "triangle", "circle", "diamond", "pentagon"], 3)
     f_ = r.choice([0, 1])
-    cell = lambda i, j: fig(shapes[(i + j) % 3], n=j + 1 if d > 1 else 1, f=f_)
+
+    def cell(i, j):
+        return fig(shapes[(i + j) % 3], n=j + 1 if d > 1 else 1, f=f_)
+
     grid = [[cell(i, j) for j in range(3)] for i in range(3)]
     ans = grid[2][2]
     wrongs = [grid[2][1], grid[1][2], {**ans, "f": ans["f"] ^ 1}] + [
@@ -727,7 +730,7 @@ def grid_latin(r, d, leaf):
 def grid_sum(r, d, leaf):
     s = r.sample(["square", "triangle", "circle", "diamond"], 3)
     rows = []
-    for i in range(3):
+    for _i in range(3):
         a = r.randint(1, 3)
         b = r.randint(1, 5 - a if a < 4 else 1)
         rows.append((a, b, a + b))
@@ -1090,7 +1093,7 @@ def vis_steps(r, d, leaf):
         g,
         wrongs,
         "Step by step: "
-        + "; ".join(f"after you {STEP_TEXT[s_]} it is {describe(t)}" for s_, t in zip(steps, trail[1:]))
+        + "; ".join(f"after you {STEP_TEXT[s_]} it is {describe(t)}" for s_, t in zip(steps, trail[1:], strict=False))
         + ".",
         lambda w: f"This ({describe(w)}) misses a step or applies one in the wrong direction.",
         concept="Several transformations in a row",

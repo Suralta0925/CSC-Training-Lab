@@ -10,7 +10,7 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 DATA = json.loads((seed.SEED_DIR / "curated_questions_d.json").read_text())
-LEAVES = {l["key"] for s in json.loads((seed.SEED_DIR / "syllabus.json").read_text()) for l in s["leaves"]}
+LEAVES = {lf["key"] for s in json.loads((seed.SEED_DIR / "syllabus.json").read_text()) for lf in s["leaves"]}
 
 
 def test_every_question_has_a_reference_a_real_leaf_and_one_correct_option():

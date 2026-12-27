@@ -26,7 +26,7 @@ PARTS = [
 ]
 
 syllabus = json.loads((SEED / "syllabus.json").read_text())
-LEAVES = {l["key"]: l for s in syllabus for l in s["leaves"]}
+LEAVES = {lf["key"]: lf for s in syllabus for lf in s["leaves"]}
 BY_NAME: dict[str, list[str]] = {}
 for k in LEAVES:
     if k.startswith("D"):

@@ -11,7 +11,7 @@ import pytest
 from app.services import lessons, seed
 from sqlalchemy.orm import Session
 
-SYLLABUS = {l["key"] for s in json.loads((seed.SEED_DIR / "syllabus.json").read_text()) for l in s["leaves"]}
+SYLLABUS = {lf["key"] for s in json.loads((seed.SEED_DIR / "syllabus.json").read_text()) for lf in s["leaves"]}
 OPS = {
     ast.Add: operator.add,
     ast.Sub: operator.sub,
@@ -155,7 +155,7 @@ def test_subjects_marks_which_leaves_have_lessons(client, engine):
         seed.ensure_seeded(s)
         s.commit()
     flags = {
-        l["key"]: l["lesson"] for s in client.get("/api/subjects").json() for t in s["topics"] for l in t["leaves"]
+        lf["key"]: lf["lesson"] for s in client.get("/api/subjects").json() for t in s["topics"] for lf in t["leaves"]
     }
     assert flags["B1/Percentages/Discounts"] is True and flags["A1/Synonyms"] is False
     assert sum(flags.values()) == len(lessons.leaf_keys_with_lessons())

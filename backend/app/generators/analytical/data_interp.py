@@ -2,6 +2,7 @@
 
 import random
 from math import gcd
+from typing import Any
 
 from app.generators.numerical.helpers import fam, mk
 
@@ -42,7 +43,7 @@ def setup(r: random.Random, d: int, n: int | None = None, lo=20, hi=200, step=5)
 
 
 def table(names, vals, noun, head="Office"):
-    return {"table": {"head": [head, noun.capitalize()], "rows": [[a, b] for a, b in zip(names, vals)]}}
+    return {"table": {"head": [head, noun.capitalize()], "rows": [[a, b] for a, b in zip(names, vals, strict=False)]}}
 
 
 def chart(kind, names, vals):
@@ -163,7 +164,7 @@ def t_pct(r, d, leaf):
     total = r.choice([200, 400, 500, 800, 1000, 600])
     while True:
         cuts = sorted(r.sample(range(1, 20), n - 1))
-        shares = [b - a for a, b in zip([0] + cuts, cuts + [20])]
+        shares = [b - a for a, b in zip([0] + cuts, cuts + [20], strict=False)]
         if all(s >= 1 for s in shares) and len(set(shares)) == n:
             break
     vals = [s * total // 20 for s in shares]
@@ -195,6 +196,7 @@ def g_bar(r, d, leaf):
     names, v, noun, phrase = setup(r, d, 5)
     k = r.choice(["read", "sum", "diff"])
     i, j = r.sample(range(5), 2)
+    wr: list[tuple[Any, str | None]]
     if k == "read":
         stem, ans, wr, why = (
             f"What value does the bar for {names[i]} show?",
@@ -293,7 +295,7 @@ def g_line(r, d, leaf):
 def g_pie(r, d, leaf):
     n = r.choice([4, 4, 5])
     cuts = sorted(r.sample(range(1, 20), n - 1))
-    shares = [(b - a) * 5 for a, b in zip([0] + cuts, cuts + [20])]
+    shares = [(b - a) * 5 for a, b in zip([0] + cuts, cuts + [20], strict=False)]
     names = r.sample(["Salaries", "Supplies", "Training", "Repairs", "Travel", "Utilities", "Equipment"], n)
     total = r.choice([200, 400, 500, 800, 1000, 2000])
     i = r.randrange(n)
@@ -514,7 +516,7 @@ def s_pctdist(r, d, leaf):
     n = 4
     total = r.choice([200, 400, 500, 800])
     cuts = sorted(r.sample(range(1, 20), n - 1))
-    shares = [(b - a) * 5 for a, b in zip([0] + cuts, cuts + [20])]
+    shares = [(b - a) * 5 for a, b in zip([0] + cuts, cuts + [20], strict=False)]
     names = r.sample(OFFICES, n)
     vals = [s * total // 100 for s in shares]
     i, j = r.sample(range(n), 2)
@@ -760,7 +762,7 @@ def a_multi(r, d, leaf):
         names = r.sample(OFFICES, 4)
         staff = [r.choice([2, 4, 5, 8, 10]) for _ in range(4)]
         req = [s * r.randint(8, 60) for s in staff]
-        rate = [q / s for q, s in zip(req, staff)]
+        rate = [q / s for q, s in zip(req, staff, strict=False)]
         if len(set(rate)) == 4:
             break
     i = rate.index(max(rate))
@@ -771,10 +773,15 @@ def a_multi(r, d, leaf):
         "Which office handles the most requests per staff member?",
         ans,
         other_labels(names, ans),
-        "Requests ÷ staff: " + ", ".join(f"{n} {x:g}" for n, x in zip(names, rate)) + f". {ans} is highest.",
+        "Requests ÷ staff: "
+        + ", ".join(f"{n} {x:g}" for n, x in zip(names, rate, strict=False))
+        + f". {ans} is highest.",
         show=str,
     )
     q.extra = {
-        "table": {"head": ["Office", "Staff", "Requests"], "rows": [[n, s, x] for n, s, x in zip(names, staff, req)]}
+        "table": {
+            "head": ["Office", "Staff", "Requests"],
+            "rows": [[n, s, x] for n, s, x in zip(names, staff, req, strict=False)],
+        }
     }
     return q

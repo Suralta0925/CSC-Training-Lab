@@ -1,5 +1,6 @@
 """WordNet vocabulary generators: quality screens, offline operation and graceful absence of the corpus."""
 
+import contextlib
 import random
 import socket
 
@@ -26,10 +27,8 @@ def questions(lx):
     for leaf in LEAVES:
         out[leaf] = []
         for s in range(150):
-            try:
+            with contextlib.suppress(GenerationError):
                 out[leaf].append(g.generate(leaf, (s % 3) + 1, random.Random(s)))
-            except GenerationError:
-                pass
     return out
 
 
@@ -98,9 +97,9 @@ def test_distractors_are_never_synonyms_or_antonyms_of_the_target(lx, questions)
         target = q.stem.split()[-1].strip("?.").lower() if "?" in q.stem else q.stem.split()[-1].strip(".").lower()
         close = set()
         for s in wn.synsets(target):
-            close |= {l.name() for l in s.lemmas()}
+            close |= {lf.name() for lf in s.lemmas()}
             for r in s.similar_tos() + s.also_sees():
-                close |= {l.name() for l in r.lemmas()}
+                close |= {lf.name() for lf in r.lemmas()}
         assert not (set(q.options[1:]) & close), (q.stem, set(q.options[1:]) & close)
 
 
@@ -115,7 +114,7 @@ def test_correct_answer_matches_wordnet_for_antonyms(questions):
     checked = 0
     for q in questions[ANT]:
         word = q.stem.replace("?", "").replace(".", "").split()[-1].lower()
-        ants = {a.name() for s in wn.synsets(word) for l in s.lemmas() for a in l.antonyms()}
+        ants = {a.name() for s in wn.synsets(word) for lf in s.lemmas() for a in lf.antonyms()}
         assert q.options[q.answer] in ants, (word, q.options[q.answer])
         checked += 1
     assert checked > 100

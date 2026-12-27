@@ -1,4 +1,3 @@
-
 import pytest
 from app.models import ApplicationSetting, QuestionCategory, Subject
 from app.services import backup, migrate

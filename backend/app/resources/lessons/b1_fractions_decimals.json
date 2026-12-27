@@ -1,0 +1,1070 @@
+[
+ {
+  "id": "b1-fraction-types",
+  "title": "Proper, improper and mixed fractions",
+  "leaves": [
+   "B1/Fractions/Proper fractions",
+   "B1/Fractions/Improper fractions",
+   "B1/Fractions/Mixed numbers"
+  ],
+  "aliases": [
+   "numerator and denominator",
+   "mixed fraction",
+   "fraction types",
+   "improper to mixed",
+   "mixed to improper"
+  ],
+  "keywords": [
+   "numerator",
+   "denominator",
+   "whole number and fraction",
+   "greater than one",
+   "less than one"
+  ],
+  "prerequisites": [
+   "B1/Fundamental operations/Division"
+  ],
+  "related": [
+   "B1/Fractions/Simplifying fractions",
+   "B1/Fractions/Addition and subtraction of fractions"
+  ],
+  "overview": "A fraction names a part of a whole. The three kinds differ only in size: a proper fraction is less than one whole, an improper fraction is one whole or more, and a mixed number writes an amount above one as a whole number plus a fraction.",
+  "definition": "In a/b, the numerator a counts the parts taken and the denominator b says how many equal parts make one whole (b is never 0). Proper: a < b. Improper: a ≥ b. Mixed number: a whole number next to a proper fraction, which means addition (2 1/3 = 2 + 1/3).",
+  "when": "Use it to classify a fraction, or to switch between improper fractions and mixed numbers before adding, subtracting, multiplying or dividing.",
+  "principles": [
+   "A proper fraction has a value below 1. An improper fraction has a value of 1 or more (9/9 is improper and equals 1).",
+   "A mixed number is a sum: the whole number plus the fraction.",
+   "Changing the form does not change the value. 17/5 and 3 2/5 are the same amount.",
+   "The denominator stays the same when you convert between the two forms."
+  ],
+  "formulas": [
+   {
+    "name": "Improper to mixed",
+    "expr": "a/b = q r/b, where a ÷ b = q remainder r",
+    "note": "q is the whole number, r the new numerator."
+   },
+   {
+    "name": "Mixed to improper",
+    "expr": "w n/d = (w × d + n)/d",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "To classify, compare the numerator with the denominator.",
+   "Improper to mixed: divide the numerator by the denominator. The quotient is the whole number, the remainder is the new numerator, the denominator stays.",
+   "Mixed to improper: multiply the whole number by the denominator, add the numerator, and keep the denominator.",
+   "If the fraction part can be simplified, simplify it at the end."
+  ],
+  "examples": [
+   {
+    "problem": "Write 17/5 as a mixed number.",
+    "steps": [
+     "Divide: 17 ÷ 5 = 3 remainder 2.",
+     "The whole number is 3 and the remainder 2 becomes the numerator.",
+     "17/5 = 3 2/5. Check: 3 + 2/5 = 15/5 + 2/5 = 17/5."
+    ],
+    "answer": "3 2/5",
+    "check": "3+2/5",
+    "expect": "17/5"
+   },
+   {
+    "problem": "Write 4 3/7 as an improper fraction.",
+    "steps": [
+     "Multiply the whole number by the denominator: 4 × 7 = 28.",
+     "Add the numerator: 28 + 3 = 31.",
+     "Keep the denominator: 4 3/7 = 31/7."
+    ],
+    "answer": "31/7",
+    "check": "4+3/7",
+    "expect": "31/7"
+   },
+   {
+    "problem": "Classify 5/8, 9/9 and 11/4.",
+    "steps": [
+     "5/8: the numerator is smaller than the denominator, so it is proper.",
+     "9/9: the numerator equals the denominator, so it is improper (it equals 1).",
+     "11/4: the numerator is larger, so it is improper, and 11 ÷ 4 = 2 remainder 3 gives 2 3/4."
+    ],
+    "answer": "5/8 proper; 9/9 improper (1); 11/4 improper (2 3/4)",
+    "check": "11/4",
+    "expect": "2+3/4"
+   }
+  ],
+  "alternatives": [
+   "To convert a mixed number, think of each whole as d/d: 4 3/7 = 28/7 + 3/7 = 31/7."
+  ],
+  "mistakes": [
+   "Reading 2 1/3 as 2 × 1/3. A mixed number means 2 + 1/3, which is 7/3, not 2/3.",
+   "Changing the denominator when converting. It stays the same.",
+   "Calling 9/9 or 5/5 proper. A numerator equal to the denominator is improper.",
+   "Using the quotient as the new numerator instead of the remainder."
+  ],
+  "exercises": [
+   {
+    "problem": "Write 23/6 as a mixed number.",
+    "answer": "3 5/6",
+    "hint": "23 ÷ 6 = 3 remainder 5.",
+    "check": "3+5/6",
+    "expect": "23/6"
+   },
+   {
+    "problem": "Write 5 2/9 as an improper fraction.",
+    "answer": "47/9",
+    "hint": "5 × 9 + 2.",
+    "check": "5+2/9",
+    "expect": "47/9"
+   },
+   {
+    "problem": "Write 38/8 as a mixed number in simplest form.",
+    "answer": "4 3/4",
+    "hint": "38 ÷ 8 = 4 remainder 6, then simplify 6/8.",
+    "check": "4+3/4",
+    "expect": "38/8"
+   }
+  ],
+  "status": "authored"
+ },
+ {
+  "id": "b1-simplify-equivalent",
+  "title": "Simplifying and equivalent fractions",
+  "leaves": [
+   "B1/Fractions/Simplifying fractions",
+   "B1/Fractions/Equivalent fractions"
+  ],
+  "aliases": [
+   "reduce fractions",
+   "lowest terms",
+   "simplest form",
+   "cancel",
+   "cross multiplication",
+   "same value fractions"
+  ],
+  "keywords": [
+   "GCD",
+   "common factor",
+   "multiply top and bottom",
+   "divide top and bottom"
+  ],
+  "prerequisites": [
+   "B1/Other arithmetic concepts/Greatest common divisor (GCD)",
+   "B1/Other arithmetic concepts/Factors and multiples"
+  ],
+  "related": [
+   "B1/Fractions/Comparing fractions",
+   "B1/Fractions/Addition and subtraction of fractions"
+  ],
+  "overview": "Different fractions can name the same amount. Multiplying or dividing the numerator and denominator by the same number changes how the fraction looks but not what it is worth.",
+  "definition": "Equivalent fractions have the same value (1/2 = 2/4 = 50/100). A fraction is in simplest form (lowest terms) when its numerator and denominator have no common factor other than 1.",
+  "when": "Use it to give an answer in simplest form, to build a common denominator, or to test whether two fractions are equal.",
+  "principles": [
+   "Multiply or divide both parts by the same non-zero number to get an equivalent fraction.",
+   "Dividing both parts by their greatest common divisor (GCD) simplifies in one step.",
+   "Two fractions a/b and c/d are equal exactly when a × d = b × c (cross products)."
+  ],
+  "formulas": [
+   {
+    "name": "Equivalent fraction",
+    "expr": "a/b = (a × k)/(b × k)",
+    "note": "k is any non-zero number."
+   },
+   {
+    "name": "Simplest form",
+    "expr": "a/b = (a ÷ g)/(b ÷ g), g = GCD(a, b)",
+    "note": ""
+   },
+   {
+    "name": "Test for equality",
+    "expr": "a/b = c/d if a × d = b × c",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "To simplify, find the GCD of numerator and denominator.",
+   "Divide both by it. If the GCD is not obvious, divide by any common factor and repeat until none is left.",
+   "To find a missing part of an equivalent fraction, work out what the known parts were multiplied or divided by and apply it to the other part.",
+   "To test two fractions, cross-multiply and compare the products."
+  ],
+  "examples": [
+   {
+    "problem": "Simplify 18/24.",
+    "steps": [
+     "Factors of 18: 1, 2, 3, 6, 9, 18. Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24. The GCD is 6.",
+     "18 ÷ 6 = 3 and 24 ÷ 6 = 4.",
+     "18/24 = 3/4. The parts 3 and 4 share no factor, so this is simplest."
+    ],
+    "answer": "3/4",
+    "check": "18/24",
+    "expect": "3/4"
+   },
+   {
+    "problem": "Find the missing number: 2/5 = ?/35.",
+    "steps": [
+     "The denominator went from 5 to 35, so it was multiplied by 35 ÷ 5 = 7.",
+     "Multiply the numerator by 7 as well: 2 × 7 = 14.",
+     "2/5 = 14/35."
+    ],
+    "answer": "14 (2/5 = 14/35)",
+    "check": "14/35",
+    "expect": "2/5"
+   },
+   {
+    "problem": "Are 6/9 and 10/15 equivalent?",
+    "steps": [
+     "Cross products: 6 × 15 = 90 and 9 × 10 = 90. They are equal, so the fractions are equivalent.",
+     "Check by simplifying: 6/9 = 2/3 and 10/15 = 2/3."
+    ],
+    "answer": "Yes: both equal 2/3",
+    "check": "6/9",
+    "expect": "10/15"
+   }
+  ],
+  "alternatives": [
+   "Simplify in stages: 48/72 → ÷2 → 24/36 → ÷2 → 12/18 → ÷6 → 2/3. Slower, but needs no GCD."
+  ],
+  "mistakes": [
+   "Dividing only the numerator or only the denominator.",
+   "Stopping too early: 12/16 → 6/8 is not yet simplest (it is 3/4).",
+   "Adding the same number to the top and bottom. 2/3 and 3/4 are not equal.",
+   "Cancelling parts of a sum, for example thinking (2 + 3)/(2 + 5) simplifies to 3/5."
+  ],
+  "exercises": [
+   {
+    "problem": "Simplify 36/48.",
+    "answer": "3/4",
+    "hint": "The GCD is 12.",
+    "check": "36/48",
+    "expect": "3/4"
+   },
+   {
+    "problem": "Find the missing number: 5/7 = ?/42.",
+    "answer": "30 (5/7 = 30/42)",
+    "hint": "42 ÷ 7 = 6, so multiply 5 by 6.",
+    "check": "30/42",
+    "expect": "5/7"
+   },
+   {
+    "problem": "Simplify 45/60.",
+    "answer": "3/4",
+    "hint": "Both are multiples of 15.",
+    "check": "45/60",
+    "expect": "3/4"
+   }
+  ],
+  "status": "authored"
+ },
+ {
+  "id": "b1-compare-fractions",
+  "title": "Comparing fractions",
+  "leaves": [
+   "B1/Fractions/Comparing fractions"
+  ],
+  "aliases": [
+   "ordering fractions",
+   "greater fraction",
+   "which fraction is larger",
+   "least to greatest"
+  ],
+  "keywords": [
+   "common denominator",
+   "cross multiply",
+   "benchmark",
+   "half",
+   "same numerator"
+  ],
+  "prerequisites": [
+   "B1/Fractions/Equivalent fractions",
+   "B1/Other arithmetic concepts/Least common multiple (LCM)"
+  ],
+  "related": [
+   "B1/Decimals/Comparing decimal values",
+   "B1/Fractions/Converting fractions to decimals"
+  ],
+  "overview": "To say which of two fractions is larger, make the parts the same size first. Once the denominators match, the larger numerator is the larger fraction.",
+  "definition": "Comparing fractions means deciding which is greater, equal or smaller, and putting several in order.",
+  "when": "Use it for \"which is larger\", ordering and \"closest to\" questions.",
+  "principles": [
+   "With the same denominator, the larger numerator is the larger fraction.",
+   "With the same numerator, the larger denominator gives the smaller fraction (3/8 < 3/5), because the whole is cut into more pieces.",
+   "Benchmarks help: compare each fraction with 1/2 or 1 first."
+  ],
+  "formulas": [
+   {
+    "name": "Cross-product test",
+    "expr": "a/b > c/d if a × d > b × c",
+    "note": "For positive denominators."
+   }
+  ],
+  "steps": [
+   "Look for a quick answer: same denominator, same numerator, or a benchmark such as 1/2.",
+   "Otherwise rewrite both with a common denominator (the LCM of the denominators) and compare the numerators.",
+   "Or cross-multiply: the larger cross product sits on the side of the larger fraction.",
+   "Or convert to decimals and compare."
+  ],
+  "examples": [
+   {
+    "problem": "Which is larger, 3/4 or 5/6?",
+    "steps": [
+     "The LCM of 4 and 6 is 12.",
+     "3/4 = 9/12 and 5/6 = 10/12.",
+     "10 > 9, so 5/6 is larger. The difference is 1/12."
+    ],
+    "answer": "5/6 is larger (by 1/12)",
+    "check": "5/6-3/4",
+    "expect": "1/12"
+   },
+   {
+    "problem": "Put 2/3, 3/5 and 7/10 in order from least to greatest.",
+    "steps": [
+     "The LCM of 3, 5 and 10 is 30.",
+     "2/3 = 20/30, 3/5 = 18/30, 7/10 = 21/30.",
+     "In order: 18/30 < 20/30 < 21/30, so 3/5 < 2/3 < 7/10. The largest and middle differ by 1/30."
+    ],
+    "answer": "3/5, 2/3, 7/10 (7/10 is 1/30 more than 2/3)",
+    "check": "7/10-2/3",
+    "expect": "1/30"
+   },
+   {
+    "problem": "Which is larger, 3/5 or 3/8?",
+    "steps": [
+     "The numerators are equal, so compare the denominators.",
+     "Fifths are bigger pieces than eighths, so 3 fifths is more than 3 eighths.",
+     "Check with a common denominator of 40: 3/5 = 24/40 and 3/8 = 15/40, so 3/5 > 3/8."
+    ],
+    "answer": "3/5 (it is 9/40 larger)",
+    "check": "3/5-3/8",
+    "expect": "9/40"
+   }
+  ],
+  "alternatives": [
+   "Cross-multiply 3/4 and 5/6: 3 × 6 = 18 and 5 × 4 = 20. Since 20 > 18, 5/6 is larger."
+  ],
+  "mistakes": [
+   "Thinking a bigger denominator means a bigger fraction.",
+   "Comparing only the numerators when the denominators differ.",
+   "Cross-multiplying and then putting the answer on the wrong side. The product that has the other fraction's denominator belongs to the first fraction's side."
+  ],
+  "exercises": [
+   {
+    "problem": "Which is larger, 7/9 or 5/7?",
+    "answer": "7/9 (larger by 4/63)",
+    "hint": "Cross products: 7 × 7 and 9 × 5.",
+    "check": "7/9-5/7",
+    "expect": "4/63"
+   },
+   {
+    "problem": "Order from least to greatest: 1/2, 3/8, 5/12.",
+    "answer": "3/8, 5/12, 1/2 (1/2 is 1/12 more than 5/12)",
+    "hint": "Use 24 as the common denominator.",
+    "check": "1/2-5/12",
+    "expect": "1/12"
+   },
+   {
+    "problem": "Which is closer to 1, 7/8 or 5/6?",
+    "answer": "7/8 (it is 1/8 away; 5/6 is 1/6 away)",
+    "hint": "Find how far each is from 1.",
+    "check": "1-7/8",
+    "expect": "1/8"
+   }
+  ],
+  "status": "authored"
+ },
+ {
+  "id": "b1-fraction-addsub",
+  "title": "Adding and subtracting fractions",
+  "leaves": [
+   "B1/Fractions/Addition and subtraction of fractions"
+  ],
+  "aliases": [
+   "add fractions",
+   "subtract fractions",
+   "unlike fractions",
+   "like fractions",
+   "common denominator",
+   "LCD"
+  ],
+  "keywords": [
+   "least common denominator",
+   "mixed numbers",
+   "regrouping",
+   "borrowing"
+  ],
+  "prerequisites": [
+   "B1/Fractions/Equivalent fractions",
+   "B1/Other arithmetic concepts/Least common multiple (LCM)",
+   "B1/Fractions/Mixed numbers"
+  ],
+  "related": [
+   "B1/Fractions/Multiplication and division of fractions",
+   "B1/Fractions/Comparing fractions"
+  ],
+  "overview": "Fractions can be added or subtracted only when their pieces are the same size, that is, when the denominators match. The numerators are then added or subtracted and the denominator stays.",
+  "definition": "Like fractions have the same denominator. Unlike fractions are first rewritten with a common denominator, usually the least common denominator (LCD), which is the LCM of the denominators.",
+  "when": "Use it whenever a problem combines or compares amounts written as fractions or mixed numbers.",
+  "principles": [
+   "The denominator names the size of the pieces, so it does not change when you add pieces of the same size.",
+   "Equivalent fractions let you change the size of the pieces without changing the amount.",
+   "Mixed numbers can be added as wholes and fractions separately, or converted to improper fractions first."
+  ],
+  "formulas": [
+   {
+    "name": "Like denominators",
+    "expr": "a/c ± b/c = (a ± b)/c",
+    "note": ""
+   },
+   {
+    "name": "Unlike denominators",
+    "expr": "a/b ± c/d = (a × d ± c × b)/(b × d)",
+    "note": "A smaller common denominator (the LCD) keeps the numbers small."
+   }
+  ],
+  "steps": [
+   "Find the LCD of the denominators.",
+   "Rewrite each fraction with that denominator.",
+   "Add or subtract the numerators and keep the denominator.",
+   "Simplify, and convert an improper result to a mixed number if the question uses mixed numbers.",
+   "For mixed numbers: either add the whole numbers and the fractions separately, or convert to improper fractions."
+  ],
+  "examples": [
+   {
+    "problem": "2/3 + 3/4",
+    "steps": [
+     "LCD of 3 and 4 is 12.",
+     "2/3 = 8/12 and 3/4 = 9/12.",
+     "8/12 + 9/12 = 17/12 = 1 5/12."
+    ],
+    "answer": "17/12 = 1 5/12",
+    "check": "2/3+3/4",
+    "expect": "17/12"
+   },
+   {
+    "problem": "5/6 − 1/4",
+    "steps": [
+     "LCD of 6 and 4 is 12.",
+     "5/6 = 10/12 and 1/4 = 3/12.",
+     "10/12 − 3/12 = 7/12, already in simplest form."
+    ],
+    "answer": "7/12",
+    "check": "5/6-1/4",
+    "expect": "7/12"
+   },
+   {
+    "problem": "3 1/2 + 2 3/4",
+    "steps": [
+     "Add the whole numbers: 3 + 2 = 5.",
+     "Add the fractions with LCD 4: 2/4 + 3/4 = 5/4 = 1 1/4.",
+     "Combine: 5 + 1 1/4 = 6 1/4."
+    ],
+    "answer": "6 1/4",
+    "check": "3+1/2+2+3/4",
+    "expect": "25/4"
+   },
+   {
+    "problem": "5 1/3 − 2 3/4",
+    "steps": [
+     "Convert to improper fractions: 5 1/3 = 16/3 and 2 3/4 = 11/4.",
+     "LCD 12: 16/3 = 64/12 and 11/4 = 33/12.",
+     "64/12 − 33/12 = 31/12 = 2 7/12."
+    ],
+    "answer": "2 7/12",
+    "check": "16/3-11/4",
+    "expect": "31/12"
+   }
+  ],
+  "alternatives": [
+   "For a quick sum of two fractions, use a/b + c/d = (ad + cb)/bd and simplify afterwards."
+  ],
+  "mistakes": [
+   "Adding the denominators as well (1/2 + 1/3 ≠ 2/5; it is 5/6).",
+   "Adding numerators before the denominators match.",
+   "Forgetting to simplify, or to convert 17/12 to 1 5/12 when a mixed number is asked for.",
+   "Subtracting the smaller fraction part from the larger one in mixed numbers (3 1/4 − 1 3/4 needs regrouping)."
+  ],
+  "exercises": [
+   {
+    "problem": "1/6 + 3/8",
+    "answer": "13/24",
+    "hint": "LCD is 24.",
+    "check": "1/6+3/8",
+    "expect": "13/24"
+   },
+   {
+    "problem": "7/10 − 2/5",
+    "answer": "3/10",
+    "hint": "Write 2/5 as tenths.",
+    "check": "7/10-2/5",
+    "expect": "3/10"
+   },
+   {
+    "problem": "2 2/3 + 1 4/5",
+    "answer": "4 7/15",
+    "hint": "LCD of the fractions is 15.",
+    "check": "2+2/3+1+4/5",
+    "expect": "67/15"
+   }
+  ],
+  "status": "authored"
+ },
+ {
+  "id": "b1-fraction-muldiv",
+  "title": "Multiplying and dividing fractions",
+  "leaves": [
+   "B1/Fractions/Multiplication and division of fractions"
+  ],
+  "aliases": [
+   "multiply fractions",
+   "divide fractions",
+   "reciprocal",
+   "fraction of a quantity",
+   "invert and multiply"
+  ],
+  "keywords": [
+   "reciprocal",
+   "cancel",
+   "of means multiply",
+   "dividing by a fraction",
+   "mixed numbers"
+  ],
+  "prerequisites": [
+   "B1/Fractions/Simplifying fractions",
+   "B1/Fractions/Mixed numbers"
+  ],
+  "related": [
+   "B1/Fractions/Addition and subtraction of fractions",
+   "B1/Fractions/Converting fractions to decimals"
+  ],
+  "overview": "Multiplying fractions needs no common denominator: multiply across. Dividing is multiplying by the reciprocal (the fraction turned upside down).",
+  "definition": "Product of fractions: (a/b) × (c/d) = (a × c)/(b × d). Quotient: (a/b) ÷ (c/d) = (a/b) × (d/c). The reciprocal of a/b is b/a.",
+  "when": "Use it for \"a fraction of a quantity\", for scaling amounts, and for \"how many pieces of this size fit in that amount\".",
+  "principles": [
+   "\"Of\" means multiply: 3/5 of 40 is 3/5 × 40.",
+   "Dividing by a fraction asks how many of that fraction fit. 6 ÷ 3/4 asks how many three-quarters are in 6.",
+   "Cancelling common factors before multiplying keeps numbers small and gives the same answer.",
+   "Convert mixed numbers to improper fractions before multiplying or dividing."
+  ],
+  "formulas": [
+   {
+    "name": "Multiply",
+    "expr": "(a/b) × (c/d) = (a × c)/(b × d)",
+    "note": ""
+   },
+   {
+    "name": "Divide",
+    "expr": "(a/b) ÷ (c/d) = (a/b) × (d/c)",
+    "note": "c is not 0."
+   }
+  ],
+  "steps": [
+   "Turn mixed numbers and whole numbers into fractions (a whole number n is n/1).",
+   "For division, flip the second fraction and change ÷ to ×.",
+   "Cancel any numerator against any denominator that shares a factor.",
+   "Multiply the numerators, multiply the denominators, and simplify."
+  ],
+  "examples": [
+   {
+    "problem": "2/3 × 9/10",
+    "steps": [
+     "Cancel: 9 and 3 share the factor 3 (9 ÷ 3 = 3, 3 ÷ 3 = 1); 2 and 10 share 2 (2 ÷ 2 = 1, 10 ÷ 2 = 5).",
+     "Multiply: (1 × 3)/(1 × 5) = 3/5.",
+     "Without cancelling: 18/30 = 3/5."
+    ],
+    "answer": "3/5",
+    "check": "2/3*9/10",
+    "expect": "3/5"
+   },
+   {
+    "problem": "3/4 ÷ 2/5",
+    "steps": [
+     "Flip the second fraction: 2/5 becomes 5/2.",
+     "3/4 × 5/2 = 15/8.",
+     "15/8 = 1 7/8."
+    ],
+    "answer": "15/8 = 1 7/8",
+    "check": "3/4/(2/5)",
+    "expect": "15/8"
+   },
+   {
+    "problem": "1 1/2 × 2 2/3",
+    "steps": [
+     "Convert: 1 1/2 = 3/2 and 2 2/3 = 8/3.",
+     "3/2 × 8/3: cancel the 3s and 8 ÷ 2 = 4 to get 4/1.",
+     "The product is 4."
+    ],
+    "answer": "4",
+    "check": "(1+1/2)*(2+2/3)",
+    "expect": "4"
+   },
+   {
+    "problem": "How many 3/4-metre pieces can be cut from a 6-metre rope?",
+    "steps": [
+     "This is 6 ÷ 3/4.",
+     "6 × 4/3 = 24/3 = 8."
+    ],
+    "answer": "8 pieces",
+    "check": "6/(3/4)",
+    "expect": "8"
+   },
+   {
+    "problem": "What is 3/5 of 40?",
+    "steps": [
+     "\"Of\" means multiply: 3/5 × 40.",
+     "40 ÷ 5 = 8, then 8 × 3 = 24."
+    ],
+    "answer": "24",
+    "check": "3/5*40",
+    "expect": "24"
+   }
+  ],
+  "alternatives": [
+   "For a fraction of a quantity, divide by the denominator and multiply by the numerator: 3/5 of 40 = (40 ÷ 5) × 3."
+  ],
+  "mistakes": [
+   "Looking for a common denominator before multiplying. It is not needed.",
+   "Flipping the first fraction or both fractions in a division.",
+   "Cancelling across an addition instead of a product.",
+   "Multiplying mixed numbers part by part (1 1/2 × 2 2/3 is not 1 × 2 + 1/2 × 2/3)."
+  ],
+  "exercises": [
+   {
+    "problem": "4/9 × 3/8",
+    "answer": "1/6",
+    "hint": "Cancel before multiplying.",
+    "check": "4/9*3/8",
+    "expect": "1/6"
+   },
+   {
+    "problem": "5/6 ÷ 10/9",
+    "answer": "3/4",
+    "hint": "Multiply by 9/10.",
+    "check": "5/6/(10/9)",
+    "expect": "3/4"
+   },
+   {
+    "problem": "2 1/4 ÷ 3/8",
+    "answer": "6",
+    "hint": "2 1/4 = 9/4, then multiply by 8/3.",
+    "check": "(2+1/4)/(3/8)",
+    "expect": "6"
+   }
+  ],
+  "status": "authored"
+ },
+ {
+  "id": "b1-fraction-decimal-convert",
+  "title": "Converting between fractions and decimals",
+  "leaves": [
+   "B1/Fractions/Converting fractions to decimals",
+   "B1/Decimals/Decimal-to-fraction conversion"
+  ],
+  "aliases": [
+   "fraction to decimal",
+   "decimal to fraction",
+   "terminating decimal",
+   "repeating decimal",
+   "recurring decimal"
+  ],
+  "keywords": [
+   "long division",
+   "power of ten",
+   "place value",
+   "simplify",
+   "0.5",
+   "0.25",
+   "0.75"
+  ],
+  "prerequisites": [
+   "B1/Fundamental operations/Division",
+   "B1/Fractions/Simplifying fractions",
+   "B1/Decimals/Decimal place values"
+  ],
+  "related": [
+   "B1/Fractions/Comparing fractions",
+   "B1/Decimals/Rounding"
+  ],
+  "overview": "A fraction is a division and a decimal is a fraction whose denominator is a power of ten. Converting is a matter of dividing, or of reading the place value and simplifying.",
+  "definition": "Fraction to decimal: divide the numerator by the denominator. Decimal to fraction: write the digits over 10, 100, 1000 and so on (one zero for each decimal place) and simplify.",
+  "when": "Use it to compare, add or round numbers that are written in different forms.",
+  "principles": [
+   "a/b means a ÷ b.",
+   "A decimal with n places is a fraction over 10^n: 0.375 = 375/1000.",
+   "A fraction in simplest form gives a terminating decimal only if the denominator has no prime factors other than 2 and 5. Otherwise the decimal repeats (1/3 = 0.333…).",
+   "Memorise common pairs: 1/2 = 0.5, 1/4 = 0.25, 3/4 = 0.75, 1/5 = 0.2, 1/8 = 0.125."
+  ],
+  "formulas": [
+   {
+    "name": "Fraction to decimal",
+    "expr": "a/b = a ÷ b",
+    "note": ""
+   },
+   {
+    "name": "Decimal to fraction",
+    "expr": "0.d1d2…dn = (d1d2…dn)/10^n",
+    "note": "Then simplify."
+   }
+  ],
+  "steps": [
+   "Fraction to decimal: divide the numerator by the denominator, adding zeros after the decimal point as needed.",
+   "Decimal to fraction: count the decimal places, write the digits over 1 followed by that many zeros.",
+   "Simplify by the GCD.",
+   "For a mixed result such as 2.4, keep the whole number: 2 2/5."
+  ],
+  "examples": [
+   {
+    "problem": "Write 3/8 as a decimal.",
+    "steps": [
+     "Divide 3 by 8: 3.000 ÷ 8.",
+     "8 goes into 30 three times (24), remainder 6; into 60 seven times (56), remainder 4; into 40 five times, remainder 0.",
+     "3/8 = 0.375."
+    ],
+    "answer": "0.375",
+    "check": "3/8",
+    "expect": "0.375"
+   },
+   {
+    "problem": "Write 0.625 as a fraction.",
+    "steps": [
+     "Three decimal places, so the denominator is 1000: 625/1000.",
+     "GCD of 625 and 1000 is 125: 625 ÷ 125 = 5 and 1000 ÷ 125 = 8.",
+     "0.625 = 5/8."
+    ],
+    "answer": "5/8",
+    "check": "625/1000",
+    "expect": "5/8"
+   },
+   {
+    "problem": "Write 7/20 as a decimal.",
+    "steps": [
+     "Make the denominator 100: multiply top and bottom by 5 to get 35/100.",
+     "35/100 = 0.35."
+    ],
+    "answer": "0.35",
+    "check": "7/20",
+    "expect": "0.35"
+   },
+   {
+    "problem": "Write 2.4 as a mixed number.",
+    "steps": [
+     "2.4 = 2 + 4/10 = 24/10.",
+     "24/10 = 12/5 = 2 2/5."
+    ],
+    "answer": "2 2/5 (12/5)",
+    "check": "24/10",
+    "expect": "12/5"
+   },
+   {
+    "problem": "Write 0.666… (6 repeating) as a fraction.",
+    "steps": [
+     "Let x = 0.666… Then 10x = 6.666…",
+     "Subtract: 10x − x = 6, so 9x = 6.",
+     "x = 6/9 = 2/3."
+    ],
+    "answer": "2/3",
+    "check": "6/9",
+    "expect": "2/3"
+   }
+  ],
+  "alternatives": [
+   "If the denominator is a factor of 10, 100 or 1000, scale the fraction up instead of dividing: 7/20 = 35/100 = 0.35."
+  ],
+  "mistakes": [
+   "Dividing the denominator by the numerator.",
+   "Using the wrong number of zeros (0.625 over 100 instead of 1000).",
+   "Leaving the fraction unsimplified.",
+   "Writing 1/3 as exactly 0.3. It is 0.333… and never ends."
+  ],
+  "exercises": [
+   {
+    "problem": "Write 9/16 as a decimal.",
+    "answer": "0.5625",
+    "hint": "Divide 9 by 16.",
+    "check": "9/16",
+    "expect": "0.5625"
+   },
+   {
+    "problem": "Write 0.12 as a fraction in simplest form.",
+    "answer": "3/25",
+    "hint": "12/100, then divide by 4.",
+    "check": "12/100",
+    "expect": "3/25"
+   },
+   {
+    "problem": "Write 1.35 as a mixed number.",
+    "answer": "1 7/20 (27/20)",
+    "hint": "135/100, then divide by 5.",
+    "check": "135/100",
+    "expect": "27/20"
+   }
+  ],
+  "status": "authored"
+ },
+ {
+  "id": "b1-decimal-place-rounding",
+  "title": "Decimal place value, comparing and rounding",
+  "leaves": [
+   "B1/Decimals/Decimal place values",
+   "B1/Decimals/Comparing decimal values",
+   "B1/Decimals/Rounding"
+  ],
+  "aliases": [
+   "tenths and hundredths",
+   "place value",
+   "round off",
+   "round to the nearest",
+   "significant decimal places",
+   "order decimals"
+  ],
+  "keywords": [
+   "tenths",
+   "hundredths",
+   "thousandths",
+   "decimal point",
+   "nearest whole number",
+   "round up",
+   "round down",
+   "rounding digit"
+  ],
+  "prerequisites": [
+   "B1/Fundamental operations/Division"
+  ],
+  "related": [
+   "B1/Decimals/Decimal operations",
+   "B1/Fractions/Converting fractions to decimals"
+  ],
+  "overview": "Each digit after the decimal point is worth one tenth of the place before it. Knowing the place of every digit lets you compare decimals correctly and round them to the precision a question asks for.",
+  "definition": "Places to the right of the decimal point are tenths (0.1), hundredths (0.01), thousandths (0.001) and so on. Rounding replaces a number by a nearby one with fewer places.",
+  "when": "Use it to read a decimal, to say which of several decimals is greatest, and whenever an answer must be rounded.",
+  "principles": [
+   "Moving one place to the right divides the value by 10.",
+   "Adding zeros at the end of a decimal does not change it: 0.5 = 0.50 = 0.500.",
+   "To compare, line up the places and compare digit by digit from the left, not by length.",
+   "To round to a place, look only at the digit just after it: 5 or more rounds up, 4 or less rounds down."
+  ],
+  "formulas": [],
+  "steps": [
+   "Place value: name each digit's place by counting right from the decimal point (tenths, hundredths, thousandths).",
+   "Comparing: write the numbers with the same number of decimal places, then compare as whole numbers.",
+   "Rounding: mark the place you round to, look at the next digit, then keep the digit (down) or add 1 to it (up) and drop the rest.",
+   "If rounding up a 9 carries, the carry moves left (0.0996 to one decimal place is 0.1)."
+  ],
+  "examples": [
+   {
+    "problem": "In 12.0734, what is the value of the digit 7?",
+    "steps": [
+     "The digits after the point are 0 (tenths), 7 (hundredths), 3 (thousandths), 4 (ten-thousandths).",
+     "The 7 is in the hundredths place, so its value is 7/100 = 0.07."
+    ],
+    "answer": "0.07 (7 hundredths)",
+    "check": "7/100",
+    "expect": "0.07"
+   },
+   {
+    "problem": "Which is larger, 0.45 or 0.5?",
+    "steps": [
+     "Write 0.5 as 0.50 so both have two places.",
+     "Compare 45 and 50: 50 is larger.",
+     "The gap is 0.50 − 0.45 = 0.05, so 0.5 is larger. The number with more digits is not automatically larger."
+    ],
+    "answer": "0.5 (larger by 0.05)",
+    "check": "0.5-0.45",
+    "expect": "0.05"
+   },
+   {
+    "problem": "Order 0.31, 0.3 and 0.309 from least to greatest.",
+    "steps": [
+     "Use three places: 0.310, 0.300, 0.309.",
+     "Compare 310, 300, 309: 300 < 309 < 310.",
+     "So 0.3 < 0.309 < 0.31 (the last two differ by 0.001)."
+    ],
+    "answer": "0.3, 0.309, 0.31 (0.31 − 0.309 = 0.001)",
+    "check": "0.31-0.309",
+    "expect": "0.001"
+   },
+   {
+    "problem": "Round 4.865 to two decimal places.",
+    "steps": [
+     "The rounding place is hundredths (the 6). The next digit is 5.",
+     "5 or more means round up: 6 becomes 7.",
+     "4.865 ≈ 4.87."
+    ],
+    "answer": "4.87",
+    "round": [
+     "4.865",
+     2,
+     "4.87"
+    ]
+   },
+   {
+    "problem": "Round 7.3249 to two decimal places.",
+    "steps": [
+     "The hundredths digit is 2 and the next digit is 4, so keep the 2.",
+     "Round only once from the original number. Rounding to 7.325 and then to 7.33 would be wrong.",
+     "7.3249 ≈ 7.32."
+    ],
+    "answer": "7.32",
+    "round": [
+     "7.3249",
+     2,
+     "7.32"
+    ]
+   }
+  ],
+  "alternatives": [
+   "Rounding to a place is choosing the nearer of two multiples of that place. 4.865 lies exactly halfway between 4.86 and 4.87, and the usual rule sends halves up."
+  ],
+  "mistakes": [
+   "Treating the longer decimal as larger (0.45 versus 0.5).",
+   "Looking at the wrong digit when rounding. Look at the digit after the place you keep.",
+   "Rounding in steps (double rounding).",
+   "Dropping zeros that matter: 0.05 is not 0.5."
+  ],
+  "exercises": [
+   {
+    "problem": "Round 15.738 to one decimal place.",
+    "answer": "15.7",
+    "hint": "Look at the hundredths digit, 3.",
+    "round": [
+     "15.738",
+     1,
+     "15.7"
+    ]
+   },
+   {
+    "problem": "Round 99.5 to the nearest whole number.",
+    "answer": "100",
+    "hint": "The digit after the units is 5.",
+    "round": [
+     "99.5",
+     0,
+     "100"
+    ]
+   },
+   {
+    "problem": "Which is larger, 0.6 or 0.06?",
+    "answer": "0.6 (it is 10 times larger)",
+    "hint": "0.6 = 0.60 and 0.06 = 0.06.",
+    "check": "0.6/0.06",
+    "expect": "10"
+   }
+  ],
+  "status": "authored"
+ },
+ {
+  "id": "b1-decimal-operations",
+  "title": "Decimal operations",
+  "leaves": [
+   "B1/Decimals/Decimal operations"
+  ],
+  "aliases": [
+   "add decimals",
+   "subtract decimals",
+   "multiply decimals",
+   "divide decimals",
+   "decimal arithmetic"
+  ],
+  "keywords": [
+   "align the decimal point",
+   "count decimal places",
+   "move the decimal point",
+   "divisor"
+  ],
+  "prerequisites": [
+   "B1/Decimals/Decimal place values",
+   "B1/Fundamental operations/Multiplication",
+   "B1/Fundamental operations/Division"
+  ],
+  "related": [
+   "B1/Decimals/Rounding",
+   "B1/Fractions/Converting fractions to decimals"
+  ],
+  "overview": "Decimals are added, subtracted, multiplied and divided like whole numbers. The only extra work is placing the decimal point correctly.",
+  "definition": "Add and subtract with the decimal points lined up. Multiply as whole numbers, then give the product as many decimal places as the two factors have together. Divide by making the divisor a whole number.",
+  "when": "Use it for money, measurements and any calculation with decimal values.",
+  "principles": [
+   "Only digits in the same place can be added, so the points must line up.",
+   "0.6 × 0.07 is (6/10) × (7/100) = 42/1000, which has 1 + 2 = 3 decimal places.",
+   "Multiplying the dividend and divisor by the same power of 10 does not change the quotient."
+  ],
+  "formulas": [],
+  "steps": [
+   "Add or subtract: write the numbers with the points in a column and pad with zeros.",
+   "Multiply: ignore the points, multiply, then place the point so the answer has the total number of decimal places of both factors.",
+   "Divide: move the point in the divisor to make it whole, move the point in the dividend the same number of places, then divide.",
+   "Estimate the answer to catch misplaced points."
+  ],
+  "examples": [
+   {
+    "problem": "12.5 + 3.75",
+    "steps": [
+     "Line up the points: 12.50 + 3.75.",
+     "Add: 16.25."
+    ],
+    "answer": "16.25",
+    "check": "12.5+3.75",
+    "expect": "16.25"
+   },
+   {
+    "problem": "20 − 7.348",
+    "steps": [
+     "Write 20 as 20.000.",
+     "20.000 − 7.348 = 12.652."
+    ],
+    "answer": "12.652",
+    "check": "20-7.348",
+    "expect": "12.652"
+   },
+   {
+    "problem": "0.6 × 0.07",
+    "steps": [
+     "Multiply as whole numbers: 6 × 7 = 42.",
+     "The factors have 1 + 2 = 3 decimal places in total.",
+     "0.042."
+    ],
+    "answer": "0.042",
+    "check": "0.6*0.07",
+    "expect": "0.042"
+   },
+   {
+    "problem": "4.5 ÷ 0.09",
+    "steps": [
+     "Move the point two places in the divisor to make it 9; move it two places in the dividend, giving 450.",
+     "450 ÷ 9 = 50."
+    ],
+    "answer": "50",
+    "check": "4.5/0.09",
+    "expect": "50"
+   }
+  ],
+  "alternatives": [
+   "Convert to fractions: 0.6 × 0.07 = 6/10 × 7/100 = 42/1000 = 0.042."
+  ],
+  "mistakes": [
+   "Not aligning the points when adding or subtracting.",
+   "Counting the decimal places wrongly in a product (0.6 × 0.07 is 0.042, not 0.42).",
+   "Moving the point in the divisor but not in the dividend.",
+   "Forgetting to pad with zeros when subtracting (20 − 7.348)."
+  ],
+  "exercises": [
+   {
+    "problem": "3.2 × 1.5",
+    "answer": "4.8",
+    "hint": "32 × 15 = 480 with two decimal places.",
+    "check": "3.2*1.5",
+    "expect": "4.8"
+   },
+   {
+    "problem": "7.2 ÷ 0.8",
+    "answer": "9",
+    "hint": "Multiply both by 10.",
+    "check": "7.2/0.8",
+    "expect": "9"
+   },
+   {
+    "problem": "15.06 + 8.9",
+    "answer": "23.96",
+    "hint": "Write 8.9 as 8.90.",
+    "check": "15.06+8.9",
+    "expect": "23.96"
+   }
+  ],
+  "status": "authored"
+ }
+]

@@ -38,19 +38,23 @@ flowchart LR
   Note: `services/analytics.py`, `userdata.py` and `progress.py` also query through the session; SQL is not confined to `repositories/` in those three (**partial** against the stated rule).
 - **Serving**: if `frontend/dist/index.html` exists, FastAPI serves it with an SPA fallback; `/api/*` unknown paths return a JSON 404; path traversal is guarded (`main._serve_frontend`).
 
+### Content packs (Phase 0.1, implemented)
+`services/content_pack.py`: `validate(pack, db)` lists every problem (schema, duplicates, keys owned by another examination, unknown or cyclic prerequisites, mock layout that does not add up); `install` adds or updates structure by stable key and never touches student data. `services/seed` installs the CSC pack. Questions load separately.
+
 ## 3. API routes (verified from the route files)
 
 | Area | Routes |
 |---|---|
 | System | `GET /api/health`, `GET/PUT /api/settings`, `GET/POST /api/backups`, `POST /api/backups/restore`, `GET /api/export`, `POST /api/progress/reset` |
-| Catalog | `GET /api/subjects`, `/api/progress`, `/api/mistakes`, `/api/error-categories`, `/api/analytics` |
+| Catalog | `GET /api/examinations`, `GET /api/subjects`, `/api/progress`, `/api/mistakes`, `/api/error-categories`, `/api/analytics` |
 | Sessions | `POST /api/sessions`, `GET /api/sessions`, `GET /api/sessions/{sid}`, `PUT .../answers/{pos}`, `PUT .../answers/{pos}/reflection`, `PUT .../questions/{pos}/mark`, `POST .../submit` |
 
-## 4. Database (migrations `0001_initial_schema`, `0002_question_stats_history`, `0003_question_stats_per_leaf`)
+## 4. Database (migrations `0001` to `0004`: `0004_examinations_prerequisites`)
 
 | Table | Purpose | Notes |
 |---|---|---|
-| `subjects` | 4 rows | |
+| `examinations` | Stable `key`, `is_active`, `content_version`, `settings_json` (mock layout) | One row today: `csc_professional` |
+| `subjects` | 4 rows, `examination_id` | `code` globally unique |
 | `question_categories` | 473 leaves: `leaf_key` unique, `topic_code`, `topic_name`, `group_name`, `name`, `subject_id` (index) | The leaf is the unit of progress |
 | `questions`, `question_options` | Curated and legacy questions, `source`, `difficulty`, `content_hash` (unique), 4 options with explanations | Index `(category_id, difficulty)`; options unique per `(question_id, position)` |
 | `exam_sessions` | mode, scope, seed, `started_at`, `deadline_at`, `submitted_at` (index), score, total | `deadline_at` set for timed and mock sessions |
@@ -58,6 +62,7 @@ flowchart LR
 | `user_answers` | chosen position, correctness, time, error category, reflection | One per session question |
 | `study_progress` | Per leaf: attempts, correct, streak, `mastery_status`, last attempt | `category_id` unique |
 | `question_stats` | Per question memory: attempts, `ever_wrong`, `last_ok`, `streak`, `due_at` (index), `days_json` | Unique per `(category_id, content_hash)`: identical content under two leaves has two rows |
+| `concept_prerequisites` | (concept, prerequisite) pairs between leaves | Empty for CSC; filled by content packs |
 | `application_settings` | key/value, including `seed_version` (3: also loads `curated_questions_d.json`) | |
 
 Migrations run on every start (`services/migrate.upgrade`), after a backup when a migration is pending. Seeding (`services/seed.ensure_seeded`) is add-only.
@@ -89,7 +94,7 @@ flowchart TD
 - Practice (no deadline): choosing an answer locks it and updates progress immediately.
 - Timed and mock (`deadline_at` set): answers can be changed and are hidden until submission; progress is recorded only on submit. `repo.counted()` excludes answers of unsubmitted timed sessions from every progress query.
   A session past its deadline is submitted on the next read (`services/exam._expire`).
-- Mock exam: 150 items, 190 minutes, distribution A 45, B 40, C 45, D 20.
+- Mock exam: read from the current examination's `settings_json.mock` (CSC: 150 items, 190 minutes, A 45, B 40, C 45, D 20).
 - Each generated question is stored as `snapshot_json` with the seed; history and review use the snapshot, never regenerate.
 
 ## 7. Mistakes, mastery, spaced review
@@ -116,7 +121,7 @@ flowchart TD
 
 | Command | Covers |
 |---|---|
-| `cd backend && pytest` | 497 tests: seed, migrations, exam rules, analytics, userdata, numerical (including 6 number-systems leaves), analytical, grammar, vocabulary, paragraph/reading, WordNet |
+| `cd backend && pytest` | 519 tests: seed, migrations, exam rules, analytics, userdata, numerical (including 6 number-systems leaves), analytical, grammar, vocabulary, paragraph/reading, WordNet |
 | `cd frontend && pnpm test` | 32 tests in 7 files |
 | `cd frontend && pnpm build` | `tsc --noEmit` and the production build |
 | `PYTHONPATH=backend .venv/bin/python scripts/audit_leaves.py` | Cross-check of syllabus, seed files, database and generators; rewrites `docs/LEAF-INVENTORY.md` |

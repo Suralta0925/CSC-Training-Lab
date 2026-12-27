@@ -6,10 +6,18 @@ from sqlalchemy.orm import Session, selectinload
 
 from app.models import (ExamSession, Question, QuestionCategory, QuestionStat, SessionQuestion, StudyProgress,
                         Subject, UserAnswer)
+from app.repositories import examinations
+
+
+def _current_id(db: Session) -> int | None:
+    cur = examinations.current(db)
+    return cur.id if cur else None
 
 
 def categories(db: Session) -> list[QuestionCategory]:
-    return list(db.scalars(select(QuestionCategory).order_by(QuestionCategory.id)))
+    """Leaves of the current examination."""
+    return list(db.scalars(select(QuestionCategory).join(Subject, QuestionCategory.subject_id == Subject.id)
+                           .where(Subject.examination_id == _current_id(db)).order_by(QuestionCategory.id)))
 
 
 def category_by_key(db: Session, key: str) -> QuestionCategory | None:
@@ -17,7 +25,7 @@ def category_by_key(db: Session, key: str) -> QuestionCategory | None:
 
 
 def subjects(db: Session) -> list[Subject]:
-    return list(db.scalars(select(Subject).order_by(Subject.id)))
+    return list(db.scalars(select(Subject).where(Subject.examination_id == _current_id(db)).order_by(Subject.id)))
 
 
 def curated_for(db: Session, category_id: int) -> list[Question]:

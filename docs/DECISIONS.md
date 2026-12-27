@@ -61,3 +61,11 @@ where there is evidence of one. Status: **implemented**, **proposed**, **unresol
 - A figure is a small spec (shape, count, shading, turn, mirror) drawn by `Stimulus.tsx`. No new renderer was needed. Only the flag, triangle and pentagon show a turn, and only the flag shows a mirror image, so rotation and reflection questions use those shapes.
 - Each question's options must look different (`vkey`). Tests compute the rendered coordinates and compare them with the answer, rather than trusting the generator's own algebra.
 - Spatial relationships and symmetry are text questions, because the renderer draws no regular polygons or cubes. Letter symmetry leaves out letters whose symmetry depends on the font (B, E, I, K, N, S, Z).
+
+## D15. One leaf is one concept; examinations are a thin scope above subjects (implemented 2026-12-27)
+- The brief asks for Examination, Subject, Topic, Concept. The existing leaf already is the unit of progress, mastery and spaced review, so it is the concept. No new concept table was added; `concept_prerequisites` links leaves.
+- Added only `examinations` and `subjects.examination_id`. Topic stays a column of the leaf (`topic_code`, `topic_name`) because nothing needed it as a row.
+- `subjects.code` and `question_categories.leaf_key` stay globally unique (rebuilding `subjects` under SQLite foreign keys was riskier than the benefit). The pack validator enforces the rule and another examination namespaces its keys (for example `jlss:M1/Algebra`).
+- Visibility is `examinations.is_active`. The current examination is the first active one by `sort_order`; a chooser is not built because only one examination exists.
+- The migration adds the column with plain `ALTER TABLE ADD COLUMN`. A downgrade leaves that nullable column in place (SQLite cannot drop a foreign-key column without rebuilding the referenced table) and removes the new tables.
+- Content version (`examinations.content_version`) is separate from student progress. Packs never delete attempts, statistics, sessions or settings.

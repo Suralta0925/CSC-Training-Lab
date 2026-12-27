@@ -13,7 +13,7 @@ export function Practice() {
   const subs = useAsync(() => api.subjects(), []);
   const nav = useNavigate();
   const [mode, setMode] = useState<Mode>('mixed');
-  const [subject, setSubject] = useState('A');
+  const [chosenSubject, setSubject] = useState('');
   const [topic, setTopic] = useState('');
   const [count, setCount] = useState(10);
   const [difficulty, setDifficulty] = useState('');
@@ -22,6 +22,7 @@ export function Practice() {
   const [busy, setBusy] = useState(false);
   if (subs.loading) return <Loading />;
   if (!subs.data) return <ErrorBox msg={subs.error ?? 'No data'} retry={subs.reload} />;
+  const subject = subs.data.some(s => s.code === chosenSubject) ? chosenSubject : subs.data[0]?.code ?? '';   // first subject of the current examination
   const topics = subs.data.find(s => s.code === subject)?.topics ?? [];
   const go = async () => {
     setBusy(true); setErr(null);

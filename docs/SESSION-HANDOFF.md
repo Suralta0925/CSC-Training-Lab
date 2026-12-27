@@ -1,5 +1,7 @@
 # Session handoff
 
+> **Overhaul in progress (2026-12-27).** The owner re-prioritised work. Read [PROJECT_STATUS.md](PROJECT_STATUS.md), [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) and [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md) first; they override the "Current task" and "Next concrete action" below. The D-content tasks below are deferred, not dropped.
+
 Written 2026-12-24 (Asia/Manila evening). Read this first, then [STATUS.md](STATUS.md) and [TODO.md](TODO.md). Verify it against `git status` and `git log` before trusting it.
 
 ## State

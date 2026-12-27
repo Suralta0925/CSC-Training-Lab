@@ -1,4 +1,4 @@
-export interface Leaf { key: string; name: string; group: string | null; curated: number; generated: boolean }
+export interface Leaf { key: string; name: string; group: string | null; curated: number; generated: boolean; lesson: boolean }
 export interface Topic { code: string; name: string; leaves: Leaf[] }
 export interface Subject { code: string; name: string; description: string; topics: Topic[] }
 
@@ -29,3 +29,15 @@ export interface Analytics {
   unfinished: { id: number; label: string } | null;
   bank: { questions: number; categories: number };
 }
+
+export interface ConceptRef { leaf_key: string; name: string; group: string | null; topic: string; has_lesson: boolean }
+export interface LessonFormula { name: string; expr: string; note: string }
+export interface LessonExample { problem: string; steps: string[]; answer: string }
+export interface LessonExercise { problem: string; answer: string; hint: string }
+export interface Lesson {
+  id: string; title: string; status: 'authored' | 'reviewed'; overview: string; definition: string; when?: string;
+  principles: string[]; formulas?: LessonFormula[]; steps: string[]; examples: LessonExample[]; alternatives?: string[];
+  mistakes: string[]; exercises: LessonExercise[]; covers: ConceptRef[]; prerequisites: ConceptRef[]; related: ConceptRef[];
+}
+export interface LessonView { leaf: ConceptRef; lesson: Lesson | null }
+export interface LessonHit { leaf_key: string; title: string; topic: string; has_lesson: boolean; score: number }

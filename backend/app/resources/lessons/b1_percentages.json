@@ -1,0 +1,203 @@
+[
+  {
+    "id": "b1-percent-base-rate",
+    "title": "Percentage, base and rate",
+    "leaves": ["B1/Percentages/Percentage, base, and rate"],
+    "aliases": ["percent", "percentage of a number", "what percent", "percent of"],
+    "keywords": ["rate", "base", "part", "whole", "per hundred", "of means multiply", "10 percent shortcut"],
+    "status": "authored",
+    "prerequisites": ["B1/Fractions/Converting fractions to decimals", "B1/Decimals/Decimal-to-fraction conversion"],
+    "related": ["B1/Percentages/Percentage increase and decrease", "B1/Ratio and proportion/Simplifying ratios"],
+    "overview": "A percentage describes a part of a whole as a number out of 100. Almost every percentage question has the same three pieces: the whole (base), the part (percentage) and the rate. Two are given and you find the third.",
+    "definition": "Percent means \"per hundred\". 25% means 25 out of every 100, which is the fraction 25/100 and the decimal 0.25.",
+    "when": "Use it whenever a problem says \"% of\", asks \"what percent\", or gives a part and a percent and asks for the whole.",
+    "principles": [
+      "A percent is a fraction with denominator 100, so it can be written as a fraction, a decimal or a percent.",
+      "To change a percent to a decimal, divide by 100 (move the point two places left). To go back, multiply by 100.",
+      "In a phrase like \"25% of 240\", the word \"of\" means multiply.",
+      "The base is the whole that the rate is taken from. It is usually the number that follows \"of\"."
+    ],
+    "formulas": [
+      {"name": "Percentage", "expr": "Percentage = Rate × Base", "note": "Rate written as a decimal."},
+      {"name": "Rate", "expr": "Rate = Percentage ÷ Base (× 100 to get a percent)", "note": ""},
+      {"name": "Base", "expr": "Base = Percentage ÷ Rate", "note": "Rate written as a decimal."}
+    ],
+    "steps": [
+      "Decide which piece is missing: the percentage (part), the rate or the base.",
+      "Write the rate as a decimal (divide the percent by 100).",
+      "Use the matching formula: multiply to find the part, divide the part by the base to find the rate, divide the part by the rate to find the base.",
+      "Check that the answer makes sense: the part is smaller than the base when the rate is under 100%."
+    ],
+    "examples": [
+      {"problem": "What is 25% of 240?", "steps": ["Convert 25% to a decimal: 25 ÷ 100 = 0.25.", "Multiply by the base: 0.25 × 240 = 60.", "Why it works: 25% means 25 out of every 100, so taking 25/100 of 240 gives the part."], "answer": "60", "check": "25/100*240", "expect": "60"},
+      {"problem": "18 is what percent of 72?", "steps": ["The base is 72 (the whole) and the part is 18.", "Rate = 18 ÷ 72 = 0.25.", "Convert to a percent: 0.25 × 100 = 25%."], "answer": "25%", "check": "18/72*100", "expect": "25"},
+      {"problem": "15 is 30% of what number?", "steps": ["The part is 15 and the rate is 30% = 0.30.", "Base = part ÷ rate = 15 ÷ 0.30 = 50.", "Check: 30% of 50 = 0.30 × 50 = 15."], "answer": "50", "check": "15/(30/100)", "expect": "50"}
+    ],
+    "alternatives": [
+      "Benchmarks: 10% is one tenth (move the decimal point one place left), 50% is half and 25% is a quarter. 10% of 240 is 24, so 5% is 12 and 15% is 24 + 12 = 36.",
+      "Proportion: part/base = rate/100. Cross-multiply to find the unknown."
+    ],
+    "mistakes": [
+      "Multiplying by 25 instead of 0.25. Always convert the percent to a decimal or fraction first.",
+      "Dividing the base by the part when finding a rate. The part goes on top: part ÷ base.",
+      "Using the wrong base. In \"18 is what percent of 72\" the base is 72 because it follows \"of\".",
+      "Forgetting to multiply by 100 at the end when the answer must be a percent."
+    ],
+    "exercises": [
+      {"problem": "What is 40% of 350?", "answer": "140", "hint": "Convert 40% to 0.40, then multiply.", "check": "40/100*350", "expect": "140"},
+      {"problem": "45 is what percent of 60?", "answer": "75%", "hint": "Divide the part by the base, then multiply by 100.", "check": "45/60*100", "expect": "75"},
+      {"problem": "12 is 15% of what number?", "answer": "80", "hint": "Base = part ÷ rate.", "check": "12/(15/100)", "expect": "80"}
+    ]
+  },
+  {
+    "id": "b1-percent-change",
+    "title": "Percentage increase, decrease and change",
+    "leaves": ["B1/Percentages/Percentage increase and decrease", "B1/Percentages/Percentage change"],
+    "aliases": ["percent change", "percent increase", "percent decrease", "growth rate", "rate of change"],
+    "keywords": ["new value", "old value", "original", "increase by", "decrease by", "successive changes", "multiplier"],
+    "status": "authored",
+    "prerequisites": ["B1/Percentages/Percentage, base, and rate"],
+    "related": ["B1/Percentages/Discounts", "B1/Percentages/Markup and markdown"],
+    "overview": "A percentage change compares a new value with the original value. The original value is always the base, even when the new value is the one you are looking at.",
+    "definition": "Percentage change = (new value − original value) ÷ original value × 100%. A positive result is an increase and a negative result is a decrease.",
+    "when": "Use it when a quantity goes up or down (price, salary, population, score) and the problem gives or asks for the change as a percent.",
+    "principles": [
+      "The base is the original (old) amount.",
+      "Increasing by r% multiplies the original by (1 + r). Decreasing by r% multiplies it by (1 − r).",
+      "A percent increase and the matching percent decrease are not the same size, because they use different bases."
+    ],
+    "formulas": [
+      {"name": "Percentage change", "expr": "% change = (new − old) ÷ old × 100%", "note": ""},
+      {"name": "After an increase", "expr": "new = old × (1 + rate)", "note": "Rate as a decimal."},
+      {"name": "After a decrease", "expr": "new = old × (1 − rate)", "note": "Rate as a decimal."},
+      {"name": "Finding the original", "expr": "old = new ÷ (1 ± rate)", "note": "Use + for an increase, − for a decrease."}
+    ],
+    "steps": [
+      "Identify the original value and the new value.",
+      "To find the change in percent: subtract, divide by the original, multiply by 100.",
+      "To apply a given percent change: multiply the original by 1 + rate (increase) or 1 − rate (decrease).",
+      "To work backwards, divide the new value by the same multiplier."
+    ],
+    "examples": [
+      {"problem": "A price of 800 increases by 15%. What is the new price?", "steps": ["Multiplier for a 15% increase: 1 + 0.15 = 1.15.", "New price = 800 × 1.15 = 920."], "answer": "920", "check": "800*(1+15/100)", "expect": "920"},
+      {"problem": "A salary rises from 25,000 to 27,500. What is the percent increase?", "steps": ["Change = 27,500 − 25,000 = 2,500.", "Divide by the original: 2,500 ÷ 25,000 = 0.10.", "Percent change = 0.10 × 100 = 10%."], "answer": "10%", "check": "(27500-25000)/25000*100", "expect": "10"},
+      {"problem": "A quantity falls from 60 to 45. What is the percent decrease?", "steps": ["Change = 60 − 45 = 15.", "Divide by the original (60), not by 45: 15 ÷ 60 = 0.25.", "Percent decrease = 25%."], "answer": "25%", "check": "(60-45)/60*100", "expect": "25"},
+      {"problem": "A price goes up 20% and then goes down 20%. Starting from 100, what is the final price?", "steps": ["After the increase: 100 × 1.20 = 120.", "After the decrease the base is 120: 120 × 0.80 = 96.", "The final price is 96, which is 4% below the start. The two changes do not cancel because the second uses a larger base."], "answer": "96", "check": "100*1.2*0.8", "expect": "96"}
+    ],
+    "alternatives": [
+      "Add the change instead of multiplying: a 15% increase on 800 is 800 + 0.15 × 800 = 800 + 120 = 920."
+    ],
+    "mistakes": [
+      "Dividing the change by the new value. The original value is the base.",
+      "Assuming a 20% rise followed by a 20% fall returns to the start.",
+      "Adding percent changes that apply to different bases."
+    ],
+    "exercises": [
+      {"problem": "Decrease 500 by 12%.", "answer": "440", "hint": "Multiply by 1 − 0.12 = 0.88.", "check": "500*(1-12/100)", "expect": "440"},
+      {"problem": "A count goes from 40 to 50. What is the percent increase?", "answer": "25%", "hint": "Change ÷ original.", "check": "(50-40)/40*100", "expect": "25"},
+      {"problem": "After a 20% increase a price is 600. What was it before?", "answer": "500", "hint": "Divide by 1.20.", "check": "600/(1+20/100)", "expect": "500"}
+    ]
+  },
+  {
+    "id": "b1-percent-trade",
+    "title": "Discounts, markup, commission and tax",
+    "leaves": ["B1/Percentages/Discounts", "B1/Percentages/Markup and markdown", "B1/Percentages/Commission", "B1/Percentages/Tax calculations", "B3/Financial problems/Discounts"],
+    "aliases": ["sale price", "selling price", "list price", "marked price", "agent commission", "VAT", "sales tax", "series discount", "successive discounts"],
+    "keywords": ["discount rate", "markup", "markdown", "cost price", "commission rate", "tax rate", "net price", "total with tax"],
+    "status": "authored",
+    "prerequisites": ["B1/Percentages/Percentage, base, and rate"],
+    "related": ["B1/Percentages/Percentage increase and decrease", "B3/Financial problems/Profit and loss", "B3/Financial problems/Buying and selling"],
+    "overview": "These four topics are the same percent calculation applied to money. Each one takes a percent of a base amount and then either subtracts it (discount) or adds it (markup, tax) or pays it out (commission). What changes is which amount is the base.",
+    "definition": "Discount: a reduction from the list (marked) price. Markup: an increase over cost to reach a selling price. Commission: a percent of sales paid to the seller. Tax: a percent of the price added to what you pay.",
+    "when": "Use it for shopping, selling, wages and billing problems that give a rate and ask for a price, an amount or a total.",
+    "principles": [
+      "Discount and markdown are taken from the marked (list) price. Markup is taken from the cost unless the problem says otherwise.",
+      "Sale price = list price × (1 − discount rate). Selling price = cost × (1 + markup rate). Price with tax = price × (1 + tax rate).",
+      "Successive discounts multiply their factors. They do not add."
+    ],
+    "formulas": [
+      {"name": "Discount", "expr": "Discount = List price × Discount rate", "note": ""},
+      {"name": "Sale price", "expr": "Sale price = List price − Discount", "note": "Same as list price × (1 − rate)."},
+      {"name": "Selling price with markup", "expr": "Selling price = Cost × (1 + Markup rate)", "note": ""},
+      {"name": "Commission", "expr": "Commission = Sales × Commission rate", "note": ""},
+      {"name": "Tax", "expr": "Total = Price × (1 + Tax rate)", "note": "Tax amount = Price × Tax rate."}
+    ],
+    "steps": [
+      "Underline the rate and the amount it applies to (the base).",
+      "Convert the rate to a decimal.",
+      "Compute the amount (discount, markup, commission or tax) as rate × base.",
+      "Subtract it for a discount, add it for a markup or tax, and report what was asked (the amount itself or the final price)."
+    ],
+    "examples": [
+      {"problem": "A 1,200 item has a 15% discount. What is the sale price?", "steps": ["Discount = 0.15 × 1,200 = 180.", "Sale price = 1,200 − 180 = 1,020.", "Shortcut: 1,200 × 0.85 = 1,020."], "answer": "1,020", "check": "1200*(1-15/100)", "expect": "1020"},
+      {"problem": "A store buys an item for 400 and marks it up 30%. What is the selling price?", "steps": ["Markup = 0.30 × 400 = 120.", "Selling price = 400 + 120 = 520."], "answer": "520", "check": "400*(1+30/100)", "expect": "520"},
+      {"problem": "An agent earns 4% commission on 250,000 of sales. How much is the commission?", "steps": ["Commission = 0.04 × 250,000 = 10,000."], "answer": "10,000", "check": "4/100*250000", "expect": "10000"},
+      {"problem": "An item costs 2,500 before a 12% tax. What is the total?", "steps": ["Tax = 0.12 × 2,500 = 300.", "Total = 2,500 + 300 = 2,800."], "answer": "2,800", "check": "2500*(1+12/100)", "expect": "2800"},
+      {"problem": "A 1,000 item has successive discounts of 20% and then 10%. What is the final price?", "steps": ["After 20% off: 1,000 × 0.80 = 800.", "After 10% off the new price: 800 × 0.90 = 720.", "The total discount is 280, which is 28% of 1,000, not 30%."], "answer": "720", "check": "1000*(1-20/100)*(1-10/100)", "expect": "720"}
+    ],
+    "alternatives": [
+      "Use the multiplier directly: 15% off means pay 85%, so multiply by 0.85 in one step."
+    ],
+    "mistakes": [
+      "Adding successive discounts (20% + 10% = 30%). Multiply the factors instead.",
+      "Computing a discount from the sale price instead of the list price.",
+      "Computing markup on the selling price when the problem bases it on cost.",
+      "Giving the discount amount when the question asks for the price you pay (or the other way round)."
+    ],
+    "exercises": [
+      {"problem": "An 850 item is 20% off. What is the sale price?", "answer": "680", "hint": "Multiply by 0.80.", "check": "850*(1-20/100)", "expect": "680"},
+      {"problem": "Cost is 250 and the markup is 40%. What is the selling price?", "answer": "350", "hint": "Cost × 1.40.", "check": "250*(1+40/100)", "expect": "350"},
+      {"problem": "What is the commission at 6% on 45,000 of sales?", "answer": "2,700", "hint": "Rate × sales.", "check": "6/100*45000", "expect": "2700"}
+    ]
+  },
+  {
+    "id": "b1-simple-interest",
+    "title": "Simple interest",
+    "leaves": ["B1/Percentages/Simple interest", "B3/Financial problems/Simple interest"],
+    "aliases": ["interest", "principal", "interest rate", "I = Prt", "loan interest", "savings interest"],
+    "keywords": ["principal", "rate per year", "time in years", "amount", "maturity value", "months to years"],
+    "status": "authored",
+    "prerequisites": ["B1/Percentages/Percentage, base, and rate"],
+    "related": ["B1/Percentages/Percentage increase and decrease", "B3/Financial problems/Profit and loss"],
+    "overview": "Simple interest is the money earned or owed on an amount, calculated only on the original amount for every period. It grows by the same peso amount each year.",
+    "definition": "Interest I = P × r × t, where P is the principal (starting amount), r is the yearly rate as a decimal and t is the time in years.",
+    "when": "Use it for loans and deposits that say \"simple interest\", or when a problem gives a yearly rate and a time and does not mention interest earning interest.",
+    "principles": [
+      "Time must be in years to match a yearly rate. Divide months by 12 and days by 365 (or by the number the problem states).",
+      "Interest is added to the principal to get the total amount: A = P + I = P(1 + rt).",
+      "Because interest is always figured on P, doubling the time doubles the interest."
+    ],
+    "formulas": [
+      {"name": "Interest", "expr": "I = P × r × t", "note": "r as a decimal, t in years."},
+      {"name": "Total amount", "expr": "A = P + I", "note": ""},
+      {"name": "Rate", "expr": "r = I ÷ (P × t)", "note": ""},
+      {"name": "Time", "expr": "t = I ÷ (P × r)", "note": ""},
+      {"name": "Principal", "expr": "P = I ÷ (r × t)", "note": ""}
+    ],
+    "steps": [
+      "List P, r and t from the problem and note which one is missing.",
+      "Change r to a decimal and t to years.",
+      "Substitute into I = P × r × t (or rearrange for the missing letter).",
+      "If the question asks for the total, add the interest to the principal."
+    ],
+    "examples": [
+      {"problem": "Find the interest on 10,000 at 6% per year for 3 years, and the total amount.", "steps": ["I = P × r × t = 10,000 × 0.06 × 3 = 1,800.", "Total = 10,000 + 1,800 = 11,800."], "answer": "Interest 1,800; total 11,800", "check": "10000*(6/100)*3", "expect": "1800"},
+      {"problem": "What is the interest on 8,000 at 9% per year for 6 months?", "steps": ["Convert 6 months to years: 6 ÷ 12 = 0.5.", "I = 8,000 × 0.09 × 0.5 = 360."], "answer": "360", "check": "8000*(9/100)*(6/12)", "expect": "360"},
+      {"problem": "A deposit of 5,000 earns 900 in 2 years. What is the yearly rate?", "steps": ["r = I ÷ (P × t) = 900 ÷ (5,000 × 2) = 0.09.", "As a percent: 9% per year."], "answer": "9%", "check": "900/(5000*2)*100", "expect": "9"}
+    ],
+    "alternatives": [
+      "Find one year of interest first (P × r), then multiply by the number of years."
+    ],
+    "mistakes": [
+      "Using months as t with a yearly rate. Convert months to years first.",
+      "Leaving r as 6 instead of 0.06.",
+      "Reporting the interest when the question asks for the total amount, or the reverse.",
+      "Using compound interest ideas. Simple interest never earns interest on interest."
+    ],
+    "exercises": [
+      {"problem": "Interest on 15,000 at 4% per year for 2 years?", "answer": "1,200", "hint": "P × r × t.", "check": "15000*(4/100)*2", "expect": "1200"},
+      {"problem": "Interest on 12,000 at 5% per year for 9 months?", "answer": "450", "hint": "9 months = 0.75 year.", "check": "12000*(5/100)*(9/12)", "expect": "450"},
+      {"problem": "How many years for 4,000 at 5% to earn 600 in interest?", "answer": "3", "hint": "t = I ÷ (P × r).", "check": "600/(4000*(5/100))", "expect": "3"}
+    ]
+  }
+]

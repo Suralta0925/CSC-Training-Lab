@@ -41,12 +41,15 @@ flowchart LR
 ### Content packs (Phase 0.1, implemented)
 `services/content_pack.py`: `validate(pack, db)` lists every problem (schema, duplicates, keys owned by another examination, unknown or cyclic prerequisites, mock layout that does not add up); `install` adds or updates structure by stable key and never touches student data. `services/seed` installs the CSC pack. Questions load separately.
 
+### Concept lessons (Phase 1, partial)
+`resources/lessons/*.json` hold lessons keyed by leaf key (one lesson may serve several leaves). `services/lessons` loads them, resolves prerequisite and related names, and ranks search results; `components/Lesson.tsx` is the panel, with no rules in it. Each lesson has `status`: `authored` (written here, arithmetic verified by tests) or `reviewed` (a person checked it). Coverage today: 10 of 473 leaves.
+
 ## 3. API routes (verified from the route files)
 
 | Area | Routes |
 |---|---|
 | System | `GET /api/health`, `GET/PUT /api/settings`, `GET/POST /api/backups`, `POST /api/backups/restore`, `GET /api/export`, `POST /api/progress/reset` |
-| Catalog | `GET /api/examinations`, `GET /api/subjects`, `/api/progress`, `/api/mistakes`, `/api/error-categories`, `/api/analytics` |
+| Catalog | `GET /api/lesson`, `GET /api/lessons/search`, `GET /api/examinations`, `GET /api/subjects`, `/api/progress`, `/api/mistakes`, `/api/error-categories`, `/api/analytics` |
 | Sessions | `POST /api/sessions`, `GET /api/sessions`, `GET /api/sessions/{sid}`, `PUT .../answers/{pos}`, `PUT .../answers/{pos}/reflection`, `PUT .../questions/{pos}/mark`, `POST .../submit` |
 
 ## 4. Database (migrations `0001` to `0004`: `0004_examinations_prerequisites`)
@@ -121,8 +124,8 @@ flowchart TD
 
 | Command | Covers |
 |---|---|
-| `cd backend && pytest` | 519 tests: seed, migrations, exam rules, analytics, userdata, numerical (including 6 number-systems leaves), analytical, grammar, vocabulary, paragraph/reading, WordNet |
-| `cd frontend && pnpm test` | 32 tests in 7 files |
+| `cd backend && pytest` | 543 tests: seed, migrations, exam rules, analytics, userdata, numerical (including 6 number-systems leaves), analytical, grammar, vocabulary, paragraph/reading, WordNet |
+| `cd frontend && pnpm test` | 39 tests in 8 files |
 | `cd frontend && pnpm build` | `tsc --noEmit` and the production build |
 | `PYTHONPATH=backend .venv/bin/python scripts/audit_leaves.py` | Cross-check of syllabus, seed files, database and generators; rewrites `docs/LEAF-INVENTORY.md` |
 

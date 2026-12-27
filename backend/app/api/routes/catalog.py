@@ -1,13 +1,13 @@
 from datetime import date
 
-from fastapi import APIRouter, Depends
+from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 
 from app.database.session import get_session
 from app.generators import registry
 from app.repositories import exam as repo
 from app.repositories import examinations as exam_repo
-from app.services import analytics, progress
+from app.services import analytics, lessons, progress
 
 router = APIRouter(prefix="/api")
 EXAM_DATE = date(2027, 3, 14)
@@ -26,15 +26,31 @@ def examinations_list(db: Session = Depends(get_session)):
 def subjects(db: Session = Depends(get_session)):
     counts = repo.counts_by_category(db)
     cats = repo.categories(db)
+    with_lessons = lessons.leaf_keys_with_lessons()
     out = []
     for s in repo.subjects(db):
         topics: dict[str, dict] = {}
         for c in (c for c in cats if c.subject_id == s.id):
             t = topics.setdefault(c.topic_code, {"code": c.topic_code, "name": c.topic_name, "leaves": []})
             t["leaves"].append({"key": c.leaf_key, "name": c.name, "group": c.group_name,
-                                "curated": counts.get(c.id, 0), "generated": registry.get(c.leaf_key) is not None})
+                                "curated": counts.get(c.id, 0), "generated": registry.get(c.leaf_key) is not None,
+                                "lesson": c.leaf_key in with_lessons})
         out.append({"code": s.code, "name": s.name, "description": s.description, "topics": list(topics.values())})
     return out
+
+
+@router.get("/lesson")
+def lesson(key: str, db: Session = Depends(get_session)):
+    """Learning material for one concept (leaf). `lesson` is null when none has been written yet."""
+    out = lessons.describe(db, key)
+    if out is None:
+        raise HTTPException(404, "Concept not found.")
+    return out
+
+
+@router.get("/lessons/search")
+def lesson_search(q: str = "", db: Session = Depends(get_session)):
+    return lessons.search(db, q[:80])
 
 
 @router.get("/progress")

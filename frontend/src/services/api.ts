@@ -1,4 +1,4 @@
-import type { Analytics, BackupInfo, Health, Mistake, Progress, SessionCreate, SessionSummary, SessionView, Subject } from '../types/api';
+import type { Analytics, BackupInfo, Health, Mistake, Progress, SessionCreate, SessionSummary, LessonHit, LessonView, SessionView, Subject } from '../types/api';
 
 export class ApiError extends Error {
   constructor(message: string, public status: number) { super(message); this.name = 'ApiError'; }
@@ -26,6 +26,8 @@ const send = (method: string, body?: unknown): RequestInit => ({ method, body: b
 
 export const api = {
   subjects: () => request<Subject[]>('/api/subjects'),
+  lesson: (key: string) => request<LessonView>(`/api/lesson?key=${encodeURIComponent(key)}`),
+  lessonSearch: (q: string) => request<LessonHit[]>(`/api/lessons/search?q=${encodeURIComponent(q)}`),
   progress: () => request<Progress>('/api/progress'),
   analytics: () => request<Analytics>('/api/analytics'),
   mistakes: () => request<Mistake[]>('/api/mistakes'),

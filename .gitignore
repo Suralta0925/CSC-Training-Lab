@@ -31,3 +31,7 @@ coverage/
 .DS_Store
 *.log
 *.tmp
+
+# coverage output
+.coverage
+htmlcov/

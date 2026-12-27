@@ -186,3 +186,21 @@ def test_downgrade_to_0003_keeps_subjects_and_progress(data_dir):
     with eng.connect() as c:
         assert c.execute(text("SELECT code FROM subjects")).scalar() == "A"
         assert not c.execute(text("SELECT name FROM sqlite_master WHERE name IN ('examinations','concept_prerequisites')")).all()
+
+
+def test_switching_the_current_examination_keeps_other_endpoints_working(seeded, client):
+    """Student data of examination A must not break or leak into examination B (regression: KeyError and StopIteration)."""
+    s = client.post("/api/sessions", json={"mode": "topic", "topic_code": "B1", "count": 6, "seed": 1}).json()
+    for q in s["questions"]:
+        client.put(f"/api/sessions/{s['id']}/answers/{q['position']}", json={"chosen": 0})
+    assert client.get("/api/progress").json()["attempts"] == 6 and len(client.get("/api/mistakes").json()) >= 1
+    p = pack(); p["examination"]["is_active"] = True; p["examination"]["sort_order"] = -1
+    with Session(seeded) as db:
+        content_pack.install(db, p); db.commit()
+    prog = client.get("/api/progress")
+    assert prog.status_code == 200 and prog.json()["attempts"] == 0 and prog.json()["leaves"] == {}
+    assert client.get("/api/mistakes").json() == []
+    r = client.post("/api/sessions", json={"mode": "mistakes", "count": 5})
+    assert r.status_code == 409 and "no missed questions" in r.json()["detail"].lower()
+    for path in ("/api/subjects", "/api/analytics", "/api/export", "/api/sessions"):
+        assert client.get(path).status_code == 200, path

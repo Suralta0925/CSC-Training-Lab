@@ -69,3 +69,19 @@ where there is evidence of one. Status: **implemented**, **proposed**, **unresol
 - Visibility is `examinations.is_active`. The current examination is the first active one by `sort_order`; a chooser is not built because only one examination exists.
 - The migration adds the column with plain `ALTER TABLE ADD COLUMN`. A downgrade leaves that nullable column in place (SQLite cannot drop a foreign-key column without rebuilding the referenced table) and removes the new tables.
 - Content version (`examinations.content_version`) is separate from student progress. Packs never delete attempts, statistics, sessions or settings.
+
+## D16. Architecture review of 2026-12-27 (accepted)
+**Context.** After Phase 0.1 and the first Phase 1 slice, `main` (`e781508`, identical to the GitHub remote) was checked against `ARCHITECTURE.md` and against the brief's acceptance criteria (4.9): routes, tables, tests, SQL boundaries, CSC coupling and interface leaks.
+**Verified good.** Layers hold; engine code is free of CSC names; the hidden second examination never reaches the UI; seeding and packs never touch student data; snapshots keep history stable when content changes.
+**Defects found and fixed.** With a second examination current, `/api/progress` raised `KeyError` and mistake-review sessions raised `StopIteration`, because student rows from the other examination were not filtered. `/api/mistakes` also listed them. Not visible today (one examination), but it broke acceptance criterion 4.9.7 in spirit. Fixed and covered by a regression test.
+**Limits accepted for now.**
+- Seed and content-pack code query the session directly (installer code, not request logic).
+- `subjects.code` and `leaf_key` are globally unique (D15).
+- The "current examination" is the first active one; there is no chooser because there is one examination.
+- Lessons are read into memory once (`lru_cache`) and searched by scanning; fine for hundreds of lessons, not measured beyond that.
+**Limits to resolve (recommendations, not done).**
+- A1. Two sources of truth for prerequisites: lesson files list them, `concept_prerequisites` is empty for CSC. Load lesson prerequisites into the table at seed time before building the learning path (Phase 4).
+- A2. Question identity is a content hash. Editing a question creates a new identity and new statistics; history stays readable through snapshots but is not linked. Add a stable question id before content updates are common.
+- A3. Move the remaining SQL out of progress, analytics and userdata (L1).
+- A4. Add an examination chooser and scope the export if a second examination is ever activated.
+**Consequences.** Safe to continue Phases 1 to 4 on the current structure. A1 should be done before the learning-path work.

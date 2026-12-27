@@ -41,12 +41,13 @@ def _select(db: Session, req: SessionCreate, rng: random.Random):
     if req.mode == "mistakes":
         picked = []
         now = datetime.now()
+        by_id = {c.id: c for c in cats}
         for s in sorted(repo.missed_stats(db), key=lambda x: (x.due_at or now)):
-            if s.last_ok and s.streak >= 3:
+            if s.category_id not in by_id or (s.last_ok and s.streak >= 3):
                 continue
             snap = repo.latest_snapshot(db, s.category_id, s.content_hash)
             if snap and len(picked) < req.count:
-                cat = next(c for c in cats if c.id == snap.category_id)
+                cat = by_id[snap.category_id]
                 d = snap.snapshot_json
                 picked.append((cat, QuestionDraft(leaf_key=cat.leaf_key, difficulty=d["difficulty"], stem=d["stem"],
                                                   options=d["options"], answer=d["answer"], explanations=d["explanations"],

@@ -17,9 +17,18 @@ EXAM_DATE = date(2027, 3, 14)
 def examinations_list(db: Session = Depends(get_session)):
     """Examinations students can see (active only)."""
     cur = exam_repo.current(db)
-    return [{"key": e.key, "name": e.name, "description": e.description, "exam_type": e.exam_type,
-             "content_version": e.content_version, "current": cur is not None and e.id == cur.id,
-             "mock": (e.settings_json or {}).get("mock")} for e in exam_repo.active(db)]
+    return [
+        {
+            "key": e.key,
+            "name": e.name,
+            "description": e.description,
+            "exam_type": e.exam_type,
+            "content_version": e.content_version,
+            "current": cur is not None and e.id == cur.id,
+            "mock": (e.settings_json or {}).get("mock"),
+        }
+        for e in exam_repo.active(db)
+    ]
 
 
 @router.get("/subjects")
@@ -32,9 +41,16 @@ def subjects(db: Session = Depends(get_session)):
         topics: dict[str, dict] = {}
         for c in (c for c in cats if c.subject_id == s.id):
             t = topics.setdefault(c.topic_code, {"code": c.topic_code, "name": c.topic_name, "leaves": []})
-            t["leaves"].append({"key": c.leaf_key, "name": c.name, "group": c.group_name,
-                                "curated": counts.get(c.id, 0), "generated": registry.get(c.leaf_key) is not None,
-                                "lesson": c.leaf_key in with_lessons})
+            t["leaves"].append(
+                {
+                    "key": c.leaf_key,
+                    "name": c.name,
+                    "group": c.group_name,
+                    "curated": counts.get(c.id, 0),
+                    "generated": registry.get(c.leaf_key) is not None,
+                    "lesson": c.leaf_key in with_lessons,
+                }
+            )
         out.append({"code": s.code, "name": s.name, "description": s.description, "topics": list(topics.values())})
     return out
 
@@ -58,14 +74,20 @@ def progress_overview(db: Session = Depends(get_session)):
     cats = {c.id: c for c in repo.categories(db)}
     counts = repo.counts_by_category(db)
     leaves = {}
-    mine = [p for p in repo.all_progress(db) if p.category_id in cats]      # only the current examination's categories
+    mine = [p for p in repo.all_progress(db) if p.category_id in cats]  # only the current examination's categories
     for p in mine:
         c = cats[p.category_id]
         leaves[c.leaf_key] = progress.leaf_status(db, c.id, counts.get(c.id, 0) or 5)
     attempts = sum(p.attempts for p in mine)
     correct = sum(p.correct for p in mine)
-    return {"days_left": (EXAM_DATE - date.today()).days, "exam_date": EXAM_DATE.isoformat(), "attempts": attempts,
-            "correct": correct, "accuracy": round(correct / attempts, 3) if attempts else None, "leaves": leaves}
+    return {
+        "days_left": (EXAM_DATE - date.today()).days,
+        "exam_date": EXAM_DATE.isoformat(),
+        "attempts": attempts,
+        "correct": correct,
+        "accuracy": round(correct / attempts, 3) if attempts else None,
+        "leaves": leaves,
+    }
 
 
 @router.get("/mistakes")
@@ -79,9 +101,18 @@ def mistakes(db: Session = Depends(get_session)):
         if not snap:
             continue
         d = snap.snapshot_json
-        out.append({"hash": s.content_hash, "leaf": d["leaf"], "stem": d["stem"], "status": progress.mistake_status(s),
-                    "attempts": s.attempts, "correct": s.correct, "streak": s.streak,
-                    "due_at": s.due_at.isoformat() if s.due_at else None})
+        out.append(
+            {
+                "hash": s.content_hash,
+                "leaf": d["leaf"],
+                "stem": d["stem"],
+                "status": progress.mistake_status(s),
+                "attempts": s.attempts,
+                "correct": s.correct,
+                "streak": s.streak,
+                "due_at": s.due_at.isoformat() if s.due_at else None,
+            }
+        )
     return out
 
 

@@ -1,4 +1,5 @@
 """Spaced review, mistake status and mastery rules (ported from the Artifact's engine.js)."""
+
 from datetime import datetime, timedelta
 
 from sqlalchemy.orm import Session
@@ -7,15 +8,35 @@ from app.models import QuestionStat, StudyProgress
 from app.repositories import exam as repo
 
 GAPS = [1, 3, 7, 16, 35]  # days between reviews of a previously missed question
-ERROR_CATEGORIES = ["Concept misunderstanding", "Forgot the rule or formula", "Misread the question", "Calculation mistake",
-                    "Confused between similar concepts", "Careless mistake", "Guessed the answer", "Time pressure"]
+ERROR_CATEGORIES = [
+    "Concept misunderstanding",
+    "Forgot the rule or formula",
+    "Misread the question",
+    "Calculation mistake",
+    "Confused between similar concepts",
+    "Careless mistake",
+    "Guessed the answer",
+    "Time pressure",
+]
 
 
-def apply_attempt(db: Session, category_id: int, content_hash: str, difficulty: int, ok: bool, now: datetime) -> QuestionStat:
+def apply_attempt(
+    db: Session, category_id: int, content_hash: str, difficulty: int, ok: bool, now: datetime
+) -> QuestionStat:
     s = repo.stat(db, category_id, content_hash)
     if s is None:
-        s = QuestionStat(content_hash=content_hash, category_id=category_id, attempts=0, correct=0, streak=0,
-                         ever_wrong=False, last_ok=False, first_ok=ok, difficulty=difficulty, days_json=[])
+        s = QuestionStat(
+            content_hash=content_hash,
+            category_id=category_id,
+            attempts=0,
+            correct=0,
+            streak=0,
+            ever_wrong=False,
+            last_ok=False,
+            first_ok=ok,
+            difficulty=difficulty,
+            days_json=[],
+        )
         db.add(s)
     s.attempts += 1
     s.difficulty = difficulty
@@ -24,10 +45,15 @@ def apply_attempt(db: Session, category_id: int, content_hash: str, difficulty: 
     if ok:
         s.correct += 1
         if today not in days:
-            days.append(today); days = days[-5:]; s.streak += 1
+            days.append(today)
+            days = days[-5:]
+            s.streak += 1
         s.due_at = now + timedelta(days=GAPS[min(max(s.streak, 1), len(GAPS)) - 1]) if s.ever_wrong else None
     else:
-        s.ever_wrong = True; s.streak = 0; days = []; s.due_at = now
+        s.ever_wrong = True
+        s.streak = 0
+        days = []
+        s.due_at = now
     s.days_json = days
     s.last_ok = ok
     s.last_at = now

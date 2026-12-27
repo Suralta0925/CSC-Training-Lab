@@ -1,9 +1,9 @@
 """A5 paragraph, A6 reading, A2 relationships and the new A4 generators."""
+
 import random
 import re
 
 import pytest
-
 from app.generators import registry
 from app.generators import verbal as V
 from app.generators.verbal import paragraph_data as P
@@ -29,11 +29,20 @@ def ok(q):
     return q.options[q.answer]
 
 
-
-
 def new_keys():
-    return [k for k in registry.registered() if k.startswith(("A5/", "A6/")) or k in (
-        "A2/Logical sentence relationships", "A4/Phrase identification", "A4/Logical arrangement of sentence components", "A4/Parallel sentence construction", "A4/Sentence transformation")]
+    return [
+        k
+        for k in registry.registered()
+        if k.startswith(("A5/", "A6/"))
+        or k
+        in (
+            "A2/Logical sentence relationships",
+            "A4/Phrase identification",
+            "A4/Logical arrangement of sentence components",
+            "A4/Parallel sentence construction",
+            "A4/Sentence transformation",
+        )
+    ]
 
 
 def test_all_a5_a6_leaves_are_registered():
@@ -67,7 +76,13 @@ def test_irrelevant_sentence_number_points_at_the_off_topic_sentence():
 
 def test_ordering_questions_rebuild_the_original_order():
     originals = [tuple(x) for v in P.PATTERN_DATA.values() for x in v]
-    for key in ("A5/Sentence sequencing", "A5/Chronological organization", "A5/Order of importance", "A5/Cause-and-effect organization", "A5/Problem-and-solution organization"):
+    for key in (
+        "A5/Sentence sequencing",
+        "A5/Chronological organization",
+        "A5/Order of importance",
+        "A5/Cause-and-effect organization",
+        "A5/Problem-and-solution organization",
+    ):
         n = 0
         for s in range(200):
             q = gen(key, 1, s)
@@ -114,7 +129,9 @@ def test_arrangement_options_only_the_subject_verb_object_order_is_correct():
     for s in range(100):
         q = gen("A4/Logical arrangement of sentence components", 1, s)
         sv = next(x for x in P.SVO if ok(q) == f"{x[0]} {x[1]} {x[2]}.")
-        assert all(not o.startswith(sv[0]) or o.split(sv[0])[1].strip().startswith(sv[2]) for o in q.options if o != ok(q))
+        assert all(
+            not o.startswith(sv[0]) or o.split(sv[0])[1].strip().startswith(sv[2]) for o in q.options if o != ok(q)
+        )
 
 
 def test_reading_data_is_internally_consistent():
@@ -133,7 +150,11 @@ def test_reading_data_is_internally_consistent():
         assert p["cause"][1] not in p["cause"][2]
     assert len({p["title"] for p in R.PASSAGES}) == len(R.PASSAGES)
     for f in R.FIL:
-        assert f["main"] not in f["main_wrong"] and f["detail"][1] not in f["detail"][2] and f["cause"][1] not in f["cause"][2]
+        assert (
+            f["main"] not in f["main_wrong"]
+            and f["detail"][1] not in f["detail"][2]
+            and f["cause"][1] not in f["cause"][2]
+        )
 
 
 def test_fact_and_opinion_answers_come_from_the_right_side():
@@ -158,5 +179,7 @@ def test_passage_questions_carry_their_passage():
 
 
 def test_a6_passage_reaches_the_client(client):
-    s = client.post("/api/sessions", json={"mode": "topic", "leaf_keys": ["A6/Main idea identification"], "count": 5, "seed": 3}).json()
+    s = client.post(
+        "/api/sessions", json={"mode": "topic", "leaf_keys": ["A6/Main idea identification"], "count": 5, "seed": 3}
+    ).json()
     assert s["total"] == 5 and all(q["passage"] for q in s["questions"])

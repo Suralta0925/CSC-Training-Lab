@@ -1,12 +1,10 @@
-import sqlite3
 
 import pytest
+from app.models import ApplicationSetting, QuestionCategory, Subject
+from app.services import backup, migrate
 from sqlalchemy import text
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
-
-from app.models import ApplicationSetting, Question, QuestionCategory, Subject
-from app.services import backup, migrate
 
 
 def test_foreign_keys_enforced(engine):
@@ -17,7 +15,8 @@ def test_foreign_keys_enforced(engine):
 
 def test_unique_constraints(engine):
     with Session(engine) as s:
-        s.add(Subject(code="A", name="Verbal")); s.commit()
+        s.add(Subject(code="A", name="Verbal"))
+        s.commit()
         s.add(Subject(code="A", name="Dup"))
         with pytest.raises(IntegrityError):
             s.commit()
@@ -33,7 +32,8 @@ def test_health_and_settings_roundtrip(client):
 
 def test_migration_is_idempotent_and_keeps_data(engine, data_dir):
     with Session(engine) as s:
-        s.add(Subject(code="B", name="Numerical")); s.commit()
+        s.add(Subject(code="B", name="Numerical"))
+        s.commit()
     assert migrate.upgrade(engine, data_dir / "csc_training.db") is False
     with Session(engine) as s:
         assert s.query(Subject).count() == 1
@@ -59,12 +59,16 @@ def test_restore_rejects_bad_files(client, data_dir):
 
 def test_data_survives_restart(data_dir):
     from app.database import session as dbs
+
     url = f"sqlite:///{data_dir / 'csc_training.db'}"
-    e1 = dbs.make_engine(url); migrate.upgrade(e1)
+    e1 = dbs.make_engine(url)
+    migrate.upgrade(e1)
     with Session(e1) as s:
-        s.add(Subject(code="D", name="GI")); s.commit()
+        s.add(Subject(code="D", name="GI"))
+        s.commit()
     e1.dispose()
-    e2 = dbs.make_engine(url); migrate.upgrade(e2, data_dir / "csc_training.db")
+    e2 = dbs.make_engine(url)
+    migrate.upgrade(e2, data_dir / "csc_training.db")
     with Session(e2) as s:
         assert s.query(Subject).count() == 1
     assert e2.connect().execute(text("PRAGMA foreign_keys")).scalar() == 1
@@ -73,15 +77,23 @@ def test_data_survives_restart(data_dir):
 def test_upgrade_from_v1_keeps_existing_rows(data_dir):
     """Simulates a user's existing database at revision 0001, then applies the newer migration."""
     from alembic import command
-
     from app.database import session as dbs
     from app.services.migrate import _config
+
     eng = dbs.make_engine(f"sqlite:///{data_dir / 'old.db'}")
     command.upgrade(_config(eng), "0001")
     with eng.begin() as c:
         c.execute(text("INSERT INTO subjects(code,name,description) VALUES('A','Verbal','')"))
-        c.execute(text("INSERT INTO question_categories(subject_id,topic_code,topic_name,name,leaf_key) VALUES(1,'A1','t','n','A1/n')"))
-        c.execute(text("INSERT INTO question_stats(content_hash,category_id,attempts,correct,ever_wrong,last_ok,streak) VALUES('h',1,4,3,1,1,2)"))
+        c.execute(
+            text(
+                "INSERT INTO question_categories(subject_id,topic_code,topic_name,name,leaf_key) VALUES(1,'A1','t','n','A1/n')"
+            )
+        )
+        c.execute(
+            text(
+                "INSERT INTO question_stats(content_hash,category_id,attempts,correct,ever_wrong,last_ok,streak) VALUES('h',1,4,3,1,1,2)"
+            )
+        )
     assert migrate.upgrade(eng, data_dir / "old.db") is True
     with eng.connect() as c:
         row = c.execute(text("SELECT attempts, correct, streak, first_ok, difficulty FROM question_stats")).one()
@@ -90,8 +102,9 @@ def test_upgrade_from_v1_keeps_existing_rows(data_dir):
 
 
 def test_spa_fallback_and_api_404(client, tmp_path, monkeypatch):
-    from fastapi.testclient import TestClient
     from app import main
+    from fastapi.testclient import TestClient
+
     (tmp_path / "assets").mkdir()
     (tmp_path / "index.html").write_text("<html>app</html>")
     (tmp_path / "assets" / "a.js").write_text("x=1")

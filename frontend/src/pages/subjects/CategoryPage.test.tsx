@@ -11,13 +11,37 @@ vi.mock('../../services/api', async () => {
 import { api, ApiError } from '../../services/api';
 import { CategoryPage } from './CategoryPage';
 
-const subjects = [{ code: 'A', name: 'Verbal Ability', description: '', topics: [{ code: 'A1', name: 'Vocabulary', leaves: [{ key: 'A1/Synonyms', name: 'Synonyms', group: null, curated: 203, generated: true, lesson: false }] }] }];
-const open = (key = 'A1/Synonyms') => render(<MemoryRouter initialEntries={[`/category?key=${encodeURIComponent(key)}`]}><Routes>
-  <Route path="/category" element={<CategoryPage />} /><Route path="/session/:id" element={<p>session page</p>} /></Routes></MemoryRouter>);
-beforeEach(() => { vi.resetAllMocks(); vi.mocked(api.subjects).mockResolvedValue(subjects); vi.mocked(api.analytics).mockResolvedValue(analytics()); });
+const subjects = [
+  {
+    code: 'A',
+    name: 'Verbal Ability',
+    description: '',
+    topics: [
+      {
+        code: 'A1',
+        name: 'Vocabulary',
+        leaves: [{ key: 'A1/Synonyms', name: 'Synonyms', group: null, curated: 203, generated: true, lesson: false }],
+      },
+    ],
+  },
+];
+const open = (key = 'A1/Synonyms') =>
+  render(
+    <MemoryRouter initialEntries={[`/category?key=${encodeURIComponent(key)}`]}>
+      <Routes>
+        <Route path="/category" element={<CategoryPage />} />
+        <Route path="/session/:id" element={<p>session page</p>} />
+      </Routes>
+    </MemoryRouter>,
+  );
+beforeEach(() => {
+  vi.resetAllMocks();
+  vi.mocked(api.subjects).mockResolvedValue(subjects);
+  vi.mocked(api.analytics).mockResolvedValue(analytics());
+});
 
 describe('Category practice setup', () => {
-  it('shows this category\'s stats and starts a session with the chosen difficulty and length', async () => {
+  it("shows this category's stats and starts a session with the chosen difficulty and length", async () => {
     vi.mocked(api.createSession).mockResolvedValue(session({ id: 42 }));
     open();
     expect(await screen.findByRole('heading', { name: 'Synonyms' })).toBeInTheDocument();
@@ -25,7 +49,13 @@ describe('Category practice setup', () => {
     await userEvent.click(screen.getByRole('button', { name: 'Difficult' }));
     await userEvent.click(screen.getByRole('button', { name: '15' }));
     await userEvent.click(screen.getByRole('button', { name: 'Start practice' }));
-    expect(api.createSession).toHaveBeenCalledWith({ mode: 'topic', leaf_keys: ['A1/Synonyms'], count: 15, difficulty: 3, label: 'Synonyms' });
+    expect(api.createSession).toHaveBeenCalledWith({
+      mode: 'topic',
+      leaf_keys: ['A1/Synonyms'],
+      count: 15,
+      difficulty: 3,
+      label: 'Synonyms',
+    });
     expect(await screen.findByText('session page')).toBeInTheDocument();
   });
   it('defaults to mixed difficulty and 10 questions', async () => {

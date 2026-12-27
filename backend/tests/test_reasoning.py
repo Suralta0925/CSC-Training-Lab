@@ -1,10 +1,10 @@
 """C4 critical reasoning: structure of the hand-written arguments, the role of every option, and the rule-based hidden premises."""
+
 import itertools
 import random
 import re
 
 import pytest
-
 from app.generators.analytical import inference as I
 from app.generators.analytical.reasoning_data import ARGS
 from app.generators.numerical.helpers import FAMILIES, FamilyGenerator
@@ -38,10 +38,19 @@ def plain(c):
 
 def role(a, text):
     """Which field of argument `a` an option text came from."""
-    fixed = {"premise": a["premise"], "conclusion": plain(a["conclusion"]), "bridge": a["bridge"], "strong": a["strong"], "weaken": a["weaken"],
-             "strengthen": a["strengthen"], "over": a["over"], "sup0": a["sup"][0], "sup1": a["sup"][1],
-             "denial": f"There is no connection between {a['x']} and {a['y']}.",
-             "extreme": f"Nothing other than {a['x']} can bring about {a['y']}."}
+    fixed = {
+        "premise": a["premise"],
+        "conclusion": plain(a["conclusion"]),
+        "bridge": a["bridge"],
+        "strong": a["strong"],
+        "weaken": a["weaken"],
+        "strengthen": a["strengthen"],
+        "over": a["over"],
+        "sup0": a["sup"][0],
+        "sup1": a["sup"][1],
+        "denial": f"There is no connection between {a['x']} and {a['y']}.",
+        "extreme": f"Nothing other than {a['x']} can bring about {a['y']}.",
+    }
     for name, val in fixed.items():
         if text == val:
             return "sup" if name.startswith("sup") else name
@@ -57,6 +66,7 @@ def find_arg(stem):
 
 
 # ---------------------------------------------------------------- the hand-written data
+
 
 def test_every_argument_is_well_formed():
     assert len(ARGS) >= 18
@@ -75,7 +85,16 @@ def test_every_argument_is_well_formed():
         assert not has(x, a["irrelevant"]) and not has(y, a["irrelevant"])
         assert len(a["sup"]) == 2 and all(not has(y, s) for s in a["sup"])
         assert a["over"] not in a["premise"]
-        sentences = [a["bridge"], a["strong"], a["weaken"], a["strengthen"], a["irrelevant"], a["over"], *a["sup"], a["premise"]]
+        sentences = [
+            a["bridge"],
+            a["strong"],
+            a["weaken"],
+            a["strengthen"],
+            a["irrelevant"],
+            a["over"],
+            *a["sup"],
+            a["premise"],
+        ]
         assert len(set(sentences)) == len(sentences)
 
 
@@ -107,15 +126,23 @@ def test_valid_varied_and_difficulty_matters(leaf):
 
 # ---------------------------------------------------------------- roles of the options
 
+
 def test_explicit_versus_implicit():
-    labels = {"explicit": "Explicit", "implicit": "Implicit", "contradicts": "Neither: it contradicts", "unrelated": "Neither: it has nothing"}
+    labels = {
+        "explicit": "Explicit",
+        "implicit": "Implicit",
+        "contradicts": "Neither: it contradicts",
+        "unrelated": "Neither: it has nothing",
+    }
     kinds = set()
     for d in (1, 2, 3):
         for q in draws("Explicit versus implicit statements", d):
             a = find_arg(q.stem)
             if "How does the following statement relate" in q.stem:
                 stated = re.search(r'"(.+)"$', q.stem)[1]
-                kind = {a["premise"]: "explicit", plain(a["conclusion"]): "explicit", a["bridge"]: "implicit"}.get(stated) or ("contradicts" if stated.startswith("There is no connection") else "unrelated")
+                kind = {a["premise"]: "explicit", plain(a["conclusion"]): "explicit", a["bridge"]: "implicit"}.get(
+                    stated
+                ) or ("contradicts" if stated.startswith("There is no connection") else "unrelated")
                 assert correct(q).startswith(labels[kind]), q.stem
                 kinds.add(kind)
             elif "implied" in q.stem or "taking for granted" in q.stem:
@@ -131,11 +158,14 @@ def test_explicit_versus_implicit():
     assert kinds == {"explicit", "implicit", "contradicts", "unrelated", "implied", "stated"}
 
 
-@pytest.mark.parametrize("name,right,allowed", [
-    ("Unstated assumptions", "bridge", {"denial", "irrelevant", "extreme", "premise", "conclusion"}),
-    ("Necessary assumptions", "bridge", {"irrelevant", "denial", "extreme", "strong", "strengthen"}),
-    ("Sufficient assumptions", "strong", {"irrelevant", "denial", "bridge", "strengthen", "sup"}),
-])
+@pytest.mark.parametrize(
+    "name,right,allowed",
+    [
+        ("Unstated assumptions", "bridge", {"denial", "irrelevant", "extreme", "premise", "conclusion"}),
+        ("Necessary assumptions", "bridge", {"irrelevant", "denial", "extreme", "strong", "strengthen"}),
+        ("Sufficient assumptions", "strong", {"irrelevant", "denial", "bridge", "strengthen", "sup"}),
+    ],
+)
 def test_assumption_leaves(name, right, allowed):
     for d in (1, 2, 3):
         for q in draws(name, d):
@@ -207,6 +237,7 @@ def test_unsupported_claims():
 
 # ---------------------------------------------------------------- hidden premises: re-derived by enumeration
 
+
 def read(sentence):
     """sentence -> constraint over a world (in group, has property), or None for an unrelated sentence."""
     s = sentence.rstrip(".")
@@ -234,14 +265,17 @@ def read(sentence):
     for p in preds:
         if re.fullmatch(rf"(Mr\.|Ms\.) \w+ {re.escape(p)}", s):
             return lambda w: w[1]
-    return lambda w: True      # arrived early, born in the same province, worked in the building: no bearing
+    return lambda w: True  # arrived early, born in the same province, worked in the building: no bearing
 
 
 def test_hidden_premise_is_the_one_option_that_makes_the_conclusion_follow():
     worlds_all = list(itertools.product((True, False), repeat=2))
     for d in (1, 2, 3):
         for q in draws("Recognizing hidden premises", d):
-            m = re.fullmatch(r"Argument: (.+?) Therefore, (.+?\.) Which statement is the hidden premise that must be added for the conclusion to follow\?", q.stem)
+            m = re.fullmatch(
+                r"Argument: (.+?) Therefore, (.+?\.) Which statement is the hidden premise that must be added for the conclusion to follow\?",
+                q.stem,
+            )
             assert m, q.stem
             given = [read(x.strip()) for x in re.findall(r"(?:(?:Mr|Ms)\.|[^.])+\.", m[1])]
             concl = read(m[2])
@@ -249,6 +283,7 @@ def test_hidden_premise_is_the_one_option_that_makes_the_conclusion_follow():
             def follows(extra):
                 ws = [w for w in worlds_all if all(g(w) for g in given) and extra(w)]
                 return bool(ws) and all(concl(w) for w in ws)
-            assert not follows(lambda w: True), q.stem          # the argument really is incomplete
+
+            assert not follows(lambda w: True), q.stem  # the argument really is incomplete
             ok = [o for o in q.options if follows(read(o))]
             assert ok == [correct(q)], (q.stem, ok, correct(q))

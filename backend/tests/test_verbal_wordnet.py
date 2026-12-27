@@ -1,9 +1,9 @@
 """WordNet vocabulary generators: quality screens, offline operation and graceful absence of the corpus."""
+
 import random
 import socket
 
 import pytest
-
 from app.generators import registry
 from app.generators.base import GenerationError
 from app.generators.verbal import lexicon, register_all
@@ -41,6 +41,7 @@ def test_wordnet_is_available_offline_and_lexicon_has_all_parts_of_speech(lx):
 def test_generators_work_with_the_network_disabled(monkeypatch):
     def boom(*a, **k):
         raise AssertionError("network access attempted")
+
     monkeypatch.setattr(socket.socket, "connect", boom)
     monkeypatch.setattr(socket, "create_connection", boom)
     g = WordNetVocab()
@@ -48,7 +49,8 @@ def test_generators_work_with_the_network_disabled(monkeypatch):
         ok = 0
         for s in range(30):
             try:
-                g.generate(leaf, 2, random.Random(s)); ok += 1
+                g.generate(leaf, 2, random.Random(s))
+                ok += 1
             except GenerationError:
                 pass
         assert ok >= 20, leaf
@@ -71,6 +73,7 @@ def test_no_blocked_words_anywhere(questions):
     for qs in questions.values():
         for q in qs:
             import re
+
             target = set(re.findall(r"[A-Z]{4,}", q.stem))
             words = {o.lower() for o in q.options if " " not in o} | {w.lower() for w in target}
             assert not (words & lexicon.BLOCKED), (q.stem, words & lexicon.BLOCKED)
@@ -79,6 +82,7 @@ def test_no_blocked_words_anywhere(questions):
 
 def test_options_are_base_forms_for_word_questions(lx, questions):
     from nltk.corpus import wordnet as wn
+
     for q in questions[SYN] + questions[ANT]:
         for o in q.options:
             if " " not in o:
@@ -87,6 +91,7 @@ def test_options_are_base_forms_for_word_questions(lx, questions):
 
 def test_distractors_are_never_synonyms_or_antonyms_of_the_target(lx, questions):
     from nltk.corpus import wordnet as wn
+
     for q in questions[SYN]:
         if "closest in meaning" not in q.stem and "synonym" not in q.stem and "almost the same" not in q.stem:
             continue
@@ -101,11 +106,12 @@ def test_distractors_are_never_synonyms_or_antonyms_of_the_target(lx, questions)
 
 def test_antonym_questions_include_a_synonym_trap_when_available(questions):
     traps = sum(1 for q in questions[ANT] if "is a synonym, not an antonym" in " ".join(q.explanations))
-    assert traps >= 5          # traps appear whenever the word also has a known synonym
+    assert traps >= 5  # traps appear whenever the word also has a known synonym
 
 
 def test_correct_answer_matches_wordnet_for_antonyms(questions):
     from nltk.corpus import wordnet as wn
+
     checked = 0
     for q in questions[ANT]:
         word = q.stem.replace("?", "").replace(".", "").split()[-1].lower()

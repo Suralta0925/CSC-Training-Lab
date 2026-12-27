@@ -4,8 +4,8 @@
 Run from the repository root:  PYTHONPATH=backend .venv/bin/python scripts/probe_leaf_overlap.py [--draws 150] [--max-share 0.10]
 Exit code 1 if any pair shares more than --max-share of the smaller question set (excluding the allowed pairs below).
 """
+
 import argparse
-import collections
 import itertools
 import os
 import random
@@ -18,7 +18,6 @@ os.environ.setdefault("CSC_DATA_DIR", tempfile.mkdtemp(prefix="csc-overlap-"))
 sys.path.insert(0, str(ROOT / "backend"))
 
 from app.generators import analytical, numerical, registry, verbal  # noqa: E402
-
 
 
 def hashes(gen, key: str, draws: int) -> set[str]:
@@ -34,7 +33,9 @@ def hashes(gen, key: str, draws: int) -> set[str]:
 
 
 def pairs(draws: int):
-    numerical.register_all(); analytical.register_all(); verbal.register_all()
+    numerical.register_all()
+    analytical.register_all()
+    verbal.register_all()
     sets = {}
     for key in registry.registered():
         sets[key] = hashes(registry.get(key), key, draws)

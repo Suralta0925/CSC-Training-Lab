@@ -6,6 +6,7 @@ from .base import Base
 
 class Examination(Base):
     """An examination programme. `key` is the stable identifier; `is_active` controls whether students can see it."""
+
     __tablename__ = "examinations"
     id: Mapped[int] = mapped_column(primary_key=True)
     key: Mapped[str] = mapped_column(String(64), unique=True)
@@ -40,6 +41,7 @@ class QuestionCategory(Base):
 
 class Question(Base):
     """Curated questions. Generated questions are stored only as session snapshots."""
+
     __tablename__ = "questions"
     __table_args__ = (Index("ix_questions_category_difficulty", "category_id", "difficulty"),)
     id: Mapped[int] = mapped_column(primary_key=True)
@@ -53,7 +55,8 @@ class Question(Base):
     tip: Mapped[str | None] = mapped_column(Text)
     content_hash: Mapped[str] = mapped_column(String(40), unique=True)
     options: Mapped[list["QuestionOption"]] = relationship(
-        order_by="QuestionOption.position", cascade="all, delete-orphan")
+        order_by="QuestionOption.position", cascade="all, delete-orphan"
+    )
 
 
 class QuestionOption(Base):
@@ -69,6 +72,7 @@ class QuestionOption(Base):
 
 class ConceptPrerequisite(Base):
     """`prerequisite_id` should be understood before `concept_id` (many per concept, not a linear sequence)."""
+
     __tablename__ = "concept_prerequisites"
     concept_id: Mapped[int] = mapped_column(ForeignKey("question_categories.id"), primary_key=True)
     prerequisite_id: Mapped[int] = mapped_column(ForeignKey("question_categories.id"), primary_key=True)

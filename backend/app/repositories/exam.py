@@ -1,11 +1,20 @@
 """All database access for exams and progress lives here (no SQL in services' logic or generators)."""
+
 from datetime import datetime
 
 from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session, selectinload
 
-from app.models import (ExamSession, Question, QuestionCategory, QuestionStat, SessionQuestion, StudyProgress,
-                        Subject, UserAnswer)
+from app.models import (
+    ExamSession,
+    Question,
+    QuestionCategory,
+    QuestionStat,
+    SessionQuestion,
+    StudyProgress,
+    Subject,
+    UserAnswer,
+)
 from app.repositories import examinations
 
 
@@ -16,8 +25,14 @@ def _current_id(db: Session) -> int | None:
 
 def categories(db: Session) -> list[QuestionCategory]:
     """Leaves of the current examination."""
-    return list(db.scalars(select(QuestionCategory).join(Subject, QuestionCategory.subject_id == Subject.id)
-                           .where(Subject.examination_id == _current_id(db)).order_by(QuestionCategory.id)))
+    return list(
+        db.scalars(
+            select(QuestionCategory)
+            .join(Subject, QuestionCategory.subject_id == Subject.id)
+            .where(Subject.examination_id == _current_id(db))
+            .order_by(QuestionCategory.id)
+        )
+    )
 
 
 def category_by_key(db: Session, key: str) -> QuestionCategory | None:
@@ -29,7 +44,9 @@ def subjects(db: Session) -> list[Subject]:
 
 
 def curated_for(db: Session, category_id: int) -> list[Question]:
-    return list(db.scalars(select(Question).where(Question.category_id == category_id).options(selectinload(Question.options))))
+    return list(
+        db.scalars(select(Question).where(Question.category_id == category_id).options(selectinload(Question.options)))
+    )
 
 
 def stats_for(db: Session, category_id: int) -> dict[str, QuestionStat]:
@@ -37,8 +54,9 @@ def stats_for(db: Session, category_id: int) -> dict[str, QuestionStat]:
 
 
 def stat(db: Session, category_id: int, content_hash: str) -> QuestionStat | None:
-    return db.scalar(select(QuestionStat).where(QuestionStat.category_id == category_id,
-                                                QuestionStat.content_hash == content_hash))
+    return db.scalar(
+        select(QuestionStat).where(QuestionStat.category_id == category_id, QuestionStat.content_hash == content_hash)
+    )
 
 
 def missed_stats(db: Session) -> list[QuestionStat]:
@@ -46,14 +64,20 @@ def missed_stats(db: Session) -> list[QuestionStat]:
 
 
 def latest_snapshot(db: Session, category_id: int, content_hash: str) -> SessionQuestion | None:
-    return db.scalar(select(SessionQuestion).where(SessionQuestion.category_id == category_id,
-                                                   SessionQuestion.content_hash == content_hash)
-                     .order_by(SessionQuestion.id.desc()).limit(1))
+    return db.scalar(
+        select(SessionQuestion)
+        .where(SessionQuestion.category_id == category_id, SessionQuestion.content_hash == content_hash)
+        .order_by(SessionQuestion.id.desc())
+        .limit(1)
+    )
 
 
 def session(db: Session, sid: int) -> ExamSession | None:
-    return db.scalar(select(ExamSession).where(ExamSession.id == sid)
-                     .options(selectinload(ExamSession.questions).selectinload(SessionQuestion.answer)))
+    return db.scalar(
+        select(ExamSession)
+        .where(ExamSession.id == sid)
+        .options(selectinload(ExamSession.questions).selectinload(SessionQuestion.answer))
+    )
 
 
 def sessions(db: Session, limit: int = 100) -> list[ExamSession]:
@@ -72,7 +96,8 @@ def category_answers(db: Session, category_id: int) -> list[tuple[bool | None, d
         .join(SessionQuestion, SessionQuestion.id == UserAnswer.session_question_id)
         .join(ExamSession, ExamSession.id == SessionQuestion.session_id)
         .where(SessionQuestion.category_id == category_id, UserAnswer.is_correct.is_not(None), counted())
-        .order_by(UserAnswer.answered_at, UserAnswer.id)).all()
+        .order_by(UserAnswer.answered_at, UserAnswer.id)
+    ).all()
     return [(r[0], r[1], r[2].get("difficulty", 1)) for r in rows]
 
 

@@ -1,4 +1,5 @@
 """Analytical generators: structural validity for every category, plus independent recomputation of the answers."""
+
 import json
 import random
 import re
@@ -7,7 +8,6 @@ from math import gcd
 from pathlib import Path
 
 import pytest
-
 from app.generators import analytical, numerical, registry
 from app.validators.question import validate
 
@@ -35,6 +35,7 @@ def gen(key, d, seed):
 
 def syllabus_keys():
     out = []
+
     def walk(o):
         if isinstance(o, dict):
             if "key" in o and "leaves" not in o and "name" in o:
@@ -44,6 +45,7 @@ def syllabus_keys():
         elif isinstance(o, list):
             for v in o:
                 walk(v)
+
     walk(json.loads(SEED.read_text()))
     return out
 
@@ -82,13 +84,19 @@ def test_generation_is_deterministic_and_varied():
 # ---------------------------------------------------------------- independent evaluators
 def eval_statement(t: str) -> bool:
     t = t.strip().rstrip(".")
-    if m := re.fullmatch(r"(\d+) is an even number", t): return int(m[1]) % 2 == 0
-    if m := re.fullmatch(r"(\d+) is an odd number", t): return int(m[1]) % 2 == 1
-    if m := re.fullmatch(r"(\d+) is divisible by (\d+)", t): return int(m[1]) % int(m[2]) == 0
-    if m := re.fullmatch(r"(\d+) \+ (\d+) = (\d+)", t): return int(m[1]) + int(m[2]) == int(m[3])
-    if m := re.fullmatch(r"(\d+) is greater than (\d+)", t): return int(m[1]) > int(m[2])
+    if m := re.fullmatch(r"(\d+) is an even number", t):
+        return int(m[1]) % 2 == 0
+    if m := re.fullmatch(r"(\d+) is an odd number", t):
+        return int(m[1]) % 2 == 1
+    if m := re.fullmatch(r"(\d+) is divisible by (\d+)", t):
+        return int(m[1]) % int(m[2]) == 0
+    if m := re.fullmatch(r"(\d+) \+ (\d+) = (\d+)", t):
+        return int(m[1]) + int(m[2]) == int(m[3])
+    if m := re.fullmatch(r"(\d+) is greater than (\d+)", t):
+        return int(m[1]) > int(m[2])
     if m := re.fullmatch(r"(\d+) is a prime number", t):
-        n = int(m[1]); return n > 1 and all(n % k for k in range(2, n))
+        n = int(m[1])
+        return n > 1 and all(n % k for k in range(2, n))
     raise AssertionError(f"unparsed statement: {t!r}")
 
 
@@ -131,7 +139,8 @@ def fn_of(expr: str):
     if "→" in s:
         s = s.strip()
         if s.startswith("¬(") and s.endswith(")"):
-            inner = s[2:-1]; a, b = inner.split(" → ")
+            inner = s[2:-1]
+            a, b = inner.split(" → ")
             return lambda p, q: not ((not ev(a, p, q)) or ev(b, p, q))
         a, b = s.split(" → ")
         return lambda p, q: (not ev(a, p, q)) or ev(b, p, q)
@@ -141,9 +150,11 @@ def fn_of(expr: str):
 def ev(s, p, q):
     s = s.strip()
     if "↔" in s:
-        a, b = s.split(" ↔ "); return ev(a, p, q) == ev(b, p, q)
+        a, b = s.split(" ↔ ")
+        return ev(a, p, q) == ev(b, p, q)
     if "⊻" in s:
-        a, b = s.split(" ⊻ "); return ev(a, p, q) != ev(b, p, q)
+        a, b = s.split(" ⊻ ")
+        return ev(a, p, q) != ev(b, p, q)
     py = s.replace("¬", " not ").replace("∧", " and ").replace("∨", " or ")
     return bool(eval(py, {"p": p, "q": q}))
 
@@ -164,16 +175,22 @@ def test_truth_table_answers_recomputed():
 
 
 def test_equivalence_answers_recomputed_and_unique():
-    for key in ["C2/Logical equivalences/De Morgan's laws", "C2/Logical equivalences/Conditional equivalence", "C2/Logical equivalences/Double negation"]:
+    for key in [
+        "C2/Logical equivalences/De Morgan's laws",
+        "C2/Logical equivalences/Conditional equivalence",
+        "C2/Logical equivalences/Double negation",
+    ]:
         for s in range(120):
             q = gen(key, 1, s)
             m = re.search(r"equivalent to (\S.*)\?$", q.stem)
-            if not m or "“" in q.stem:      # worded (verbal) variants are checked in test_conditional_forms
+            if not m or "“" in q.stem:  # worded (verbal) variants are checked in test_conditional_forms
                 continue
             f = fn_of(m[1])
             if key.endswith("Double negation"):
                 f1 = lambda p, qq, e=m[1]: ev(re.sub(r"[pqrst]", "p", e), p, qq)
-                same = [o for o in q.options if all(ev(re.sub(r"[pqrst]", "p", o), p, qq) == f1(p, qq) for p, qq in ROWS)]
+                same = [
+                    o for o in q.options if all(ev(re.sub(r"[pqrst]", "p", o), p, qq) == f1(p, qq) for p, qq in ROWS)
+                ]
             else:
                 same = [o for o in q.options if all(fn_of(o)(p, qq) == f(p, qq) for p, qq in ROWS)]
             assert same == [correct(q)], (q.stem, q.options, same)
@@ -197,7 +214,9 @@ def test_argument_labels_match_the_premise_pattern():
         label = correct(q)
         m = re.search(r"Premises: If (.+?), then (.+?)\. (.+?)\. Conclusion: (.+?)\. Which", q.stem)
         ante, cons, second, concl = (g.lower() for g in m.groups())
-        negated = lambda x, y: x != y and (" not " in f" {x} " or x.endswith(("available",)) or "does not" in x or "do not" in x)
+        negated = lambda x, y: (
+            x != y and (" not " in f" {x} " or x.endswith(("available",)) or "does not" in x or "do not" in x)
+        )
         if "modus ponens" in label:
             assert second == ante and concl == cons
         elif "modus tollens" in label:
@@ -248,6 +267,7 @@ def test_table_leaves_recomputed():
 
 def test_statistics_recomputed():
     import statistics as st
+
     for s in range(120):
         q = gen("C6/Statistical interpretation/Mean", 1, s)
         xs = list(map(int, re.search(r"scores are ([\d, ]+)\.", q.stem)[1].split(", ")))
@@ -276,7 +296,8 @@ def test_ratio_and_pie_and_hist_recomputed():
     for s in range(120):
         q = gen("C6/Applied interpretation/Ratios from datasets", 1, s)
         a, b = re.search(r"for (.+) to (.+), in simplest", q.stem).groups()
-        d = dict(rows(q)); g = gcd(d[a], d[b])
+        d = dict(rows(q))
+        g = gcd(d[a], d[b])
         assert correct(q) == f"{d[a] // g}:{d[b] // g}"
         q = gen("C6/Graphs/Pie charts", 1, s)
         total = int(re.search(r"is ([\d,]+) thousand", q.stem)[1].replace(",", ""))
@@ -305,11 +326,19 @@ def continuations(seq):
     n = len(seq)
     d1 = [seq[i + 1] - seq[i] for i in range(n - 1)]
     d2 = [d1[i + 1] - d1[i] for i in range(len(d1) - 1)]
-    if len(set(d1)) == 1: out.add(seq[-1] + d1[-1])
-    if len(set(d2)) == 1: out.add(seq[-1] + d1[-1] + d2[-1])
-    if all(x for x in seq) and all(seq[i + 1] * seq[0] == seq[i] * seq[1] for i in range(n - 1)) and seq[0] and seq[1] % seq[0] == 0:
+    if len(set(d1)) == 1:
+        out.add(seq[-1] + d1[-1])
+    if len(set(d2)) == 1:
+        out.add(seq[-1] + d1[-1] + d2[-1])
+    if (
+        all(x for x in seq)
+        and all(seq[i + 1] * seq[0] == seq[i] * seq[1] for i in range(n - 1))
+        and seq[0]
+        and seq[1] % seq[0] == 0
+    ):
         out.add(seq[-1] * (seq[1] // seq[0]))
-    if all(seq[i] == seq[i - 1] + seq[i - 2] for i in range(2, n)): out.add(seq[-1] + seq[-2])
+    if all(seq[i] == seq[i - 1] + seq[i - 2] for i in range(2, n)):
+        out.add(seq[-1] + seq[-2])
     # two interleaved arithmetic sequences: odd and even positions each have a constant step
     if n >= 5:
         odd, even = seq[0::2], seq[1::2]
@@ -341,7 +370,7 @@ def test_exam_service_serves_generated_analytical_questions(client):
     assert s["total"] == 12
     with_table = [q for q in s["questions"] if q["extra"].get("table")]
     assert with_table, "no generated table question was served"
-    assert all(q["answer"] is None for q in s["questions"])           # hidden until answered
+    assert all(q["answer"] is None for q in s["questions"])  # hidden until answered
     assert all(q["leaf"] == key for q in s["questions"])
     for pos in range(s["total"]):
         res = client.put(f"/api/sessions/{s['id']}/answers/{pos}", json={"chosen": 0}).json()["questions"][pos]

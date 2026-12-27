@@ -12,7 +12,12 @@ vi.mock('../../services/api', async () => {
 import { api } from '../../services/api';
 import { Progress } from './Progress';
 
-const show = () => render(<MemoryRouter><Progress /></MemoryRouter>);
+const show = () =>
+  render(
+    <MemoryRouter>
+      <Progress />
+    </MemoryRouter>,
+  );
 beforeEach(() => vi.resetAllMocks());
 
 describe('Progress page', () => {
@@ -38,7 +43,18 @@ describe('Progress page', () => {
     expect(within(table).getAllByRole('row')).toHaveLength(21);
   });
   it('shows friendly empty states for a new learner', async () => {
-    vi.mocked(api.analytics).mockResolvedValue(analytics({ attempts: 0, correct: 0, accuracy: null, first_attempt_accuracy: null, streak: 0, by_day: [], leaves: [], error_causes: [] }));
+    vi.mocked(api.analytics).mockResolvedValue(
+      analytics({
+        attempts: 0,
+        correct: 0,
+        accuracy: null,
+        first_attempt_accuracy: null,
+        streak: 0,
+        by_day: [],
+        leaves: [],
+        error_causes: [],
+      }),
+    );
     show();
     expect(await screen.findByText(/Answer some questions to see your daily accuracy/)).toBeInTheDocument();
     expect(screen.getByText('Nothing practiced yet.')).toBeInTheDocument();

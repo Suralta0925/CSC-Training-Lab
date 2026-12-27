@@ -8,6 +8,7 @@ Three question shapes, chosen by difficulty:
 Distractors come from the same table (so they are real words of the right kind) and never from a word that
 is also valid, because every word appears once per table. Pair-picking distractors come from other relationships.
 """
+
 from __future__ import annotations
 
 from dataclasses import dataclass, field
@@ -24,14 +25,14 @@ TIP = "Name the relationship between the first two words in a sentence, then app
 @dataclass
 class Rel:
     leaf: str
-    hint: str                      # shown at difficulty 1 and used in explanations of wrong pairs
-    yes: str                       # sentence for a pair (a, b) that fits
-    no: str                        # sentence for a pair (a, b) that does not fit
+    hint: str  # shown at difficulty 1 and used in explanations of wrong pairs
+    yes: str  # sentence for a pair (a, b) that fits
+    no: str  # sentence for a pair (a, b) that does not fit
     pairs: list = field(default_factory=list)
-    chains: list | None = None     # for sequence and degree leaves
-    what: str = ""                 # "sequence", "scale"
-    max_step: tuple = (1, 1, 1)    # per difficulty
-    back: bool = False             # allow reversed pairs (later word first)
+    chains: list | None = None  # for sequence and degree leaves
+    what: str = ""  # "sequence", "scale"
+    max_step: tuple = (1, 1, 1)  # per difficulty
+    back: bool = False  # allow reversed pairs (later word first)
 
 
 def _rev(pairs):
@@ -46,20 +47,96 @@ SEQ_CHAINS = list(D.CHAINS.values())
 SCALE_CHAINS = list(D.SCALES.values())
 
 RELS = [
-    Rel("Synonym relationships", "synonyms", "'{a}' means the same as '{b}'.", "'{b}' does not mean the same as '{a}'.", D.SYNONYMS),
-    Rel("Antonym relationships", "antonyms", "'{a}' is the opposite of '{b}'.", "'{b}' is not the opposite of '{a}'.", D.ANTONYMS),
-    Rel("Part-to-whole relationships", "part to whole", "'{a}' is a part of '{b}'.", "'{a}' is not a part of '{b}'.", D.PARTS),
-    Rel("Whole-to-part relationships", "whole to part", "'{b}' is a part of '{a}'.", "'{b}' is not a part of '{a}'.", _rev(D.PARTS)),
-    Rel("Object-to-function relationships", "object to function", "A '{a}' is used to {b}.", "A '{a}' is not used to {b}.", D.FUNCTIONS),
-    Rel("Cause-and-effect relationships", "cause and effect", "'{a}' leads to '{b}'.", "'{a}' does not lead to '{b}'.", D.CAUSES),
-    Rel("Tool-to-user relationships", "tool to user", "A '{b}' is the person who uses a '{a}'.", "A '{b}' is not the person who uses a '{a}'.", D.TOOL_USERS),
-    Rel("Category-to-example relationships", "category to example", "'{b}' is an example of '{a}'.", "'{b}' is not an example of '{a}'.", D.CATEGORIES),
-    Rel("Degree and intensity relationships", "degree of intensity", "'{b}' is a stronger form of '{a}'.", "'{b}' is not the next stronger form of '{a}'.",
-        _consecutive(SCALE_CHAINS), SCALE_CHAINS, "scale"),
-    Rel("Worker-to-workplace relationships", "worker to workplace", "A '{a}' works in the '{b}'.", "A '{a}' does not work in the '{b}'.", D.WORKPLACES),
-    Rel("Object-to-characteristic relationships", "object to characteristic", "'{a}' is typically '{b}'.", "'{a}' is not typically '{b}'.", D.CHARACTERISTICS),
-    Rel("Sequence and order relationships", "sequence or order", "'{b}' comes after '{a}' in the order.", "'{b}' does not come at that place after '{a}'.",
-        _consecutive(SEQ_CHAINS), SEQ_CHAINS, "sequence", (1, 2, 3), True),
+    Rel(
+        "Synonym relationships",
+        "synonyms",
+        "'{a}' means the same as '{b}'.",
+        "'{b}' does not mean the same as '{a}'.",
+        D.SYNONYMS,
+    ),
+    Rel(
+        "Antonym relationships",
+        "antonyms",
+        "'{a}' is the opposite of '{b}'.",
+        "'{b}' is not the opposite of '{a}'.",
+        D.ANTONYMS,
+    ),
+    Rel(
+        "Part-to-whole relationships",
+        "part to whole",
+        "'{a}' is a part of '{b}'.",
+        "'{a}' is not a part of '{b}'.",
+        D.PARTS,
+    ),
+    Rel(
+        "Whole-to-part relationships",
+        "whole to part",
+        "'{b}' is a part of '{a}'.",
+        "'{b}' is not a part of '{a}'.",
+        _rev(D.PARTS),
+    ),
+    Rel(
+        "Object-to-function relationships",
+        "object to function",
+        "A '{a}' is used to {b}.",
+        "A '{a}' is not used to {b}.",
+        D.FUNCTIONS,
+    ),
+    Rel(
+        "Cause-and-effect relationships",
+        "cause and effect",
+        "'{a}' leads to '{b}'.",
+        "'{a}' does not lead to '{b}'.",
+        D.CAUSES,
+    ),
+    Rel(
+        "Tool-to-user relationships",
+        "tool to user",
+        "A '{b}' is the person who uses a '{a}'.",
+        "A '{b}' is not the person who uses a '{a}'.",
+        D.TOOL_USERS,
+    ),
+    Rel(
+        "Category-to-example relationships",
+        "category to example",
+        "'{b}' is an example of '{a}'.",
+        "'{b}' is not an example of '{a}'.",
+        D.CATEGORIES,
+    ),
+    Rel(
+        "Degree and intensity relationships",
+        "degree of intensity",
+        "'{b}' is a stronger form of '{a}'.",
+        "'{b}' is not the next stronger form of '{a}'.",
+        _consecutive(SCALE_CHAINS),
+        SCALE_CHAINS,
+        "scale",
+    ),
+    Rel(
+        "Worker-to-workplace relationships",
+        "worker to workplace",
+        "A '{a}' works in the '{b}'.",
+        "A '{a}' does not work in the '{b}'.",
+        D.WORKPLACES,
+    ),
+    Rel(
+        "Object-to-characteristic relationships",
+        "object to characteristic",
+        "'{a}' is typically '{b}'.",
+        "'{a}' is not typically '{b}'.",
+        D.CHARACTERISTICS,
+    ),
+    Rel(
+        "Sequence and order relationships",
+        "sequence or order",
+        "'{b}' comes after '{a}' in the order.",
+        "'{b}' does not come at that place after '{a}'.",
+        _consecutive(SEQ_CHAINS),
+        SEQ_CHAINS,
+        "sequence",
+        (1, 2, 3),
+        True,
+    ),
 ]
 BY_LEAF = {r.leaf: r for r in RELS}
 CONFUSABLE = {
@@ -84,6 +161,7 @@ def _clean(words, banned, r, n):
 
 # ------------------------------------------------------------------ tables
 
+
 def _stem(r, d, rel, a, b, c, dd, miss):
     first, second, third, fourth = a, b, c, dd
     show = [first, second, third, fourth]
@@ -93,7 +171,9 @@ def _stem(r, d, rel, a, b, c, dd, miss):
     if d == 3 or r.random() < 0.5:
         return f"{show[0]} : {show[1]} :: {show[2]} : {show[3]}"
     quoted = [x if x == "?" else f'"{x}"' for x in show]
-    return f"{quoted[0]} is to {quoted[1]} as {quoted[2]} is to {quoted[3]}." + (" Which word completes the analogy?" if miss == "b" else "")
+    return f"{quoted[0]} is to {quoted[1]} as {quoted[2]} is to {quoted[3]}." + (
+        " Which word completes the analogy?" if miss == "b" else ""
+    )
 
 
 def _table_q(r, d, k, rel):
@@ -128,15 +208,27 @@ def _pair_q(r, d, k, rel):
     for o in picks:
         x, y = r.choice(o.pairs)
         wrongs.append((f"{x} : {y}", f"This pair shows a different relationship ({o.hint}): {_sentence(o, x, y)}"))
-    if rel.what == "sequence":   # a pair from a real chain that skips one place
+    if rel.what == "sequence":  # a pair from a real chain that skips one place
         ch = r.choice([c for c in rel.chains if not set(c[:3]) & set(p1) and len(c) > 2])
         i = r.randrange(len(ch) - 2)
-        wrongs.append((f"{ch[i]} : {ch[i + 2]}", f"'{ch[i + 2]}' is two places after '{ch[i]}', not the very next one."))
-    return mk(k, d, f"Which pair of words has the same relationship as \"{p1[0]} : {p1[1]}\"? ({rel.hint})" if d == 1 else f"Which pair of words has the same relationship as \"{p1[0]} : {p1[1]}\"?",
-              options[0][0], wrongs, options[0][1], show=str)
+        wrongs.append(
+            (f"{ch[i]} : {ch[i + 2]}", f"'{ch[i + 2]}' is two places after '{ch[i]}', not the very next one.")
+        )
+    return mk(
+        k,
+        d,
+        f'Which pair of words has the same relationship as "{p1[0]} : {p1[1]}"? ({rel.hint})'
+        if d == 1
+        else f'Which pair of words has the same relationship as "{p1[0]} : {p1[1]}"?',
+        options[0][0],
+        wrongs,
+        options[0][1],
+        show=str,
+    )
 
 
 # ------------------------------------------------------------------ chains (sequence and degree)
+
 
 def _near(chain, exp, excl, n, r):
     idx = [i for i in range(len(chain)) if i not in excl]
@@ -194,11 +286,14 @@ def _chain_q(r, d, k, rel):
         stem = f"{shown[0]} : {shown[1]} :: {shown[2]} : {shown[3]}"
     else:
         q = [x if x == "?" else f'"{x}"' for x in shown]
-        stem = f"{q[0]} is to {q[1]} as {q[2]} is to {q[3]}." + (" Which word completes the analogy?" if miss == "b" else "")
+        stem = f"{q[0]} is to {q[1]} as {q[2]} is to {q[3]}." + (
+            " Which word completes the analogy?" if miss == "b" else ""
+        )
     return mk(k, d, stem, ans, wrongs, why, show=str)
 
 
 # ------------------------------------------------------------------ registration
+
 
 def _register(rel: Rel):
     gen_fn = _chain_q if rel.chains else _table_q
@@ -206,7 +301,9 @@ def _register(rel: Rel):
     def gen(r, d, k):
         return gen_fn(r, d, k, rel)
 
-    gen.__name__ = gen.__qualname__ = "analogy_" + rel.leaf.replace(" relationships", "").lower().replace("-", "_").replace(" ", "_")
+    gen.__name__ = gen.__qualname__ = "analogy_" + rel.leaf.replace(" relationships", "").lower().replace(
+        "-", "_"
+    ).replace(" ", "_")
     gen.__module__ = __name__
     fam(C1, rel.leaf, concept=f"Verbal analogies: {rel.hint}", tip=TIP)(gen)
 

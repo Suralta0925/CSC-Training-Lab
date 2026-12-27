@@ -28,7 +28,7 @@ def test_reset_requires_exact_confirmation(client):
     _answered(client)
     assert client.post("/api/progress/reset", json={}).status_code == 400
     assert client.post("/api/progress/reset", json={"confirm": "reset"}).status_code == 400
-    assert client.get("/api/progress").json()["attempts"] == 3            # nothing was deleted
+    assert client.get("/api/progress").json()["attempts"] == 3  # nothing was deleted
 
 
 def test_reset_clears_history_keeps_bank_and_settings_and_makes_a_backup(client):
@@ -45,9 +45,9 @@ def test_reset_clears_history_keeps_bank_and_settings_and_makes_a_backup(client)
     assert p["attempts"] == 0 and p["leaves"] == {}
     a = client.get("/api/analytics").json()
     assert a["attempts"] == 0 and a["streak"] == 0 and a["unfinished"] is None
-    assert client.get("/api/subjects").json() == before                    # question bank untouched
+    assert client.get("/api/subjects").json() == before  # question bank untouched
     assert client.get("/api/settings").json().get("theme") == "dark"
-    _answered(client)                                                       # app is fully usable again
+    _answered(client)  # app is fully usable again
     assert client.get("/api/progress").json()["attempts"] == 3
 
 

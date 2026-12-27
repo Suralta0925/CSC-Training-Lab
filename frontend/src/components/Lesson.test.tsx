@@ -12,15 +12,42 @@ import { HelpButton, LessonProvider, useLesson } from './Lesson';
 const ref = (k: string, name: string, has = true) => ({ leaf_key: k, name, group: null, topic: 'T', has_lesson: has });
 const lesson = {
   leaf: ref('B1/P/Rate', 'Rate'),
-  lesson: { id: 'x', title: 'Rate', status: 'authored' as const, overview: 'Overview text.', definition: 'Def text.', when: 'When text.',
-    principles: ['Principle one'], formulas: [{ name: 'Percentage', expr: 'P = R × B', note: '' }], steps: ['Step one'],
-    examples: [{ problem: 'What is 25% of 240?', steps: ['0.25 × 240 = 60'], answer: '60' }], mistakes: ['Mistake one'],
+  lesson: {
+    id: 'x',
+    title: 'Rate',
+    status: 'authored' as const,
+    overview: 'Overview text.',
+    definition: 'Def text.',
+    when: 'When text.',
+    principles: ['Principle one'],
+    formulas: [{ name: 'Percentage', expr: 'P = R × B', note: '' }],
+    steps: ['Step one'],
+    examples: [{ problem: 'What is 25% of 240?', steps: ['0.25 × 240 = 60'], answer: '60' }],
+    mistakes: ['Mistake one'],
     exercises: [{ problem: 'What is 40% of 350?', answer: '140', hint: 'Use 0.40' }],
-    covers: [ref('B1/P/Rate', 'Rate')], prerequisites: [ref('B1/F/Dec', 'Decimals', false)], related: [ref('B1/P/Change', 'Change')] },
+    covers: [ref('B1/P/Rate', 'Rate')],
+    prerequisites: [ref('B1/F/Dec', 'Decimals', false)],
+    related: [ref('B1/P/Change', 'Change')],
+  },
 };
-function Page() { const { open } = useLesson(); return <div><HelpButton leafKey="B1/P/Rate" name="Rate" /><button onClick={() => open()}>Learn and search</button></div>; }
-const mount = () => render(<LessonProvider><Page /></LessonProvider>);
-beforeEach(() => { vi.resetAllMocks(); });
+function Page() {
+  const { open } = useLesson();
+  return (
+    <div>
+      <HelpButton leafKey="B1/P/Rate" name="Rate" />
+      <button onClick={() => open()}>Learn and search</button>
+    </div>
+  );
+}
+const mount = () =>
+  render(
+    <LessonProvider>
+      <Page />
+    </LessonProvider>,
+  );
+beforeEach(() => {
+  vi.resetAllMocks();
+});
 
 describe('Concept help panel', () => {
   it('opens a lesson from the ? button and shows every section', async () => {
@@ -29,7 +56,18 @@ describe('Concept help panel', () => {
     await userEvent.click(screen.getByRole('button', { name: 'Learn about Rate' }));
     expect(await screen.findByRole('dialog')).toBeInTheDocument();
     expect(api.lesson).toHaveBeenCalledWith('B1/P/Rate');
-    for (const t of ['Overview text.', 'Def text.', 'Principle one', 'P = R × B', 'Step one', 'What is 25% of 240?', '0.25 × 240 = 60', 'Mistake one', 'What is 40% of 350?']) expect(await screen.findByText(t)).toBeInTheDocument();
+    for (const t of [
+      'Overview text.',
+      'Def text.',
+      'Principle one',
+      'P = R × B',
+      'Step one',
+      'What is 25% of 240?',
+      '0.25 × 240 = 60',
+      'Mistake one',
+      'What is 40% of 350?',
+    ])
+      expect(await screen.findByText(t)).toBeInTheDocument();
     expect(screen.getByText('Decimals')).toBeInTheDocument();
     expect(screen.getByText('No lesson yet')).toBeInTheDocument();
   });
@@ -57,7 +95,9 @@ describe('Concept help panel', () => {
     expect(api.lesson).toHaveBeenLastCalledWith('B1/P/Change');
   });
   it('searches offline data through the API and opens a result', async () => {
-    vi.mocked(api.lessonSearch).mockResolvedValue([{ leaf_key: 'B1/P/Rate', title: 'Rate', topic: 'Percentages', has_lesson: true, score: 9 }]);
+    vi.mocked(api.lessonSearch).mockResolvedValue([
+      { leaf_key: 'B1/P/Rate', title: 'Rate', topic: 'Percentages', has_lesson: true, score: 9 },
+    ]);
     vi.mocked(api.lesson).mockResolvedValue(lesson);
     mount();
     await userEvent.click(screen.getByRole('button', { name: 'Learn and search' }));

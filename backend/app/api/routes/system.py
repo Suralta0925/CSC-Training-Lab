@@ -3,8 +3,7 @@ from sqlalchemy.orm import Session
 
 from app.database.session import get_engine, get_session
 from app.repositories import settings as settings_repo
-from app.schemas.common import RestoreIn, SettingsIn
-from app.schemas.common import ResetIn
+from app.schemas.common import ResetIn, RestoreIn, SettingsIn
 from app.services import backup, userdata, wordnet_status
 
 router = APIRouter(prefix="/api")

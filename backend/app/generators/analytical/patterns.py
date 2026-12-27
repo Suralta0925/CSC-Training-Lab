@@ -1,5 +1,5 @@
 """C3 number and symbol patterns and odd-one-out problems. The rule is applied to build the sequence and again to check options."""
-import random
+
 from math import isqrt
 
 from app.generators.base import GenerationError
@@ -16,7 +16,7 @@ def seq_arith(r, d):
 
 def seq_geom(r, d):
     a, k = r.randint(1, 5), r.choice([2, 3, 4])
-    return [a * k ** i for i in range(6)], f"is multiplied by {k} each time"
+    return [a * k**i for i in range(6)], f"is multiplied by {k} each time"
 
 
 def seq_squares(r, d):
@@ -51,42 +51,83 @@ def seq_alt(r, d):
 GENS = [seq_arith, seq_geom, seq_squares, seq_growing, seq_fib, seq_alt]
 
 
-@fam(N, "Number and symbol patterns", concept="Number patterns", tip="Find the rule from the differences or ratios between neighbours, then apply it once more.")
+@fam(
+    N,
+    "Number and symbol patterns",
+    concept="Number patterns",
+    tip="Find the rule from the differences or ratios between neighbours, then apply it once more.",
+)
 def n_next(r, d, leaf):
     g = r.choice(GENS[:3] if d == 1 else GENS[:5] if d == 2 else GENS)
     seq, rule = g(r, d)
     shown, ans = seq[:5], seq[5]
     wr = [(ans + k, None) for k in (-2, 2, shown[-1] - shown[-2], 5) if ans + k != ans]
     wr = [(shown[-1] + (shown[-1] - shown[-2]), "That repeats the last difference, but the rule is different.")] + wr
-    return mk(leaf, d, f"What number comes next? {', '.join(map(str, shown))}, ?", ans, wr, f"The sequence {rule}, so the next term is {ans}.")
+    return mk(
+        leaf,
+        d,
+        f"What number comes next? {', '.join(map(str, shown))}, ?",
+        ans,
+        wr,
+        f"The sequence {rule}, so the next term is {ans}.",
+    )
 
 
-@fam(N, "Number and symbol patterns", concept="Missing term", tip="Use the terms on both sides of the gap to find the rule.")
+@fam(
+    N,
+    "Number and symbol patterns",
+    concept="Missing term",
+    tip="Use the terms on both sides of the gap to find the rule.",
+)
 def n_missing(r, d, leaf):
     g = r.choice(GENS[:3] if d == 1 else GENS[:5])
     seq, rule = g(r, d)
     i = r.randint(1, 4)
     shown = [str(x) if j != i else "?" for j, x in enumerate(seq)]
     ans = seq[i]
-    return mk(leaf, d, f"Find the missing term: {', '.join(shown)}", ans, [(ans + k, None) for k in (-1, 1, 3, -3)], f"The sequence {rule}, so the missing term is {ans}.")
+    return mk(
+        leaf,
+        d,
+        f"Find the missing term: {', '.join(shown)}",
+        ans,
+        [(ans + k, None) for k in (-1, 1, 3, -3)],
+        f"The sequence {rule}, so the missing term is {ans}.",
+    )
 
 
-@fam(N, "Number and symbol patterns", concept="Symbol pattern", tip="Write the repeating block, then count how far the position is into the block.")
+@fam(
+    N,
+    "Number and symbol patterns",
+    concept="Symbol pattern",
+    tip="Write the repeating block, then count how far the position is into the block.",
+)
 def n_symbol(r, d, leaf):
     size = r.choice([3, 4]) if d < 3 else r.choice([4, 5])
     block = r.sample(SYMS, size)
-    shown = block * 2 + block[:r.randint(1, size - 1)]
+    shown = block * 2 + block[: r.randint(1, size - 1)]
     nxt = block[len(shown) % size]
     pos = r.randint(15, 40)
     if d == 1:
-        stem, ans, why = f"What symbol comes next? {' '.join(shown)} ?", nxt, f"The block {' '.join(block)} repeats, so the next symbol is {nxt}."
+        stem, ans, why = (
+            f"What symbol comes next? {' '.join(shown)} ?",
+            nxt,
+            f"The block {' '.join(block)} repeats, so the next symbol is {nxt}.",
+        )
     else:
         stem = f"The pattern {' '.join(block)} repeats forever. Which symbol is in position {pos}?"
         ans = block[(pos - 1) % size]
         why = f"The block has {size} symbols. {pos} = {(pos - 1) // size} full blocks and position {(pos - 1) % size + 1} in the block, which is {ans}."
     others = [x for x in block if x != ans]
-    return mk(leaf, d, stem, ans, [(o, "This symbol is in a different place in the repeating block.") for o in others[:3]] +
-              [(x, "This symbol is not in the pattern.") for x in SYMS if x not in block][:2], why, show=str)
+    return mk(
+        leaf,
+        d,
+        stem,
+        ans,
+        [(o, "This symbol is in a different place in the repeating block.") for o in others[:3]]
+        + [(x, "This symbol is not in the pattern.") for x in SYMS if x not in block][:2],
+        why,
+        show=str,
+    )
 
 
 # ------------------------------------------------------------------ odd one out
@@ -94,7 +135,12 @@ def pick_diff(r, same_pool, diff_pool):
     return r.sample(same_pool, 3), r.choice(diff_pool)
 
 
-@fam(O, "Odd-one-out problems", concept="Odd one out (numbers)", tip="Test each number against a property (even, prime, square, multiple) and see which one breaks it.")
+@fam(
+    O,
+    "Odd-one-out problems",
+    concept="Odd one out (numbers)",
+    tip="Test each number against a property (even, prime, square, multiple) and see which one breaks it.",
+)
 def o_numbers(r, d, leaf):
     kinds = {
         "even": (lambda n: n % 2 == 0, "even numbers", "odd"),
@@ -111,8 +157,14 @@ def o_numbers(r, d, leaf):
         raise GenerationError("odd")
     a = r.sample(same, 3)
     b = r.choice(diff)
-    return mk(leaf, d, f"Which number does not belong with the others? ({', '.join(map(str, sorted(a + [b], key=lambda _: r.random())))})", b,
-              [(x, f"{x} is among the {plural} like the others.") for x in a], f"Three of the numbers are {plural}; {b} is {neg}.")
+    return mk(
+        leaf,
+        d,
+        f"Which number does not belong with the others? ({', '.join(map(str, sorted(a + [b], key=lambda _: r.random())))})",
+        b,
+        [(x, f"{x} is among the {plural} like the others.") for x in a],
+        f"Three of the numbers are {plural}; {b} is {neg}.",
+    )
 
 
 WORDS = {
@@ -126,12 +178,24 @@ WORDS = {
 }
 
 
-@fam(O, "Odd-one-out problems", concept="Odd one out (categories)", tip="Name the group the three words share, then find the word outside it.")
+@fam(
+    O,
+    "Odd-one-out problems",
+    concept="Odd one out (categories)",
+    tip="Name the group the three words share, then find the word outside it.",
+)
 def o_words(r, d, leaf):
     g, h = r.sample(list(WORDS), 2)
     a = r.sample(WORDS[g], 3)
     b = r.choice(WORDS[h])
     items = a + [b]
     r.shuffle(items)
-    return mk(leaf, d, f"Which word does not belong with the others? ({', '.join(items)})", b, [(x, f"{x} belongs to the group of {g} like the others.") for x in a],
-              f"{', '.join(a)} are {g}; {b} is in the group of {h}.", show=str)
+    return mk(
+        leaf,
+        d,
+        f"Which word does not belong with the others? ({', '.join(items)})",
+        b,
+        [(x, f"{x} belongs to the group of {g} like the others.") for x in a],
+        f"{', '.join(a)} are {g}; {b} is in the group of {h}.",
+        show=str,
+    )

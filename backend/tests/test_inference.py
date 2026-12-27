@@ -1,10 +1,10 @@
 """C5 inference: every key is re-derived with code written separately from the generators."""
+
 import itertools
 import random
 import re
 
 import pytest
-
 from app.generators.analytical import inference as I
 from app.generators.numerical.helpers import FAMILIES, FamilyGenerator
 from app.validators.question import validate
@@ -54,8 +54,9 @@ def test_deductive_recomputed():
             grp = next(g for g in groups if g in rule)
             p3 = next(p[0] for p in preds if rule.endswith(p[0] + "."))
 
-            def world_ok(w):          # w = (in group, has property)
+            def world_ok(w):  # w = (in group, has property)
                 return (not w[0] or w[1]) if univ == "ALL" else (not w[0] or not w[1])
+
             def reading(text):
                 t = text.rstrip(".")
                 if re.search(r" is not (a|an) ", t):
@@ -66,6 +67,7 @@ def test_deductive_recomputed():
                     return lambda w: not w[1]
                 assert t.endswith(p3), (t, p3)
                 return lambda w: w[1]
+
             fact_f = reading(fact)
             worlds = [w for w in itertools.product((True, False), repeat=2) if world_ok(w) and fact_f(w)]
             assert worlds
@@ -96,7 +98,17 @@ def test_inductive_recomputed():
                 assert right.startswith("The sample is too small")
                 continue
             ratio = kk / n
-            lead = ("Nearly all" if ratio >= 0.9 else "Most" if ratio >= 0.6 else "About half" if ratio > 0.4 else "Fewer than half" if ratio > 0.1 else "Very few")
+            lead = (
+                "Nearly all"
+                if ratio >= 0.9
+                else "Most"
+                if ratio >= 0.6
+                else "About half"
+                if ratio > 0.4
+                else "Fewer than half"
+                if ratio > 0.1
+                else "Very few"
+            )
             assert right.startswith(lead), (q.stem, right)
             assert "certain" not in right and "definitely" not in right
             assert sum(o.startswith("It is certain") for o in q.options) == 1
@@ -111,7 +123,8 @@ def closure(facts):
         for a, b in list(rel):
             for c, e in list(rel):
                 if b == c and (a, e) not in rel:
-                    rel.add((a, e)); changed = True
+                    rel.add((a, e))
+                    changed = True
     return rel
 
 
@@ -133,9 +146,11 @@ def test_ordering_recomputed():
             if "Which statement must be true" in q.stem:
                 kinds.add("must")
                 hi_words = {w for w, _ in I.COMPARES}
+
                 def holds(o):
                     a, w, b = re.fullmatch(r"([A-Z][a-z]+) is (\w+) than ([A-Z][a-z]+)\.", o).groups()
                     return (a, b) in facts if w in hi_words else (b, a) in facts
+
                 true = [o for o in q.options if holds(o)]
                 assert true == [correct(q)], (q.stem, q.options)
                 continue
@@ -158,7 +173,10 @@ def test_puzzles_have_one_solution_matching_the_key():
             people = re.split(r", | and ", head)
             items_text, clue_text = rest.split(". ", 1)
             items = [x.strip() for x in items_text.split(",")]
-            clues = re.findall(r"([A-Z][a-z]+) (does not have|has) (?:the )?([\w ]+?)(?: folder| shift)?\.", clue_text.rsplit(" Wh", 1)[0] + ".")
+            clues = re.findall(
+                r"([A-Z][a-z]+) (does not have|has) (?:the )?([\w ]+?)(?: folder| shift)?\.",
+                clue_text.rsplit(" Wh", 1)[0] + ".",
+            )
             assert len(people) == 4 and len(items) == 4 and clues
             sols = []
             for perm in itertools.permutations(items):
@@ -181,8 +199,10 @@ def syl_valid(premises, concl):
     universe = range(8)
     for chosen in itertools.product((False, True), repeat=8):
         els = [e for e in universe if chosen[e]]
-        sets = [{e for e in els if e >> b & 1} for b in range(3)]     # bit b = membership of term b
-        if all(check(f, sets[x], sets[y]) for f, x, y in premises) and not check(*concl[:1], sets[concl[1]], sets[concl[2]]):
+        sets = [{e for e in els if e >> b & 1} for b in range(3)]  # bit b = membership of term b
+        if all(check(f, sets[x], sets[y]) for f, x, y in premises) and not check(
+            *concl[:1], sets[concl[1]], sets[concl[2]]
+        ):
             return False
     return True
 
@@ -219,9 +239,11 @@ def test_syllogisms_recomputed():
             prem = [read_stmt(s1, [S, mid, P]), read_stmt(s2, [S, mid, P])]
             valid = [o for o in cands if syl_valid(prem, read_stmt(o, [S, mid, P]))]
             if correct(q) == NONE:
-                assert valid == [], (q.stem, valid); seen.add("none")
+                assert valid == [], (q.stem, valid)
+                seen.add("none")
             else:
-                assert valid == [correct(q)], (q.stem, valid); seen.add("some")
+                assert valid == [correct(q)], (q.stem, valid)
+                seen.add("some")
     assert seen == {"none", "some"}
 
 
@@ -260,19 +282,24 @@ def test_conditionals_recomputed():
             body = q.stem.removesuffix(" Which conclusion must be true?").removesuffix(" Which statement must be true?")
             prem = [parse_formula(s) for s in split_sentences(body)]
             texts = split_sentences(body) + [o for o in q.options if o != NONE]
-            used = sorted({a for a, (pos, neg) in enumerate(I.ATOMS) if any(pos in t.lower() or neg in t.lower() for t in texts)})
+            used = sorted(
+                {a for a, (pos, neg) in enumerate(I.ATOMS) if any(pos in t.lower() or neg in t.lower() for t in texts)}
+            )
             models = [dict(zip(used, bits)) for bits in itertools.product((True, False), repeat=len(used))]
             models = [m for m in models if all(p(m) for p in prem)]
             assert models
 
             def must(o):
                 return all(parse_formula(o)(m) for m in models)
+
             opts = [o for o in q.options if o != NONE]
             right = [o for o in opts if must(o)]
             if correct(q) == NONE:
-                assert right == [], (q.stem, right); seen.add("none")
+                assert right == [], (q.stem, right)
+                seen.add("none")
             else:
-                assert right == [correct(q)], (q.stem, right, correct(q)); seen.add("some")
+                assert right == [correct(q)], (q.stem, right, correct(q))
+                seen.add("some")
     assert seen == {"none", "some"}
 
 
@@ -286,14 +313,21 @@ def test_cause_effect_rates():
             r1, r2 = k1 / n1, k2 / n2
             right = correct(q)
             if r1 == r2:
-                assert right.startswith("The two groups had the same rate"); kinds.add("same")
+                assert right.startswith("The two groups had the same rate")
+                kinds.add("same")
             elif r1 > r2:
-                assert "were more likely" in right and " who " in right and right.index(" who ") < right.index("were more likely")
+                assert (
+                    "were more likely" in right
+                    and " who " in right
+                    and right.index(" who ") < right.index("were more likely")
+                )
                 first = q.stem.split("who ")[1].split(",")[0]
-                assert first in right; kinds.add("a")
+                assert first in right
+                kinds.add("a")
             else:
                 second = q.stem.split("Of ")[2].split(" who ")[1].split(",")[0]
-                assert second in right; kinds.add("b")
+                assert second in right
+                kinds.add("b")
             assert sum("caused" in o for o in q.options) == 1 and "caused" not in right
             if d == 3 and (k1 - k2) * (r1 - r2) < 0:
                 kinds.add("raw-trap")

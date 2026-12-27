@@ -1,10 +1,10 @@
 """A1 vocabulary generators: structural validity, plus checks against independent sources (cmudict) and word-shape rules."""
+
 import random
 import re
 
 import pytest
-
-from app.generators import registry, verbal
+from app.generators import registry
 from app.generators import verbal as V
 from app.generators.verbal import vocab_data as D1
 from app.generators.verbal import vocab_data2 as D2
@@ -12,6 +12,7 @@ from app.validators.question import validate
 
 try:
     import cmudict
+
     CMU = cmudict.dict()
 except Exception:  # noqa: BLE001
     CMU = None
@@ -35,10 +36,23 @@ def ok(q):
     return q.options[q.answer]
 
 
-A1 = [k for k in [
-    "A1/Homonyms", "A1/Homophones", "A1/Context clues/Example clues", "A1/Context clues/Inference clues", "A1/Word knowledge/Denotation and connotation",
-    "A1/Word knowledge/Idiomatic expressions", "A1/Word knowledge/Commonly confused words", "A1/Word knowledge/Prefixes and suffixes", "A1/Word knowledge/Root words",
-    "A1/Word knowledge/Figurative language", "A1/Word knowledge/Filipino vocabulary and word meanings", "A2/Contextual vocabulary"]]
+A1 = [
+    k
+    for k in [
+        "A1/Homonyms",
+        "A1/Homophones",
+        "A1/Context clues/Example clues",
+        "A1/Context clues/Inference clues",
+        "A1/Word knowledge/Denotation and connotation",
+        "A1/Word knowledge/Idiomatic expressions",
+        "A1/Word knowledge/Commonly confused words",
+        "A1/Word knowledge/Prefixes and suffixes",
+        "A1/Word knowledge/Root words",
+        "A1/Word knowledge/Figurative language",
+        "A1/Word knowledge/Filipino vocabulary and word meanings",
+        "A2/Contextual vocabulary",
+    ]
+]
 
 
 def test_every_a1_leaf_is_registered_and_valid():
@@ -58,7 +72,10 @@ def test_every_a1_leaf_is_registered_and_valid():
 @pytest.mark.skipif(CMU is None, reason="cmudict not installed")
 def test_homophone_table_is_pronounced_the_same():
     def prons(w):
-        return {tuple(re.sub(r'\d', '', x).replace('EH', 'AH') for x in p) for p in CMU.get(w, [])}    # unstressed AH/EH are the same sound in speech
+        return {
+            tuple(re.sub(r"\d", "", x).replace("EH", "AH") for x in p) for p in CMU.get(w, [])
+        }  # unstressed AH/EH are the same sound in speech
+
     bad = [(a, b) for a, _, b, _ in D1.HOMOPHONES if a in CMU and b in CMU and not (prons(a) & prons(b))]
     assert not bad, bad
 
@@ -66,7 +83,10 @@ def test_homophone_table_is_pronounced_the_same():
 @pytest.mark.skipif(CMU is None, reason="cmudict not installed")
 def test_homophone_wrong_options_do_not_sound_alike():
     def prons(w):
-        return {tuple(re.sub(r'\d', '', x).replace('EH', 'AH') for x in p) for p in CMU.get(w, [])}    # unstressed AH/EH are the same sound in speech
+        return {
+            tuple(re.sub(r"\d", "", x).replace("EH", "AH") for x in p) for p in CMU.get(w, [])
+        }  # unstressed AH/EH are the same sound in speech
+
     for s in range(300):
         q = gen("A1/Homophones", 1, s)
         m = re.match(r"Which word is a homophone of “(.+?)”", q.stem)
@@ -108,7 +128,11 @@ def test_prefix_and_suffix_examples_really_have_the_affix():
         has = (lambda w: w.startswith(bare)) if m[1] == "prefix" else (lambda w: w.endswith(bare))
         assert has(ok(q))
         assert not any(has(o) for o in q.options if o != ok(q)), q.options
-        near = [k for k, (mm, _) in table.items() if set(re.split(r"[ ,]+", mm)) & set(re.split(r"[ ,]+", m[2])) - {"of", "or", "to", "a", "the", "in", "and"}]
+        near = [
+            k
+            for k, (mm, _) in table.items()
+            if set(re.split(r"[ ,]+", mm)) & set(re.split(r"[ ,]+", m[2])) - {"of", "or", "to", "a", "the", "in", "and"}
+        ]
         near_words = {w for k in near for w in table[k][1]}
         assert not near_words & {o for o in q.options if o != ok(q)}, (m[2], q.options)
 

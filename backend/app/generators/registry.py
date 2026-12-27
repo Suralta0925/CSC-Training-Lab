@@ -1,4 +1,5 @@
 """Maps category keys to generators. Categories without one are served from the curated bank."""
+
 from app.generators.base import Generator
 
 _REG: dict[str, Generator] = {}

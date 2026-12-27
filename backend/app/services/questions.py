@@ -1,5 +1,6 @@
 """Chooses questions for a session: generators first where they exist, curated bank otherwise.
 Invalid generator output is rejected and regenerated; failures never reach the learner."""
+
 import logging
 import random
 from datetime import datetime
@@ -17,14 +18,24 @@ MAX_ATTEMPTS = 25
 
 
 def to_draft(q: Question, leaf_key: str) -> QuestionDraft:
-    return QuestionDraft(leaf_key=leaf_key, difficulty=q.difficulty, stem=q.stem, passage=q.passage,
-                         options=[o.text for o in q.options], answer=next(o.position for o in q.options if o.is_correct),
-                         explanations=[o.explanation for o in q.options], extra=q.extra_json or {}, concept=q.concept,
-                         tip=q.tip, source=q.source)
+    return QuestionDraft(
+        leaf_key=leaf_key,
+        difficulty=q.difficulty,
+        stem=q.stem,
+        passage=q.passage,
+        options=[o.text for o in q.options],
+        answer=next(o.position for o in q.options if o.is_correct),
+        explanations=[o.explanation for o in q.options],
+        extra=q.extra_json or {},
+        concept=q.concept,
+        tip=q.tip,
+        source=q.source,
+    )
 
 
-def draw(db: Session, category, difficulty: int | None, rng: random.Random, seen: set[str],
-         now: datetime | None = None) -> QuestionDraft | None:
+def draw(
+    db: Session, category, difficulty: int | None, rng: random.Random, seen: set[str], now: datetime | None = None
+) -> QuestionDraft | None:
     now = now or datetime.now()
     key = category.leaf_key
     gen = registry.get(key)
@@ -67,8 +78,9 @@ def _hash(q: Question, key: str) -> str:
     return q.content_hash
 
 
-def spread(db: Session, categories: list, count: int, difficulty: int | None, rng: random.Random,
-           seen: set[str]) -> list[tuple[object, QuestionDraft]]:
+def spread(
+    db: Session, categories: list, count: int, difficulty: int | None, rng: random.Random, seen: set[str]
+) -> list[tuple[object, QuestionDraft]]:
     """Even spread across topics, then random leaf within the topic; leaves that run dry are dropped."""
     by_topic: dict[str, list] = {}
     for c in categories:
@@ -82,7 +94,8 @@ def spread(db: Session, categories: list, count: int, difficulty: int | None, rn
                 break
             leaves = by_topic.get(t)
             if not leaves:
-                order.remove(t); by_topic.pop(t, None)
+                order.remove(t)
+                by_topic.pop(t, None)
                 continue
             leaf = rng.choice(leaves)
             d = draw(db, leaf, difficulty, rng, seen)

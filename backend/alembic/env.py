@@ -1,6 +1,4 @@
 from alembic import context
-from sqlalchemy import pool
-
 from app.core import config
 from app.database.session import make_engine
 from app.models import Base

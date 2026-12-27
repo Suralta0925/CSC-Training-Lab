@@ -292,14 +292,14 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `C4/Explicit versus implicit statements` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C4/Unstated assumptions` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C4/Necessary assumptions` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C4/Sufficient assumptions` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C4/Evaluating arguments` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C4/Distinguishing evidence from assumptions` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C4/Identifying unsupported claims` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `C4/Recognizing hidden premises` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
+| `C4/Explicit versus implicit statements` | generated+curated | `analytical.reasoning.explicit_implicit` | 1/1/1 | 0/0/0 | 283 (100/83/100) | - |
+| `C4/Unstated assumptions` | generated+curated | `analytical.reasoning.unstated` | 1/1/1 | 0/0/0 | 243 (98/54/91) | - |
+| `C4/Necessary assumptions` | generated+curated | `analytical.reasoning.necessary` | 1/1/1 | 0/0/0 | 288 (98/99/91) | - |
+| `C4/Sufficient assumptions` | generated+curated | `analytical.reasoning.sufficient` | 1/1/1 | 0/0/0 | 288 (98/99/91) | - |
+| `C4/Evaluating arguments` | generated+curated | `analytical.reasoning.evaluating` | 1/1/1 | 0/0/0 | 266 (100/69/97) | - |
+| `C4/Distinguishing evidence from assumptions` | generated+curated | `analytical.reasoning.evidence_assumption` | 1/1/1 | 0/0/0 | 294 (97/99/98) | - |
+| `C4/Identifying unsupported claims` | generated+curated | `analytical.reasoning.unsupported` | 1/1/1 | 0/0/0 | 246 (70/77/99) | - |
+| `C4/Recognizing hidden premises` | generated+curated | `analytical.reasoning.hidden_premise` | 1/1/1 | 0/0/0 | 295 (97/99/100) | - |
 
 ### C5 Drawing Conclusions
 

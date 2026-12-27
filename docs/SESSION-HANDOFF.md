@@ -14,10 +14,10 @@ No application code was changed in this task.
 Before it: all 81 Verbal leaves got generators (A1 tables, A2/A3/A4 grammar, A5 paragraphs, A6 passages).
 
 ## Current task
-Owner's order (2026-12-26): finish the Analytical category (C) before more General Information (D). Done so far: B Numerical completed (85 of 85 leaves generated, no audit flags), C3 figure problems (10 leaves) and C1 analogies (12 leaves) and C5 inference (9 leaves), all 2026-12-26. In progress: none. Left in C: C4 critical reasoning (8 leaves at 3 stored questions each), thin spots in C2 (low variety: contrapositive, converse and inverse, modus ponens, modus tollens; difficulty has little effect).
+Owner's order (2026-12-26): finish the Analytical category (C) before more General Information (D). Done so far: B Numerical completed (85 of 85 leaves generated, no audit flags), C3 figure problems (10 leaves), C1 analogies (12), C5 inference (9) and C4 critical reasoning (8), all 2026-12-26; every C leaf now has a generator. In progress: none. Left in C: only the thin spots in C2 (low variety: contrapositive, converse and inverse, modus ponens, modus tollens; difficulty has little effect).
 
 ## Next concrete action
-Write C4 critical reasoning (hand-written arguments with a verified key: assumptions, strengthen/weaken, flaws, conclusions, evidence versus assumption, unsupported claims, hidden premises) then the C2 variety fixes. D1 Government structure (RA 7160) and D2 to D4 wait until C is done (`d1_government_structure.py`; RA 7160 fetched only up to Sec. 89).
+Fix the 6 remaining C2 audit flags (low variety and little difficulty effect in contrapositive, converse and inverse, modus ponens, modus tollens; difficulty effect in compound propositions and syllogisms). Then D1 Government structure. D1 Government structure (RA 7160) and D2 to D4 wait until C is done (`d1_government_structure.py`; RA 7160 fetched only up to Sec. 89).
 
 ## Known problems (details in the audit)
 - F1 and F2 are fixed (statistics per leaf; overlapping leaves reworked). A6 reading leaves still overlap on purpose.

@@ -3,7 +3,7 @@
 Main checkpoint for the learning-experience overhaul started 2026-12-27. Older status (generator coverage, content counts): [STATUS.md](STATUS.md). Roadmap: [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md). History: [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md).
 
 ## Current state
-- Active phase: **Phase 0 and Phase 0.1 done. Phase 1 (concept help panel) next.**
+- Active phase: **Phase 1 (concept help panel): mechanism done, content in progress.** Phases 0 and 0.1 done.
 - Completed phases: none of the overhaul yet. The earlier migration work is complete up to C (Analytical) generators; see STATUS.md.
 - Baseline at start: `main` at `2004f65`, 497 backend tests passing, 32 frontend tests (counts from the last runs; not rerun at audit time).
 
@@ -25,8 +25,16 @@ Main checkpoint for the learning-experience overhaul started 2026-12-27. Older s
 ## Deferred (preserved, not discarded)
 All open items in [TODO.md](TODO.md) (T3 D-content, T3b, T4, T5, T8-T10, L1-L4) stay as written. They resume in Phase 6.
 
+## Phase 1 status
+- Done: `?` button on every category (subject page rows, category page), side panel with the full lesson layout, "Learn and search" in the navigation, offline search by name, alias, keyword and formula, honest "no lesson yet" state, prerequisites and related links that open other lessons.
+- Content written: 4 Numerical lessons (Percentage base and rate; change; discounts, markup, commission and tax; simple interest). Covers 10 of 473 leaves. Status `authored`: arithmetic is recomputed by tests, wording has not been reviewed by a teacher.
+- Missing content (not invented): lessons for the other 463 leaves. Priority order: rest of B1 (fractions, decimals, ratio, other arithmetic: 37 leaves), B2 sequences (12), B3 word problems (24 remaining), then Verbal grammar (A2 to A4) and vocabulary through Phase 2/3, then Analytical, then General Information.
+
 ## Next exact action
-Phase 1: add concept lesson content storage (`concept_lessons`, keyed by leaf key, content-version aware), an API to read a lesson and search, and the `?` button on every leaf in the subjects and practice pages. Start with Numerical Ability (B) lessons, written from the existing leaf list; each lesson is marked verified or sample.
+Write the next Numerical lesson batch (B1 Fractions and Decimals), following `resources/lessons/b1_percentages.json` (every example needs `check` and `expect` so the test recomputes it). Then B1 ratio and other arithmetic, B2, B3. Interleave Phase 3 (sentence-correction feedback) when lesson writing needs a pause.
+
+## Files created or modified (Phase 1 first slice)
+`backend/app/services/lessons.py`, `backend/app/resources/lessons/b1_percentages.json`, `backend/app/api/routes/catalog.py`, `backend/tests/test_lessons.py`, `frontend/src/components/Lesson.tsx` and `.test.tsx`, `layouts/Shell.tsx`, `pages/subjects/*`, `services/api.ts`, `types/api.ts`, `style.css`.
 
 ## Files created or modified (Phase 0.1)
 `backend/alembic/versions/0004_examinations_prerequisites.py`, `backend/app/models/catalog.py`, `models/__init__.py`, `repositories/examinations.py` (new), `repositories/exam.py`, `services/content_pack.py` (new), `services/seed.py`, `services/exam.py`, `api/routes/catalog.py`, `resources/seed/csc_professional.json` (new), `frontend/src/pages/practice/Practice.tsx`, `backend/tests/test_examinations.py` (new), docs.

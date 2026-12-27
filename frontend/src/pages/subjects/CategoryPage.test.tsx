@@ -11,7 +11,7 @@ vi.mock('../../services/api', async () => {
 import { api, ApiError } from '../../services/api';
 import { CategoryPage } from './CategoryPage';
 
-const subjects = [{ code: 'A', name: 'Verbal Ability', description: '', topics: [{ code: 'A1', name: 'Vocabulary', leaves: [{ key: 'A1/Synonyms', name: 'Synonyms', group: null, curated: 203, generated: true }] }] }];
+const subjects = [{ code: 'A', name: 'Verbal Ability', description: '', topics: [{ code: 'A1', name: 'Vocabulary', leaves: [{ key: 'A1/Synonyms', name: 'Synonyms', group: null, curated: 203, generated: true, lesson: false }] }] }];
 const open = (key = 'A1/Synonyms') => render(<MemoryRouter initialEntries={[`/category?key=${encodeURIComponent(key)}`]}><Routes>
   <Route path="/category" element={<CategoryPage />} /><Route path="/session/:id" element={<p>session page</p>} /></Routes></MemoryRouter>);
 beforeEach(() => { vi.resetAllMocks(); vi.mocked(api.subjects).mockResolvedValue(subjects); vi.mocked(api.analytics).mockResolvedValue(analytics()); });

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { HelpButton } from '../../components/Lesson';
 import { Badge, ErrorBox, Loading, pct } from '../../components/ui';
 import { useAsync } from '../../hooks/useAsync';
 import { api, ApiError } from '../../services/api';
@@ -27,7 +28,7 @@ export function CategoryPage() {
     catch (e) { setErr(e instanceof ApiError ? e.message : 'Could not start.'); setBusy(false); }
   };
   return <div><p className="crumbs"><Link to="/subjects">Subjects</Link> › <Link to={`/subjects/${s.code}`}>{s.name}</Link> › {t.name}</p>
-    <h1>{l.name}</h1>{l.group && <p className="muted">{l.group}</p>}
+    <div className="row"><h1>{l.name}</h1><HelpButton leafKey={l.key} name={l.name} /></div>{l.group && <p className="muted">{l.group}</p>}
     <div className="stats"><div><b>{st?.attempts ?? 0}</b><span>Attempts</span></div><div><b>{st?.correct ?? 0}</b><span>Correct</span></div><div><b>{st?.wrong ?? 0}</b><span>Incorrect</span></div>
       <div><b>{pct(st?.accuracy)}</b><span>Accuracy</span></div><div><b>{pct(st?.first_attempt_accuracy)}</b><span>First attempt</span></div><div><b>{pct(st?.recent)}</b><span>Last 10</span></div></div>
     <p>{st ? <Badge code={st.status.code} label={st.status.label} /> : <Badge code="none" label="Not started" />}</p>

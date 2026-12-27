@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
+import { HelpButton } from '../../components/Lesson';
 import { Badge, ErrorBox, Loading } from '../../components/ui';
 import { useAsync } from '../../hooks/useAsync';
 import { api, ApiError } from '../../services/api';
@@ -44,7 +45,7 @@ export function SubjectPage() {
           <button className="btn ghost small-btn" onClick={() => void start({ mode: 'topic', topic_code: t.code, count: 10, label: t.name })}>Practice this whole topic (10)</button>
           {leaves.map(l => { const st = status[l.key]; return <div className="leafrow" key={l.key}>
             <span>{l.group ? l.group + ' › ' : ''}{l.name}{l.generated && <span className="tag-ml">generated</span>}<small>{l.curated} stored questions</small></span>
-            <span className="row">{st && <Badge code={st.code} label={st.label} />}
+            <span className="row"><HelpButton leafKey={l.key} name={l.name} />{st && <Badge code={st.code} label={st.label} />}
               <Link className="btn ghost small-btn" to={`/category?key=${encodeURIComponent(l.key)}`}>Practice</Link></span></div>; })}
         </>}</div>;
     })}</div>;

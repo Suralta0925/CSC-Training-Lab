@@ -10,18 +10,29 @@ export function useSession(id: number) {
   const shownAt = useRef<Record<number, number>>({});
 
   const run = useCallback(async (fn: () => Promise<SessionView>) => {
-    setBusy(true); setError(null);
-    try { setSession(await fn()); }
-    catch (e) { setError(e instanceof ApiError ? e.message : 'Something went wrong.'); }
-    finally { setBusy(false); }
+    setBusy(true);
+    setError(null);
+    try {
+      setSession(await fn());
+    } catch (e) {
+      setError(e instanceof ApiError ? e.message : 'Something went wrong.');
+    } finally {
+      setBusy(false);
+    }
   }, []);
 
-  useEffect(() => { void run(() => api.session(id)); }, [id, run]);
+  useEffect(() => {
+    void run(() => api.session(id));
+  }, [id, run]);
 
   return {
-    session, error, busy,
+    session,
+    error,
+    busy,
     reload: () => run(() => api.session(id)),
-    shown: (pos: number) => { shownAt.current[pos] ??= Date.now(); },
+    shown: (pos: number) => {
+      shownAt.current[pos] ??= Date.now();
+    },
     answer: (pos: number, chosen: number) => {
       const t = shownAt.current[pos] ? (Date.now() - shownAt.current[pos]) / 1000 : undefined;
       return run(() => api.answer(id, pos, chosen, t));

@@ -1,0 +1,30 @@
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["frontend", ".venv", "backend/alembic/versions"]
+
+[tool.ruff.lint]
+# E/F: errors and pyflakes, I: import order, B: likely bugs, UP: modern syntax, SIM: simplifications
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]   # line length is enforced by the formatter, not the linter
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends", "fastapi.Query", "fastapi.Body"]   # FastAPI's dependency-injection idiom
+
+[tool.ruff.lint.per-file-ignores]
+# Test helpers are lambdas and generators that run inside the loop iteration that defines them, so late binding cannot bite.
+"backend/tests/**" = ["B023"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+files = ["backend/app"]
+check_untyped_defs = true
+warn_unused_ignores = true
+
+[tool.coverage.run]
+source = ["backend/app"]
+
+[tool.coverage.report]
+fail_under = 95
+skip_empty = true

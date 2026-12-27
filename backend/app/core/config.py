@@ -1,4 +1,5 @@
 """Runtime configuration. The database lives outside the source tree (data/ by default)."""
+
 import os
 from pathlib import Path
 

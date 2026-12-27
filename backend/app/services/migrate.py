@@ -1,4 +1,5 @@
 """Apply Alembic migrations. Existing data is never dropped; a backup is taken before any upgrade."""
+
 from pathlib import Path
 
 from alembic import command

@@ -10,6 +10,7 @@ Pack format (schema_version 1):
 Rules: subject codes and leaf keys are stable identifiers and are unique across all examinations, so another examination's
 keys must be namespaced (for example "jlss:M1/Algebra").
 """
+
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
@@ -62,7 +63,8 @@ def validate(pack: dict, db: Session | None = None, subjects: list[dict] | None 
     subs = subjects if subjects is not None else pack.get("subjects") or []
     if not subs:
         errs.append("a pack needs at least one subject")
-    codes: set[str] = set(); keys: set[str] = set()
+    codes: set[str] = set()
+    keys: set[str] = set()
     for s in subs:
         code = str(s.get("code") or "")
         if not code or len(code) > 4:
@@ -92,12 +94,16 @@ def validate(pack: dict, db: Session | None = None, subjects: list[dict] | None 
     known = set(keys)
     owner_keys: dict[str, str] = {}
     if db is not None:
-        for key, ekey in db.execute(select(QuestionCategory.leaf_key, Examination.key)
-                                    .join(Subject, QuestionCategory.subject_id == Subject.id)
-                                    .join(Examination, Subject.examination_id == Examination.id)):
+        for key, ekey in db.execute(
+            select(QuestionCategory.leaf_key, Examination.key)
+            .join(Subject, QuestionCategory.subject_id == Subject.id)
+            .join(Examination, Subject.examination_id == Examination.id)
+        ):
             owner_keys[key] = ekey
         known |= set(owner_keys)
-        for code, ekey in db.execute(select(Subject.code, Examination.key).join(Examination, Subject.examination_id == Examination.id)):
+        for code, ekey in db.execute(
+            select(Subject.code, Examination.key).join(Examination, Subject.examination_id == Examination.id)
+        ):
             if code in codes and ekey != man.get("examination_key"):
                 errs.append(f"subject code {code!r} already belongs to examination {ekey!r}")
         for k in keys:
@@ -115,7 +121,7 @@ def validate(pack: dict, db: Session | None = None, subjects: list[dict] | None 
     if db is not None:
         by_id = {c.id: c.leaf_key for c in db.scalars(select(QuestionCategory))}
         edges |= {(by_id[r.concept_id], by_id[r.prerequisite_id]) for r in db.scalars(select(ConceptPrerequisite))}
-    if (cyc := _cycle(edges)):
+    if cyc := _cycle(edges):
         errs.append("prerequisite cycle: " + " -> ".join(cyc))
     return errs
 
@@ -141,24 +147,37 @@ def install(db: Session, pack: dict, subjects: list[dict] | None = None) -> dict
     db.flush()
     subs = {s.code: s for s in db.scalars(select(Subject))}
     cats = {c.leaf_key: c for c in db.scalars(select(QuestionCategory))}
-    for s in (subjects if subjects is not None else pack["subjects"]):
+    for s in subjects if subjects is not None else pack["subjects"]:
         subj = subs.get(s["code"])
         if subj is None:
             subj = Subject(code=s["code"], name=s["name"], description=s.get("description", ""), examination_id=exam.id)
-            db.add(subj); db.flush(); subs[s["code"]] = subj; added["subjects"] += 1
+            db.add(subj)
+            db.flush()
+            subs[s["code"]] = subj
+            added["subjects"] += 1
         elif subj.examination_id is None:
             subj.examination_id = exam.id
         for leaf in s.get("leaves") or []:
             if leaf["key"] not in cats:
-                c = QuestionCategory(subject_id=subj.id, topic_code=leaf["topic_code"], topic_name=leaf["topic_name"],
-                                     group_name=leaf.get("group"), name=leaf["name"], leaf_key=leaf["key"])
-                db.add(c); cats[leaf["key"]] = c; added["categories"] += 1
+                c = QuestionCategory(
+                    subject_id=subj.id,
+                    topic_code=leaf["topic_code"],
+                    topic_name=leaf["topic_name"],
+                    group_name=leaf.get("group"),
+                    name=leaf["name"],
+                    leaf_key=leaf["key"],
+                )
+                db.add(c)
+                cats[leaf["key"]] = c
+                added["categories"] += 1
     db.flush()
     have = {(r.concept_id, r.prerequisite_id) for r in db.scalars(select(ConceptPrerequisite))}
     for p in pack.get("prerequisites") or []:
         pair = (cats[p["concept"]].id, cats[p["requires"]].id)
         if pair not in have:
-            db.add(ConceptPrerequisite(concept_id=pair[0], prerequisite_id=pair[1])); have.add(pair); added["prerequisites"] += 1
+            db.add(ConceptPrerequisite(concept_id=pair[0], prerequisite_id=pair[1]))
+            have.add(pair)
+            added["prerequisites"] += 1
     db.flush()
     return added
 
@@ -168,5 +187,11 @@ def prerequisites_of(db: Session, leaf_key: str) -> list[str]:
     cat = db.scalar(select(QuestionCategory).where(QuestionCategory.leaf_key == leaf_key))
     if cat is None:
         return []
-    return list(db.scalars(select(QuestionCategory.leaf_key).join(ConceptPrerequisite, ConceptPrerequisite.prerequisite_id == QuestionCategory.id)
-                           .where(ConceptPrerequisite.concept_id == cat.id).order_by(QuestionCategory.id)))
+    return list(
+        db.scalars(
+            select(QuestionCategory.leaf_key)
+            .join(ConceptPrerequisite, ConceptPrerequisite.prerequisite_id == QuestionCategory.id)
+            .where(ConceptPrerequisite.concept_id == cat.id)
+            .order_by(QuestionCategory.id)
+        )
+    )

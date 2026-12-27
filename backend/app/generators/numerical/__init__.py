@@ -6,7 +6,7 @@ from .helpers import FAMILIES, FamilyGenerator
 
 def register_all() -> None:
     gen = FamilyGenerator()
-    gen.leaf_keys = [k for k in gen.leaf_keys if k.startswith("B")]   # FAMILIES is shared with other subjects
+    gen.leaf_keys = [k for k in gen.leaf_keys if k.startswith("B")]  # FAMILIES is shared with other subjects
     registry.register(gen)
 
 

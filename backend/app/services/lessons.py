@@ -3,6 +3,7 @@
 A lesson belongs to one or more leaf keys (several leaves can share one explanation). `status` says how far the content was checked:
 "authored" = written and its arithmetic verified by tests, not yet reviewed by a second person. Search ranking lives here, not in the UI.
 """
+
 import json
 import re
 from functools import lru_cache
@@ -13,7 +14,18 @@ from sqlalchemy.orm import Session
 from app.repositories import exam as repo
 
 LESSON_DIR = Path(__file__).resolve().parents[1] / "resources" / "lessons"
-SECTIONS = ("overview", "definition", "when", "principles", "formulas", "steps", "examples", "alternatives", "mistakes", "exercises")
+SECTIONS = (
+    "overview",
+    "definition",
+    "when",
+    "principles",
+    "formulas",
+    "steps",
+    "examples",
+    "alternatives",
+    "mistakes",
+    "exercises",
+)
 _WORD = re.compile(r"[a-z0-9]+")
 
 
@@ -39,7 +51,11 @@ def leaf_keys_with_lessons() -> set[str]:
 
 def _fields(lesson: dict) -> list[tuple[int, str]]:
     """(weight, text) pairs to search. Titles, aliases and formulas count more than body text."""
-    f = [(5, lesson["title"])] + [(4, a) for a in lesson.get("aliases", [])] + [(3, k) for k in lesson.get("keywords", [])]
+    f = (
+        [(5, lesson["title"])]
+        + [(4, a) for a in lesson.get("aliases", [])]
+        + [(3, k) for k in lesson.get("keywords", [])]
+    )
     f += [(3, fo["name"] + " " + fo["expr"]) for fo in lesson.get("formulas", [])]
     f += [(2, e["problem"]) for e in lesson.get("examples", [])]
     f += [(1, lesson.get(s, "")) for s in ("overview", "definition", "when")]
@@ -74,7 +90,9 @@ def search(db: Session, query: str, limit: int = 20) -> list[dict]:
         s = _score(q, _fields(x) + [(4, names)])
         if s:
             k = next(k for k in x["leaves"] if k in cats)
-            hits.append({"leaf_key": k, "title": x["title"], "topic": cats[k].topic_name, "has_lesson": True, "score": s})
+            hits.append(
+                {"leaf_key": k, "title": x["title"], "topic": cats[k].topic_name, "has_lesson": True, "score": s}
+            )
     covered = leaf_keys_with_lessons()
     for k, c in cats.items():
         if k in covered:
@@ -95,14 +113,29 @@ def describe(db: Session, key: str) -> dict | None:
 
     def ref(k: str) -> dict | None:
         o = cats.get(k)
-        return None if o is None else {"leaf_key": k, "name": o.name, "group": o.group_name, "topic": o.topic_name,
-                                       "has_lesson": for_leaf(k) is not None}
+        return (
+            None
+            if o is None
+            else {
+                "leaf_key": k,
+                "name": o.name,
+                "group": o.group_name,
+                "topic": o.topic_name,
+                "has_lesson": for_leaf(k) is not None,
+            }
+        )
+
     lesson = for_leaf(key)
     out = {"leaf": ref(key), "lesson": None}
     if lesson:
         body = {s: lesson[s] for s in SECTIONS if s in lesson}
-        out["lesson"] = {"id": lesson["id"], "title": lesson["title"], "status": lesson["status"], **body,
-                         "covers": [r for r in map(ref, lesson["leaves"]) if r],
-                         "prerequisites": [r for r in map(ref, lesson.get("prerequisites", [])) if r],
-                         "related": [r for r in map(ref, lesson.get("related", [])) if r]}
+        out["lesson"] = {
+            "id": lesson["id"],
+            "title": lesson["title"],
+            "status": lesson["status"],
+            **body,
+            "covers": [r for r in map(ref, lesson["leaves"]) if r],
+            "prerequisites": [r for r in map(ref, lesson.get("prerequisites", [])) if r],
+            "related": [r for r in map(ref, lesson.get("related", [])) if r],
+        }
     return out

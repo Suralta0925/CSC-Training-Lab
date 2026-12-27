@@ -1,4 +1,5 @@
 """Centralised examination engine. Knows nothing about how questions are generated."""
+
 import random
 from datetime import datetime, timedelta
 
@@ -6,8 +7,8 @@ from sqlalchemy.orm import Session
 
 from app.generators.base import QuestionDraft
 from app.models import ExamSession, SessionQuestion, UserAnswer
-from app.repositories import examinations
 from app.repositories import exam as repo
+from app.repositories import examinations
 from app.schemas.exam import SessionCreate
 from app.services import progress, questions
 
@@ -23,7 +24,7 @@ class ExamError(Exception):
 def mock_structure(db: Session) -> dict:
     """Mock examination layout of the current examination: {items, minutes, distribution}."""
     cur = examinations.current(db)
-    mock = ((cur.settings_json or {}).get("mock") if cur else None)
+    mock = (cur.settings_json or {}).get("mock") if cur else None
     if not mock:
         raise ExamError("This examination has no mock examination.", 409)
     return mock
@@ -42,17 +43,32 @@ def _select(db: Session, req: SessionCreate, rng: random.Random):
         picked = []
         now = datetime.now()
         by_id = {c.id: c for c in cats}
-        for s in sorted(repo.missed_stats(db), key=lambda x: (x.due_at or now)):
+        for s in sorted(repo.missed_stats(db), key=lambda x: x.due_at or now):
             if s.category_id not in by_id or (s.last_ok and s.streak >= 3):
                 continue
             snap = repo.latest_snapshot(db, s.category_id, s.content_hash)
             if snap and len(picked) < req.count:
                 cat = by_id[snap.category_id]
                 d = snap.snapshot_json
-                picked.append((cat, QuestionDraft(leaf_key=cat.leaf_key, difficulty=d["difficulty"], stem=d["stem"],
-                                                  options=d["options"], answer=d["answer"], explanations=d["explanations"],
-                                                  passage=d.get("passage"), extra=d.get("extra") or {}, concept=d.get("concept"),
-                                                  tip=d.get("tip"), source=d.get("source", "curated"), seed=d.get("seed")).shuffled(rng)))
+                picked.append(
+                    (
+                        cat,
+                        QuestionDraft(
+                            leaf_key=cat.leaf_key,
+                            difficulty=d["difficulty"],
+                            stem=d["stem"],
+                            options=d["options"],
+                            answer=d["answer"],
+                            explanations=d["explanations"],
+                            passage=d.get("passage"),
+                            extra=d.get("extra") or {},
+                            concept=d.get("concept"),
+                            tip=d.get("tip"),
+                            source=d.get("source", "curated"),
+                            seed=d.get("seed"),
+                        ).shuffled(rng),
+                    )
+                )
         if not picked:
             raise ExamError("There are no missed questions to review yet.", 409)
         return picked
@@ -76,12 +92,21 @@ def create(db: Session, req: SessionCreate, now: datetime | None = None) -> Exam
     rng = random.Random(seed)
     picked = _select(db, req, rng)
     minutes = mock_structure(db)["minutes"] if req.mode == "mock" else req.minutes
-    sess = ExamSession(mode=req.mode, label=req.label or req.mode.title(), seed=seed, started_at=now,
-                       deadline_at=now + timedelta(minutes=minutes) if minutes else None, total=len(picked),
-                       scope_json=req.model_dump(exclude={"seed"}))
+    sess = ExamSession(
+        mode=req.mode,
+        label=req.label or req.mode.title(),
+        seed=seed,
+        started_at=now,
+        deadline_at=now + timedelta(minutes=minutes) if minutes else None,
+        total=len(picked),
+        scope_json=req.model_dump(exclude={"seed"}),
+    )
     for i, (cat, d) in enumerate(picked):
-        sess.questions.append(SessionQuestion(position=i, category_id=cat.id, content_hash=d.content_hash(),
-                                              snapshot_json=d.to_snapshot()))
+        sess.questions.append(
+            SessionQuestion(
+                position=i, category_id=cat.id, content_hash=d.content_hash(), snapshot_json=d.to_snapshot()
+            )
+        )
     db.add(sess)
     db.flush()
     return sess
@@ -111,8 +136,9 @@ def _sq(sess: ExamSession, pos: int) -> SessionQuestion:
     return sess.questions[pos]
 
 
-def answer(db: Session, sid: int, pos: int, chosen: int, time_spent: float | None = None,
-           now: datetime | None = None) -> SessionQuestion:
+def answer(
+    db: Session, sid: int, pos: int, chosen: int, time_spent: float | None = None, now: datetime | None = None
+) -> SessionQuestion:
     now = now or datetime.now()
     sess = get(db, sid, now)
     if sess.submitted_at:
@@ -168,7 +194,7 @@ def submit(db: Session, sess: ExamSession, now: datetime | None = None) -> ExamS
     if sess.submitted_at:
         return sess
     sess.score = sum(1 for sq in sess.questions if sq.answer and sq.answer.is_correct)
-    sess.submitted_at = now          # set first: progress queries count timed answers only once submitted
+    sess.submitted_at = now  # set first: progress queries count timed answers only once submitted
     sess.duration_s = int((now - sess.started_at).total_seconds())
     db.flush()
     if _is_exam(sess):  # exam answers count only now

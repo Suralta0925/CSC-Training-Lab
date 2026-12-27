@@ -1,17 +1,27 @@
 """C3 figure problems. Answers are checked against the renderer's own geometry, not against the generator's algebra."""
+
 import json
 import math
 import random
 import re
 
 import pytest
-
 from app.generators import analytical, numerical, registry
 from app.generators.analytical import figures as F
 from app.validators.question import validate
 
-LEAVES = ["Shape sequences", "Pattern recognition", "Missing figures", "Figure classification", "Figure analogy", "Rotations", "Reflections", "Symmetry",
-          "Spatial relationships", "Visual transformations"]
+LEAVES = [
+    "Shape sequences",
+    "Pattern recognition",
+    "Missing figures",
+    "Figure classification",
+    "Figure analogy",
+    "Rotations",
+    "Reflections",
+    "Symmetry",
+    "Spatial relationships",
+    "Visual transformations",
+]
 KEYS = [f"C3/{n}" for n in LEAVES]
 
 
@@ -40,7 +50,11 @@ def drawn(key, d, n=80):
 
 
 # ---------------------------------------------------------------- the renderer's geometry (frontend/src/components/Stimulus.tsx)
-PTS = {"flag": [(18, 8), (46, 18), (26, 28), (26, 52), (18, 52)], "triangle": [(30, 8), (52, 46), (8, 46)], "pentagon": [(30, 7), (52, 23), (44, 50), (16, 50), (8, 23)]}
+PTS = {
+    "flag": [(18, 8), (46, 18), (26, 28), (26, 52), (18, 52)],
+    "triangle": [(30, 8), (52, 46), (8, 46)],
+    "pentagon": [(30, 7), (52, 23), (44, 50), (16, 50), (8, 23)],
+}
 
 
 def render(g):
@@ -64,7 +78,13 @@ def tb(p):
 
 def rot(p, a):
     th = math.radians(a)
-    return frozenset((round(30 + (x - 30) * math.cos(th) - (y - 30) * math.sin(th)), round(30 + (x - 30) * math.sin(th) + (y - 30) * math.cos(th))) for x, y in p)
+    return frozenset(
+        (
+            round(30 + (x - 30) * math.cos(th) - (y - 30) * math.sin(th)),
+            round(30 + (x - 30) * math.sin(th) + (y - 30) * math.cos(th)),
+        )
+        for x, y in p
+    )
 
 
 def parse(opt):
@@ -130,7 +150,13 @@ def test_difficulty_levels_are_all_available(key):
 def net_turn(text):
     total = 0
     for part in text.split(", then "):
-        total += {"90° clockwise": 90, "180°": 180, "270° clockwise": 270, "90° counterclockwise": 270, "270° counterclockwise": 90}[part.strip()]
+        total += {
+            "90° clockwise": 90,
+            "180°": 180,
+            "270° clockwise": 270,
+            "90° counterclockwise": 270,
+            "270° counterclockwise": 90,
+        }[part.strip()]
     return total % 360
 
 
@@ -170,23 +196,37 @@ def test_reflection_answers_are_geometrically_right():
             elif q.stem.startswith("The second figure"):
                 a, b = render(stem_fig(q)), render(stem_fig(q, 1))
                 ans = q.options[q.answer]
-                truth = {"A vertical line": b == lr(a) and b != tb(a), "A horizontal line": b == tb(a) and b != lr(a),
-                         "Both: it is a half-turn": b == rot(a, 180), "Neither: it is a quarter-turn": b in (rot(a, 90), rot(a, 270))}
+                truth = {
+                    "A vertical line": b == lr(a) and b != tb(a),
+                    "A horizontal line": b == tb(a) and b != lr(a),
+                    "Both: it is a half-turn": b == rot(a, 180),
+                    "Neither: it is a quarter-turn": b in (rot(a, 90), rot(a, 270)),
+                }
                 assert truth[ans], (ans, q.stem)
                 assert sum(truth.values()) == 1
                 seen["line"] += 1
             else:
                 ch, axis = re.search(r"letter “(.)” .* a (vertical|horizontal) mirror", q.stem).groups()
-                table = {"b": {"vertical": "d", "horizontal": "p"}, "d": {"vertical": "b", "horizontal": "q"},
-                         "p": {"vertical": "q", "horizontal": "b"}, "q": {"vertical": "p", "horizontal": "d"}}
+                table = {
+                    "b": {"vertical": "d", "horizontal": "p"},
+                    "d": {"vertical": "b", "horizontal": "q"},
+                    "p": {"vertical": "q", "horizontal": "b"},
+                    "q": {"vertical": "p", "horizontal": "d"},
+                }
                 assert q.options[q.answer] == table[ch][axis]
                 seen["letter"] += 1
     assert all(v > 10 for v in seen.values()), seen
 
 
 # ---------------------------------------------------------------- visual transformations
-STEPS = {"turn it 90° clockwise": lambda p, f: (rot(p, 90), f), "turn it 180°": lambda p, f: (rot(p, 180), f), "turn it 90° counterclockwise": lambda p, f: (rot(p, 270), f),
-         "reflect it left to right": lambda p, f: (lr(p), f), "reflect it top to bottom": lambda p, f: (tb(p), f), "switch its shading": lambda p, f: (p, f ^ 1)}
+STEPS = {
+    "turn it 90° clockwise": lambda p, f: (rot(p, 90), f),
+    "turn it 180°": lambda p, f: (rot(p, 180), f),
+    "turn it 90° counterclockwise": lambda p, f: (rot(p, 270), f),
+    "reflect it left to right": lambda p, f: (lr(p), f),
+    "reflect it top to bottom": lambda p, f: (tb(p), f),
+    "switch its shading": lambda p, f: (p, f ^ 1),
+}
 
 
 def test_visual_transformation_answers_are_geometrically_right():
@@ -214,11 +254,20 @@ def poly(n, rad=1.0):
     return [(rad * math.cos(2 * math.pi * k / n), rad * math.sin(2 * math.pi * k / n)) for k in range(n)]
 
 
-SHAPES = {"square": [(0, 0), (1, 0), (1, 1), (0, 1)], "rectangle (not a square)": [(0, 0), (2, 0), (2, 1), (0, 1)],
-          "equilateral triangle": [(0, 0), (2, 0), (1, math.sqrt(3))], "isosceles triangle (not equilateral)": [(0, 0), (2, 0), (1, 3)],
-          "scalene triangle": [(0, 0), (4, 0), (1, 3)], "regular pentagon": poly(5), "regular hexagon": poly(6), "regular octagon": poly(8),
-          "rhombus (not a square)": [(-2, 0), (0, 1), (2, 0), (0, -1)], "parallelogram (not a rectangle or rhombus)": [(0, 0), (3, 0), (4, 1), (1, 1)],
-          "kite (not a rhombus)": [(-1, 0), (0, 1), (3, 0), (0, -1)], "isosceles trapezoid": [(0, 0), (4, 0), (3, 2), (1, 2)]}
+SHAPES = {
+    "square": [(0, 0), (1, 0), (1, 1), (0, 1)],
+    "rectangle (not a square)": [(0, 0), (2, 0), (2, 1), (0, 1)],
+    "equilateral triangle": [(0, 0), (2, 0), (1, math.sqrt(3))],
+    "isosceles triangle (not equilateral)": [(0, 0), (2, 0), (1, 3)],
+    "scalene triangle": [(0, 0), (4, 0), (1, 3)],
+    "regular pentagon": poly(5),
+    "regular hexagon": poly(6),
+    "regular octagon": poly(8),
+    "rhombus (not a square)": [(-2, 0), (0, 1), (2, 0), (0, -1)],
+    "parallelogram (not a rectangle or rhombus)": [(0, 0), (3, 0), (4, 1), (1, 1)],
+    "kite (not a rhombus)": [(-1, 0), (0, 1), (3, 0), (0, -1)],
+    "isosceles trapezoid": [(0, 0), (4, 0), (3, 2), (1, 2)],
+}
 
 
 def same_set(a, b):
@@ -228,7 +277,7 @@ def same_set(a, b):
 def count_axes(pts):
     cx, cy = sum(x for x, _ in pts) / len(pts), sum(y for _, y in pts) / len(pts)
     axes = 0
-    for k in range(0, 720):                       # axis angle in quarter degrees over 180 degrees
+    for k in range(0, 720):  # axis angle in quarter degrees over 180 degrees
         t = math.radians(k / 4)
         c, s = math.cos(2 * t), math.sin(2 * t)
         refl = [(cx + (x - cx) * c + (y - cy) * s, cy + (x - cx) * s - (y - cy) * c) for x, y in pts]
@@ -241,7 +290,10 @@ def count_rotations(pts):
     n = 0
     for a in range(0, 360):
         t = math.radians(a)
-        rotd = [(cx + (x - cx) * math.cos(t) - (y - cy) * math.sin(t), cy + (x - cx) * math.sin(t) + (y - cy) * math.cos(t)) for x, y in pts]
+        rotd = [
+            (cx + (x - cx) * math.cos(t) - (y - cy) * math.sin(t), cy + (x - cx) * math.sin(t) + (y - cy) * math.cos(t))
+            for x, y in pts
+        ]
         n += same_set(rotd, pts)
     return n
 
@@ -254,8 +306,27 @@ def test_symmetry_tables_match_the_coordinates():
         assert count_rotations(SHAPES[name]) == n, name
 
 
-LETTERS = {"A": (1, 0), "C": (0, 1), "D": (0, 1), "F": (0, 0), "G": (0, 0), "H": (1, 1), "J": (0, 0), "L": (0, 0), "M": (1, 0), "O": (1, 1), "P": (0, 0),
-           "Q": (0, 0), "R": (0, 0), "T": (1, 0), "U": (1, 0), "V": (1, 0), "W": (1, 0), "X": (1, 1), "Y": (1, 0)}
+LETTERS = {
+    "A": (1, 0),
+    "C": (0, 1),
+    "D": (0, 1),
+    "F": (0, 0),
+    "G": (0, 0),
+    "H": (1, 1),
+    "J": (0, 0),
+    "L": (0, 0),
+    "M": (1, 0),
+    "O": (1, 1),
+    "P": (0, 0),
+    "Q": (0, 0),
+    "R": (0, 0),
+    "T": (1, 0),
+    "U": (1, 0),
+    "V": (1, 0),
+    "W": (1, 0),
+    "X": (1, 1),
+    "Y": (1, 0),
+}
 
 
 def test_letter_tables_agree_with_hand_checked_facts():
@@ -271,15 +342,26 @@ def test_letter_questions_have_exactly_one_right_option():
             if "capital letter" not in q.stem:
                 continue
             if "both" in q.stem:
-                ok = lambda c: LETTERS[c] == (1, 1)
+
+                def ok(c):
+                    return LETTERS[c] == (1, 1)
             elif "but not a horizontal" in q.stem:
-                ok = lambda c: LETTERS[c] == (1, 0)
+
+                def ok(c):
+                    return LETTERS[c] == (1, 0)
             elif "but not a vertical" in q.stem:
-                ok = lambda c: LETTERS[c] == (0, 1)
+
+                def ok(c):
+                    return LETTERS[c] == (0, 1)
             elif "a vertical line" in q.stem:
-                ok = lambda c: LETTERS[c][0] == 1
+
+                def ok(c):
+                    return LETTERS[c][0] == 1
             else:
-                ok = lambda c: LETTERS[c][1] == 1
+
+                def ok(c):
+                    return LETTERS[c][1] == 1
+
             right = [c for c in q.options if ok(c)]
             assert right == [q.options[q.answer]], (q.stem, q.options)
             n += 1
@@ -315,13 +397,19 @@ def test_spatial_answers_are_recomputed_from_the_stem():
                 assert q.options[q.answer] == dirs[i % 4]
                 seen["turn"] += 1
                 continue
-            m = re.match(r"On a standard die .* A die shows (\d) on top and (\d) on the front face. What is on the (\w+) face\?", q.stem)
+            m = re.match(
+                r"On a standard die .* A die shows (\d) on top and (\d) on the front face. What is on the (\w+) face\?",
+                q.stem,
+            )
             if m:
                 top, front, what = int(m[1]), int(m[2]), m[3]
                 assert q.options[q.answer] == str(7 - (top if what == "bottom" else front))
                 seen["die"] += 1
                 continue
-            m = re.match(r"\d friends stand in a row from left to right: (.+)\. (Who stands immediately to the (left|right) of (\w+)|How many people stand between)", q.stem)
+            m = re.match(
+                r"\d friends stand in a row from left to right: (.+)\. (Who stands immediately to the (left|right) of (\w+)|How many people stand between)",
+                q.stem,
+            )
             assert m, q.stem
             row = m[1].split(", ")
             if m[3]:
@@ -374,9 +462,11 @@ def test_missing_figure_in_a_pattern_fits_its_gap_and_distractors_do_not():
         for q in drawn("C3/Pattern recognition", d, 120):
             figs = q.extra["figs"]
             if q.stem.startswith("Which figure is missing"):
-                gap = figs.index("?")
                 row = [as_fig(parse(f)) if f != "?" else None for f in figs]
-                fill = lambda o: [o if x is None else x for x in row]
+
+                def fill(o):
+                    return [o if x is None else x for x in row]
+
                 assert sequence_fits(fill(as_fig(parse(q.options[q.answer]))))
                 for i, o in enumerate(q.options):
                     if i != q.answer:
@@ -404,8 +494,13 @@ def test_analogy_answer_repeats_the_change_from_first_to_second():
             ans = correct_fig(q)
             if a["s"] == "flag":
                 pa, pb, pc, pans = render(a), render(b), render(c), render(ans)
-                for name, fn in (("r90", lambda p: rot(p, 90)), ("r180", lambda p: rot(p, 180)), ("lr", lr), ("same", lambda p: p)):
-                    if fn(pa) == pb and (name != "same" or True):
+                for name, fn in (
+                    ("r90", lambda p: rot(p, 90)),
+                    ("r180", lambda p: rot(p, 180)),
+                    ("lr", lr),
+                    ("same", lambda p: p),
+                ):
+                    if fn(pa) == pb and True:
                         # the same change applied to the third figure gives the answer
                         assert fn(pc) == pans, (name, q.extra["figs"])
                         break
@@ -416,7 +511,9 @@ def test_analogy_answer_repeats_the_change_from_first_to_second():
                 assert (b["n"] - a["n"]) == (ans["n"] - c["n"])
                 assert (b["f"] ^ a["f"]) == (ans["f"] ^ c["f"])
                 shapes = F.CYCLE
-                assert (shapes.index(b["s"]) - shapes.index(a["s"])) % 6 == (shapes.index(ans["s"]) - shapes.index(c["s"])) % 6
+                assert (shapes.index(b["s"]) - shapes.index(a["s"])) % 6 == (
+                    shapes.index(ans["s"]) - shapes.index(c["s"])
+                ) % 6
             n += 1
     assert n > 100
 

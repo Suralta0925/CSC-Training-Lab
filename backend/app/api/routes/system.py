@@ -3,8 +3,7 @@ from sqlalchemy.orm import Session
 
 from app.database.session import get_engine, get_session
 from app.repositories import settings as settings_repo
-from app.schemas.common import RestoreIn, SettingsIn
-from app.schemas.common import ResetIn
+from app.schemas.common import ResetIn, RestoreIn, SettingsIn
 from app.services import backup, userdata, wordnet_status
 
 router = APIRouter(prefix="/api")
@@ -44,9 +43,9 @@ def restore(body: RestoreIn):
     try:
         safety = backup.restore_backup(body.name)
     except FileNotFoundError:
-        raise HTTPException(404, "Backup not found")
+        raise HTTPException(404, "Backup not found") from None
     except ValueError as e:
-        raise HTTPException(400, str(e))
+        raise HTTPException(400, str(e)) from None
     return {"restored": body.name, "safety_copy": safety.name}
 
 

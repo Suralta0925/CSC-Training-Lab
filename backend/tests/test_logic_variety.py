@@ -1,17 +1,23 @@
 """C2 leaves reworked for variety and difficulty: every key is re-derived from the printed text with separate code."""
+
 import itertools
 import random
 import re
 
 import pytest
-
 from app.generators.analytical import inference as I
-from app.generators.numerical.helpers import FAMILIES, FamilyGenerator
+from app.generators.numerical.helpers import FamilyGenerator
 from app.validators.question import validate
 
 GEN = FamilyGenerator()
-LEAVES = ["C2/Propositions/Compound propositions", "C2/Logical equivalences/Contrapositive", "C2/Logical equivalences/Converse and inverse",
-          "C2/Argument validity/Modus ponens", "C2/Argument validity/Modus tollens", "C2/Argument validity/Syllogisms"]
+LEAVES = [
+    "C2/Propositions/Compound propositions",
+    "C2/Logical equivalences/Contrapositive",
+    "C2/Logical equivalences/Converse and inverse",
+    "C2/Argument validity/Modus ponens",
+    "C2/Argument validity/Modus tollens",
+    "C2/Argument validity/Syllogisms",
+]
 
 
 def draws(leaf, d, n=250):
@@ -49,15 +55,18 @@ def read_conditional(text):
     return m[2], m[1][0].lower() + m[1][1:]
 
 
-
 def neg_sets(pair_lists):
     """Every sentence maps to the set of sentences that negate it (curated pairs and the atom pairs both count)."""
     neg = {}
+
     def link(a, b):
-        neg.setdefault(a.lower(), set()).add(b.lower()); neg.setdefault(b.lower(), set()).add(a.lower())
+        neg.setdefault(a.lower(), set()).add(b.lower())
+        neg.setdefault(b.lower(), set()).add(a.lower())
+
     for pl in pair_lists:
         for p, q, np_, nq in pl:
-            link(p, np_); link(q, nq)
+            link(p, np_)
+            link(q, nq)
     for pos, n in I.ATOMS:
         link(pos, n)
     return neg
@@ -65,9 +74,13 @@ def neg_sets(pair_lists):
 
 def test_conditional_forms_recomputed_for_every_wording():
     from app.generators.analytical.logic import PHRASES
+
     neg = neg_sets([PHRASES])
     styles = set()
-    for leaf, targets in (("C2/Logical equivalences/Contrapositive", ["contrapositive"]), ("C2/Logical equivalences/Converse and inverse", ["converse", "inverse"])):
+    for leaf, targets in (
+        ("C2/Logical equivalences/Contrapositive", ["contrapositive"]),
+        ("C2/Logical equivalences/Converse and inverse", ["converse", "inverse"]),
+    ):
         for d in (1, 2, 3):
             for q in draws(leaf, d):
                 shown = re.search(r"“(.+)”", q.stem)[1]
@@ -83,13 +96,22 @@ def test_conditional_forms_recomputed_for_every_wording():
                 else:
                     assert got[0] in neg[c] and got[1] in neg[p], (q.stem, correct(q))
                 assert len(set(q.options)) == 4
-                styles.add("std" if shown.startswith("If ") else "whenever" if shown.startswith("Whenever") else "only if" if " only if " in shown else "if")
+                styles.add(
+                    "std"
+                    if shown.startswith("If ")
+                    else "whenever"
+                    if shown.startswith("Whenever")
+                    else "only if"
+                    if " only if " in shown
+                    else "if"
+                )
     assert styles == {"std", "whenever", "only if", "if"}
 
 
 # ---- modus ponens and tollens: truth table over the two atoms, with every extra premise treated as unrelated ----
 def test_modus_ponens_and_tollens_recomputed():
     from app.generators.analytical.logic import CPAIRS
+
     neg = neg_sets([CPAIRS])
 
     def val(sentence, p, c, w):
@@ -107,14 +129,21 @@ def test_modus_ponens_and_tollens_recomputed():
     for leaf in ("C2/Argument validity/Modus ponens", "C2/Argument validity/Modus tollens"):
         for d in (1, 2, 3):
             for q in draws(leaf, d):
-                body = re.fullmatch(r"Premises: (.+?) (Which conclusion follows necessarily\?|What can be validly concluded\?|Which statement must be true\?)", q.stem)[1]
+                body = re.fullmatch(
+                    r"Premises: (.+?) (Which conclusion follows necessarily\?|What can be validly concluded\?|Which statement must be true\?)",
+                    q.stem,
+                )[1]
                 sentences = re.findall(r"(?:Whenever|If)[^.]*\.|[A-Z][^.]*\.", body)
                 assert " ".join(sentences) == body
                 conds = [s for s in sentences if s.startswith(("If ", "Whenever ")) or " only if " in s or " if " in s]
                 assert len(conds) == 1, q.stem
                 p, c = (x.lower() for x in read_conditional(conds[0]))
                 facts = [s.rstrip(".").lower() for s in sentences if s != conds[0]]
-                worlds = [w for w in itertools.product((True, False), repeat=2) if ((not w[0]) or w[1]) and all(val(f, p, c, w) in (True, None) for f in facts)]
+                worlds = [
+                    w
+                    for w in itertools.product((True, False), repeat=2)
+                    if ((not w[0]) or w[1]) and all(val(f, p, c, w) in (True, None) for f in facts)
+                ]
                 assert worlds, q.stem
                 for o in q.options:
                     if o == "No conclusion follows.":
@@ -188,7 +217,9 @@ def test_syllogisms_at_every_difficulty_recomputed():
             options = [o for o in q.options if o != I.NONE_OPT]
             valid = [o for o in options if follows(prem, read_stmt(o), terms)]
             if correct(q) == I.NONE_OPT:
-                assert valid == [], (q.stem, valid); outcomes.add("none")
+                assert valid == [], (q.stem, valid)
+                outcomes.add("none")
             else:
-                assert valid == [correct(q)], (q.stem, valid, correct(q)); outcomes.add("some")
+                assert valid == [correct(q)], (q.stem, valid, correct(q))
+                outcomes.add("some")
     assert outcomes == {"none", "some"}

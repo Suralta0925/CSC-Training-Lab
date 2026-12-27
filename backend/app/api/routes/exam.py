@@ -14,7 +14,7 @@ def _guard(fn):
     try:
         return fn()
     except engine.ExamError as e:
-        raise HTTPException(e.status, str(e))
+        raise HTTPException(e.status, str(e)) from None
 
 
 @router.post("", response_model=SessionView, status_code=201)

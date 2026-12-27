@@ -4,7 +4,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 python3 -m venv .venv
 . .venv/bin/activate
-pip install -r backend/requirements.txt
+# Constraints pin every package to the versions the tests ran against, so a fresh install matches the tested one.
+pip install -r backend/requirements.txt -r backend/requirements-dev.txt -c backend/constraints.txt
 python - <<'PY'
 import nltk
 ok = nltk.download("wordnet", quiet=True)

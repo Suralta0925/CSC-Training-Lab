@@ -1,4 +1,5 @@
 """Shared helpers for numerical generators: exact arithmetic, formatting, distractor building."""
+
 import random
 from collections.abc import Callable
 from decimal import Decimal
@@ -18,6 +19,7 @@ def fam(prefix: str, *names: str, concept: str, tip: str):
             FAMILIES.setdefault(key, []).append(fn)
             META.setdefault(key, (concept, tip))
         return fn
+
     return deco
 
 
@@ -49,20 +51,33 @@ def pad(correct, k: int):
     if isinstance(correct, Fraction):
         return correct + Fraction(k, correct.denominator or 1)
     if isinstance(correct, Decimal):
-        return correct + Decimal(k) / Decimal(10) ** max(0, -correct.as_tuple().exponent)
+        exp = correct.as_tuple().exponent
+        return correct + Decimal(k) / Decimal(10) ** max(0, -exp if isinstance(exp, int) else 0)
     if isinstance(correct, float):
         return round(correct + 0.5 * k, 4)
     return correct + k
 
 
-def mk(leaf: str, d: int, stem: str, correct, wrongs: list, why: str, *, concept: str = "", tip: str = "",
-       show: Callable = fmt, steps: list[str] | None = None) -> QuestionDraft:
+def mk(
+    leaf: str,
+    d: int,
+    stem: str,
+    correct,
+    wrongs: list,
+    why: str,
+    *,
+    concept: str = "",
+    tip: str = "",
+    show: Callable = fmt,
+    steps: list[str] | None = None,
+) -> QuestionDraft:
     opts = [(show(correct), why)]
     seen = {opts[0][0]}
     for v, reason in wrongs:
         s = show(v)
         if s not in seen and len(opts) < 4:
-            seen.add(s); opts.append((s, reason or SLIP))
+            seen.add(s)
+            opts.append((s, reason or SLIP))
     k = 1
     while len(opts) < 4 and k < 20 and isinstance(correct, (int, float, Fraction, Decimal)):
         for sign in (1, -1):
@@ -70,9 +85,11 @@ def mk(leaf: str, d: int, stem: str, correct, wrongs: list, why: str, *, concept
             s = show(v)
             ok_range = not (isinstance(correct, int) and correct >= 0 and v < 0)
             if len(opts) < 4 and s not in seen and ok_range:
-                seen.add(s); opts.append((s, SLIP))
+                seen.add(s)
+                opts.append((s, SLIP))
         k += 1
     import re
+
     m1, m2 = re.fullmatch(r"(\d+)/(\d+)", str(correct)), re.fullmatch(r"(\d+) (\d+)/(\d+)", str(correct))
     k = 1
     while len(opts) < 4 and k < 20 and isinstance(correct, str) and (m1 or m2):
@@ -80,19 +97,31 @@ def mk(leaf: str, d: int, stem: str, correct, wrongs: list, why: str, *, concept
             if m1:
                 s = f"{int(m1[1]) + sign * k}/{m1[2]}"
             else:
+                assert m2 is not None
                 s = f"{int(m2[1]) + sign * k} {m2[2]}/{m2[3]}"
             if len(opts) < 4 and s not in seen and not s.startswith(("0/", "-")):
-                seen.add(s); opts.append((s, SLIP))
+                seen.add(s)
+                opts.append((s, SLIP))
         k += 1
     if len(opts) < 4:
         raise GenerationError(f"could not build four distinct options for {leaf}")
     extra = {"steps": steps} if steps else {}
-    return QuestionDraft(leaf_key=leaf, difficulty=d, stem=stem, options=[o[0] for o in opts], answer=0,
-                         explanations=[o[1] for o in opts], extra=extra, concept=concept, tip=tip)
+    return QuestionDraft(
+        leaf_key=leaf,
+        difficulty=d,
+        stem=stem,
+        options=[o[0] for o in opts],
+        answer=0,
+        explanations=[o[1] for o in opts],
+        extra=extra,
+        concept=concept,
+        tip=tip,
+    )
 
 
 class FamilyGenerator:
     """Generator for a set of categories; each category may have several problem families."""
+
     def __init__(self):
         self.leaf_keys = sorted(FAMILIES)
 

@@ -1,4 +1,5 @@
 """Quality checks applied to every question before it can be used. Invalid questions are rejected."""
+
 from app.generators.base import QuestionDraft
 
 

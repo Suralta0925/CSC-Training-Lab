@@ -7,6 +7,7 @@ Facts are checked by people and sources: see docs/CONTENT-SOURCES.md.
 
 Run from the repository root:  python3 scripts/build_curated_d.py
 """
+
 import importlib
 import json
 import random
@@ -16,10 +17,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "content"))
 SEED = ROOT / "backend/app/resources/seed"
-PARTS = ["d1_principles_legislative", "d1_executive_judicial_commissions", "d1_topups", "d1_bill_of_rights", "d1_other_articles"]
+PARTS = [
+    "d1_principles_legislative",
+    "d1_executive_judicial_commissions",
+    "d1_topups",
+    "d1_bill_of_rights",
+    "d1_other_articles",
+]
 
 syllabus = json.loads((SEED / "syllabus.json").read_text())
-LEAVES = {l["key"]: l for s in syllabus for l in s["leaves"]}
+LEAVES = {lf["key"]: lf for s in syllabus for lf in s["leaves"]}
 BY_NAME: dict[str, list[str]] = {}
 for k in LEAVES:
     if k.startswith("D"):
@@ -40,18 +47,23 @@ def build() -> list[dict]:
     for i, (leaf, d, stem, ok, wrongs, ref, why) in enumerate(ROWS):
         keys = BY_NAME.get(leaf, [])
         if len(keys) != 1:
-            errors.append(f"{leaf!r}: {len(keys)} matching leaves"); continue
+            errors.append(f"{leaf!r}: {len(keys)} matching leaves")
+            continue
         key = keys[0]
         opts = [ok] + wrongs
         if len(opts) != 4 or len(set(opts)) != 4 or any(not o.strip() for o in opts):
-            errors.append(f"{key}: {stem!r}: options must be 4 distinct non-empty strings"); continue
+            errors.append(f"{key}: {stem!r}: options must be 4 distinct non-empty strings")
+            continue
         if d not in (1, 2, 3):
-            errors.append(f"{key}: bad difficulty"); continue
+            errors.append(f"{key}: bad difficulty")
+            continue
         if (key, stem) in seen_stems:
-            errors.append(f"{key}: duplicate stem {stem!r}"); continue
+            errors.append(f"{key}: duplicate stem {stem!r}")
+            continue
         seen_stems.add((key, stem))
         rng = random.Random(f"{key}|{stem}")
-        order = list(range(4)); rng.shuffle(order)
+        order = list(range(4))
+        rng.shuffle(order)
         options = [opts[j] for j in order]
         answer = order.index(0)
         expl = []
@@ -60,11 +72,24 @@ def build() -> list[dict]:
                 expl.append(f"Correct. {why + ' ' if why else ''}({ref})")
             else:
                 expl.append(f"Not correct. The right answer is “{ok}”. ({ref})")
-        out.append({"external_id": f"{key}#d{i:04d}", "leaf": key, "difficulty": d, "stem": stem, "passage": None, "options": options,
-                    "answer": answer, "explanations": expl, "concept": LEAVES[key]["name"], "tip": f"{ref}: {ok}" if len(ok) < 90 else ref,
-                    "extra": {"ref": ref}})
+        out.append(
+            {
+                "external_id": f"{key}#d{i:04d}",
+                "leaf": key,
+                "difficulty": d,
+                "stem": stem,
+                "passage": None,
+                "options": options,
+                "answer": answer,
+                "explanations": expl,
+                "concept": LEAVES[key]["name"],
+                "tip": f"{ref}: {ok}" if len(ok) < 90 else ref,
+                "extra": {"ref": ref},
+            }
+        )
     if errors:
-        print("\n".join(errors)); sys.exit(1)
+        print("\n".join(errors))
+        sys.exit(1)
     return out
 
 

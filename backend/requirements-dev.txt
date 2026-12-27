@@ -1,1 +1,7 @@
+# Tests and tooling (not needed to run the app)
+pytest>=8
+httpx>=0.27
 cmudict>=1.0   # tests only: independent pronunciation check for a/an
+coverage>=7
+ruff>=0.5
+mypy>=1.10

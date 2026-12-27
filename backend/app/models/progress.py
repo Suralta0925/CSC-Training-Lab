@@ -19,6 +19,7 @@ class StudyProgress(Base):
 
 class QuestionStat(Base):
     """Per-question memory that drives mistake review and spaced review."""
+
     __tablename__ = "question_stats"
     __table_args__ = (UniqueConstraint("category_id", "content_hash", name="uq_question_stats_leaf_hash"),)
     id: Mapped[int] = mapped_column(primary_key=True)

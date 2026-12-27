@@ -3,6 +3,7 @@
 A generator here is a function (rng, difficulty) -> QuestionDraft. Data lives in the *_data modules; wrong options are
 sampled from other rows, and tests check that no wrong option is acceptable.
 """
+
 import random
 from collections.abc import Callable
 
@@ -14,21 +15,46 @@ TABLE: dict[str, list[Callable]] = {}
 
 def leaf(key: str):
     """Register a function for a leaf key such as 'A1/Idiomatic expressions'."""
+
     def deco(fn):
         TABLE.setdefault(key, []).append(fn)
         return fn
+
     return deco
 
 
-def mcq(key: str, d: int, stem: str, correct: str, pool, r: random.Random, why_ok: str, why_bad, *, passage: str | None = None,
-        concept: str = "", tip: str = "", n: int = 3, extra: dict | None = None):
+def mcq(
+    key: str,
+    d: int,
+    stem: str,
+    correct: str,
+    pool,
+    r: random.Random,
+    why_ok: str,
+    why_bad,
+    *,
+    passage: str | None = None,
+    concept: str = "",
+    tip: str = "",
+    n: int = 3,
+    extra: dict | None = None,
+):
     """Multiple choice with the correct option plus n wrong ones sampled from pool (a list of strings)."""
     wr = [w for w in dict.fromkeys(pool) if w != correct]
     if len(wr) < n:
         raise GenerationError(f"{key}: only {len(wr)} distractors")
     wr = r.sample(wr, n)
-    q = mk(key, d, stem, correct, [(w, why_bad(w) if callable(why_bad) else why_bad) for w in wr], why_ok,
-           concept=concept, tip=tip, show=str)
+    q = mk(
+        key,
+        d,
+        stem,
+        correct,
+        [(w, why_bad(w) if callable(why_bad) else why_bad) for w in wr],
+        why_ok,
+        concept=concept,
+        tip=tip,
+        show=str,
+    )
     if passage:
         q.passage = passage
     if extra:

@@ -7,16 +7,37 @@ import type { SessionView } from '../../types/api';
 
 vi.mock('../../services/api', async () => {
   const actual = await vi.importActual<typeof import('../../services/api')>('../../services/api');
-  return { ...actual, api: { session: vi.fn(), answer: vi.fn(), mark: vi.fn(), reflect: vi.fn(), submit: vi.fn(), errorCategories: vi.fn() } };
+  return {
+    ...actual,
+    api: {
+      session: vi.fn(),
+      answer: vi.fn(),
+      mark: vi.fn(),
+      reflect: vi.fn(),
+      submit: vi.fn(),
+      errorCategories: vi.fn(),
+    },
+  };
 });
 import { api } from '../../services/api';
 import { SessionPage } from './SessionPage';
 
 const mocked = vi.mocked(api);
-const open = () => render(<MemoryRouter initialEntries={['/session/7']}><Routes><Route path="/session/:id" element={<SessionPage />} /><Route path="/" element={<p>home</p>} /></Routes></MemoryRouter>);
+const open = () =>
+  render(
+    <MemoryRouter initialEntries={['/session/7']}>
+      <Routes>
+        <Route path="/session/:id" element={<SessionPage />} />
+        <Route path="/" element={<p>home</p>} />
+      </Routes>
+    </MemoryRouter>,
+  );
 const load = (s: SessionView) => mocked.session.mockResolvedValue(s);
 
-beforeEach(() => { vi.resetAllMocks(); mocked.errorCategories.mockResolvedValue(['Careless mistake', 'Guessed the answer']); });
+beforeEach(() => {
+  vi.resetAllMocks();
+  mocked.errorCategories.mockResolvedValue(['Careless mistake', 'Guessed the answer']);
+});
 
 describe('practice session', () => {
   it('shows the first question, its options and progress', async () => {
@@ -24,7 +45,8 @@ describe('practice session', () => {
     open();
     expect(await screen.findByText('Question 1?')).toBeInTheDocument();
     expect(screen.getByText(/Question 1 of 3/)).toBeInTheDocument();
-    for (const o of ['alpha', 'beta', 'gamma', 'delta']) expect(screen.getByRole('button', { name: new RegExp(o) })).toBeEnabled();
+    for (const o of ['alpha', 'beta', 'gamma', 'delta'])
+      expect(screen.getByRole('button', { name: new RegExp(o) })).toBeEnabled();
   });
 
   it('sends the chosen option and then shows per-option feedback and locks the answer', async () => {
@@ -56,7 +78,11 @@ describe('practice session', () => {
     await screen.findByText('Question 1?');
     await userEvent.click(screen.getByRole('button', { name: 'Next' }));
     expect(screen.getByText('Question 2?')).toBeInTheDocument();
-    await userEvent.click(within(screen.getByRole('navigation', { name: 'Question navigator' })).getByRole('button', { name: /Question 3/ }));
+    await userEvent.click(
+      within(screen.getByRole('navigation', { name: 'Question navigator' })).getByRole('button', {
+        name: /Question 3/,
+      }),
+    );
     expect(screen.getByText('Question 3?')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Next' })).toBeDisabled();
     await userEvent.click(screen.getByRole('button', { name: 'Previous' }));
@@ -67,7 +93,9 @@ describe('practice session', () => {
 
   it('asks for confirmation before submitting and warns about unanswered questions', async () => {
     load(session());
-    mocked.submit.mockResolvedValue(session({ submitted_at: '2026-12-23T09:10:00', score: 0 }, [answered(0, 1, 0), question(1), question(2)]));
+    mocked.submit.mockResolvedValue(
+      session({ submitted_at: '2026-12-23T09:10:00', score: 0 }, [answered(0, 1, 0), question(1), question(2)]),
+    );
     open();
     await userEvent.click(await screen.findByRole('button', { name: 'Finish session' }));
     expect(screen.getByText(/3 questions are unanswered/)).toBeInTheDocument();
@@ -82,7 +110,10 @@ describe('practice session', () => {
 
 describe('timed examination', () => {
   it('shows a countdown, hides feedback after answering and allows changing the answer', async () => {
-    const s = session({ deadline_at: '2026-12-23T12:10:00', remaining_s: 3725 }, [question(0, { chosen: 1 }), question(1)]);
+    const s = session({ deadline_at: '2026-12-23T12:10:00', remaining_s: 3725 }, [
+      question(0, { chosen: 1 }),
+      question(1),
+    ]);
     load(s);
     mocked.answer.mockResolvedValue(s);
     open();
@@ -97,7 +128,13 @@ describe('timed examination', () => {
 
 describe('results and errors', () => {
   it('shows the score and lets the learner review each question', async () => {
-    load(session({ submitted_at: '2026-12-23T09:10:00', score: 1, answered: 2 }, [answered(0, 0, 0), answered(1, 2, 1), question(2)]));
+    load(
+      session({ submitted_at: '2026-12-23T09:10:00', score: 1, answered: 2 }, [
+        answered(0, 0, 0),
+        answered(1, 2, 1),
+        question(2),
+      ]),
+    );
     open();
     expect(await screen.findByText(/results/)).toBeInTheDocument();
     expect(screen.getByText('1 / 3')).toBeInTheDocument();

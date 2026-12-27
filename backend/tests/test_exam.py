@@ -2,10 +2,9 @@ import json
 from datetime import datetime, timedelta
 
 import pytest
-from sqlalchemy.orm import Session
-
 from app.schemas.exam import SessionCreate
 from app.services import exam as svc
+from sqlalchemy.orm import Session
 
 LEAF = "A1/Word knowledge/Idiomatic expressions"
 
@@ -20,11 +19,12 @@ def make(client, **kw):
 def test_session_creation_hides_answers_and_is_reproducible(client):
     a, b = make(client), make(client)
     assert a["total"] == 3 and all(q["answer"] is None and q["explanations"] is None for q in a["questions"])
-    assert [q["stem"] for q in a["questions"]] == [q["stem"] for q in b["questions"]]       # same seed
+    assert [q["stem"] for q in a["questions"]] == [q["stem"] for q in b["questions"]]  # same seed
     assert [q["options"] for q in a["questions"]] == [q["options"] for q in b["questions"]]
     c = make(client, seed=8)
-    assert [q["stem"] for q in a["questions"]] != [q["stem"] for q in c["questions"]] or \
-           [q["options"] for q in a["questions"]] != [q["options"] for q in c["questions"]]
+    assert [q["stem"] for q in a["questions"]] != [q["stem"] for q in c["questions"]] or [
+        q["options"] for q in a["questions"]
+    ] != [q["options"] for q in c["questions"]]
 
 
 def test_no_duplicate_questions_within_a_session(client):
@@ -39,7 +39,7 @@ def test_practice_answer_feedback_locking_and_progress(client):
     q = r["questions"][0]
     assert q["revealed"] and q["locked"] and q["answer"] is not None and len(q["explanations"]) == 4
     assert q["is_correct"] == (q["answer"] == 0)
-    assert client.put(f"/api/sessions/{s['id']}/answers/0", json={"chosen": 1}).status_code == 409   # locked in practice
+    assert client.put(f"/api/sessions/{s['id']}/answers/0", json={"chosen": 1}).status_code == 409  # locked in practice
     assert client.get("/api/progress").json()["attempts"] == 1
 
 
@@ -59,9 +59,9 @@ def test_timed_exam_hides_answers_allows_changes_and_scores_on_submit(client):
     assert s["remaining_s"] is not None and s["remaining_s"] <= 1800
     r = client.put(f"/api/sessions/{s['id']}/answers/0", json={"chosen": 2}).json()
     assert r["questions"][0]["answer"] is None and not r["questions"][0]["locked"]
-    r = client.put(f"/api/sessions/{s['id']}/answers/0", json={"chosen": 1}).json()          # change before submit
+    r = client.put(f"/api/sessions/{s['id']}/answers/0", json={"chosen": 1}).json()  # change before submit
     assert r["questions"][0]["chosen"] == 1
-    assert client.get("/api/progress").json()["attempts"] == 0                                # not counted yet
+    assert client.get("/api/progress").json()["attempts"] == 0  # not counted yet
     done = client.post(f"/api/sessions/{s['id']}/submit").json()
     assert done["questions"][0]["answer"] is not None and client.get("/api/progress").json()["attempts"] == 1
 
@@ -69,6 +69,7 @@ def test_timed_exam_hides_answers_allows_changes_and_scores_on_submit(client):
 def test_timer_expiry_auto_submits(engine):
     with Session(engine) as db:
         from app.services import seed
+
         seed.seed(db)
         t0 = datetime(2026, 12, 23, 9, 0)
         sess = engine_create(db, t0)
@@ -85,11 +86,15 @@ def engine_create(db, t0):
 
 def test_mark_for_review_and_reflection(client):
     s = make(client)
-    assert client.put(f"/api/sessions/{s['id']}/questions/1/mark", json={"marked": True}).json()["questions"][1]["marked"]
+    assert client.put(f"/api/sessions/{s['id']}/questions/1/mark", json={"marked": True}).json()["questions"][1][
+        "marked"
+    ]
     assert client.put(f"/api/sessions/{s['id']}/answers/0/reflection", json={"reflection": "x"}).status_code == 409
     client.put(f"/api/sessions/{s['id']}/answers/0", json={"chosen": 0})
-    r = client.put(f"/api/sessions/{s['id']}/answers/0/reflection",
-                   json={"error_category": "Careless mistake", "reflection": "Read too fast"}).json()
+    r = client.put(
+        f"/api/sessions/{s['id']}/answers/0/reflection",
+        json={"error_category": "Careless mistake", "reflection": "Read too fast"},
+    ).json()
     assert r["questions"][0]["reflection"] == "Read too fast"
     bad = client.put(f"/api/sessions/{s['id']}/answers/0/reflection", json={"error_category": "nope"})
     assert bad.status_code == 400
@@ -97,6 +102,7 @@ def test_mark_for_review_and_reflection(client):
 
 def _wrong_choice(engine, sid, pos):
     from app.models import SessionQuestion
+
     with Session(engine) as db:
         sq = db.query(SessionQuestion).filter_by(session_id=sid, position=pos).one()
         return (sq.snapshot_json["answer"] + 1) % len(sq.snapshot_json["options"]), sq.snapshot_json["answer"]
@@ -104,7 +110,8 @@ def _wrong_choice(engine, sid, pos):
 
 def test_mistake_review_and_spaced_repetition(client, engine):
     from app.models import QuestionStat
-    assert client.post("/api/sessions", json={"mode": "mistakes"}).status_code == 409          # nothing missed yet
+
+    assert client.post("/api/sessions", json={"mode": "mistakes"}).status_code == 409  # nothing missed yet
     s = client.post("/api/sessions", json={"mode": "topic", "topic_code": "A2", "count": 4, "seed": 5}).json()
     for i in range(4):
         wrong, _ = _wrong_choice(engine, s["id"], i)
@@ -120,7 +127,7 @@ def test_mistake_review_and_spaced_repetition(client, engine):
     assert statuses == ["recovering", "wrong", "wrong", "wrong"]
     with Session(engine) as db:
         st = db.query(QuestionStat).filter_by(streak=1).one()
-        assert st.last_ok and st.ever_wrong and st.due_at > datetime.now() + timedelta(hours=23)   # 1-day gap
+        assert st.last_ok and st.ever_wrong and st.due_at > datetime.now() + timedelta(hours=23)  # 1-day gap
 
 
 def test_invalid_inputs_and_errors(client):
@@ -135,17 +142,18 @@ def test_invalid_inputs_and_errors(client):
 
 
 def test_history_survives_restart(data_dir):
-    from fastapi.testclient import TestClient
-
     from app.database import session as dbs
     from app.main import create_app
+    from fastapi.testclient import TestClient
+
     url = f"sqlite:///{data_dir / 'csc_training.db'}"
     dbs.set_engine(dbs.make_engine(url))
     with TestClient(create_app()) as c:
         s = c.post("/api/sessions", json={"mode": "topic", "leaf_keys": [LEAF], "count": 2, "seed": 3}).json()
-        c.put(f"/api/sessions/{s['id']}/answers/0", json={"chosen": 0}); c.post(f"/api/sessions/{s['id']}/submit")
+        c.put(f"/api/sessions/{s['id']}/answers/0", json={"chosen": 0})
+        c.post(f"/api/sessions/{s['id']}/submit")
     dbs.get_engine().dispose()
-    dbs.set_engine(dbs.make_engine(url))                                                       # "restart"
+    dbs.set_engine(dbs.make_engine(url))  # "restart"
     with TestClient(create_app()) as c:
         h = c.get("/api/sessions").json()
         assert len(h) == 1 and h[0]["submitted_at"]
@@ -167,5 +175,8 @@ def test_mock_exam_has_150_items_with_the_practice_distribution(client):
     for q in r["questions"]:
         by[q["leaf"][0]] = by.get(q["leaf"][0], 0) + 1
     assert by == {"A": 45, "B": 40, "C": 45, "D": 20}
-    keys = {json.dumps({k: v for k, v in q.items() if k not in ("id", "position")}, sort_keys=True, default=str) for q in r["questions"]}   # stem alone is not enough: two tables can share a stem
-    assert len(keys) == 150                                  # no duplicates inside the mock
+    keys = {
+        json.dumps({k: v for k, v in q.items() if k not in ("id", "position")}, sort_keys=True, default=str)
+        for q in r["questions"]
+    }  # stem alone is not enough: two tables can share a stem
+    assert len(keys) == 150  # no duplicates inside the mock

@@ -16,8 +16,8 @@ def test_streak_rules():
     assert streak(set(), t) == 0
     assert streak({t}, t) == 1
     assert streak({t, t - timedelta(1), t - timedelta(2)}, t) == 3
-    assert streak({t - timedelta(1), t - timedelta(2)}, t) == 2          # nothing yet today does not break it
-    assert streak({t - timedelta(2), t - timedelta(3)}, t) == 0          # a missed day does
+    assert streak({t - timedelta(1), t - timedelta(2)}, t) == 2  # nothing yet today does not break it
+    assert streak({t - timedelta(2), t - timedelta(3)}, t) == 0  # a missed day does
     assert streak({t, t - timedelta(2)}, t) == 1
 
 
@@ -34,7 +34,8 @@ def test_numbers_match_what_was_answered(client):
     right = wrong = 0
     for i in range(3):
         q = client.put(f"/api/sessions/{s['id']}/answers/{i}", json={"chosen": 0}).json()["questions"][i]
-        right += q["is_correct"]; wrong += not q["is_correct"]
+        right += q["is_correct"]
+        wrong += not q["is_correct"]
     a = client.get("/api/analytics").json()
     assert (a["attempts"], a["correct"]) == (3, right)
     assert a["streak"] == 1
@@ -59,10 +60,17 @@ def test_error_causes_count_reflections_on_wrong_answers(client):
         if not q["is_correct"]:
             wrong_pos.append(i)
     if not wrong_pos:
-        import pytest; pytest.skip("all answers happened to be right for this seed")
+        import pytest
+
+        pytest.skip("all answers happened to be right for this seed")
     for i in wrong_pos:
-        assert client.put(f"/api/sessions/{s['id']}/answers/{i}/reflection",
-                          json={"error_category": "Careless mistake", "note": "slow down"}).status_code == 200
+        assert (
+            client.put(
+                f"/api/sessions/{s['id']}/answers/{i}/reflection",
+                json={"error_category": "Careless mistake", "note": "slow down"},
+            ).status_code
+            == 200
+        )
     causes = client.get("/api/analytics").json()["error_causes"]
     assert causes == [{"category": "Careless mistake", "count": len(wrong_pos)}]
 
@@ -78,8 +86,8 @@ def test_timed_session_answers_do_not_count_until_submit(client):
 def test_repeat_attempt_does_not_change_first_attempt_accuracy(client):
     s = _session(client, n=1)
     first = client.put(f"/api/sessions/{s['id']}/answers/0", json={"chosen": 0}).json()["questions"][0]
-    s2 = _session(client, n=1)                          # same seed, same question again
-    q = client.put(f"/api/sessions/{s2['id']}/answers/0", json={"chosen": first["answer"]}).json()["questions"][0]
+    s2 = _session(client, n=1)  # same seed, same question again
+    client.put(f"/api/sessions/{s2['id']}/answers/0", json={"chosen": first["answer"]}).json()["questions"][0]
     leaf = client.get("/api/analytics").json()["leaves"][0]
     assert leaf["attempts"] == 2
     assert leaf["first_attempt_accuracy"] == (1.0 if first["is_correct"] else 0.0)

@@ -1,4 +1,5 @@
 """Phase 1: lesson content is structurally valid, every worked example is recomputed, search and API behave."""
+
 import ast
 import json
 import operator
@@ -7,17 +8,23 @@ from decimal import ROUND_HALF_UP, Decimal
 from fractions import Fraction
 
 import pytest
+from app.services import lessons, seed
 from sqlalchemy.orm import Session
 
-from app.services import lessons, seed
-
-SYLLABUS = {l["key"] for s in json.loads((seed.SEED_DIR / "syllabus.json").read_text()) for l in s["leaves"]}
-OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv, ast.Pow: operator.pow}
+SYLLABUS = {lf["key"] for s in json.loads((seed.SEED_DIR / "syllabus.json").read_text()) for lf in s["leaves"]}
+OPS = {
+    ast.Add: operator.add,
+    ast.Sub: operator.sub,
+    ast.Mult: operator.mul,
+    ast.Div: operator.truediv,
+    ast.Pow: operator.pow,
+}
 ALL = lessons.load_all()
 
 
 def calc(expr: str) -> Fraction:
     """Exact arithmetic on a plain expression (numbers, + - * / **, brackets)."""
+
     def ev(n):
         if isinstance(n, ast.Expression):
             return ev(n.body)
@@ -28,13 +35,15 @@ def calc(expr: str) -> Fraction:
         if isinstance(n, ast.UnaryOp) and isinstance(n.op, ast.USub):
             return -ev(n.operand)
         raise ValueError(f"unsupported: {ast.dump(n)}")
+
     return ev(ast.parse(expr, mode="eval"))
 
 
 @pytest.fixture()
 def db(engine):
     with Session(engine) as s:
-        seed.ensure_seeded(s); s.commit()
+        seed.ensure_seeded(s)
+        s.commit()
         yield s
 
 
@@ -46,7 +55,19 @@ def test_there_are_lessons_and_ids_are_unique():
 
 @pytest.mark.parametrize("lesson", ALL, ids=lambda x: x["id"])
 def test_lesson_structure_and_references(lesson):
-    for f in ("id", "title", "leaves", "status", "overview", "definition", "principles", "steps", "examples", "mistakes", "exercises"):
+    for f in (
+        "id",
+        "title",
+        "leaves",
+        "status",
+        "overview",
+        "definition",
+        "principles",
+        "steps",
+        "examples",
+        "mistakes",
+        "exercises",
+    ):
         assert lesson.get(f), f"{lesson['id']} lacks {f}"
     assert lesson["status"] in {"authored", "reviewed"}
     for k in lesson["leaves"] + lesson.get("prerequisites", []) + lesson.get("related", []):
@@ -84,9 +105,13 @@ def test_every_worked_example_and_exercise_is_recomputed(lesson):
     for item in lesson["examples"] + lesson["exercises"]:
         if "check" in item:
             n += 1
-            assert calc(item["check"]) == calc(item["expect"]), f"{item['problem']}: {item['check']} != {item['expect']}"
+            assert calc(item["check"]) == calc(item["expect"]), (
+                f"{item['problem']}: {item['check']} != {item['expect']}"
+            )
             # the answer printed to the student must contain the value that was recomputed
-            assert calc(item["expect"]) in numbers_in(item["answer"]), f"{item['problem']}: answer {item['answer']!r} lacks {item['expect']}"
+            assert calc(item["expect"]) in numbers_in(item["answer"]), (
+                f"{item['problem']}: answer {item['answer']!r} lacks {item['expect']}"
+            )
         if "round" in item:
             n += 1
             value, places, expect = item["round"]
@@ -111,11 +136,15 @@ def test_lookup_by_any_covered_leaf():
 
 def test_api_lesson_for_covered_and_uncovered_and_unknown(client, engine):
     with Session(engine) as s:
-        seed.ensure_seeded(s); s.commit()
+        seed.ensure_seeded(s)
+        s.commit()
     r = client.get("/api/lesson", params={"key": "B1/Percentages/Simple interest"}).json()
     assert r["leaf"]["name"] == "Simple interest" and r["lesson"]["title"] == "Simple interest"
     assert r["lesson"]["prerequisites"][0]["name"] == "Percentage, base, and rate"
-    assert {c["leaf_key"] for c in r["lesson"]["covers"]} == {"B1/Percentages/Simple interest", "B3/Financial problems/Simple interest"}
+    assert {c["leaf_key"] for c in r["lesson"]["covers"]} == {
+        "B1/Percentages/Simple interest",
+        "B3/Financial problems/Simple interest",
+    }
     none = client.get("/api/lesson", params={"key": "A1/Synonyms"}).json()
     assert none["lesson"] is None and none["leaf"]["name"] == "Synonyms"
     assert client.get("/api/lesson", params={"key": "Z9/none"}).status_code == 404
@@ -123,17 +152,28 @@ def test_api_lesson_for_covered_and_uncovered_and_unknown(client, engine):
 
 def test_subjects_marks_which_leaves_have_lessons(client, engine):
     with Session(engine) as s:
-        seed.ensure_seeded(s); s.commit()
-    flags = {l["key"]: l["lesson"] for s in client.get("/api/subjects").json() for t in s["topics"] for l in t["leaves"]}
+        seed.ensure_seeded(s)
+        s.commit()
+    flags = {
+        lf["key"]: lf["lesson"] for s in client.get("/api/subjects").json() for t in s["topics"] for lf in t["leaves"]
+    }
     assert flags["B1/Percentages/Discounts"] is True and flags["A1/Synonyms"] is False
     assert sum(flags.values()) == len(lessons.leaf_keys_with_lessons())
 
 
-@pytest.mark.parametrize("query, first_key", [
-    ("percent", None), ("simple interest", "B1/Percentages/Simple interest"), ("I = Prt", "B1/Percentages/Simple interest"),
-    ("prt", "B1/Percentages/Simple interest"), ("VAT", "B1/Percentages/Discounts"), ("successive discounts", "B1/Percentages/Discounts"),
-    ("percent change", "B1/Percentages/Percentage increase and decrease"), ("principal", "B1/Percentages/Simple interest"),
-])
+@pytest.mark.parametrize(
+    "query, first_key",
+    [
+        ("percent", None),
+        ("simple interest", "B1/Percentages/Simple interest"),
+        ("I = Prt", "B1/Percentages/Simple interest"),
+        ("prt", "B1/Percentages/Simple interest"),
+        ("VAT", "B1/Percentages/Discounts"),
+        ("successive discounts", "B1/Percentages/Discounts"),
+        ("percent change", "B1/Percentages/Percentage increase and decrease"),
+        ("principal", "B1/Percentages/Simple interest"),
+    ],
+)
 def test_search_finds_by_name_alias_formula_and_keyword(db, query, first_key):
     hits = lessons.search(db, query)
     assert hits and all(h["has_lesson"] for h in hits[:1])
@@ -152,6 +192,6 @@ def test_search_lists_concepts_without_lessons_after_lessons(db):
 def test_search_edge_cases(db, client, engine):
     assert lessons.search(db, "") == [] and lessons.search(db, "   !!! ") == []
     assert lessons.search(db, "zzzzqqq") == []
-    assert lessons.search(db, "percent AND nonsenseword") == []          # all words must match
+    assert lessons.search(db, "percent AND nonsenseword") == []  # all words must match
     assert len(lessons.search(db, "a", limit=3)) <= 3
     assert client.get("/api/lessons/search", params={"q": "x" * 500}).status_code == 200

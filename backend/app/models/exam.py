@@ -20,7 +20,8 @@ class ExamSession(Base):
     score: Mapped[int | None] = mapped_column(Integer)
     total: Mapped[int] = mapped_column(Integer, default=0)
     questions: Mapped[list["SessionQuestion"]] = relationship(
-        order_by="SessionQuestion.position", cascade="all, delete-orphan")
+        order_by="SessionQuestion.position", cascade="all, delete-orphan"
+    )
 
 
 class SessionQuestion(Base):
@@ -41,7 +42,8 @@ class UserAnswer(Base):
     __tablename__ = "user_answers"
     id: Mapped[int] = mapped_column(primary_key=True)
     session_question_id: Mapped[int] = mapped_column(
-        ForeignKey("session_questions.id", ondelete="CASCADE"), unique=True)
+        ForeignKey("session_questions.id", ondelete="CASCADE"), unique=True
+    )
     chosen_position: Mapped[int | None] = mapped_column(Integer)
     is_correct: Mapped[bool | None] = mapped_column(Boolean)
     answered_at: Mapped[datetime] = mapped_column(DateTime)

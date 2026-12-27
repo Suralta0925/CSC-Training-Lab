@@ -1,4 +1,5 @@
 """Numerical generators: validity, variety, determinism, and independent recomputation of answers."""
+
 import json
 import math
 import random
@@ -7,12 +8,12 @@ from fractions import Fraction
 from pathlib import Path
 
 import pytest
-
-from app.generators.numerical import FAMILIES as _ALL, register_all
-
-FAMILIES = {k: v for k, v in _ALL.items() if k.startswith("B")}   # the table is shared with other subjects
+from app.generators.numerical import FAMILIES as _ALL
+from app.generators.numerical import register_all
 from app.generators.numerical.helpers import FamilyGenerator
 from app.validators.question import validate
+
+FAMILIES = {k: v for k, v in _ALL.items() if k.startswith("B")}  # the table is shared with other subjects
 
 SEED = Path(__file__).resolve().parents[1] / "app" / "resources" / "seed" / "syllabus.json"
 B_LEAVES = [leaf["key"] for s in json.loads(SEED.read_text()) if s["code"] == "B" for leaf in s["leaves"]]
@@ -80,7 +81,7 @@ def test_order_of_operations_matches_python_evaluation():
     for q in run("B1/Fundamental operations/Order of operations (PEMDAS)", 3, 300):
         expr = q.stem.removesuffix(" = ?").replace("×", "*").replace("−", "-")
         expr = expr.replace("÷", "/")
-        val = Fraction(eval(re.sub(r"(\d+)", r"Fraction(\1)", expr)))   # exact left-to-right precedence
+        val = Fraction(eval(re.sub(r"(\d+)", r"Fraction(\1)", expr)))  # exact left-to-right precedence
         assert str(val) == correct(q) or val == Fraction(correct(q)), (q.stem, correct(q), val)
         checked += 1
     assert checked == 300
@@ -129,16 +130,21 @@ def test_geometric_and_fibonacci_next_term():
         m = re.match(r"What comes next\? ([^?]+), \?", q.stem)
         if m:
             seq = [int(x.replace(",", "")) for x in m[1].split(", ")]
-            assert int(correct(q).replace(",", "")) == seq[-1] * (seq[1] // seq[0]); kinds.add("next")
+            assert int(correct(q).replace(",", "")) == seq[-1] * (seq[1] // seq[0])
+            kinds.add("next")
             continue
         m = re.match(r"What is the common ratio of ([^?]+)\?", q.stem)
         if m:
             seq = [int(x.replace(",", "")) for x in m[1].split(", ")]
-            assert int(correct(q)) * seq[0] == seq[1] and seq[2] == seq[1] * int(correct(q)); kinds.add("ratio")
+            assert int(correct(q)) * seq[0] == seq[1] and seq[2] == seq[1] * int(correct(q))
+            kinds.add("ratio")
             continue
-        m = re.match(r"A geometric sequence starts at (\d+) with common ratio (\d+)\. What is term number (\d+)\?", q.stem)
+        m = re.match(
+            r"A geometric sequence starts at (\d+) with common ratio (\d+)\. What is term number (\d+)\?", q.stem
+        )
         assert m, q.stem
-        assert int(correct(q).replace(",", "")) == int(m[1]) * int(m[2]) ** (int(m[3]) - 1); kinds.add("nth")
+        assert int(correct(q).replace(",", "")) == int(m[1]) * int(m[2]) ** (int(m[3]) - 1)
+        kinds.add("nth")
     assert kinds == {"next", "ratio", "nth"}
     for q in run("B2/Fibonacci-type sequences", 2, 100):
         m = re.match(r"Each term is the sum of the two before it: ([^?]+), \?", q.stem)
@@ -163,17 +169,27 @@ def test_algebra_equation_has_integer_solution():
 
 
 def test_exam_service_uses_generator_for_numerical_topics(client):
-    r = client.post("/api/sessions", json={"mode": "topic", "leaf_keys": ["B1/Fractions/Addition and subtraction of fractions"], "count": 30, "seed": 1}).json()
+    r = client.post(
+        "/api/sessions",
+        json={
+            "mode": "topic",
+            "leaf_keys": ["B1/Fractions/Addition and subtraction of fractions"],
+            "count": 30,
+            "seed": 1,
+        },
+    ).json()
     assert r["total"] == 30
     stems = {q["stem"] for q in r["questions"]}
-    assert len(stems) >= 20          # generated, so far more variety than the handful of curated items
+    assert len(stems) >= 20  # generated, so far more variety than the handful of curated items
 
 
 def test_numerical_registration_idempotent():
-    register_all(); register_all()
+    register_all()
+    register_all()
 
 
 # ---- recomputation checks for the rewritten generators -------------------------------------------
+
 
 def _ints(text):
     return [int(x) for x in re.findall(r"\d+", text.replace(",", ""))]
@@ -186,26 +202,33 @@ def test_exponent_questions_recomputed():
             a = correct(q)
             m = re.fullmatch(r"(\d+)\^(\d+) = \?", q.stem)
             if m:
-                assert int(a.replace(",", "")) == int(m[1]) ** int(m[2]); seen.add("value")
+                assert int(a.replace(",", "")) == int(m[1]) ** int(m[2])
+                seen.add("value")
             m = re.fullmatch(r"(\d+)\^(\d+) × \1\^(\d+) = \1\^\?", q.stem)
             if m:
-                assert int(a) == int(m[2]) + int(m[3]); seen.add("product")
+                assert int(a) == int(m[2]) + int(m[3])
+                seen.add("product")
             m = re.fullmatch(r"(\d+)\^(\d+) ÷ \1\^(\d+) = \1\^\?", q.stem)
             if m:
-                assert int(a) == int(m[2]) - int(m[3]); seen.add("quotient")
+                assert int(a) == int(m[2]) - int(m[3])
+                seen.add("quotient")
             m = re.fullmatch(r"\((\d+)\^(\d+)\)\^(\d+) = \1\^\?", q.stem)
             if m:
-                assert int(a) == int(m[2]) * int(m[3]); seen.add("power")
+                assert int(a) == int(m[2]) * int(m[3])
+                seen.add("power")
             m = re.fullmatch(r"(\d+)\^0 = \?", q.stem)
             if m:
-                assert a == "1"; seen.add("zero")
+                assert a == "1"
+                seen.add("zero")
             m = re.fullmatch(r"Evaluate \((\d+)\^(\d+)\)\^(\d+) ÷ \1\^(\d+)\.", q.stem)
             if m:
                 b, x, y, z = map(int, m.groups())
-                assert int(a.replace(",", "")) == b ** (x * y - z); seen.add("combined")
+                assert int(a.replace(",", "")) == b ** (x * y - z)
+                seen.add("combined")
             m = re.fullmatch(r"(\d+)\^−(\d+) = \?", q.stem)
             if m:
-                assert Fraction(1, int(m[1]) ** int(m[2])) == Fraction(a) if "/" in a or a.isdigit() else True; seen.add("negative")
+                assert Fraction(1, int(m[1]) ** int(m[2])) == Fraction(a) if "/" in a or a.isdigit() else True
+                seen.add("negative")
     assert {"value", "product", "quotient", "power", "zero", "combined", "negative"} <= seen
 
 
@@ -229,7 +252,11 @@ def test_square_root_questions_recomputed():
 
 
 def test_proportion_questions_have_one_consistent_answer():
-    for leaf in ("B1/Ratio and proportion/Direct proportion", "B1/Ratio and proportion/Inverse proportion", "B1/Ratio and proportion/Unit rates"):
+    for leaf in (
+        "B1/Ratio and proportion/Direct proportion",
+        "B1/Ratio and proportion/Inverse proportion",
+        "B1/Ratio and proportion/Unit rates",
+    ):
         for d in (1, 2, 3):
             for q in run(leaf, d, 200):
                 opts = [o.replace(",", "").replace("₱", "") for o in q.options]
@@ -247,7 +274,6 @@ def test_fraction_decimal_conversions_recomputed():
             m = re.search(r"(\d*\.\d+)", q.stem)
             a = correct(q)
             if m and "/" in a and "Which" not in q.stem:
-                whole = a.split(" ")
                 frac = Fraction(a) if " " not in a else None
                 if frac is not None:
                     assert frac == Fraction(m[1]), q.stem
@@ -260,8 +286,14 @@ def _seq_from(stem):
 
 def test_combined_operations_rule_recomputed():
     for d in (1, 2, 3):
-        for q in run("B2/Number sequences/Combined operations", d, 300) if False else run([k for k in FAMILIES if k.endswith("Combined operations")][0], d, 300):
-            m = re.search(r"previous term × (\d+) ([+−]) (\d+)\. What is term number (\d+) if the first is (\d+)", q.stem)
+        for q in (
+            run("B2/Number sequences/Combined operations", d, 300)
+            if False
+            else run([k for k in FAMILIES if k.endswith("Combined operations")][0], d, 300)
+        ):
+            m = re.search(
+                r"previous term × (\d+) ([+−]) (\d+)\. What is term number (\d+) if the first is (\d+)", q.stem
+            )
             if m:
                 mul, op, c, n, t = int(m[1]), m[2], int(m[3]), int(m[4]), int(m[5])
                 for _ in range(n - 1):
@@ -299,8 +331,11 @@ def test_square_cube_patterns_recomputed():
                 for e in (2, 3):
                     for c in range(-9, 10):
                         roots = [round((x - c) ** (1 / e)) if x - c > 0 else None for x in xs]
-                        if None in roots or any(rt ** e + c != x for rt, x in zip(roots, xs)):
+                        if None in roots or any(rt**e + c != x for rt, x in zip(roots, xs, strict=False)):
                             continue
-                        if all(roots[i + 1] - roots[i] == 1 for i in range(len(roots) - 1)) and ans == (roots[-1] + 1) ** e + c:
+                        if (
+                            all(roots[i + 1] - roots[i] == 1 for i in range(len(roots) - 1))
+                            and ans == (roots[-1] + 1) ** e + c
+                        ):
                             ok = True
                 assert ok, (q.stem, ans)

@@ -1,4 +1,5 @@
 """Backup and restore using SQLite's online backup API (safe while the database is open)."""
+
 import sqlite3
 from datetime import datetime
 from pathlib import Path
@@ -13,13 +14,16 @@ def create_backup(db_file: Path | None = None, label: str = "manual") -> Path:
     dest = config.backups_dir() / f"csc_{datetime.now():%Y%m%d_%H%M%S_%f}_{label}.db"
     with sqlite3.connect(src) as a, sqlite3.connect(dest) as b:
         a.backup(b)
-    b.close(); a.close()
+    b.close()
+    a.close()
     return dest
 
 
 def list_backups() -> list[dict]:
-    return [{"name": p.name, "bytes": p.stat().st_size, "modified": datetime.fromtimestamp(p.stat().st_mtime).isoformat()}
-            for p in sorted(config.backups_dir().glob("*.db"), reverse=True)]
+    return [
+        {"name": p.name, "bytes": p.stat().st_size, "modified": datetime.fromtimestamp(p.stat().st_mtime).isoformat()}
+        for p in sorted(config.backups_dir().glob("*.db"), reverse=True)
+    ]
 
 
 def verify(path: Path) -> None:
@@ -32,7 +36,7 @@ def verify(path: Path) -> None:
         raise ValueError(f"Not a valid SQLite database: {e}") from e
     if ok != "ok":
         raise ValueError("Backup failed the integrity check")
-    if not REQUIRED_TABLES <= tables:
+    if not tables >= REQUIRED_TABLES:
         raise ValueError("File is not a CSC Training Lab backup (missing tables)")
 
 
@@ -48,5 +52,6 @@ def restore_backup(name: str, db_file: Path | None = None) -> Path:
     safety = create_backup(target, "before_restore") if target.exists() else None
     with sqlite3.connect(src) as a, sqlite3.connect(target) as b:
         a.backup(b)
-    a.close(); b.close()
+    a.close()
+    b.close()
     return safety or src

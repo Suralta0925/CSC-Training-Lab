@@ -5,6 +5,8 @@ import random
 from app.generators.base import GenerationError, QuestionDraft
 from app.generators.numerical.helpers import fam, mk
 
+from . import inference as _inf
+
 P, C, E, V = "C2/Propositions", "C2/Logical connectives", "C2/Truth tables", "C2/Logical equivalences"
 AV = "C2/Argument validity"
 ROWS = [(True, True), (True, False), (False, True), (False, False)]
@@ -96,12 +98,34 @@ KINDS = [("conjunction", "and", lambda x, y: f"{x} and {y.lower()}"), ("disjunct
          ("conditional", "if…then", lambda x, y: f"If {x.lower()}, then {y.lower()}"), ("biconditional", "if and only if", lambda x, y: f"{x} if and only if {y.lower()}")]
 
 
-@fam(P, "Compound propositions", concept="Compound proposition", tip="Look for the connective word: and, or, if…then, if and only if, not.")
+ATOM_SENTENCES = [a[0] for a in _inf.ATOMS]
+CONNECTIVE_FORMS = {
+    # kind: wording per difficulty tier (1 = plain, 2 = common alternatives, 3 = disguised)
+    "conjunction": [lambda x, y: f"{cap(x)} and {y}.", lambda x, y: f"Both {x} and {y}.", lambda x, y: f"{cap(x)}, but {y}."],
+    "disjunction": [lambda x, y: f"{cap(x)} or {y}.", lambda x, y: f"Either {x} or {y}.", lambda x, y: f"At least one of these is true: {x}; {y}."],
+    "conditional": [lambda x, y: f"If {x}, then {y}.", lambda x, y: f"{cap(x)} only if {y}.", lambda x, y: f"{cap(y)} provided that {x}."],
+    "biconditional": [lambda x, y: f"{cap(x)} if and only if {y}.", lambda x, y: f"{cap(x)} exactly when {y}.", lambda x, y: f"{cap(x)} precisely when {y}."],
+    "negation": [None, lambda x, y: f"It is not true that {x}.", lambda x, y: f"It is false that {x}."],
+}
+
+
+def lower_first(s):
+    return s[0].lower() + s[1:]
+
+
+@fam(P, "Compound propositions", concept="Compound proposition", tip="Look for the connective: and, or, if…then, if and only if, not. Words like but, only if, provided that and exactly when are connectives in disguise.")
 def p_compound(r, d, leaf):
-    kind, _, build = r.choice(KINDS)
-    x, y = r.choice(SIMPLE)
-    others = [k for k, _, _ in KINDS if k != kind][:3]
-    return mk(leaf, d, f"“{build(x, y)}.” What kind of compound proposition is this?", kind, [(o, "The connective in the sentence does not match this type.") for o in others],
+    kinds = ["conjunction", "disjunction", "conditional", "biconditional"] + (["negation"] if d >= 2 else [])
+    kind = r.choice(kinds)
+    x, y = (lower_first(t) for t in (r.choice(SIMPLE) if r.random() < 0.3 else tuple(r.sample(ATOM_SENTENCES, 2))))
+    if d == 1:
+        x, y = (lower_first(t) for t in r.choice(SIMPLE))
+    tier = {1: 0, 2: r.choice([0, 1]), 3: r.choice([1, 2])}[d]
+    if kind == "negation":
+        tier = max(tier, 1)
+    text = CONNECTIVE_FORMS[kind][tier](x, y)
+    others = r.sample([k for k in kinds if k != kind], 3)
+    return mk(leaf, d, f"“{text}” What kind of compound proposition is this?", kind, [(o, "The connective in the sentence does not match this type.") for o in others],
               f"The connective makes it a {kind}.", show=str)
 
 
@@ -258,18 +282,43 @@ PHRASES += [(p, q, np_, nq) for p, q, np_, nq in [
     ("the light is red", "the cars stop", "the light is not red", "the cars do not stop"), ("the battery is empty", "the phone turns off", "the battery is not empty", "the phone does not turn off")]]
 
 
+def cap(s):
+    return s[0].upper() + s[1:]
+
+
+ARBITRARY = [(pp, qp, pn, qn) for i, (pp, pn) in enumerate(_inf.ATOMS) for j, (qp, qn) in enumerate(_inf.ATOMS) if i != j]
+
+
+def phrase_pool(r, d, curated):
+    """Sensible phrases first; at higher difficulty more arbitrary but logically identical pairs."""
+    if d == 1:
+        return curated
+    return curated if r.random() < (0.5 if d == 2 else 0.3) else ARBITRARY
+
+
+STYLES = {
+    "std": lambda p, q: f"If {p}, then {q}.",
+    "if": lambda p, q: f"{cap(q)} if {p}.",
+    "only if": lambda p, q: f"{cap(p)} only if {q}.",
+    "whenever": lambda p, q: f"Whenever {p}, {q}.",
+}
+STYLE_NOTE = {"std": "", "if": " “Q if P” means: if P, then Q.", "only if": " “P only if Q” means: if P, then Q.", "whenever": " “Whenever P, Q” means: if P, then Q."}
+
+
 def forms(ph):
     p, q, np_, nq = ph
-    cap = lambda s: s[0].upper() + s[1:]
     return {"original": f"If {p}, then {q}.", "converse": f"If {q}, then {p}.", "inverse": f"If {np_}, then {nq}.", "contrapositive": f"If {nq}, then {np_}."}
 
 
 def conditional_q(r, d, leaf, target):
-    ph = r.choice(PHRASES)
+    ph = r.choice(phrase_pool(r, d, PHRASES))
     f = forms(ph)
-    return mk(leaf, d, f"What is the {target} of the statement “{f['original'][:-1]}”?", f[target],
+    style = "std" if d == 1 else r.choice(list(STYLES) if d == 3 else ["std", "if", "only if"])
+    shown = STYLES[style](ph[0], ph[1])[:-1]
+    stem = r.choice([f"What is the {target} of the statement “{shown}”?", f"Which of these is the {target} of “{shown}”?"]) if d > 1 else f"What is the {target} of the statement “{shown}”?"
+    return mk(leaf, d, stem, f[target],
               [(f[k], "This is the original statement itself." if k == "original" else f"This is the {k} of the statement.") for k in ("original", "converse", "inverse", "contrapositive") if k != target],
-              f"Original: If P, then Q. Converse: If Q, then P. Inverse: If not P, then not Q. Contrapositive: If not Q, then not P. The {target} is: {f[target]}", show=str)
+              f"Original: If P, then Q. Converse: If Q, then P. Inverse: If not P, then not Q. Contrapositive: If not Q, then not P.{STYLE_NOTE[style]} The {target} is: {f[target]}", show=str)
 
 
 @fam(V, "Contrapositive", concept="Contrapositive", tip="Contrapositive: swap the parts AND negate both. It always has the same truth value as the original.")
@@ -331,22 +380,48 @@ def arg(form, pair):
     }[form]
 
 
+QUESTIONS = ["Which conclusion follows necessarily?", "What can be validly concluded?", "Which statement must be true?"]
+
+
+def mp_mt(r, d, leaf, form):
+    pair = r.choice(phrase_pool(r, d, CPAIRS))
+    p, q, np_, nq = pair
+    style = "std" if d == 1 else r.choice(list(STYLES))
+    cond = STYLES[style](p, q)
+    fact, concl, _ = arg(form, pair)
+    fact = fact[1]
+    premises = [cond, fact]
+    extra = None
+    if d == 3:
+        pos, neg = r.choice([a for a in _inf.ATOMS if not ({a[0], a[1]} & {p, q, np_, nq})])
+        extra = cap(r.choice([pos, neg])) + "."
+        premises.append(extra)
+    if d >= 2:
+        r.shuffle(premises)
+    abstract = {"modus ponens": ([lambda a, b: (not a) or b, lambda a, b: a], lambda a, b: b), "modus tollens": ([lambda a, b: (not a) or b, lambda a, b: not b], lambda a, b: not a)}[form]
+    if not valid(*abstract):
+        raise GenerationError("form table mismatch")
+    if form == "modus ponens":
+        wrongs = [(cap(nq) + ".", "That contradicts the conclusion that must follow."), (cap(np_) + ".", "The second premise says the opposite.")]
+        name, why = "modus ponens", "From “if p then q” and p, conclude q (modus ponens)."
+    else:
+        wrongs = [(cap(p) + ".", "That affirms the antecedent, which the premises do not support."), (cap(q) + ".", "The second premise says q is false.")]
+        name, why = "modus tollens", "From “if p then q” and not q, conclude not p (modus tollens)."
+    if extra:
+        wrongs[1] = (extra if extra not in (concl,) else wrongs[1][0], "This is a separate fact; it is not a consequence of the other statements.")
+    wrongs.append(("No conclusion follows.", f"{cap(name)} always allows the conclusion."))
+    stem = f"Premises: {' '.join(premises)} " + (QUESTIONS[0] if d == 1 else r.choice(QUESTIONS))
+    return mk(leaf, d, stem, concl, wrongs, why + (STYLE_NOTE[style] and " " + STYLE_NOTE[style].strip()), show=str)
+
+
 @fam(AV, "Modus ponens", concept="Modus ponens", tip="If p then q; p is true; therefore q.")
 def a_mp(r, d, leaf):
-    pair = r.choice(CPAIRS); p, q, np_, nq = pair
-    prem, concl, _ = arg("modus ponens", pair)
-    return mk(leaf, d, f"Premises: {' '.join(prem)} Which conclusion follows necessarily?", concl,
-              [(cap(nq) + ".", "That contradicts the conclusion that must follow."), (cap(np_) + ".", "The second premise says the opposite."), ("No conclusion follows.", "Modus ponens always allows the conclusion.")],
-              "From “if p then q” and p, conclude q (modus ponens).", show=str)
+    return mp_mt(r, d, leaf, "modus ponens")
 
 
 @fam(AV, "Modus tollens", concept="Modus tollens", tip="If p then q; q is false; therefore p is false.")
 def a_mt(r, d, leaf):
-    pair = r.choice(CPAIRS); p, q, np_, nq = pair
-    prem, concl, _ = arg("modus tollens", pair)
-    return mk(leaf, d, f"Premises: {' '.join(prem)} Which conclusion follows necessarily?", concl,
-              [(cap(p) + ".", "That affirms the antecedent, which the premises do not support."), (cap(q) + ".", "The second premise says q is false."), ("No conclusion follows.", "Modus tollens always allows the conclusion.")],
-              "From “if p then q” and not q, conclude not p (modus tollens).", show=str)
+    return mp_mt(r, d, leaf, "modus tollens")
 
 
 LABEL = {"modus ponens": "Valid (modus ponens)", "modus tollens": "Valid (modus tollens)", "affirming the consequent": "Invalid (affirming the consequent)", "denying the antecedent": "Invalid (denying the antecedent)"}
@@ -388,12 +463,18 @@ TRIPLES = [("mangoes", "fruits", "plants"), ("clerks", "employees", "workers"), 
 
 @fam(AV, "Syllogisms", concept="Categorical syllogism", tip="Chain the categories: All S are M and all M are P, so all S are P. Check each conclusion against the premises only.")
 def a_syl(r, d, leaf):
+    if d == 3:
+        return _syl_engine(r, d, leaf)
     s, m, p = r.choice(TRIPLES)
-    form = r.choice(["Barbara", "Celarent"])
+    form = r.choice(["Barbara", "Celarent"] if d == 1 else ["Barbara", "Darii"])
     if form == "Barbara":
         prem = f"All {s} are {m}. All {m} are {p}."
         ans = f"All {s} are {p}."
         wr = [(f"All {p} are {s}.", "This reverses the chain; the premises do not say all of the larger group belong to the smaller."), (f"All {m} are {s}.", "This reverses the first premise."), (f"No {s} are {p}.", "This contradicts the premises.")]
+    elif form == "Darii":
+        prem = f"All {m} are {p}. Some {s} are {m}."
+        ans = f"Some {s} are {p}."
+        wr = [(f"All {s} are {p}.", "Only some of the first group are linked to the middle group, so “all” is too strong."), (f"No {s} are {p}.", "This contradicts the premises."), (f"Some {s} are not {p}.", "This contradicts the premises.")]
     else:
         prem = f"No {m} are {p}. All {s} are {m}."
         ans = f"No {s} are {p}."
@@ -401,6 +482,30 @@ def a_syl(r, d, leaf):
     if r.random() < 0.5 and form == "Barbara":
         wr[0] = (f"Some {p} are not {s}.", "That may be true in real life, but it is not forced by these premises.")
     return mk(leaf, d, f"Premises: {prem} Which conclusion follows necessarily?", ans, wr, f"{form}: the premises chain the categories, so only “{ans}” is guaranteed.", show=str)
+
+
+def _syl_engine(r, d, leaf):
+    """Difficulty 3: any pair of premises over unrelated groups; the answer may be that nothing follows."""
+    S, M, P = r.sample(_inf.SYL_TERMS, 3)
+    names = [S, M, P]
+    for _ in range(200):
+        f1, f2 = r.choice(_inf.FORMS), r.choice(_inf.FORMS)
+        fig = r.choice([1, 2, 3, 4])
+        p1 = (f1, 1, 2) if fig in (1, 3) else (f1, 2, 1)
+        p2 = (f2, 0, 1) if fig in (1, 2) else (f2, 1, 0)
+        valid_forms = [f for f in _inf.FORMS if _inf.entailed([p1, p2], f, 0, 2)]
+        if len(valid_forms) <= 1:
+            break
+    else:
+        raise GenerationError("no premises")
+    texts = {f: _inf.stmt_text(f, S, P) for f in _inf.FORMS}
+    prem = " ".join(_inf.stmt_text(f, names[x], names[y]) for f, x, y in (p1, p2))
+    if valid_forms:
+        f = valid_forms[0]
+        wr = [(texts[g], "This is not true in every case that fits the premises.") for g in r.sample([g for g in _inf.FORMS if g != f], 2)] + [(_inf.NONE_OPT, "A conclusion does follow.")]
+        return mk(leaf, d, f"Premises: {prem} Which conclusion follows necessarily?", texts[f], wr, "It is true in every case the premises allow.", show=str)
+    wr = [(texts[g], "The premises allow a case where this is false.") for g in r.sample(_inf.FORMS, 3)]
+    return mk(leaf, d, f"Premises: {prem} Which conclusion follows necessarily?", _inf.NONE_OPT, wr, "Each statement about the first and last group can fail in some case the premises allow.", show=str)
 
 
 FALLACIES = {

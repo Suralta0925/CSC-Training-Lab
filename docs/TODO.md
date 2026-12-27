@@ -14,6 +14,7 @@ None open. (T1 per-leaf statistics and T2 overlapping leaves are done: see CHANG
 ## Medium
 - **T5. Thin question spaces (F4).** 27 generated leaves with under 40 distinct questions: A6 passages (9 English, 4 Filipino), A3 punctuation, dangling and misplaced modifiers, A4 subject and predicate, A5 compare and contrast, C2 forms, B2 geometric patterns. Verify: the inventory shows at least 40.
 - **T6. C1 word analogies (12 leaves): done 2026-12-26** (`generators/analytical/analogies.py`, tables in `analogy_data.py`, tested in `test_analogies.py`). Open: a second person should read the word tables for ambiguous pairs.
+- **T6d. C2 variety fixes: done 2026-12-26** (`logic.py`, `test_logic_variety.py`).
 - **T6c. C4 critical reasoning (8 leaves): done 2026-12-26** (`generators/analytical/reasoning.py`, bank in `reasoning_data.py`, `test_reasoning.py`). Open: a second person should read the 18 arguments; adding more arguments raises variety (about 250 to 430 distinct questions per leaf now).
 - **T6b. C5 inference (9 leaves): done 2026-12-26** (`generators/analytical/inference.py`, tested in `test_inference.py`).
 - **T7. C3 figure problems (10 leaves): done 2026-12-26** (`generators/analytical/figures.py`, tested against the renderer's geometry). Left: a browser look at the figure questions, and a wider set of shapes that show rotation (only the flag, triangle and pentagon do).

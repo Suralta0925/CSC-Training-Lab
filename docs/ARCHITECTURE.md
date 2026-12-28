@@ -42,7 +42,7 @@ flowchart LR
 `services/content_pack.py`: `validate(pack, db)` lists every problem (schema, duplicates, keys owned by another examination, unknown or cyclic prerequisites, mock layout that does not add up); `install` adds or updates structure by stable key and never touches student data. `services/seed` installs the CSC pack. Questions load separately.
 
 ### Concept lessons (Phase 1, partial)
-`resources/lessons/*.json` hold lessons keyed by leaf key (one lesson may serve several leaves). `services/lessons` loads them, resolves prerequisite and related names, and ranks search results; `components/Lesson.tsx` is the panel, with no rules in it. Each lesson has `status`: `authored` (written here, arithmetic verified by tests) or `reviewed` (a person checked it). Coverage today: 24 of 473 leaves.
+`resources/lessons/*.json` hold lessons keyed by leaf key (one lesson may serve several leaves). `services/lessons` loads them, resolves prerequisite and related names, and ranks search results; `components/Lesson.tsx` is the panel, with no rules in it. Each lesson has `status`: `authored` (written here, arithmetic verified by tests) or `reviewed` (a person checked it). Coverage today: 30 of 473 leaves.
 
 ### Scoping rule (added after the 2026-12-27 review)
 Only `repositories/exam.categories()` and `subjects()` are scoped to the current examination (the first active one). Anything that reads student rows by category id (progress, mistakes, mistake-review sessions) must first filter to those categories; two such places did not and crashed once a second examination became current (fixed, `test_switching_the_current_examination_keeps_other_endpoints_working`). Session history, the export and the streak are deliberately across all examinations.

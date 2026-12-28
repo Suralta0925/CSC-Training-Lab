@@ -2,6 +2,9 @@
 
 Reconstructed from `git log` and the documents in `docs/`. Dates are commit dates. Types: **feature**, **fix**, **data**, **architecture**, **docs**.
 
+## 2026-12-29
+- **content** Twelve Verbal grammar lessons (`resources/lessons/a_grammar.json`): subject-verb agreement, tense, pronouns, prepositions, articles, parallel structure, modifiers, negatives and redundancy, fragments and run-ons, conjunctions and transitions, punctuation and capitalization, word forms. They cover 25 A2, A3 and A4 leaves. Language items cannot be recomputed, so each carries `options`, `correct` and a `why_not` reason for every wrong option; the tests check that these are consistent, not that the grammar is right. 110 of 473 categories now have a lesson.
+
 ## 2026-12-28
 - **content** Fifteen Numerical lessons for B3 word problems (`resources/lessons/b3_word_problems.json`): age, distance/speed/time, meeting and catching up, work rates, combined work, buying/selling and profit, budget allocation, ratio distribution, mixtures, averages, unit conversion, words to equations, consecutive integers, number relationships, inequalities. Every example and exercise is recomputed by the tests. All 85 Numerical categories now have a lesson; seed version 10.
 - **content** Five Numerical lessons for B2 Sequences and patterns (`resources/lessons/b2_sequences.json`): arithmetic (increasing and decreasing), geometric (multiplication and division), difference and second-difference patterns, alternating and combined-operation sequences, square, cube and Fibonacci-type patterns with missing-number problems. All 12 categories covered; 61 of 473 categories now have a lesson. Seed version 9.

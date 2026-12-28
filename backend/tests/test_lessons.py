@@ -117,6 +117,14 @@ def test_every_worked_example_and_exercise_is_recomputed(lesson):
             assert calc(item["expect"]) in numbers_in(item["answer"]), (
                 f"{item['problem']}: answer {item['answer']!r} lacks {item['expect']}"
             )
+        if "options" in item:
+            # language items cannot be recomputed; keep the data self-consistent and make every distractor explained
+            n += 1
+            opts, ok, why = item["options"], item["correct"], item["why_not"]
+            assert len(opts) >= 3 and len(set(opts)) == len(opts), f"{item['problem']}: options must be distinct"
+            assert 0 <= ok < len(opts) and item["answer"].startswith(opts[ok]), f"{item['problem']}: answer != option"
+            assert len(why) == len(opts) and why[ok] is None, f"{item['problem']}: why_not misaligned"
+            assert all(w and len(w) > 12 for i, w in enumerate(why) if i != ok), f"{item['problem']}: explain each wrong option"
         if "round" in item:
             n += 1
             value, places, expect = item["round"]
@@ -130,7 +138,10 @@ def test_examples_state_numbers_the_steps_use():
     """Each worked example has at least two steps with an intermediate calculation (contains an operator, comparison or rounding sign)."""
     for lesson in ALL:
         for e in lesson["examples"]:
-            assert any(c in "".join(e["steps"]) for c in "=×÷+−<>≈"), e["problem"]
+            if "options" in e:  # language examples reason in words: they need at least two steps
+                assert len(e["steps"]) >= 2, e["problem"]
+            else:
+                assert any(c in "".join(e["steps"]) for c in "=×÷+−<>≈"), e["problem"]
 
 
 def test_lookup_by_any_covered_leaf():

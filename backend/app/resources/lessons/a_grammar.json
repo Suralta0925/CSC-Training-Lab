@@ -1,0 +1,2291 @@
+[
+ {
+  "id": "a-subject-verb-agreement",
+  "title": "Subject-verb agreement",
+  "leaves": [
+   "A2/Subject-verb agreement",
+   "A3/Subject-verb agreement errors"
+  ],
+  "aliases": [
+   "verb agrees with subject",
+   "singular and plural verbs",
+   "is or are",
+   "has or have",
+   "each and every"
+  ],
+  "keywords": [
+   "subject",
+   "verb",
+   "singular",
+   "plural",
+   "agreement",
+   "neither",
+   "either",
+   "collective noun"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A2/Verb tense consistency"
+  ],
+  "overview": "A verb must match its subject in number: a singular subject takes a singular verb, and a plural subject takes a plural verb. Test questions hide the real subject behind phrases, or use tricky subjects such as 'each' or 'the team'.",
+  "definition": "In the present tense, a singular subject (he, she, it, the teacher) takes a verb ending in -s (writes, is, has); a plural subject (they, the teachers) takes the base verb (write, are, have). Past 'was' goes with singular, 'were' with plural (and with 'you').",
+  "when": "Use it when a sentence-completion item asks for the right verb, or when you must find the error in a sentence.",
+  "principles": [
+   "Find the true subject; ignore phrases between the subject and the verb ('The box of apples is heavy': the subject is box).",
+   "Each, every, either, neither, one, everyone, somebody, nobody take a singular verb.",
+   "Subjects joined by 'and' are plural ('Ana and Ben are here'), except when they name one thing ('Bread and butter is my breakfast').",
+   "With 'or', 'nor', 'either … or', 'neither … nor', the verb agrees with the subject nearer to it.",
+   "Collective nouns (team, committee, class, family) take a singular verb when acting as one unit.",
+   "In 'There is/are …' and questions the subject comes after the verb: find it first."
+  ],
+  "formulas": [],
+  "steps": [
+   "Cross out phrases between the subject and the verb.",
+   "Name the subject and decide singular or plural.",
+   "Choose the verb form that matches.",
+   "Reread the whole sentence aloud."
+  ],
+  "examples": [
+   {
+    "problem": "The list of requirements ___ posted on the board.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have been"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'are' is plural, but the subject is the singular 'list'; 'of requirements' is only a phrase.",
+     null,
+     "'were' is plural and past, and does not match the singular subject 'list'.",
+     "'have been' is plural and does not match the singular subject 'list'."
+    ],
+    "steps": [
+     "The subject is 'list', not 'requirements'.",
+     "'List' is singular, so the verb must be singular: is."
+    ],
+    "answer": "is is correct."
+   },
+   {
+    "problem": "Neither the manager nor the employees ___ aware of the change.",
+    "options": [
+     "was",
+     "is",
+     "were",
+     "has been"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'was' is singular, but the nearer subject 'employees' is plural.",
+     "'is' is singular, but the nearer subject 'employees' is plural.",
+     null,
+     "'has been' is singular, but the nearer subject 'employees' is plural."
+    ],
+    "steps": [
+     "With 'neither … nor', the verb agrees with the nearer subject, 'employees'.",
+     "'Employees' is plural and the sentence is past, so: were."
+    ],
+    "answer": "were is correct."
+   },
+   {
+    "problem": "Each of the applicants ___ required to submit a photocopy.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have been"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'are' is plural; 'each' is singular.",
+     "'were' is plural; 'each' is singular.",
+     null,
+     "'have been' is plural; 'each' is singular."
+    ],
+    "steps": [
+     "The subject is 'each', which is singular.",
+     "Singular present verb: is."
+    ],
+    "answer": "is is correct."
+   },
+   {
+    "problem": "There ___ many reasons for the delay.",
+    "options": [
+     "is",
+     "was",
+     "has",
+     "are"
+    ],
+    "correct": 3,
+    "why_not": [
+     "'is' is singular, but the subject 'reasons' comes after the verb and is plural.",
+     "'was' is singular, but the subject 'reasons' is plural.",
+     "'has' is singular and is not the right verb for 'there … reasons'.",
+     null
+    ],
+    "steps": [
+     "In 'There ___ …' sentences the subject follows the verb.",
+     "The subject 'reasons' is plural: are."
+    ],
+    "answer": "are is correct."
+   }
+  ],
+  "alternatives": [
+   "Replace the subject with 'he/she/it' (singular) or 'they' (plural) to hear which verb fits."
+  ],
+  "mistakes": [
+   "Matching the verb to the noun next to it instead of the real subject.",
+   "Treating 'each', 'every' and 'neither' as plural.",
+   "Treating a team or committee acting as one unit as plural.",
+   "Ignoring that the subject comes after the verb in 'There is/are'."
+  ],
+  "exercises": [
+   {
+    "problem": "The quality of these products ___ improved.",
+    "options": [
+     "have",
+     "has",
+     "are",
+     "were"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'have' is plural, but the subject is the singular 'quality'.",
+     null,
+     "'are' is plural and cannot be followed by 'improved' here.",
+     "'were' is plural and does not match the singular subject 'quality'."
+    ],
+    "answer": "has is correct.",
+    "hint": "Ignore 'of these products'."
+   },
+   {
+    "problem": "Everyone in the office ___ attending the seminar.",
+    "options": [
+     "are",
+     "were",
+     "have been",
+     "is"
+    ],
+    "correct": 3,
+    "why_not": [
+     "'are' is plural, but 'everyone' is singular.",
+     "'were' is plural, but 'everyone' is singular.",
+     "'have been' is plural, but 'everyone' is singular.",
+     null
+    ],
+    "answer": "is is correct.",
+    "hint": "'Everyone' is singular."
+   },
+   {
+    "problem": "Either the teachers or the principal ___ going to speak.",
+    "options": [
+     "are",
+     "is",
+     "were",
+     "have been"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'are' is plural, but the nearer subject 'principal' is singular.",
+     null,
+     "'were' is plural, but the nearer subject 'principal' is singular.",
+     "'have been' is plural, but the nearer subject 'principal' is singular."
+    ],
+    "answer": "is is correct.",
+    "hint": "The nearer subject decides."
+   }
+  ]
+ },
+ {
+  "id": "a-verb-tense",
+  "title": "Verb tense consistency",
+  "leaves": [
+   "A2/Verb tense consistency",
+   "A3/Incorrect verb tenses"
+  ],
+  "aliases": [
+   "past present future",
+   "tense shift",
+   "had been",
+   "have been",
+   "if clause"
+  ],
+  "keywords": [
+   "tense",
+   "past",
+   "present",
+   "future",
+   "perfect",
+   "consistent",
+   "shift",
+   "yesterday",
+   "already"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A2/Subject-verb agreement"
+  ],
+  "overview": "A verb tense places an action in time. Within one sentence or passage, keep the same tense unless the time really changes, and match the tense to time words such as yesterday, now or by next week.",
+  "definition": "Simple past (walked), simple present (walks), simple future (will walk), present perfect (has/have walked: past action with a link to now), past perfect (had walked: earlier than another past action), future perfect (will have walked: finished before a future time).",
+  "when": "Use it in sentence completion and error recognition whenever a verb must fit the time of the sentence.",
+  "principles": [
+   "Time words signal the tense: yesterday, last week → past; now, every day → present; tomorrow, next week → future.",
+   "Do not shift tense without a reason: 'She opened the door and sees a stranger' is inconsistent.",
+   "Past perfect is used for the earlier of two past events: 'He had left before I arrived.'",
+   "'Since' and 'for' usually take the present perfect: 'She has lived here since 2015.'",
+   "In 'if' sentences: if + present, will; if + past, would; if + past perfect, would have.",
+   "'Already', 'yet', 'just', 'ever', 'never' often go with the present perfect."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the time words and the other verbs.",
+   "Decide which action happened first.",
+   "Choose the tense that fits and stays consistent.",
+   "Reread for a needless shift."
+  ],
+  "examples": [
+   {
+    "problem": "By the time the employees arrived, the meeting ___ already started.",
+    "options": [
+     "has",
+     "had",
+     "will have",
+     "was"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'has' is present perfect and does not fit a past time ('arrived').",
+     null,
+     "'will have' is future perfect and does not fit a past time.",
+     "'was' cannot be followed by 'started' to show an earlier completed action."
+    ],
+    "steps": [
+     "'Arrived' is past, and the meeting began earlier.",
+     "The earlier past action takes the past perfect: had started."
+    ],
+    "answer": "had is correct."
+   },
+   {
+    "problem": "She ___ in this office since 2018.",
+    "options": [
+     "works",
+     "worked",
+     "has worked",
+     "will work"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'works' is simple present and does not fit 'since 2018'.",
+     "'worked' is simple past and suggests she no longer works there.",
+     null,
+     "'will work' is future and does not fit 'since 2018'."
+    ],
+    "steps": [
+     "'Since 2018' links the past to now.",
+     "Present perfect: has worked."
+    ],
+    "answer": "has worked is correct."
+   },
+   {
+    "problem": "If I ___ enough money, I would travel abroad.",
+    "options": [
+     "have",
+     "had",
+     "will have",
+     "would have"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'have' is present; with 'would' in the result clause the 'if' clause needs the past.",
+     null,
+     "'will have' mixes future with 'would' and is not correct in an 'if' clause.",
+     "'would have' does not belong in the 'if' clause."
+    ],
+    "steps": [
+     "'Would travel' is the result of an unreal present condition.",
+     "The 'if' clause takes the simple past: had."
+    ],
+    "answer": "had is correct."
+   },
+   {
+    "problem": "Yesterday, the clerk ___ the form and then handed it to the supervisor.",
+    "options": [
+     "checks",
+     "has checked",
+     "checked",
+     "will check"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'checks' is present; 'yesterday' needs the past.",
+     "'has checked' is present perfect and does not fit 'yesterday'.",
+     null,
+     "'will check' is future; 'yesterday' needs the past."
+    ],
+    "steps": [
+     "'Yesterday' and 'handed' are past.",
+     "Keep the tense consistent: checked."
+    ],
+    "answer": "checked is correct."
+   }
+  ],
+  "alternatives": [
+   "Draw a timeline: put each action on it, and the earliest takes the 'more past' tense."
+  ],
+  "mistakes": [
+   "Mixing 'yesterday' with the present perfect.",
+   "Shifting tense in the middle of a sentence.",
+   "Forgetting past perfect for the earlier of two past events.",
+   "Using 'will' in the 'if' clause."
+  ],
+  "exercises": [
+   {
+    "problem": "They ___ the report before the deadline last Friday.",
+    "options": [
+     "submit",
+     "have submitted",
+     "submitted",
+     "will submit"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'submit' is present; 'last Friday' needs the past.",
+     "'have submitted' is present perfect and does not fit 'last Friday'.",
+     null,
+     "'will submit' is future; 'last Friday' is past."
+    ],
+    "answer": "submitted is correct.",
+    "hint": "Which time word fixes the tense?"
+   },
+   {
+    "problem": "I ___ him since we were children.",
+    "options": [
+     "know",
+     "knew",
+     "have known",
+     "will know"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'know' is present and does not fit 'since'.",
+     "'knew' is simple past and suggests the knowing has ended.",
+     null,
+     "'will know' is future and does not fit 'since'."
+    ],
+    "answer": "have known is correct.",
+    "hint": "'Since' continues to now."
+   },
+   {
+    "problem": "When the teacher entered, the students ___ already left.",
+    "options": [
+     "have",
+     "has",
+     "had",
+     "were"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'have' is present perfect and does not fit 'entered'.",
+     "'has' is singular present perfect and does not fit 'students' or 'entered'.",
+     null,
+     "'were' does not combine with 'already left' to show the earlier action."
+    ],
+    "answer": "had is correct.",
+    "hint": "Which happened first, leaving or entering?"
+   }
+  ]
+ },
+ {
+  "id": "a-pronouns",
+  "title": "Pronoun agreement and reference",
+  "leaves": [
+   "A2/Pronoun agreement",
+   "A3/Pronoun reference errors"
+  ],
+  "aliases": [
+   "he or she",
+   "their",
+   "who whom",
+   "subject and object pronoun",
+   "unclear antecedent",
+   "who and whose"
+  ],
+  "keywords": [
+   "pronoun",
+   "antecedent",
+   "he",
+   "she",
+   "they",
+   "him",
+   "me",
+   "whom",
+   "myself",
+   "reference"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A2/Subject-verb agreement"
+  ],
+  "overview": "A pronoun replaces a noun (its antecedent) and must match it in number and person, take the correct case (I/me, he/him, who/whom), and point clearly to one noun.",
+  "definition": "Subject pronouns: I, you, he, she, it, we, they, who. Object pronouns: me, you, him, her, it, us, them, whom. Possessives: my, your, his, her, its, our, their, whose. A pronoun agrees with its antecedent in number: 'Each student must bring his or her ID' (or 'their' in modern usage).",
+  "when": "Use it when a sentence needs the right pronoun, or when a pronoun is unclear or wrongly matched.",
+  "principles": [
+   "Singular antecedent → singular pronoun; plural antecedent → plural pronoun.",
+   "Use a subject pronoun as the subject and an object pronoun after a verb or preposition: 'between you and me' (not 'between you and I').",
+   "With 'and', drop the other person to test: 'Maria and (I/me) went' → 'I went' → Maria and I.",
+   "Who is for subjects, whom is for objects: 'To whom did you give it?'",
+   "Its is possessive; it's means 'it is' or 'it has'.",
+   "A pronoun reference must be clear: 'Ana told Beth that she was late' is unclear (who?).",
+   "Reflexive pronouns (myself, himself) are used only when the subject and the object are the same person."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the antecedent.",
+   "Check number and person.",
+   "Decide whether the pronoun is a subject or an object.",
+   "Make sure a reader cannot confuse it with another noun."
+  ],
+  "examples": [
+   {
+    "problem": "Between you and ___, the proposal is not practical.",
+    "options": [
+     "I",
+     "me",
+     "myself",
+     "we"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'I' is a subject pronoun; after 'between' an object pronoun is needed.",
+     null,
+     "'myself' is reflexive and is used only when the subject is also 'I'.",
+     "'we' is a subject pronoun and does not fit after 'between'."
+    ],
+    "steps": [
+     "'Between' is a preposition, so it takes an object pronoun.",
+     "Object form of I: me."
+    ],
+    "answer": "me is correct."
+   },
+   {
+    "problem": "The committee announced ___ decision yesterday.",
+    "options": [
+     "their",
+     "its",
+     "his",
+     "they're"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'their' is plural; here the committee acts as one unit, which takes 'its'.",
+     null,
+     "'his' assumes a male member and does not fit the unit 'committee'.",
+     "'they're' means 'they are' and is not possessive."
+    ],
+    "steps": [
+     "'Committee' is a collective noun acting as one unit.",
+     "Singular possessive: its."
+    ],
+    "answer": "its is correct."
+   },
+   {
+    "problem": "To ___ should the invoice be addressed?",
+    "options": [
+     "who",
+     "whom",
+     "whose",
+     "which"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'who' is a subject pronoun; after 'to' the object form is required.",
+     null,
+     "'whose' shows possession and does not fit after 'to'.",
+     "'which' is not used for a person here."
+    ],
+    "steps": [
+     "'To' is a preposition, so the object form is needed.",
+     "Object form of who: whom."
+    ],
+    "answer": "whom is correct."
+   },
+   {
+    "problem": "Which sentence is clear?",
+    "options": [
+     "Ana told Beth that she had won.",
+     "Ana told Beth, 'You have won.'",
+     "Ana told Beth that she, too, had won, and that she was happy.",
+     "Ana told her that she had won."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'she' could mean Ana or Beth, so the reference is unclear.",
+     null,
+     "The two uses of 'she' could each mean Ana or Beth, so the reference is still unclear.",
+     "'her' and 'she' could refer to either person, so the reference is unclear."
+    ],
+    "steps": [
+     "Reword so that the pronoun cannot refer to two people.",
+     "Direct speech removes the doubt."
+    ],
+    "answer": "Ana told Beth, 'You have won.' is correct."
+   }
+  ],
+  "alternatives": [
+   "To test the case, try the pronoun alone: 'Between you and (I/me)' → 'Between me' (not 'Between I')."
+  ],
+  "mistakes": [
+   "Using 'I' after a preposition ('between you and I').",
+   "Using 'their' for a collective noun treated as one unit.",
+   "Confusing its and it's.",
+   "Leaving the antecedent unclear."
+  ],
+  "exercises": [
+   {
+    "problem": "My sister and ___ went to the market.",
+    "options": [
+     "me",
+     "myself",
+     "I",
+     "us"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'me' is an object pronoun; this one is the subject of 'went'.",
+     "'myself' is reflexive and cannot be a subject on its own.",
+     null,
+     "'us' is an object pronoun and does not fit in the subject."
+    ],
+    "answer": "I is correct.",
+    "hint": "Remove 'My sister and'."
+   },
+   {
+    "problem": "The company changed ___ policy last month.",
+    "options": [
+     "their",
+     "its",
+     "it's",
+     "they're"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'their' is plural, but 'company' is a single unit.",
+     null,
+     "'it's' means 'it is' and is not possessive.",
+     "'they're' means 'they are' and is not possessive."
+    ],
+    "answer": "its is correct.",
+    "hint": "Is the company one unit or many?"
+   },
+   {
+    "problem": "The woman ___ called yesterday is my aunt.",
+    "options": [
+     "whom",
+     "whose",
+     "who",
+     "which"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'whom' is an object form; here the pronoun is the subject of 'called'.",
+     "'whose' shows possession and does not fit.",
+     null,
+     "'which' is not used for a person."
+    ],
+    "answer": "who is correct.",
+    "hint": "Who did the calling?"
+   }
+  ]
+ },
+ {
+  "id": "a-prepositions",
+  "title": "Prepositions",
+  "leaves": [
+   "A2/Prepositions",
+   "A3/Incorrect preposition usage"
+  ],
+  "aliases": [
+   "in on at",
+   "depend on",
+   "different from",
+   "prepositions of time",
+   "fixed prepositions"
+  ],
+  "keywords": [
+   "preposition",
+   "in",
+   "on",
+   "at",
+   "by",
+   "for",
+   "with",
+   "to",
+   "from",
+   "of"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [],
+  "overview": "A preposition links a noun or pronoun to the rest of the sentence and shows time, place or relationship. Many verbs, adjectives and nouns take a fixed preposition that must be memorized.",
+  "definition": "Time: at (clock times: at 8:00), on (days and dates: on Monday), in (months, years, parts of the day: in May, in 2020, in the morning). Place: at (a point), in (inside), on (a surface). Fixed pairs include: depend on, different from, interested in, afraid of, good at, responsible for, consist of, comply with, agree with a person but agree to a plan.",
+  "when": "Use it for sentence completion and when a phrase sounds wrong because of the preposition.",
+  "principles": [
+   "Learn the fixed pairs: the preposition is part of the word.",
+   "At a clock time, on a day or date, in a longer period.",
+   "Between is for two (or clear individuals), among for three or more in a group.",
+   "Since marks a starting point; for marks a length of time.",
+   "Different from (not different than) in formal usage; based on (not based from).",
+   "Do not add or drop a preposition: 'discuss the issue' (not discuss about); 'enter the room' (not enter in the room)."
+  ],
+  "formulas": [],
+  "steps": [
+   "Spot the word before the blank.",
+   "Recall its fixed preposition, or decide time or place.",
+   "Choose and reread."
+  ],
+  "examples": [
+   {
+    "problem": "The meeting will start ___ 9:30 in the morning.",
+    "options": [
+     "on",
+     "in",
+     "at",
+     "by"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'on' is used for days and dates, not clock times.",
+     "'in' is used for longer periods such as months or years, not clock times.",
+     null,
+     "'by' means 'not later than' and changes the meaning."
+    ],
+    "steps": [
+     "'9:30' is a clock time.",
+     "Clock times take 'at'."
+    ],
+    "answer": "at is correct."
+   },
+   {
+    "problem": "The success of the project depends ___ teamwork.",
+    "options": [
+     "of",
+     "in",
+     "on",
+     "to"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'depend' does not take 'of'.",
+     "'depend' does not take 'in'.",
+     null,
+     "'depend' does not take 'to'."
+    ],
+    "steps": [
+     "'Depend' has a fixed preposition.",
+     "Depend on."
+    ],
+    "answer": "on is correct."
+   },
+   {
+    "problem": "Her answer is different ___ mine.",
+    "options": [
+     "than",
+     "from",
+     "with",
+     "of"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'different than' is considered informal; 'different from' is the standard form.",
+     null,
+     "'different with' is not idiomatic.",
+     "'different of' is not idiomatic."
+    ],
+    "steps": [
+     "Use the standard pair.",
+     "Different from."
+    ],
+    "answer": "from is correct."
+   },
+   {
+    "problem": "She has been working here ___ five years.",
+    "options": [
+     "since",
+     "for",
+     "from",
+     "during"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'since' needs a starting point (since 2019), not a length of time.",
+     null,
+     "'from' needs an end point ('from 2019 to 2024') and does not fit here.",
+     "'during' needs a named period or event, not a number of years."
+    ],
+    "steps": [
+     "'Five years' is a length of time.",
+     "For + length of time."
+    ],
+    "answer": "for is correct."
+   }
+  ],
+  "alternatives": [
+   "Memorize in pairs: depend on, consist of, comply with, aware of, capable of, responsible for."
+  ],
+  "mistakes": [
+   "Using 'on' with clock times.",
+   "Writing 'discuss about'.",
+   "Mixing since and for.",
+   "Writing 'different than' in formal answers."
+  ],
+  "exercises": [
+   {
+    "problem": "The employees complied ___ the new rules.",
+    "options": [
+     "to",
+     "with",
+     "on",
+     "for"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'comply' does not take 'to'.",
+     null,
+     "'comply' does not take 'on'.",
+     "'comply' does not take 'for'."
+    ],
+    "answer": "with is correct.",
+    "hint": "Think of the fixed pair."
+   },
+   {
+    "problem": "The office is closed ___ Sundays.",
+    "options": [
+     "at",
+     "in",
+     "on",
+     "by"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'at' is for clock times and points.",
+     "'in' is for months, years and parts of the day.",
+     null,
+     "'by' means 'not later than'."
+    ],
+    "answer": "on is correct.",
+    "hint": "Days of the week."
+   },
+   {
+    "problem": "He is very good ___ solving problems.",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "for"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'good in' is not used for a skill in this way.",
+     "'good on' is not used for a skill.",
+     null,
+     "'good for' means 'beneficial for', which changes the meaning."
+    ],
+    "answer": "at is correct.",
+    "hint": "The fixed pair for a skill."
+   }
+  ]
+ },
+ {
+  "id": "a-articles",
+  "title": "Articles: a, an, the",
+  "leaves": [
+   "A2/Articles",
+   "A3/Incorrect article usage"
+  ],
+  "aliases": [
+   "a an the",
+   "definite article",
+   "indefinite article",
+   "no article"
+  ],
+  "keywords": [
+   "article",
+   "a",
+   "an",
+   "the",
+   "vowel sound",
+   "specific",
+   "general"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [],
+  "overview": "Articles show whether a noun is general or specific. 'A' and 'an' are indefinite; 'the' is definite; some nouns take no article.",
+  "definition": "Use 'a' before a consonant sound and 'an' before a vowel sound (a university, an hour). Use 'a/an' with a singular countable noun mentioned for the first time or in general. Use 'the' for a specific or already-mentioned noun, or one of a kind (the sun).",
+  "when": "Use it when a sentence needs 'a', 'an', 'the' or nothing.",
+  "principles": [
+   "The sound decides: an hour, an MBA, a unit, a European.",
+   "First mention takes a/an; second mention takes the: 'I saw a car. The car was red.'",
+   "'The' goes with unique things (the sun, the president) and superlatives (the best).",
+   "No article with plural or uncountable nouns used in general: 'Water is essential.'",
+   "No article with most names of people, cities and countries, but 'the Philippines' and 'the United States' take one.",
+   "Use 'the' with rivers, oceans and mountain ranges; not with single mountains or most lakes."
+  ],
+  "formulas": [],
+  "steps": [
+   "Check whether the noun is countable and singular.",
+   "Decide general or specific.",
+   "If general and singular, pick a or an by sound.",
+   "If specific, use the."
+  ],
+  "examples": [
+   {
+    "problem": "She works as ___ engineer in the city office.",
+    "options": [
+     "a",
+     "an",
+     "the",
+     "no article"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'a' is used before a consonant sound; 'engineer' starts with a vowel sound.",
+     null,
+     "'the' would point to one specific, known engineer role; a job in general takes a/an.",
+     "A singular countable noun needs an article here."
+    ],
+    "steps": [
+     "The noun is singular and general.",
+     "'Engineer' begins with a vowel sound: an."
+    ],
+    "answer": "an is correct."
+   },
+   {
+    "problem": "I bought a laptop yesterday. ___ laptop is very fast.",
+    "options": [
+     "A",
+     "An",
+     "The",
+     "No article"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'A' is for the first mention; this laptop has been mentioned already.",
+     "'An' is used before a vowel sound and also marks first mention.",
+     null,
+     "A singular countable noun needs an article."
+    ],
+    "steps": [
+     "The laptop was already mentioned.",
+     "The second mention takes the."
+    ],
+    "answer": "The is correct."
+   },
+   {
+    "problem": "It takes about ___ hour to reach the airport.",
+    "options": [
+     "a",
+     "an",
+     "the",
+     "no article"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'a' goes before a consonant sound; 'hour' begins with a vowel sound (silent h).",
+     null,
+     "'the' would point to a specific hour.",
+     "A singular countable noun needs an article here."
+    ],
+    "steps": [
+     "The 'h' in 'hour' is silent.",
+     "Vowel sound: an."
+    ],
+    "answer": "an is correct."
+   },
+   {
+    "problem": "___ Philippines is an archipelago.",
+    "options": [
+     "A",
+     "An",
+     "The",
+     "No article"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'A' does not fit the name of this country.",
+     "'An' does not fit the name of this country.",
+     null,
+     "Leaving out the article is wrong because this country name takes 'the'."
+    ],
+    "steps": [
+     "Some country names take 'the'.",
+     "The Philippines."
+    ],
+    "answer": "The is correct."
+   }
+  ],
+  "alternatives": [
+   "Say the word aloud: it is the sound, not the spelling, that decides between a and an."
+  ],
+  "mistakes": [
+   "Choosing a/an by the letter, not the sound.",
+   "Using 'a' for a second mention.",
+   "Dropping 'the' before 'Philippines'.",
+   "Adding an article before an uncountable noun used in general."
+  ],
+  "exercises": [
+   {
+    "problem": "He is ___ honest man.",
+    "options": [
+     "a",
+     "an",
+     "the",
+     "no article"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'a' is used before a consonant sound; 'honest' starts with a vowel sound.",
+     null,
+     "'the' would make it a specific man.",
+     "A singular countable noun needs an article."
+    ],
+    "answer": "an is correct.",
+    "hint": "Is the h pronounced?"
+   },
+   {
+    "problem": "She is studying at ___ University of the Philippines.",
+    "options": [
+     "a",
+     "an",
+     "the",
+     "no article"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'a' would suggest any university; this is a specific one by name.",
+     "'an' is not used before 'University' (a 'y' sound).",
+     null,
+     "The name of this institution takes 'the'."
+    ],
+    "answer": "the is correct.",
+    "hint": "Specific institution."
+   },
+   {
+    "problem": "___ sun rises in the east.",
+    "options": [
+     "A",
+     "An",
+     "The",
+     "No article"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'A' does not fit something unique.",
+     "'An' does not fit something unique.",
+     null,
+     "Leaving out the article is wrong because 'sun' is a singular countable noun and needs 'the'."
+    ],
+    "answer": "The is correct.",
+    "hint": "There is only one sun."
+   }
+  ]
+ },
+ {
+  "id": "a-parallel-structure",
+  "title": "Parallel structure",
+  "leaves": [
+   "A2/Parallel structure",
+   "A3/Faulty parallelism",
+   "A4/Parallel sentence construction"
+  ],
+  "aliases": [
+   "parallelism",
+   "same grammatical form",
+   "list of verbs",
+   "not only but also",
+   "both and"
+  ],
+  "keywords": [
+   "parallel",
+   "list",
+   "series",
+   "not only",
+   "both",
+   "either",
+   "compare",
+   "form"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A2/Conjunctions"
+  ],
+  "overview": "Items in a list or a pair should have the same grammatical form: all verbs in the same form, all nouns, all clauses. Mixed forms read as a mistake.",
+  "definition": "Parallel structure repeats the same pattern for ideas of equal importance. Correct: 'She likes reading, writing and swimming.' Faulty: 'She likes reading, writing and to swim.'",
+  "when": "Use it for lists, comparisons, and paired words (both … and, either … or, neither … nor, not only … but also).",
+  "principles": [
+   "Make every item in a series the same form (all -ing, all to + verb, all nouns).",
+   "After a paired conjunction, put the same kind of word or phrase on both sides.",
+   "In comparisons, compare like with like: 'Her salary is higher than his' (not 'than him salary').",
+   "Repeat a preposition or article consistently across the items, or put it once before the whole list."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the list or pair.",
+   "Identify the form of the first item.",
+   "Make the other items match it."
+  ],
+  "examples": [
+   {
+    "problem": "The new employee is responsible for filing documents, answering calls, and ___ the supervisor.",
+    "options": [
+     "to assist",
+     "assistance of",
+     "assisting",
+     "assist"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'to assist' breaks the -ing pattern of 'filing' and 'answering'.",
+     "'assistance of' is a noun phrase and breaks the -ing pattern.",
+     null,
+     "'assist' is the base form and does not match 'filing' and 'answering'."
+    ],
+    "steps": [
+     "The first two items are -ing forms.",
+     "Match them: assisting."
+    ],
+    "answer": "assisting is correct."
+   },
+   {
+    "problem": "She is not only intelligent but also ___.",
+    "options": [
+     "hard-working",
+     "works hard",
+     "she works hard",
+     "with hard work"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'works hard' is a verb phrase, but 'intelligent' is an adjective.",
+     "'she works hard' is a full clause, but 'intelligent' is a single adjective.",
+     "'with hard work' is a prepositional phrase, but 'intelligent' is an adjective."
+    ],
+    "steps": [
+     "After 'not only' there is an adjective.",
+     "After 'but also' use an adjective: hard-working."
+    ],
+    "answer": "hard-working is correct."
+   },
+   {
+    "problem": "Which sentence is parallel?",
+    "options": [
+     "He likes to swim, to run, and cycling.",
+     "He likes swimming, running, and cycling.",
+     "He likes to swim, running, and to cycle.",
+     "He likes swimming, to run, and cycling."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'to swim, to run' and 'cycling' mix infinitives and -ing forms.",
+     null,
+     "'to swim', 'running' and 'to cycle' mix infinitives and -ing forms.",
+     "'swimming', 'to run' and 'cycling' mix -ing forms and an infinitive."
+    ],
+    "steps": [
+     "Choose the sentence where every item has the same form.",
+     "All -ing: swimming, running, cycling."
+    ],
+    "answer": "He likes swimming, running, and cycling. is correct."
+   }
+  ],
+  "alternatives": [
+   "Say the list with the same starter for each item: 'likes swimming, likes running, likes cycling' should sound natural."
+  ],
+  "mistakes": [
+   "Mixing -ing and to + verb in a list.",
+   "Putting a clause on one side of 'both … and' and a word on the other.",
+   "Comparing a person to a thing ('Her pay is higher than her colleague' instead of 'her colleague's')."
+  ],
+  "exercises": [
+   {
+    "problem": "The clerk's duties include filing records, preparing reports, and ___ visitors.",
+    "options": [
+     "to greet",
+     "greeting",
+     "greet",
+     "greeted"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'to greet' breaks the -ing pattern of 'filing' and 'preparing'.",
+     null,
+     "'greet' is the base form and does not match the -ing pattern.",
+     "'greeted' is a past form and does not match the -ing pattern."
+    ],
+    "answer": "greeting is correct.",
+    "hint": "Match 'filing' and 'preparing'."
+   },
+   {
+    "problem": "He is both a teacher and ___.",
+    "options": [
+     "he writes",
+     "writer",
+     "writing",
+     "to write"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'he writes' is a clause, but 'a teacher' is a noun phrase.",
+     null,
+     "'writing' is an -ing form, not a noun for a person.",
+     "'to write' is an infinitive, not a noun for a person."
+    ],
+    "answer": "writer is correct.",
+    "hint": "Noun for a person on both sides."
+   },
+   {
+    "problem": "The manager praised him for being punctual, honest, and ___.",
+    "options": [
+     "he works hard",
+     "hard-working",
+     "to work hard",
+     "with hard work"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'he works hard' is a clause, but 'punctual' and 'honest' are adjectives.",
+     null,
+     "'to work hard' is an infinitive phrase, but the other items are adjectives.",
+     "'with hard work' is a prepositional phrase, but the other items are adjectives."
+    ],
+    "answer": "hard-working is correct.",
+    "hint": "Match the adjectives."
+   }
+  ]
+ },
+ {
+  "id": "a-modifiers",
+  "title": "Misplaced and dangling modifiers",
+  "leaves": [
+   "A3/Misplaced modifiers",
+   "A3/Dangling modifiers"
+  ],
+  "aliases": [
+   "modifier placement",
+   "only",
+   "opening phrase",
+   "who is doing the action"
+  ],
+  "keywords": [
+   "modifier",
+   "misplaced",
+   "dangling",
+   "only",
+   "almost",
+   "phrase",
+   "opening",
+   "subject"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [],
+  "overview": "A modifier is a word or phrase that describes something. It must be next to the word it describes, and an opening phrase must describe the subject that follows it.",
+  "definition": "A misplaced modifier is in the wrong position and seems to describe the wrong word. A dangling modifier describes something that is not in the sentence, so the opening phrase attaches to the wrong subject.",
+  "when": "Use it for error recognition and sentence-transformation items.",
+  "principles": [
+   "Place a modifier right next to the word it modifies.",
+   "Words such as only, almost, just, nearly go directly before the word they limit.",
+   "An opening 'ing', 'ed' or 'to' phrase must describe the subject that comes right after the comma.",
+   "To fix a dangling modifier, make the real doer the subject of the main clause, or turn the phrase into a clause.",
+   "Test: ask 'who is doing that action?' and see whether the answer is the subject."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the modifier.",
+   "Find what it should describe.",
+   "Move it next to that word, or rewrite the sentence so the doer is the subject."
+  ],
+  "examples": [
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "Walking to the office, the rain started.",
+     "Walking to the office, Ana felt the rain start.",
+     "Walking to the office, a raindrop fell on the umbrella.",
+     "Walking to the office, the rain was heavy."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It says the rain was walking: the phrase dangles.",
+     null,
+     "It says a raindrop was walking to the office.",
+     "It says the rain was walking."
+    ],
+    "steps": [
+     "Who is walking to the office?",
+     "The subject right after the comma must be the walker: Ana."
+    ],
+    "answer": "Walking to the office, Ana felt the rain start. is correct."
+   },
+   {
+    "problem": "Which sentence is clear?",
+    "options": [
+     "She almost drove her kids to school every day.",
+     "She drove her kids almost to school every day.",
+     "She drove her kids to school almost every day.",
+     "Almost, she drove her kids to school every day."
+    ],
+    "correct": 2,
+    "why_not": [
+     "It says she nearly did it every day (she never actually drove them).",
+     "It says she stopped before reaching school.",
+     null,
+     "'Almost' at the start is awkward and unclear."
+    ],
+    "steps": [
+     "'Almost' should be placed before the word it limits.",
+     "The limit is 'every day': almost every day."
+    ],
+    "answer": "She drove her kids to school almost every day. is correct."
+   },
+   {
+    "problem": "Which sentence has no error?",
+    "options": [
+     "After finishing the exam, the paper was submitted.",
+     "After finishing the exam, Ben submitted the paper.",
+     "After finishing the exam, the bell rang.",
+     "Finishing the exam, the room was quiet."
+    ],
+    "correct": 1,
+    "why_not": [
+     "The paper did not finish the exam: the phrase dangles.",
+     null,
+     "The bell did not finish the exam.",
+     "The room did not finish the exam."
+    ],
+    "steps": [
+     "Who finished the exam?",
+     "A person must be the subject: Ben."
+    ],
+    "answer": "After finishing the exam, Ben submitted the paper. is correct."
+   }
+  ],
+  "alternatives": [
+   "Turn the opening phrase into a clause: 'After Ben finished the exam, he submitted the paper.'"
+  ],
+  "mistakes": [
+   "Letting an opening phrase describe the wrong noun.",
+   "Putting 'only' at the start of every sentence regardless of meaning.",
+   "Fixing the order of words but leaving the doer missing."
+  ],
+  "exercises": [
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "Running late, the bus left without Mark.",
+     "Running late, Mark missed the bus.",
+     "Running late, the bus was missed.",
+     "Running late, the bus driver left."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It says the bus was running late and left without Mark: the phrase dangles.",
+     null,
+     "The bus is the subject, but a person was running late.",
+     "The bus driver is not the one running late in the original idea."
+    ],
+    "answer": "Running late, Mark missed the bus. is correct.",
+    "hint": "Who was running late?"
+   },
+   {
+    "problem": "Which sentence is clear?",
+    "options": [
+     "I only ate rice for dinner.",
+     "I ate only rice for dinner.",
+     "Only I ate rice for dinner.",
+     "I ate rice for only dinner."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'only ate' suggests that eating was the only thing done, not that rice was the only food.",
+     null,
+     "'Only I' means no one else ate rice.",
+     "'for only dinner' is awkward and unclear."
+    ],
+    "answer": "I ate only rice for dinner. is correct.",
+    "hint": "What does 'only' limit: the action or the food?"
+   },
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "To succeed, hard work is needed.",
+     "To succeed, you must work hard.",
+     "To succeed, the effort is hard.",
+     "To succeed, it is hard work."
+    ],
+    "correct": 1,
+    "why_not": [
+     "Hard work does not succeed: the phrase dangles.",
+     null,
+     "The effort does not succeed.",
+     "'It' does not succeed."
+    ],
+    "answer": "To succeed, you must work hard. is correct.",
+    "hint": "Who wants to succeed?"
+   }
+  ]
+ },
+ {
+  "id": "a-negatives-redundancy",
+  "title": "Double negatives and redundancy",
+  "leaves": [
+   "A3/Double negatives",
+   "A3/Redundancy"
+  ],
+  "aliases": [
+   "no no",
+   "not nothing",
+   "unnecessary words",
+   "repeat the same meaning",
+   "wordiness"
+  ],
+  "keywords": [
+   "double negative",
+   "redundant",
+   "repeat",
+   "unnecessary",
+   "hardly",
+   "scarcely",
+   "not no"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [],
+  "overview": "Two negative words in one clause cancel each other and make the sentence wrong in standard English. Redundancy repeats an idea that is already clear.",
+  "definition": "A double negative uses two negative words for one idea ('I don't have no time'); correct form: 'I don't have any time' or 'I have no time'. Redundancy says the same thing twice ('return back', 'free gift').",
+  "when": "Use it for error recognition when a sentence sounds repetitive or when two negatives appear.",
+  "principles": [
+   "Use only one negative word per clause: not/no/never/nothing/nobody/none.",
+   "Words like hardly, scarcely and barely are negative: 'can't hardly' is a double negative.",
+   "Use 'any' after a negative verb: 'There isn't any rice.'",
+   "Delete a word that repeats the meaning of another: 'return', not 'return back'.",
+   "Common redundancies: free gift, past history, repeat again, final outcome, close proximity, true fact, revert back, advance planning, each and every."
+  ],
+  "formulas": [],
+  "steps": [
+   "Count the negative words in the clause.",
+   "If two, remove or change one.",
+   "Look for words that repeat a meaning and delete one."
+  ],
+  "examples": [
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "She doesn't know nothing about it.",
+     "She knows nothing about it.",
+     "She doesn't never know about it.",
+     "She hardly doesn't know about it."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'doesn't' and 'nothing' are two negatives.",
+     null,
+     "'doesn't' and 'never' are two negatives.",
+     "'hardly' and 'doesn't' are two negatives."
+    ],
+    "steps": [
+     "Use one negative word.",
+     "'Knows nothing' has one negative."
+    ],
+    "answer": "She knows nothing about it. is correct."
+   },
+   {
+    "problem": "Which sentence has no redundancy?",
+    "options": [
+     "Please repeat that again.",
+     "Please repeat that.",
+     "Please return back the book.",
+     "Please reverse back."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'Repeat' already means 'do again'.",
+     null,
+     "'Return' already means 'give back'.",
+     "'Reverse' already means 'go back'."
+    ],
+    "steps": [
+     "Find the sentence where no word repeats another's meaning.",
+     "'Repeat that' is complete."
+    ],
+    "answer": "Please repeat that. is correct."
+   },
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "I can't hardly hear you.",
+     "I can hardly hear you.",
+     "I can't barely hear you.",
+     "I couldn't scarcely hear you."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'can't' and 'hardly' are two negatives.",
+     null,
+     "'can't' and 'barely' are two negatives.",
+     "'couldn't' and 'scarcely' are two negatives."
+    ],
+    "steps": [
+     "'Hardly' is already negative.",
+     "So use it with a positive verb."
+    ],
+    "answer": "I can hardly hear you. is correct."
+   }
+  ],
+  "alternatives": [
+   "Replace 'any' for the second negative: 'I don't have any money.'"
+  ],
+  "mistakes": [
+   "Thinking two negatives make a stronger negative.",
+   "Using hardly, barely or scarcely with 'not'.",
+   "Adding 'back' or 'again' to verbs that already include them."
+  ],
+  "exercises": [
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "He never told nobody.",
+     "He never told anybody.",
+     "He didn't never tell anybody.",
+     "He never didn't tell anyone."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'never' and 'nobody' are two negatives.",
+     null,
+     "'didn't' and 'never' are two negatives.",
+     "'never' and 'didn't' are two negatives."
+    ],
+    "answer": "He never told anybody. is correct.",
+    "hint": "One negative only."
+   },
+   {
+    "problem": "Which sentence is concise and correct?",
+    "options": [
+     "The final outcome was a success.",
+     "The outcome was a success.",
+     "The final end result was a success.",
+     "The outcome end result was a success."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'Final' repeats what 'outcome' already means.",
+     null,
+     "'Final', 'end' and 'result' all repeat one idea.",
+     "'Outcome' and 'end result' repeat one idea."
+    ],
+    "answer": "The outcome was a success. is correct.",
+    "hint": "Delete the repeated meaning."
+   },
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "There isn't no more time.",
+     "There isn't any more time.",
+     "There ain't never time.",
+     "There isn't hardly time."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'isn't' and 'no' are two negatives.",
+     null,
+     "'ain't' and 'never' are two negatives and non-standard.",
+     "'isn't' and 'hardly' are two negatives."
+    ],
+    "answer": "There isn't any more time. is correct.",
+    "hint": "Use 'any' after a negative verb."
+   }
+  ]
+ },
+ {
+  "id": "a-fragments-run-ons",
+  "title": "Sentence fragments and run-on sentences",
+  "leaves": [
+   "A3/Sentence fragments",
+   "A3/Run-on sentences"
+  ],
+  "aliases": [
+   "incomplete sentence",
+   "comma splice",
+   "fused sentence",
+   "complete sentence"
+  ],
+  "keywords": [
+   "fragment",
+   "run-on",
+   "comma splice",
+   "independent clause",
+   "subject",
+   "verb",
+   "semicolon",
+   "incomplete"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A4/Independent clauses",
+   "A4/Dependent clauses"
+  ],
+  "overview": "A complete sentence has a subject and a verb and expresses a complete thought. A fragment lacks one of these; a run-on joins two complete sentences with no proper link.",
+  "definition": "A fragment: 'Because she was late.' (a dependent clause alone). A fused sentence: 'She was late the bus had left.' A comma splice: 'She was late, the bus had left.' Fixes: use a period, a semicolon, a comma plus a coordinating conjunction (and, but, so), or make one clause dependent.",
+  "when": "Use it for error recognition and for choosing the best way to join ideas.",
+  "principles": [
+   "A clause that starts with because, although, when, if, since or while needs a main clause to complete it.",
+   "A sentence needs a finite verb: an -ing phrase or a 'to' phrase alone does not make a sentence.",
+   "Two independent clauses need a period, a semicolon, or a comma with a coordinating conjunction (for, and, nor, but, or, yet, so).",
+   "A comma alone cannot join two independent clauses (comma splice).",
+   "'However' joining two clauses takes a semicolon before it and a comma after it."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the subject and the verb of each group of words.",
+   "Ask whether it expresses a complete thought.",
+   "If two complete thoughts are joined wrongly, split or connect them properly."
+  ],
+  "examples": [
+   {
+    "problem": "Which is a complete sentence?",
+    "options": [
+     "Because the office was closed.",
+     "Walking along the street.",
+     "The office was closed.",
+     "When the supervisor arrived."
+    ],
+    "correct": 2,
+    "why_not": [
+     "It starts with 'because', so it needs a main clause.",
+     "It has no subject and no finite verb.",
+     null,
+     "It starts with 'when', so it needs a main clause."
+    ],
+    "steps": [
+     "Look for subject + verb + complete thought.",
+     "'The office was closed' is complete."
+    ],
+    "answer": "The office was closed. is correct."
+   },
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "The report is ready, I will submit it.",
+     "The report is ready I will submit it.",
+     "The report is ready; I will submit it.",
+     "The report is ready, then I will submit it."
+    ],
+    "correct": 2,
+    "why_not": [
+     "A comma alone joins two complete sentences: a comma splice.",
+     "Two complete sentences are fused with no punctuation.",
+     null,
+     "A comma with 'then' is still a comma splice: 'then' is not a coordinating conjunction."
+    ],
+    "steps": [
+     "Two independent clauses need a proper link.",
+     "A semicolon works."
+    ],
+    "answer": "The report is ready; I will submit it. is correct."
+   },
+   {
+    "problem": "Which choice fixes the fragment 'Although it rained.'?",
+    "options": [
+     "Although it rained, we went to the market.",
+     "Although it rained we.",
+     "Although it rained, and the market.",
+     "Although rained."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It still lacks a complete main clause.",
+     "It still lacks a main clause with a verb.",
+     "It has no subject and is still incomplete."
+    ],
+    "steps": [
+     "Give the dependent clause a main clause.",
+     "Although it rained, we went to the market."
+    ],
+    "answer": "Although it rained, we went to the market. is correct."
+   }
+  ],
+  "alternatives": [
+   "To test a group of words, put 'I think that' in front: if it still makes sense as a statement, it has a subject and a verb."
+  ],
+  "mistakes": [
+   "Treating a dependent clause as a sentence.",
+   "Joining two sentences with only a comma.",
+   "Using 'however' after a comma instead of a semicolon."
+  ],
+  "exercises": [
+   {
+    "problem": "Which is a fragment?",
+    "options": [
+     "The clerk filed the papers.",
+     "Filing the papers all afternoon.",
+     "She smiled.",
+     "They left early."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It has a subject and a verb and is complete.",
+     null,
+     "It has a subject and a verb and is complete.",
+     "It has a subject and a verb and is complete."
+    ],
+    "answer": "Filing the papers all afternoon. is correct.",
+    "hint": "Look for the group of words with no finite verb."
+   },
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "He studied hard, he passed the exam.",
+     "He studied hard, so he passed the exam.",
+     "He studied hard so, he passed the exam.",
+     "He studied hard he passed the exam."
+    ],
+    "correct": 1,
+    "why_not": [
+     "A comma splice: two complete sentences joined by only a comma.",
+     null,
+     "The comma is misplaced after 'so'.",
+     "Two complete sentences are fused with no punctuation."
+    ],
+    "answer": "He studied hard, so he passed the exam. is correct.",
+    "hint": "Use a comma and a coordinating conjunction."
+   },
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "I like coffee; however, I prefer tea.",
+     "I like coffee, however, I prefer tea.",
+     "I like coffee however, I prefer tea.",
+     "I like coffee; however I prefer tea."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "A comma before 'however' creates a comma splice.",
+     "'However' needs a semicolon before it and a comma after it.",
+     "The comma after 'however' is missing."
+    ],
+    "answer": "I like coffee; however, I prefer tea. is correct.",
+    "hint": "'However' joining two clauses needs a semicolon before it."
+   }
+  ]
+ },
+ {
+  "id": "a-conjunctions-transitions",
+  "title": "Conjunctions, transitional words and logical relationships",
+  "leaves": [
+   "A2/Conjunctions",
+   "A2/Transitional words",
+   "A2/Logical sentence relationships"
+  ],
+  "aliases": [
+   "but however",
+   "because therefore",
+   "contrast",
+   "cause and effect",
+   "connectors",
+   "coordinating conjunction"
+  ],
+  "keywords": [
+   "conjunction",
+   "transition",
+   "however",
+   "therefore",
+   "although",
+   "because",
+   "moreover",
+   "but",
+   "so",
+   "contrast",
+   "cause"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A4/Compound sentences"
+  ],
+  "overview": "Conjunctions and transitional words connect ideas and show how they relate: addition, contrast, cause, effect, condition, time or example. The right connector depends on the meaning between the two ideas.",
+  "definition": "Coordinating conjunctions (FANBOYS: for, and, nor, but, or, yet, so) join equal parts. Subordinating conjunctions (because, although, if, when, while, since, unless) start a dependent clause. Transitional adverbs (however, therefore, moreover, for example, as a result) link sentences or clauses and are set off with commas.",
+  "when": "Use it when a sentence-completion item asks for the best connector.",
+  "principles": [
+   "Addition: and, also, moreover, furthermore, in addition.",
+   "Contrast: but, yet, however, although, though, whereas, on the other hand, nevertheless.",
+   "Cause: because, since, as. Effect: so, therefore, thus, consequently, as a result.",
+   "Condition: if, unless, provided that. Time: when, while, before, after, until.",
+   "Example: for example, for instance. Emphasis: indeed, in fact.",
+   "'Although' and 'but' do not appear in the same clause pair: 'Although it rained, we went' (not 'Although it rained, but we went').",
+   "First decide the relationship between the two ideas, then choose the connector."
+  ],
+  "formulas": [],
+  "steps": [
+   "Read both ideas.",
+   "Name the relationship (contrast, cause, effect, addition, example).",
+   "Pick the connector that shows it.",
+   "Check the punctuation."
+  ],
+  "examples": [
+   {
+    "problem": "The road was flooded; ___, the buses were suspended.",
+    "options": [
+     "however",
+     "therefore",
+     "nevertheless",
+     "for example"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'however' shows contrast, but suspension is the result of flooding.",
+     null,
+     "'nevertheless' shows contrast, not result.",
+     "'for example' introduces an example, not a result."
+    ],
+    "steps": [
+     "The second idea results from the first.",
+     "Effect: therefore."
+    ],
+    "answer": "therefore is correct."
+   },
+   {
+    "problem": "___ he was tired, he finished the report.",
+    "options": [
+     "Because",
+     "Since",
+     "Although",
+     "Therefore"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'Because' gives a reason, but being tired is not the reason he finished.",
+     "'Since' gives a reason, which does not fit the contrast.",
+     null,
+     "'Therefore' shows a result, not a contrast."
+    ],
+    "steps": [
+     "Being tired and finishing are in contrast.",
+     "Contrast: although."
+    ],
+    "answer": "Although is correct."
+   },
+   {
+    "problem": "She is intelligent and hard-working. ___, she never takes credit for her work.",
+    "options": [
+     "Moreover",
+     "Therefore",
+     "Nevertheless",
+     "Because"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'Therefore' shows a result; not taking credit is not the result of her intelligence.",
+     "'Nevertheless' shows contrast, but this adds another positive quality.",
+     "'Because' is a subordinating conjunction and does not fit at the start of a sentence like this."
+    ],
+    "steps": [
+     "The new sentence adds another good quality.",
+     "Addition: moreover."
+    ],
+    "answer": "Moreover is correct."
+   },
+   {
+    "problem": "You will not pass ___ you study.",
+    "options": [
+     "if",
+     "unless",
+     "although",
+     "because"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'if' with a negative result reverses the meaning: it says studying causes failing.",
+     null,
+     "'although' shows contrast, not condition.",
+     "'because' shows a reason, not a condition."
+    ],
+    "steps": [
+     "'Not … unless' means 'only if'.",
+     "Condition: unless."
+    ],
+    "answer": "unless is correct."
+   }
+  ],
+  "alternatives": [
+   "Replace the blank with 'but', 'so' or 'and' to test: contrast, result, or addition."
+  ],
+  "mistakes": [
+   "Using 'however' to show a result.",
+   "Using two connectors for one relationship ('Although … but').",
+   "Forgetting the comma after a transitional word at the start."
+  ],
+  "exercises": [
+   {
+    "problem": "The team practiced daily; ___, they won the championship.",
+    "options": [
+     "however",
+     "as a result",
+     "for instance",
+     "otherwise"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'however' shows contrast, but winning came from practice.",
+     null,
+     "'for instance' introduces an example.",
+     "'otherwise' means 'if not'."
+    ],
+    "answer": "as a result is correct.",
+    "hint": "Cause and effect."
+   },
+   {
+    "problem": "He likes tea, ___ his brother prefers coffee.",
+    "options": [
+     "so",
+     "because",
+     "whereas",
+     "therefore"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'so' shows result, not contrast.",
+     "'because' gives a reason, not a contrast.",
+     null,
+     "'therefore' shows result, not contrast."
+    ],
+    "answer": "whereas is correct.",
+    "hint": "The two brothers differ."
+   },
+   {
+    "problem": "___ the heavy rain, the event pushed through.",
+    "options": [
+     "Because of",
+     "Despite",
+     "Due to",
+     "Since"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'Because of' gives a reason, but the event happened anyway.",
+     null,
+     "'Due to' gives a reason, but the event happened anyway.",
+     "'Since' gives a reason and needs a clause."
+    ],
+    "answer": "Despite is correct.",
+    "hint": "Contrast before a noun phrase."
+   }
+  ]
+ },
+ {
+  "id": "a-punctuation-capitalization",
+  "title": "Punctuation and capitalization",
+  "leaves": [
+   "A3/Punctuation",
+   "A3/Capitalization"
+  ],
+  "aliases": [
+   "comma rules",
+   "apostrophe",
+   "semicolon",
+   "quotation marks",
+   "capital letters",
+   "proper nouns"
+  ],
+  "keywords": [
+   "comma",
+   "apostrophe",
+   "period",
+   "colon",
+   "semicolon",
+   "capital",
+   "proper noun",
+   "title",
+   "quotation"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [],
+  "overview": "Punctuation marks show how a sentence is built, and capital letters mark sentence beginnings and proper names. Error-recognition items test the common rules.",
+  "definition": "Comma: separates items in a list, sets off introductory phrases and non-essential clauses, and joins independent clauses with a conjunction. Apostrophe: shows possession (Ana's book; the students' room) or a contraction (don't). Capital letters: first word of a sentence, 'I', proper nouns (names, places, days, months), titles before names.",
+  "when": "Use it for error recognition on the use of commas, apostrophes, colons, semicolons and capital letters.",
+  "principles": [
+   "Put commas between items in a list and after an introductory phrase: 'After lunch, we left.'",
+   "Set off a non-essential clause with commas, but not an essential one: 'My brother, who lives in Cebu, is a nurse.'",
+   "Use a comma before a conjunction joining two independent clauses.",
+   "Singular possessive: 's (the manager's desk); plural ending in s: s' (the managers' desks).",
+   "Its (possessive) has no apostrophe; it's means it is or it has.",
+   "A colon follows a complete statement and introduces a list or an explanation.",
+   "Capitalize days, months, languages, nationalities and proper names, but not seasons or general directions (go north).",
+   "Capitalize a title only before a name (President Marcos) or when used as a direct address."
+  ],
+  "formulas": [],
+  "steps": [
+   "Identify the sentence part that needs punctuation.",
+   "Recall the rule.",
+   "Apply it and reread."
+  ],
+  "examples": [
+   {
+    "problem": "All the employees share one lunch break. Which sentence is correctly punctuated?",
+    "options": [
+     "The employees' lunch break is at noon.",
+     "The employee's lunch break is at noon.",
+     "The employees lunch break is at noon.",
+     "The employees's lunch break is at noon."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The apostrophe before the s shows one employee, not many.",
+     "The apostrophe is missing, so the possessive is not shown.",
+     "The plural already ends in s, so only an apostrophe is added after it."
+    ],
+    "steps": [
+     "There are many employees.",
+     "Plural possessive: employees'."
+    ],
+    "answer": "The employees' lunch break is at noon. is correct."
+   },
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "After the meeting we went home.",
+     "After the meeting, we went home.",
+     "After, the meeting we went home.",
+     "After the meeting; we went home."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It lacks a comma after the introductory phrase.",
+     null,
+     "The comma is in the wrong place.",
+     "A semicolon is used where a comma is needed."
+    ],
+    "steps": [
+     "An introductory phrase is followed by a comma.",
+     "After the meeting, we went home."
+    ],
+    "answer": "After the meeting, we went home. is correct."
+   },
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "We study english in the month of august.",
+     "We study English in the month of August.",
+     "We Study English in the month of August.",
+     "We study english in the month of August."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'English' and 'August' are proper words and need capital letters.",
+     null,
+     "'Study' is not a proper word and should not be capitalized.",
+     "'English' needs a capital letter."
+    ],
+    "steps": [
+     "Languages and months are capitalized.",
+     "English, August."
+    ],
+    "answer": "We study English in the month of August. is correct."
+   },
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "The dog wagged it's tail.",
+     "The dog wagged its tail.",
+     "The dog wagged its' tail.",
+     "The dog wagged it tail."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'it's' means 'it is'; the possessive is 'its'.",
+     null,
+     "'its'' is never correct.",
+     "The possessive form is missing."
+    ],
+    "steps": [
+     "Possessive pronouns have no apostrophe.",
+     "Its."
+    ],
+    "answer": "The dog wagged its tail. is correct."
+   }
+  ],
+  "alternatives": [
+   "Read the sentence aloud and listen for natural pauses to find where commas belong."
+  ],
+  "mistakes": [
+   "Using 'it's' for the possessive.",
+   "Adding an apostrophe to make a plural (the 1990's).",
+   "Putting a comma between a subject and its verb.",
+   "Capitalizing seasons or directions."
+  ],
+  "exercises": [
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "My sister who lives in Davao is a teacher.",
+     "My sister, who lives in Davao, is a teacher.",
+     "My sister who lives in Davao, is a teacher.",
+     "My sister, who lives in Davao is a teacher."
+    ],
+    "correct": 1,
+    "why_not": [
+     "The commas around the non-essential clause are missing.",
+     null,
+     "Only one comma is used: both commas are needed.",
+     "The first comma is missing."
+    ],
+    "answer": "My sister, who lives in Davao, is a teacher. is correct.",
+    "hint": "Does the clause identify the sister or just add information?"
+   },
+   {
+    "problem": "Several students own the books on the desk. Which sentence is correct?",
+    "options": [
+     "The students books are on the desk.",
+     "The students' books are on the desk.",
+     "The student's books are on the desk.",
+     "The students book's are on the desk."
+    ],
+    "correct": 1,
+    "why_not": [
+     "The possessive apostrophe is missing.",
+     null,
+     "The singular apostrophe shows one student, but this sentence is about many students.",
+     "The apostrophe is in the wrong word."
+    ],
+    "answer": "The students' books are on the desk. is correct.",
+    "hint": "The plural possessive."
+   },
+   {
+    "problem": "Which sentence is correct?",
+    "options": [
+     "We visited cebu on monday.",
+     "We visited Cebu on Monday.",
+     "We visited Cebu on monday.",
+     "We visited cebu on Monday."
+    ],
+    "correct": 1,
+    "why_not": [
+     "Names of places and days are capitalized.",
+     null,
+     "'Monday' needs a capital letter.",
+     "'Cebu' needs a capital letter."
+    ],
+    "answer": "We visited Cebu on Monday. is correct.",
+    "hint": "Proper nouns."
+   }
+  ]
+ },
+ {
+  "id": "a-word-forms",
+  "title": "Incorrect word forms",
+  "leaves": [
+   "A3/Incorrect word forms"
+  ],
+  "aliases": [
+   "noun adjective verb adverb",
+   "part of speech",
+   "suffix form",
+   "adjective or adverb"
+  ],
+  "keywords": [
+   "word form",
+   "adjective",
+   "adverb",
+   "noun",
+   "verb",
+   "suffix",
+   "good",
+   "well",
+   "-ly"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A1/Word knowledge/Prefixes and suffixes"
+  ],
+  "overview": "Many words have related forms (noun, verb, adjective, adverb). A sentence is wrong when it uses the form of the wrong part of speech, such as an adjective where an adverb is needed.",
+  "definition": "Adjectives describe nouns (a careful worker). Adverbs describe verbs, adjectives or other adverbs (works carefully). Nouns name things (decision), verbs act (decide). Good is an adjective; well is usually an adverb (she sings well). Many adverbs end in -ly, but not all (fast, hard, late).",
+  "when": "Use it for error recognition when a word looks right but has the wrong form.",
+  "principles": [
+   "After a linking verb (be, seem, feel, look, become), use an adjective: 'She looks happy.'",
+   "After an action verb, use an adverb to describe how: 'She sings beautifully.'",
+   "Good (adjective) vs well (adverb): 'a good singer', 'sings well'.",
+   "Fast, hard and late are both adjective and adverb; 'hardly' and 'lately' have different meanings.",
+   "Choose the noun or verb form from the position of the word: after 'the' or an adjective → noun; after a subject → verb.",
+   "Watch suffixes: decision/decide, success/successful/successfully, assist/assistance/assistant."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the word that looks suspicious.",
+   "Decide what job it does in the sentence.",
+   "Choose the form that fits that job."
+  ],
+  "examples": [
+   {
+    "problem": "The manager spoke ___ to the staff.",
+    "options": [
+     "polite",
+     "politeness",
+     "politely",
+     "politer"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'polite' is an adjective; an adverb is needed to describe 'spoke'.",
+     "'politeness' is a noun and does not describe how he spoke.",
+     null,
+     "'politer' is a comparative adjective, not an adverb."
+    ],
+    "steps": [
+     "'Spoke' is an action verb; we need to say how.",
+     "Adverb: politely."
+    ],
+    "answer": "politely is correct."
+   },
+   {
+    "problem": "The decision was ___ for the whole department.",
+    "options": [
+     "benefit",
+     "beneficially",
+     "beneficial",
+     "benefited"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'benefit' is a noun or a verb; an adjective follows 'was'.",
+     "'beneficially' is an adverb; after 'was' an adjective is needed.",
+     null,
+     "'benefited' is a verb form."
+    ],
+    "steps": [
+     "'Was' is a linking verb and needs an adjective.",
+     "Adjective: beneficial."
+    ],
+    "answer": "beneficial is correct."
+   },
+   {
+    "problem": "She did very ___ on the exam.",
+    "options": [
+     "good",
+     "well",
+     "best",
+     "goodly"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'good' is an adjective; an adverb is needed after 'did'.",
+     null,
+     "'best' is a superlative and does not fit 'very'.",
+     "'goodly' is not the normal adverb for 'good'."
+    ],
+    "steps": [
+     "How did she do?",
+     "'Well' describes the verb."
+    ],
+    "answer": "well is correct."
+   },
+   {
+    "problem": "The company announced the ___ of its new branch.",
+    "options": [
+     "open",
+     "opening",
+     "opened",
+     "openly"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'open' is a verb or adjective; a noun is needed after 'the'.",
+     null,
+     "'opened' is a verb form; a noun is needed after 'the'.",
+     "'openly' is an adverb; a noun is needed after 'the'."
+    ],
+    "steps": [
+     "After 'the' comes a noun.",
+     "Noun: opening."
+    ],
+    "answer": "opening is correct."
+   }
+  ],
+  "alternatives": [
+   "Test 'how' for an adverb (spoke how? politely) and 'what kind' for an adjective (what kind of decision? beneficial)."
+  ],
+  "mistakes": [
+   "Using an adjective after an action verb (runs quick).",
+   "Using 'good' for 'well'.",
+   "Adding -ly to words that have the same adverb form (hardly vs hard)."
+  ],
+  "exercises": [
+   {
+    "problem": "He drives too ___.",
+    "options": [
+     "fast",
+     "fastly",
+     "fastness",
+     "faster than"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'fastly' is not a word.",
+     "'fastness' is a noun.",
+     "'faster than' is a comparative phrase and needs a following word."
+    ],
+    "answer": "fast is correct.",
+    "hint": "'Fast' is both adjective and adverb."
+   },
+   {
+    "problem": "The new policy was ___ implemented.",
+    "options": [
+     "success",
+     "successful",
+     "successfully",
+     "succeed"
+    ],
+    "correct": 2,
+    "why_not": [
+     "'success' is a noun and cannot describe 'implemented'.",
+     "'successful' is an adjective; an adverb is needed before a verb form.",
+     null,
+     "'succeed' is a verb."
+    ],
+    "answer": "successfully is correct.",
+    "hint": "Describe how it was implemented."
+   },
+   {
+    "problem": "She felt ___ after the news.",
+    "options": [
+     "happily",
+     "happy",
+     "happiness",
+     "happiest"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'happily' is an adverb; after 'felt' (a linking verb) an adjective is needed.",
+     null,
+     "'happiness' is a noun.",
+     "'happiest' is a superlative and needs 'the'."
+    ],
+    "answer": "happy is correct.",
+    "hint": "'Felt' is a linking verb."
+   }
+  ]
+ }
+]

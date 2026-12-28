@@ -4,7 +4,29 @@ Date: 2026-12-27. Code at `main` `14b51c8`. Everything under "Evidence" was meas
 
 Scoring: Impact (1 to 5) and Risk (1 to 5) as defined in the brief, Effort 1 (hours) to 5 (weeks). **Priority = (Impact + Risk) × (6 − Effort).**
 
-## Evidence
+## Result of the remediation (2026-12-28)
+Measured after the work; the review below is the baseline from 2026-12-27.
+
+| # | Result | Status |
+|---|---|---|
+| D1 | `backend/constraints.txt` (full freeze from a clean venv) used by `scripts/setup.sh` and CI; runtime and dev requirements split | Done |
+| D2 | Upgrade 0003 to 0004 rehearsed on synthetic data made by the old code (`scripts/rehearsal/`): old rows unchanged, 37 prerequisite rows added, app starts. Not done on the owner's real backup | **Partly: needs the owner's backup** |
+| D3 | `scripts/verify_stored.py` scans all 3,902 stored questions (0 errors, 14 repeated-content warnings that seeding ignores) and writes a 100-per-subject review sheet. Validator coverage 65% to 100%. Nobody has checked the facts | **Partly: needs a human reviewer** |
+| D4 | `react-router-dom` 7.18.8; `pnpm audit --prod` reports nothing | Done |
+| D5 | ruff, mypy (74 files), ESLint, Prettier, `.github/workflows/ci.yml` (lint, format, types, tests with coverage floors, build, audit). The workflow has not run on GitHub yet | Done locally; first CI run pending |
+| D6 | Lesson prerequisites are copied into `concept_prerequisites` at seed time (seed version 5); lesson files stay authoritative (D17) | Done |
+| D7 | Tests for Dashboard, Practice, Subjects, Notebook, History, Results; 74 frontend tests, 88.6% statements, floor 85%. The tests found and fixed a real bug (question-count field snapped to 1 while typing) | Done |
+| D8 | One seeded template database copied per test: 135 s to about 50 s | Done |
+| D9 | `docs/README.md` names one owner file per fact; `test_docs.py` fails on a missing route, a stale migration name or a broken link | Done |
+| D10 | `ruff format` and Prettier applied in one commit with no behaviour change | Done |
+| D11 | SQL moved out of progress, analytics and userdata (L1). Two generator registries (T8) left on purpose: the verbal table has a different function signature and merging it before the exam adds risk without a user-visible gain | L1 done; **T8 deferred** |
+| D12 | `__import__` removed, `cap` shared (`generators/textutil.py`), dead variables and duplicate function removed, `raise ... from None`. Broad `except Exception` in `database/session.py` (re-raises after rollback) and `wordnet_status.py` (returns False) kept: both are deliberate. `content_pack.validate` (71 lines) and `analytics.build` (about 60) not split | Mostly done |
+| D13 | vite 6, vitest 3, pnpm overrides for tinypool. 8 moderate dev-only advisories remain (vitest 3 and glob in the coverage plugin; the fix needs vitest 4 and a newer Node). React 18 kept | Accepted, dev only |
+| D14 | `leaf_statuses` does two queries in total instead of two per category | Done (not re-measured with 600 answers) |
+
+Not measured after the work: a browser run after the Router 7 upgrade, a large-history timing, macOS and Windows installs, screen-reader use.
+
+## Evidence (baseline, 2026-12-27)
 | Measure | Result |
 |---|---|
 | Size | backend app 8,632 lines, backend tests 4,284, frontend 1,318, scripts 997 |

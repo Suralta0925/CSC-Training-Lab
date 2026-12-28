@@ -22,9 +22,8 @@ jobs:
       - run: mypy
       - name: Tests with coverage floor (see pyproject.toml)
         run: |
-          cd backend
-          coverage run --rcfile=../pyproject.toml -m pytest -q
-          coverage report --rcfile=../pyproject.toml
+          coverage run -m pytest backend -q
+          coverage report
 
   frontend:
     runs-on: ubuntu-latest
@@ -43,7 +42,7 @@ jobs:
       - run: pnpm lint
       - run: pnpm format:check
       - run: pnpm exec tsc --noEmit
-      - run: pnpm test
+      - run: pnpm test:coverage
       - run: pnpm build
       - name: Production dependency audit
         run: pnpm audit --prod

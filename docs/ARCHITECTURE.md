@@ -33,9 +33,9 @@ flowchart LR
 - **Frontend** (`frontend/src`, implemented): `pages/` (dashboard, subjects, category, practice, examination session and results, history, notebook, progress, settings),
   `components/` (stimulus renderer for passages, tables and charts, options, timer, question navigator), `hooks/` (async loading, countdown, session), `services/api.ts`
   (all `fetch` calls), `types/api.ts`. No business rules in components: scoring, mastery and scheduling happen in the backend.
-- **Backend** (`backend/app`, implemented): `api/routes` (HTTP only), `services` (rules and orchestration), `repositories` (all SQL; `repositories/exam.py`, `settings.py`),
+- **Backend** (`backend/app`, implemented): `api/routes` (HTTP only), `services` (rules and orchestration), `repositories` (all SQL; `exam.py`, `settings.py`, `examinations.py`, `analytics.py`, `userdata.py`),
   `models` (ORM), `schemas` (Pydantic), `generators` (question builders, no SQL), `validators` (separate from generators), `resources/seed` (JSON).
-  Note: SQL is not confined to `repositories/` in `services/progress.py`, `analytics.py` and `userdata.py` (**partial** against the stated rule, TODO L1). `services/seed.py` and `services/content_pack.py` also query, as installer code (accepted exception, D16); `api/routes/system.py` runs one `SELECT 1` for the health check.
+  Note: services contain no SQL (L1 done 2026-12-28, D17). The exceptions are installer code in `services/seed.py` and `services/content_pack.py` (accepted, D16) and one `SELECT 1` health check in `api/routes/system.py`.
 - **Serving**: if `frontend/dist/index.html` exists, FastAPI serves it with an SPA fallback; `/api/*` unknown paths return a JSON 404; path traversal is guarded (`main._serve_frontend`).
 
 ### Content packs (Phase 0.1, implemented)
@@ -53,7 +53,7 @@ Only `repositories/exam.categories()` and `subjects()` are scoped to the current
 |---|---|
 | System | `GET /api/health`, `GET/PUT /api/settings`, `GET/POST /api/backups`, `POST /api/backups/restore`, `GET /api/export`, `POST /api/progress/reset` |
 | Catalog | `GET /api/lesson`, `GET /api/lessons/search`, `GET /api/examinations`, `GET /api/subjects`, `/api/progress`, `/api/mistakes`, `/api/error-categories`, `/api/analytics` |
-| Sessions | `POST /api/sessions`, `GET /api/sessions`, `GET /api/sessions/{sid}`, `PUT .../answers/{pos}`, `PUT .../answers/{pos}/reflection`, `PUT .../questions/{pos}/mark`, `POST .../submit` |
+| Sessions | `POST /api/sessions`, `GET /api/sessions`, `GET /api/sessions/{sid}`, `PUT /api/sessions/{sid}/answers/{pos}`, `PUT /api/sessions/{sid}/answers/{pos}/reflection`, `PUT /api/sessions/{sid}/questions/{pos}/mark`, `POST /api/sessions/{sid}/submit` |
 
 ## 4. Database (migrations `0001` to `0004`: `0004_examinations_prerequisites`)
 
@@ -130,8 +130,10 @@ Verified: the layering holds (routes call services, generators and validators co
 
 | Command | Covers |
 |---|---|
-| `cd backend && pytest` | 559 tests: seed, migrations, exam rules, analytics, userdata, numerical (including 6 number-systems leaves), analytical, grammar, vocabulary, paragraph/reading, WordNet |
-| `cd frontend && pnpm test` | 39 tests in 8 files |
+| `pytest backend` (from the repository root) | 580 tests, about 50 s (98% line coverage, `coverage run -m pytest backend`): seed, migrations, exam rules, analytics, userdata, numerical (including 6 number-systems leaves), analytical, grammar, vocabulary, paragraph/reading, WordNet |
+| `cd frontend && pnpm test:coverage` | 74 tests in 14 files, 88.6% statements (floor 85%) |
+| `ruff check backend scripts`, `ruff format --check backend scripts`, `mypy`, `pnpm lint`, `pnpm format:check` | lint, format, types; run by CI (`.github/workflows/ci.yml`) |
+| `PYTHONPATH=backend .venv/bin/python scripts/verify_stored.py` | structure of the 3,902 stored questions; `--out review.csv` writes a sample sheet for a human reviewer |
 | `cd frontend && pnpm build` | `tsc --noEmit` and the production build |
 | `PYTHONPATH=backend .venv/bin/python scripts/audit_leaves.py` | Cross-check of syllabus, seed files, database and generators; rewrites `docs/LEAF-INVENTORY.md` |
 

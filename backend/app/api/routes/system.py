@@ -1,4 +1,5 @@
 from fastapi import APIRouter, Depends, HTTPException
+from sqlalchemy import text
 from sqlalchemy.orm import Session
 
 from app.database.session import get_engine, get_session
@@ -11,7 +12,7 @@ router = APIRouter(prefix="/api")
 
 @router.get("/health")
 def health(db: Session = Depends(get_session)):
-    db.execute(__import__("sqlalchemy").text("SELECT 1"))
+    db.execute(text("SELECT 1"))
     return {"status": "ok", "database": "ok", "wordnet": wordnet_status.status()}
 
 

@@ -9,10 +9,10 @@ from sqlalchemy.orm import Session
 from app.generators.base import QuestionDraft
 from app.models import Question, QuestionCategory, QuestionOption
 from app.repositories import settings as settings_repo
-from app.services import content_pack
+from app.services import content_pack, lessons
 
 SEED_DIR = Path(__file__).resolve().parents[1] / "resources" / "seed"
-SEED_VERSION = 4  # 2: adds the legacy generated pool; 3: adds curated_questions_d.json (General Information, built by scripts/build_curated_d.py); 4: examinations and content packs
+SEED_VERSION = 5  # 5: lesson prerequisites are copied into concept_prerequisites; 2: adds the legacy generated pool; 3: adds curated_questions_d.json (General Information, built by scripts/build_curated_d.py); 4: examinations and content packs
 
 
 def load_curated(file: str = "curated_questions.json", source: str = "curated") -> list[QuestionDraft]:
@@ -38,6 +38,7 @@ def load_curated(file: str = "curated_questions.json", source: str = "curated") 
 
 def seed(db: Session) -> dict:
     pack = json.loads((SEED_DIR / "csc_professional.json").read_text())
+    pack["prerequisites"] = [*(pack.get("prerequisites") or []), *lessons.prerequisite_edges()]
     added = content_pack.install(db, pack, subjects=json.loads((SEED_DIR / "syllabus.json").read_text()))
     added.pop("prerequisites")
     added["questions"] = 0

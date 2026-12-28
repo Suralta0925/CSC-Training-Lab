@@ -1,7 +1,7 @@
 [tool.ruff]
 line-length = 120
 target-version = "py312"
-extend-exclude = ["frontend", ".venv", "backend/alembic/versions"]
+extend-exclude = ["frontend", ".venv", "backend/alembic/versions", "scripts/rehearsal"]
 
 [tool.ruff.lint]
 # E/F: errors and pyflakes, I: import order, B: likely bugs, UP: modern syntax, SIM: simplifications

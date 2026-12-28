@@ -2,6 +2,13 @@
 
 Reconstructed from `git log` and the documents in `docs/`. Dates are commit dates. Types: **feature**, **fix**, **data**, **architecture**, **docs**.
 
+## 2026-12-28
+- **architecture** Tech-debt remediation (`TECH-DEBT.md`, D17). Pinned Python dependencies (`backend/constraints.txt`); `react-router-dom` 7, vite 6, vitest 3; ruff, mypy, ESLint, Prettier configured and clean; whole code base formatted in one commit; CI workflow; SQL moved from `progress`, `analytics`, `userdata` services into repositories; leaf statuses computed with two queries instead of two per category; lesson prerequisites copied into `concept_prerequisites` (seed version 5); dead code, duplicated `cap` helper and `__import__` removed.
+- **test** Backend suite 560 to 580 tests and from 135 s to about 50 s (seeded template database); validator coverage 65% to 100%; `test_stored_questions.py`, `test_docs.py` (route, migration and link drift). Frontend 39 to 74 tests, 68% to 88.6% statements, coverage floor in `vite.config.ts`.
+- **fix** Practice page: clearing the question-count field snapped it to 1, so typing 15 sent 115. Found by the new page tests.
+- **tool** `scripts/verify_stored.py` (integrity scan and reviewer sample sheet) and `scripts/rehearsal/` (upgrade rehearsal).
+- **docs** `docs/SYSTEM-DESIGN.md` (design as built plus Phases 2 to 6), `docs/README.md` (one owner file per fact), `TECH-DEBT.md` result table.
+
 ## 2026-12-27
 - **docs** Technical debt review (`TECH-DEBT.md`): measured coverage (98%), dependency audits, tooling gaps, performance and code shape; 14 items scored and phased. No code changed.
 - **fix** Examination scoping (architecture review, D16). With a second examination current, `/api/progress` raised `KeyError` and mistake-review sessions raised `StopIteration`; `/api/mistakes` listed the other examination's mistakes. Student rows are now filtered to the current examination's categories. Regression test added (560 backend tests).

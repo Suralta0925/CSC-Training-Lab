@@ -10,6 +10,7 @@ from app.api.routes import catalog, exam, system
 from app.core import config
 from app.database.session import get_engine
 from app.generators import analytical, numerical, verbal
+from app.generators.verbal import lexicon
 from app.services import migrate, seed
 
 
@@ -18,9 +19,7 @@ async def lifespan(_: FastAPI):
     numerical.register_all()
     analytical.register_all()
     if verbal.register_all():  # WordNet generators only when the local corpus is installed
-        threading.Thread(
-            target=lambda: __import__("app.generators.verbal.lexicon", fromlist=["get"]).get(), daemon=True
-        ).start()
+        threading.Thread(target=lexicon.get, daemon=True).start()
     engine = get_engine()
     migrate.upgrade(engine, config.db_path() if str(engine.url).startswith("sqlite:///") else None)
     with Session(engine) as db:

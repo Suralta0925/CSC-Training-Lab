@@ -18,12 +18,12 @@ None open. (T1 per-leaf statistics and T2 overlapping leaves are done: see CHANG
 - **T6c. C4 critical reasoning (8 leaves): done 2026-12-26** (`generators/analytical/reasoning.py`, bank in `reasoning_data.py`, `test_reasoning.py`). Open: a second person should read the 18 arguments; adding more arguments raises variety (about 250 to 430 distinct questions per leaf now).
 - **T6b. C5 inference (9 leaves): done 2026-12-26** (`generators/analytical/inference.py`, tested in `test_inference.py`).
 - **T7. C3 figure problems (10 leaves): done 2026-12-26** (`generators/analytical/figures.py`, tested against the renderer's geometry). Left: a browser look at the figure questions, and a wider set of shapes that show rotation (only the flag, triangle and pentagon do).
-- **T8. Merge the two registries (`fam`, `bank.leaf`) into `LeafSpec` with per-leaf configuration** and a syllabus-key check for every registration (audit section 5).
-- **T9. Install dev requirements in `scripts/setup.sh` or document `pip install -r backend/requirements-dev.txt`**; without it the cmudict tests skip silently.
+- **T8. (deferred, see D17) Merge the two registries (`fam`, `bank.leaf`) into `LeafSpec` with per-leaf configuration** and a syllabus-key check for every registration (audit section 5).
+- **T9. Done 2026-12-28**: `scripts/setup.sh` installs the dev requirements with the constraints file.
 - **T10. Review Filipino content** (vocabulary, sawikain, 4 passages) with a Filipino speaker.
 
 ## Low
-- **L1. Move the SQL in `services/progress.py`, `analytics.py`, `userdata.py` into repositories** (decision D4).
+- **L1. Done 2026-12-28** (SQL moved into repositories, D17).
 - **L2. Importer for Artifact progress backups** (decision D13) only if the owner has data to keep.
 - **L3. Automated full 150-item mock run in a browser; screen-reader audit; macOS and Windows runs.**
 - **L4. WordNet distractor quality** (loose distractors are documented, not fixed).
@@ -33,6 +33,6 @@ None open. (T1 per-leaf statistics and T2 overlapping leaves are done: see CHANG
 - **P2. Vocabulary etymology** (needs an offline dataset and a licence check first).
 - **P3. Sentence-correction feedback** (rule, corrected sentence, second example, "why your answer is wrong").
 - **P4. UI redesign and gamification.**
-- **A1. One source for prerequisites**: load lesson prerequisites into `concept_prerequisites` at seed time (before the Phase 4 learning path).
+- **A1. Done 2026-12-28**: lesson prerequisites are loaded into `concept_prerequisites` at seed time (D17).
 - **A2. Stable question ids** so edited questions keep their statistics (D16).
 - **A4. Examination chooser, and scoped export** if a second examination is ever activated.

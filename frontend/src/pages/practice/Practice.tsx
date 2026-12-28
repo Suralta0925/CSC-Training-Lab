@@ -20,7 +20,8 @@ export function Practice() {
   const [mode, setMode] = useState<Mode>('mixed');
   const [chosenSubject, setSubject] = useState('');
   const [topic, setTopic] = useState('');
-  const [count, setCount] = useState(10);
+  const [countText, setCountText] = useState('10');
+  const count = Math.min(200, Math.max(1, Math.trunc(Number(countText)) || 1)); // what is sent, whatever is half-typed
   const [difficulty, setDifficulty] = useState('');
   const [minutes, setMinutes] = useState('');
   const [err, setErr] = useState<string | null>(null);
@@ -102,8 +103,9 @@ export function Practice() {
               type="number"
               min={1}
               max={200}
-              value={count}
-              onChange={(e) => setCount(Math.min(200, Math.max(1, Number(e.target.value) || 1)))}
+              value={countText}
+              onChange={(e) => setCountText(e.target.value)}
+              onBlur={() => setCountText(String(count))}
             />
           </label>
         )}

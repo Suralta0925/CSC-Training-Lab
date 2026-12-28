@@ -84,18 +84,23 @@ def test_each_leaf_has_at_most_one_lesson():
     assert len(seen) == len(set(seen))
 
 
-NUM = re.compile(r"\d+(?:\.\d+)? \d+/\d+|\d+(?:\.\d+)?/\d+(?:\.\d+)?|\d+(?:\.\d+)?")
+NUM = re.compile(
+    r"(?P<sign>(?<![\w.)])[-\u2212])?(?P<num>\d+(?:\.\d+)? \d+/\d+|\d+(?:\.\d+)?/\d+(?:\.\d+)?|\d+(?:\.\d+)?)"
+)
 
 
 def numbers_in(answer: str) -> set[Fraction]:
-    """Every number written in a printed answer: 1,800, 0.375, 3/5, 2 2/5 (mixed), 25%."""
+    """Every number written in a printed answer: 1,800, 0.375, 3/5, 2 2/5 (mixed), 25%, -3 (a sign counts only
+    when it stands before the number, so 5 - 3 contains 5 and 3, not -3)."""
     out = set()
-    for tok in NUM.findall(answer.replace(",", "")):
+    for m in NUM.finditer(answer.replace(",", "")):
+        tok = m.group("num")
         if " " in tok:
             whole, frac = tok.split(" ")
-            out.add(Fraction(whole) + calc(frac))
+            value = Fraction(whole) + calc(frac)
         else:
-            out.add(calc(tok))
+            value = calc(tok)
+        out.add(-value if m.group("sign") else value)
     return out
 
 

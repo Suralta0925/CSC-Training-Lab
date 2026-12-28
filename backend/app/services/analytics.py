@@ -3,34 +3,12 @@
 from collections import defaultdict
 from datetime import date, datetime, timedelta
 
-from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.models import ExamSession, QuestionCategory, QuestionStat, SessionQuestion, Subject, UserAnswer
+from app.repositories import analytics as arepo
 from app.repositories import exam as repo
 
 from . import progress
-
-
-def _rows(db: Session):
-    return db.execute(
-        select(
-            QuestionCategory.id,
-            QuestionCategory.leaf_key,
-            QuestionCategory.name,
-            QuestionCategory.topic_name,
-            QuestionCategory.subject_id,
-            SessionQuestion.content_hash,
-            UserAnswer.is_correct,
-            UserAnswer.answered_at,
-            UserAnswer.error_category,
-        )
-        .join(SessionQuestion, SessionQuestion.category_id == QuestionCategory.id)
-        .join(UserAnswer, UserAnswer.session_question_id == SessionQuestion.id)
-        .join(ExamSession, ExamSession.id == SessionQuestion.session_id)
-        .where(UserAnswer.is_correct.is_not(None), repo.counted())
-        .order_by(UserAnswer.answered_at, UserAnswer.id)
-    ).all()
 
 
 def streak(days: set[date], today: date) -> int:
@@ -45,9 +23,9 @@ def streak(days: set[date], today: date) -> int:
 
 def build(db: Session, now: datetime | None = None) -> dict:
     now = now or datetime.now()
-    rows = _rows(db)
+    rows = arepo.answered_rows(db)
     counts = repo.counts_by_category(db)
-    subjects = {s.id: s for s in db.scalars(select(Subject))}
+    subjects = arepo.subjects_by_id(db)
     all_cats = repo.categories(db)
     leaves_total: dict[int, int] = defaultdict(int)
     for c in all_cats:
@@ -127,14 +105,8 @@ def build(db: Session, now: datetime | None = None) -> dict:
     correct = sum(1 for r in rows if r[6])
     first = [v for v in by_leaf.values()]
     ft, fc = sum(v["first_total"] for v in first), sum(v["first_correct"] for v in first)
-    due = (
-        db.query(QuestionStat)
-        .filter(QuestionStat.ever_wrong.is_(True), QuestionStat.due_at.is_not(None), QuestionStat.due_at <= now)
-        .count()
-    )
-    unfinished = db.scalar(
-        select(ExamSession).where(ExamSession.submitted_at.is_(None)).order_by(ExamSession.id.desc()).limit(1)
-    )
+    due = arepo.due_for_review_count(db, now)
+    unfinished = arepo.latest_unfinished_session(db)
     return {
         "attempts": total,
         "correct": correct,

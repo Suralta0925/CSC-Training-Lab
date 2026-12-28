@@ -15,7 +15,7 @@ export default defineConfig({
       provider: 'v8',
       include: ['src/**/*.{ts,tsx}'],
       exclude: ['src/**/*.test.*', 'src/test/**', 'src/main.tsx', 'src/types/**'],
-      thresholds: { statements: 85, lines: 85, functions: 75, branches: 80 }, // measured 88.8 / 88.8 / 80.3 / 86.0 on 2026-12-28
+      thresholds: { statements: 85, lines: 85, functions: 75, branches: 80 }, // measured 88.6 / 88.6 / 79.5 / 85.9 on 2026-12-28
     },
   },
 });

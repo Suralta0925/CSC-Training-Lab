@@ -95,7 +95,7 @@ def leaf_status(
     recent_list = answers[-10:]
     recent = sum(1 for a in recent_list if a[0]) / len(recent_list)
     if distinct is None:
-        distinct = db.query(QuestionStat).filter(QuestionStat.category_id == category_id).count()
+        distinct = repo.distinct_question_counts(db).get(category_id, 0)
     need = min(5, pool_size)
     hard = any(a[0] and a[2] > 1 for a in answers)
     info = {"attempts": n, "recent": round(recent, 3), "days": len(days), "distinct_questions": distinct}

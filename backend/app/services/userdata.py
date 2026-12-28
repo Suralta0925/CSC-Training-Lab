@@ -2,21 +2,18 @@
 
 from datetime import datetime
 
-from sqlalchemy import delete, select
 from sqlalchemy.orm import Session
 
-from app.models import ExamSession, QuestionCategory, QuestionStat, SessionQuestion, StudyProgress, UserAnswer
+from app.repositories import userdata as repo
 
 EXPORT_VERSION = 1
 
 
 def export_all(db: Session) -> dict:
     sessions = []
-    for s in db.scalars(select(ExamSession).order_by(ExamSession.id)):
+    for s in repo.sessions_in_order(db):
         qs = []
-        for sq in db.scalars(
-            select(SessionQuestion).where(SessionQuestion.session_id == s.id).order_by(SessionQuestion.position)
-        ):
+        for sq in repo.session_questions(db, s.id):
             a = sq.answer
             qs.append(
                 {
@@ -44,7 +41,7 @@ def export_all(db: Session) -> dict:
                 "questions": qs,
             }
         )
-    leaf_by_id = {c.id: c.leaf_key for c in db.scalars(select(QuestionCategory))}
+    leaf_by_id = repo.leaf_key_by_category_id(db)
     stats = [
         {
             "leaf": leaf_by_id.get(x.category_id),
@@ -55,7 +52,7 @@ def export_all(db: Session) -> dict:
             "streak": x.streak,
             "due_at": x.due_at.isoformat() if x.due_at else None,
         }
-        for x in db.scalars(select(QuestionStat))
+        for x in repo.all_question_stats(db)
     ]
     return {
         "app": "csc-training-lab",
@@ -68,7 +65,6 @@ def export_all(db: Session) -> dict:
 
 def reset_progress(db: Session) -> dict:
     """Delete all answers, sessions and review memory. Settings and the question bank are kept."""
-    counts = {"sessions": db.query(ExamSession).count(), "answers": db.query(UserAnswer).count()}
-    for model in (UserAnswer, SessionQuestion, ExamSession, QuestionStat, StudyProgress):
-        db.execute(delete(model))
+    counts = repo.counts(db)
+    repo.delete_all_progress(db)
     return counts

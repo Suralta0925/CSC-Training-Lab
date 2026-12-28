@@ -3,6 +3,7 @@
 Main checkpoint for the learning-experience overhaul started 2026-12-27. Older status (generator coverage, content counts): [STATUS.md](STATUS.md). Roadmap: [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md). History: [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md).
 
 ## Current state
+- 2026-12-28: tech-debt remediation done except two items that need a person (review of stored questions, rehearsal on the owner's real backup). See [TECH-DEBT.md](TECH-DEBT.md); the design and the plan for Phases 2 to 6 are in [SYSTEM-DESIGN.md](SYSTEM-DESIGN.md).
 - Active phase: **Phase 1 (concept help panel): mechanism done, content in progress.** Phases 0 and 0.1 done.
 - Completed phases: none of the overhaul yet. The earlier migration work is complete up to C (Analytical) generators; see STATUS.md.
 - Baseline at start: `main` at `2004f65`, 497 backend tests passing, 32 frontend tests (counts from the last runs; not rerun at audit time).
@@ -43,10 +44,11 @@ Write the next Numerical lesson batch (B1 ratio and proportion, then other arith
 Migration `0004`: tables `examinations`, `concept_prerequisites`; column `subjects.examination_id` (backfilled to `csc_professional`). Upgrade from 0003 with data and downgrade are tested. Existing rows kept.
 
 ## Known bugs
-None new. Open limits are in TODO.md.
+None known. Fixed 2026-12-28: the Practice question-count field snapped to 1 while typing. Open limits are in TODO.md and TECH-DEBT.md.
 
 ## Tests
-Done 2026-12-27: backend 519 passed (497 before, 22 new in `test_examinations.py`); frontend 33 passed; `pnpm build` ok; app run on a fresh database: `/api/examinations` lists only CSC, 4 subjects with 81/85/88/219 leaves, a mock session has 150 items and a 190-minute deadline.
+Latest, 2026-12-28 (after the tech-debt work): backend 580 passed (about 90 s under coverage, 98% lines), ruff and mypy clean; frontend 74 passed (88.6% statements), eslint, prettier and `tsc` clean, `pnpm build` ok; `pip-audit` and `pnpm audit --prod` report nothing. Not run: the CI workflow on GitHub, a browser pass after the Router 7 upgrade.
+Earlier, 2026-12-27: backend 519 passed (497 before, 22 new in `test_examinations.py`); frontend 33 passed; `pnpm build` ok; app run on a fresh database: `/api/examinations` lists only CSC, 4 subjects with 81/85/88/219 leaves, a mock session has 150 items and a 190-minute deadline.
 Not done: upgrade of a copy of the owner's real database (the tests use a synthetic 0003 database), browser check of the Practice page after the default-subject change.
 
 ## Architectural readiness

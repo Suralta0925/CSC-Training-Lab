@@ -2,6 +2,14 @@
 
 Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 
+## 2026-12-28
+- Owner asked to fix all debt in TECH-DEBT.md, format the code and document the system design and its continuation. Order: tooling (D1, D4, D5, D13), format (D10), lint and type cleanup (D12), refactors (D6, D8, D11, D14), tests (D7, D3 tooling, D2 rehearsal), docs (D9).
+- Problem: a line-level rename of a variable `l` left an undefined name in `scripts/audit_leaves.py`; caught by ruff F821. Problem: an import added above `from __future__` broke three files; ruff F404 caught it. Problem: `coverage` run from `backend/` found no files because the configured source path is relative to the repository root; the CI step now runs from the root.
+- The new Practice page test exposed a real bug (the question-count field could not be edited normally); fixed.
+- Rehearsal of the 0003 to 0004 upgrade on data made by the old code passed. It used synthetic data; the owner's real backup is still needed.
+- Stored-question scan found 0 structural errors and 14 duplicate questions in the seed files (ignored by seeding). Whether the facts are right needs a person.
+- Not done, on purpose: T8 (registries), splitting two 60 to 70 line functions, upgrading to vitest 4.
+
 ## 2026-12-27
 - Owner brief received: re-prioritised to architecture readiness, concept help, etymology, grammar feedback, UI and gamification. Older tasks preserved in TODO.md and deferred to Phase 6.
 - Phase 0 audit done (findings in PROJECT_STATUS.md). Key decision: treat the existing leaf as the concept, and add only an `examinations` table, a subject-to-examination link and a prerequisite table instead of a new content hierarchy.

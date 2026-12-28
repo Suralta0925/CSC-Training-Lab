@@ -85,3 +85,13 @@ where there is evidence of one. Status: **implemented**, **proposed**, **unresol
 - A3. Move the remaining SQL out of progress, analytics and userdata (L1).
 - A4. Add an examination chooser and scope the export if a second examination is ever activated.
 **Consequences.** Safe to continue Phases 1 to 4 on the current structure. A1 should be done before the learning-path work.
+
+## D17. Tech-debt remediation (2026-12-28)
+**Decisions.**
+- Prerequisites: lesson files are the source of truth; `concept_prerequisites` is derived from them at seed time (A1 closed). A prerequisite pack for another source would be added to the pack's own `prerequisites` list.
+- All SQL lives in repositories except installer code (L1 closed, D4 closed).
+- Tests copy a database seeded once per run instead of seeding per test.
+- Pinned `constraints.txt` is the tested set; `requirements*.txt` keep lower bounds so the constraints can be regenerated.
+- Coverage floors: backend 95% (measured 98%), frontend 85% statements (measured 88.6%). Raise them when coverage rises; never lower one to pass.
+- T8 (merge the two generator registries) is deferred on purpose.
+**Consequences.** The learning path (Phase 4) can read prerequisites from one table. A change that adds a route, a migration or a broken doc link now fails a test. The design for Phases 2 to 6 is in [SYSTEM-DESIGN.md](SYSTEM-DESIGN.md).

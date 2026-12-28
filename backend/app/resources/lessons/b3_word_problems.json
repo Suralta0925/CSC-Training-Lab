@@ -1,0 +1,2046 @@
+[
+ {
+  "id": "b3-age-problems",
+  "title": "Age problems",
+  "leaves": [
+   "B3/Age problems/Present ages",
+   "B3/Age problems/Past ages",
+   "B3/Age problems/Future ages",
+   "B3/Age problems/Age relationships"
+  ],
+  "aliases": [
+   "how old",
+   "years ago",
+   "years from now",
+   "father and son ages",
+   "age equation"
+  ],
+  "keywords": [
+   "age",
+   "years ago",
+   "in years",
+   "times as old",
+   "older than",
+   "sum of ages"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B3/Basic algebra applications/One-variable equations"
+  ],
+  "related": [
+   "B3/Basic algebra applications/Translating words into equations"
+  ],
+  "overview": "An age problem gives relationships between people's ages now, some years ago or some years from now. Every person's age changes by the same number of years, so the difference between two ages never changes.",
+  "definition": "Let a variable stand for one person's present age and write the other ages in terms of it. 'n years ago' means subtract n from each present age; 'in n years' means add n. The difference between two people's ages stays the same.",
+  "when": "Use it for any statement about ages, such as 'a father is 4 times as old as his son', 'five years ago …' or 'in 6 years …'.",
+  "principles": [
+   "Define the variable for the younger person's present age.",
+   "Write each person's age at the time the statement is about (now, past or future).",
+   "Translate the relationship into an equation at that time.",
+   "The age difference between two people is constant over time.",
+   "Check the answer in the original words, at the time stated."
+  ],
+  "formulas": [
+   {
+    "name": "Past and future ages",
+    "expr": "age n years ago = now − n; age in n years = now + n",
+    "note": ""
+   },
+   {
+    "name": "Age gap",
+    "expr": "older − younger = constant",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Let x be the present age of one person.",
+   "Express the other ages in terms of x at the same time.",
+   "Build the equation from the sentence and solve it.",
+   "Check each statement in the problem."
+  ],
+  "examples": [
+   {
+    "problem": "Ana is 3 times as old as Ben, and the sum of their ages is 48. How old is Ben?",
+    "steps": [
+     "Let Ben be x, so Ana is 3x.",
+     "x + 3x = 48, so 4x = 48.",
+     "x = 48 ÷ 4 = 12, and Ana is 36."
+    ],
+    "answer": "Ben is 12 and Ana is 36",
+    "check": "48/4",
+    "expect": "12"
+   },
+   {
+    "problem": "Five years ago Carl was twice as old as Dina. The sum of their present ages is 40. How old is Dina now?",
+    "steps": [
+     "Let Dina be d now and Carl c = 40 − d.",
+     "Five years ago: 40 − d − 5 = 2(d − 5), so 35 − d = 2d − 10.",
+     "45 = 3d, so d = 45 ÷ 3 = 15, and Carl is 25.",
+     "Check: 5 years ago they were 20 and 10."
+    ],
+    "answer": "Dina is 15 and Carl is 25",
+    "check": "(40+5)/3",
+    "expect": "15"
+   },
+   {
+    "problem": "A mother is 30 years older than her son. In 6 years she will be 3 times as old as he is. How old is the son now?",
+    "steps": [
+     "Let the son be s now, so the mother is s + 30.",
+     "In 6 years: s + 36 = 3(s + 6) = 3s + 18.",
+     "36 − 18 = 2s, so s = 18 ÷ 2 = 9, and the mother is 39.",
+     "Check: in 6 years they will be 15 and 45."
+    ],
+    "answer": "The son is 9 and the mother is 39",
+    "check": "(36-18)/2",
+    "expect": "9"
+   },
+   {
+    "problem": "A father is 4 times as old as his son. In 20 years he will be twice as old as his son. How old is the son now?",
+    "steps": [
+     "Let the son be s, so the father is 4s.",
+     "In 20 years: 4s + 20 = 2(s + 20) = 2s + 40.",
+     "2s = 20, so s = 10 and the father is 40.",
+     "Check: in 20 years they will be 30 and 60."
+    ],
+    "answer": "The son is 10 and the father is 40",
+    "check": "(2*20-20)/2",
+    "expect": "10"
+   }
+  ],
+  "alternatives": [
+   "Use the constant age gap: the father is 30 years older than the son now and always, so in 20 years the gap 30 equals the son's age then (the father is twice as old)."
+  ],
+  "mistakes": [
+   "Using the wrong time for the variable (the equation about the past must use ages in the past).",
+   "Adding the years to only one person.",
+   "Forgetting that the age gap stays the same.",
+   "Not checking the answer, which exposes negative ages."
+  ],
+  "exercises": [
+   {
+    "problem": "The sum of two ages is 56 and one is 3 times the other. What is the younger age?",
+    "answer": "14",
+    "hint": "x + 3x = 56.",
+    "check": "56/4",
+    "expect": "14"
+   },
+   {
+    "problem": "Tom is 8 years older than Sam. In 4 years the sum of their ages will be 40. How old is Sam now?",
+    "answer": "12",
+    "hint": "s + 4 + s + 12 = 40.",
+    "check": "(40-16)/2",
+    "expect": "12"
+   },
+   {
+    "problem": "Five years ago a father was 7 times as old as his son. Now the sum of their ages is 50. How old is the son now?",
+    "answer": "10",
+    "hint": "Let the son be s: 50 − s − 5 = 7(s − 5).",
+    "check": "(50+30)/8",
+    "expect": "10"
+   }
+  ]
+ },
+ {
+  "id": "b3-distance-speed-time",
+  "title": "Distance, speed and travel time",
+  "leaves": [
+   "B3/Distance, rate, and time/Distance calculations",
+   "B3/Distance, rate, and time/Speed calculations",
+   "B3/Distance, rate, and time/Travel time"
+  ],
+  "aliases": [
+   "d = rt",
+   "rate time distance",
+   "average speed",
+   "how long will it take",
+   "how far"
+  ],
+  "keywords": [
+   "distance",
+   "speed",
+   "time",
+   "rate",
+   "km/h",
+   "average speed",
+   "travel"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Ratio and proportion/Unit rates"
+  ],
+  "related": [
+   "B3/Distance, rate, and time/Meeting problems",
+   "B3/Distance, rate, and time/Catching-up problems"
+  ],
+  "overview": "Distance, speed and time are linked by one relationship. Knowing any two gives the third.",
+  "definition": "Speed = distance ÷ time. Distance = speed × time. Time = distance ÷ speed. Use consistent units: kilometers with hours, meters with seconds.",
+  "when": "Use it for trips, walking, running, vehicles and anything that moves at a steady rate.",
+  "principles": [
+   "Write the formula for the missing quantity.",
+   "Convert minutes to hours (divide by 60) before using km/h.",
+   "Average speed is total distance ÷ total time, not the average of the two speeds.",
+   "If a trip has two parts, find the time of each part first."
+  ],
+  "formulas": [
+   {
+    "name": "Distance",
+    "expr": "d = v × t",
+    "note": ""
+   },
+   {
+    "name": "Speed",
+    "expr": "v = d ÷ t",
+    "note": ""
+   },
+   {
+    "name": "Time",
+    "expr": "t = d ÷ v",
+    "note": ""
+   },
+   {
+    "name": "Average speed",
+    "expr": "total distance ÷ total time",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "List what is given and what is asked.",
+   "Convert units so that they match.",
+   "Pick the formula and substitute.",
+   "Check that the answer is reasonable and has its unit."
+  ],
+  "examples": [
+   {
+    "problem": "A car travels at 65 km/h for 3.5 hours. How far does it go?",
+    "steps": [
+     "Distance = speed × time.",
+     "65 × 3.5 = 227.5."
+    ],
+    "answer": "227.5 km",
+    "check": "65*3.5",
+    "expect": "227.5"
+   },
+   {
+    "problem": "A train covers 270 km in 4.5 hours. What is its speed?",
+    "steps": [
+     "Speed = distance ÷ time.",
+     "270 ÷ 4.5 = 60."
+    ],
+    "answer": "60 km/h",
+    "check": "270/4.5",
+    "expect": "60"
+   },
+   {
+    "problem": "How long does a 150 km trip take at 40 km/h?",
+    "steps": [
+     "Time = distance ÷ speed.",
+     "150 ÷ 40 = 3.75 hours, which is 3 hours 45 minutes."
+    ],
+    "answer": "3.75 hours (3 hours 45 minutes)",
+    "check": "150/40",
+    "expect": "3.75"
+   },
+   {
+    "problem": "How far does a car at 80 km/h go in 45 minutes?",
+    "steps": [
+     "45 minutes = 45/60 hour = 0.75 hour.",
+     "80 × 0.75 = 60."
+    ],
+    "answer": "60 km",
+    "check": "80*45/60",
+    "expect": "60"
+   },
+   {
+    "problem": "A driver goes 120 km at 60 km/h and returns at 40 km/h. What is the average speed for the whole trip?",
+    "steps": [
+     "Going takes 120 ÷ 60 = 2 hours; returning takes 120 ÷ 40 = 3 hours.",
+     "Total distance 240 km, total time 5 hours.",
+     "240 ÷ 5 = 48."
+    ],
+    "answer": "48 km/h",
+    "check": "240/(120/60+120/40)",
+    "expect": "48"
+   }
+  ],
+  "alternatives": [
+   "Unit trick: 1 km per hour = 1000 m per 3600 s, so multiply a km/h speed by 5/18 to get m/s."
+  ],
+  "mistakes": [
+   "Using minutes with km/h without converting.",
+   "Averaging 60 and 40 to get 50 km/h for the round trip.",
+   "Mixing up the formulas (dividing time by distance).",
+   "Forgetting to give the unit."
+  ],
+  "exercises": [
+   {
+    "problem": "A bus goes 180 km in 2.5 hours. What is its speed?",
+    "answer": "72 km/h",
+    "hint": "Distance ÷ time.",
+    "check": "180/2.5",
+    "expect": "72"
+   },
+   {
+    "problem": "How far does a vehicle at 54 km/h go in 40 minutes?",
+    "answer": "36 km",
+    "hint": "40 min = 2/3 hour.",
+    "check": "54*40/60",
+    "expect": "36"
+   },
+   {
+    "problem": "How long does 210 km take at 35 km/h?",
+    "answer": "6 hours",
+    "hint": "Distance ÷ speed.",
+    "check": "210/35",
+    "expect": "6"
+   }
+  ]
+ },
+ {
+  "id": "b3-meeting-catching-up",
+  "title": "Meeting and catching-up problems",
+  "leaves": [
+   "B3/Distance, rate, and time/Meeting problems",
+   "B3/Distance, rate, and time/Catching-up problems"
+  ],
+  "aliases": [
+   "moving toward each other",
+   "opposite directions",
+   "same direction",
+   "overtake",
+   "head start",
+   "relative speed"
+  ],
+  "keywords": [
+   "meet",
+   "toward each other",
+   "catch up",
+   "overtake",
+   "head start",
+   "closing speed"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B3/Distance, rate, and time/Speed calculations"
+  ],
+  "related": [
+   "B3/Distance, rate, and time/Travel time"
+  ],
+  "overview": "When two objects move toward each other, their speeds add. When one chases another in the same direction, the speeds subtract. In both cases the gap closes at the combined or the difference speed.",
+  "definition": "Closing speed toward each other: v1 + v2. Closing speed in a chase: faster − slower. Time to meet or catch up = gap ÷ closing speed. A head start of t hours gives a gap of slower speed × t.",
+  "when": "Use it for two travellers who leave at once or at different times, trains passing, or a pursuer and a target.",
+  "principles": [
+   "Toward each other: add the speeds. Same direction: subtract the speeds.",
+   "The gap to close is the initial distance (meeting) or the head start (catching up).",
+   "Both travellers have travelled for the same time when they meet, unless one started later.",
+   "Distance from a starting point = that traveller's speed × the time."
+  ],
+  "formulas": [
+   {
+    "name": "Meeting time",
+    "expr": "t = distance ÷ (v1 + v2)",
+    "note": ""
+   },
+   {
+    "name": "Catching-up time",
+    "expr": "t = gap ÷ (v2 − v1)",
+    "note": "Gap = v1 × head-start time."
+   }
+  ],
+  "steps": [
+   "Decide whether the speeds add or subtract.",
+   "Find the gap that must be closed.",
+   "Divide the gap by the closing speed.",
+   "Use the time to find where they meet, if asked."
+  ],
+  "examples": [
+   {
+    "problem": "Two towns are 360 km apart. Two cars leave at the same time toward each other at 50 km/h and 70 km/h. When do they meet?",
+    "steps": [
+     "The closing speed is 50 + 70 = 120 km/h.",
+     "Time = 360 ÷ 120 = 3 hours."
+    ],
+    "answer": "After 3 hours",
+    "check": "360/(50+70)",
+    "expect": "3"
+   },
+   {
+    "problem": "How far from the first car's starting point do they meet?",
+    "steps": [
+     "The first car drives at 50 km/h for 3 hours.",
+     "50 × 3 = 150."
+    ],
+    "answer": "150 km",
+    "check": "50*3",
+    "expect": "150"
+   },
+   {
+    "problem": "A leaves at 40 km/h. Two hours later B follows at 60 km/h on the same road. How long after B leaves does B catch up?",
+    "steps": [
+     "A's head start: 40 × 2 = 80 km.",
+     "B closes the gap at 60 − 40 = 20 km/h.",
+     "80 ÷ 20 = 4 hours."
+    ],
+    "answer": "4 hours after B leaves",
+    "check": "40*2/(60-40)",
+    "expect": "4"
+   },
+   {
+    "problem": "A patrol car at 90 km/h chases a car at 70 km/h that is 10 km ahead. How long does it take to catch up?",
+    "steps": [
+     "Closing speed: 90 − 70 = 20 km/h.",
+     "10 ÷ 20 = 0.5 hour, which is 30 minutes."
+    ],
+    "answer": "0.5 hour (30 minutes)",
+    "check": "10/(90-70)",
+    "expect": "0.5"
+   }
+  ],
+  "alternatives": [
+   "Draw a line, mark the two start points and the gap, then add the closing speed to the picture."
+  ],
+  "mistakes": [
+   "Adding speeds in a chase or subtracting them when they approach each other.",
+   "Forgetting the head start.",
+   "Using the total time for the later traveller.",
+   "Mixing hours and minutes."
+  ],
+  "exercises": [
+   {
+    "problem": "Two trains 250 km apart approach each other at 60 and 65 km/h. When do they meet?",
+    "answer": "After 2 hours",
+    "hint": "Closing speed 125 km/h.",
+    "check": "250/(60+65)",
+    "expect": "2"
+   },
+   {
+    "problem": "A walker goes 4 km/h. A cyclist leaves 1 hour later at 12 km/h. How long after leaving does the cyclist catch up?",
+    "answer": "0.5 hour",
+    "hint": "Gap 4 km, closing speed 8 km/h.",
+    "check": "4*1/(12-4)",
+    "expect": "0.5"
+   },
+   {
+    "problem": "Two cars 300 km apart travel toward each other at 45 and 55 km/h. When do they meet?",
+    "answer": "After 3 hours",
+    "hint": "45 + 55 = 100.",
+    "check": "300/(45+55)",
+    "expect": "3"
+   }
+  ]
+ },
+ {
+  "id": "b3-work-rates",
+  "title": "Work problems: rates and time to finish",
+  "leaves": [
+   "B3/Work problems/Individual work rates",
+   "B3/Work problems/Time required to complete a task"
+  ],
+  "aliases": [
+   "rate of work",
+   "job per day",
+   "one worker alone",
+   "fraction of the job done",
+   "output per hour"
+  ],
+  "keywords": [
+   "work rate",
+   "job",
+   "per day",
+   "per hour",
+   "fraction of the job",
+   "time to finish"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Ratio and proportion/Unit rates"
+  ],
+  "related": [
+   "B3/Work problems/Combined work rates"
+  ],
+  "overview": "A work rate is the part of a job done in one unit of time. If a person finishes a job in 6 days, they do 1/6 of it each day.",
+  "definition": "If a job takes t units of time, the rate is 1/t of the job per unit time. Work done = rate × time. Time to finish a part of a job = part ÷ rate.",
+  "when": "Use it for a single worker or machine, or for output per hour such as items or pages.",
+  "principles": [
+   "Treat the whole job as 1.",
+   "Rate = 1 ÷ time for the whole job.",
+   "Work done = rate × time; remaining work = 1 − work done.",
+   "For items, rate = items ÷ time and time = items ÷ rate."
+  ],
+  "formulas": [
+   {
+    "name": "Rate",
+    "expr": "rate = 1 ÷ time for the whole job",
+    "note": ""
+   },
+   {
+    "name": "Work done",
+    "expr": "work done = rate × time",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Find the rate from the time for the whole job.",
+   "Multiply the rate by the time worked to get the fraction done.",
+   "Subtract from 1 for the rest.",
+   "Divide the rest by the rate for the time still needed."
+  ],
+  "examples": [
+   {
+    "problem": "A can finish a job in 6 days. What fraction does A finish in 4 days?",
+    "steps": [
+     "A's rate is 1/6 of the job per day.",
+     "In 4 days: 4 × 1/6 = 4/6 = 2/3."
+    ],
+    "answer": "2/3 of the job",
+    "check": "4/6",
+    "expect": "2/3"
+   },
+   {
+    "problem": "How many more days does A need to finish the rest?",
+    "steps": [
+     "The rest is 1 − 2/3 = 1/3 of the job.",
+     "Time = (1/3) ÷ (1/6) = 2."
+    ],
+    "answer": "2 more days",
+    "check": "(1/3)/(1/6)",
+    "expect": "2"
+   },
+   {
+    "problem": "A machine makes 45 items an hour. How long to make 540 items?",
+    "steps": [
+     "Time = items ÷ rate.",
+     "540 ÷ 45 = 12."
+    ],
+    "answer": "12 hours",
+    "check": "540/45",
+    "expect": "12"
+   },
+   {
+    "problem": "A painter paints 3/5 of a wall in 9 hours. How long would the whole wall take?",
+    "steps": [
+     "The whole wall is 1, so time = 9 ÷ (3/5).",
+     "9 × 5/3 = 15."
+    ],
+    "answer": "15 hours",
+    "check": "9/(3/5)",
+    "expect": "15"
+   }
+  ],
+  "alternatives": [
+   "Proportion: if 3/5 of the job takes 9 hours, then 1/5 takes 3 hours and 5/5 takes 15 hours."
+  ],
+  "mistakes": [
+   "Using the time as the rate (6 days is not a rate of 6).",
+   "Forgetting to subtract the work already done.",
+   "Mixing items-per-hour with fraction-of-the-job-per-hour.",
+   "Adding times instead of rates."
+  ],
+  "exercises": [
+   {
+    "problem": "B finishes a job in 10 days. What fraction does B do in 7 days?",
+    "answer": "7/10",
+    "hint": "Rate 1/10.",
+    "check": "7/10",
+    "expect": "7/10"
+   },
+   {
+    "problem": "A takes 12 hours for a job. After 5 hours, how many hours remain?",
+    "answer": "7 hours",
+    "hint": "12 − 5.",
+    "check": "12-5",
+    "expect": "7"
+   },
+   {
+    "problem": "A printer prints 25 pages a minute. How long to print 400 pages?",
+    "answer": "16 minutes",
+    "hint": "400 ÷ 25.",
+    "check": "400/25",
+    "expect": "16"
+   }
+  ]
+ },
+ {
+  "id": "b3-combined-work",
+  "title": "Work problems: working together",
+  "leaves": [
+   "B3/Work problems/Combined work rates"
+  ],
+  "aliases": [
+   "working together",
+   "filling a tank",
+   "pipe and drain",
+   "both workers",
+   "joint work"
+  ],
+  "keywords": [
+   "together",
+   "combined rate",
+   "pipe",
+   "drain",
+   "fills",
+   "empties",
+   "job done"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B3/Work problems/Individual work rates"
+  ],
+  "related": [
+   "B1/Ratio and proportion/Unit rates"
+  ],
+  "overview": "When people or machines work together, their rates add. A drain or leak works against a filling pipe, so its rate is subtracted.",
+  "definition": "If A takes a days and B takes b days alone, together they do 1/a + 1/b of the job per day and need 1 ÷ (1/a + 1/b) days.",
+  "when": "Use it for two or more workers, pipes that fill a tank, and a leak or drain that works against them.",
+  "principles": [
+   "Add the rates (not the times).",
+   "The combined time is shorter than either individual time.",
+   "A drain or a leak has a negative rate.",
+   "If workers join at different times, compute the part done first, then the rest at the combined rate."
+  ],
+  "formulas": [
+   {
+    "name": "Together",
+    "expr": "time = 1 ÷ (1/a + 1/b)",
+    "note": ""
+   },
+   {
+    "name": "Fill and drain",
+    "expr": "time = 1 ÷ (1/fill − 1/drain)",
+    "note": "Valid when filling is faster than draining."
+   }
+  ],
+  "steps": [
+   "Write each rate as 1 ÷ time.",
+   "Add the rates (subtract the drain).",
+   "Divide 1 by the combined rate.",
+   "Check that the answer is less than the faster worker's time."
+  ],
+  "examples": [
+   {
+    "problem": "A finishes a job in 6 days and B in 3 days. How long do they take together?",
+    "steps": [
+     "Rates: 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2 per day.",
+     "Time = 1 ÷ (1/2) = 2 days."
+    ],
+    "answer": "2 days",
+    "check": "1/(1/6+1/3)",
+    "expect": "2"
+   },
+   {
+    "problem": "A takes 10 days and B takes 15 days alone. How long together?",
+    "steps": [
+     "Rates: 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6.",
+     "Time = 6 days."
+    ],
+    "answer": "6 days",
+    "check": "1/(1/10+1/15)",
+    "expect": "6"
+   },
+   {
+    "problem": "A pipe fills a tank in 4 hours and a drain empties it in 12 hours. How long to fill the tank with both open?",
+    "steps": [
+     "Net rate: 1/4 − 1/12 = 3/12 − 1/12 = 2/12 = 1/6.",
+     "Time = 6 hours."
+    ],
+    "answer": "6 hours",
+    "check": "1/(1/4-1/12)",
+    "expect": "6"
+   },
+   {
+    "problem": "A alone could finish a job in 12 days and B alone in 6 days. A works alone for 3 days, then B joins. How many more days does it take to finish?",
+    "steps": [
+     "A's 3 days: 3/12 = 1/4 of the job, so 3/4 remains.",
+     "Combined rate: 1/12 + 1/6 = 1/12 + 2/12 = 3/12 = 1/4 per day.",
+     "(3/4) ÷ (1/4) = 3 days."
+    ],
+    "answer": "3 more days",
+    "check": "(3/4)/(1/12+1/6)",
+    "expect": "3"
+   }
+  ],
+  "alternatives": [
+   "Shortcut for two workers: time = (a × b) ÷ (a + b): 6 × 3 ÷ 9 = 2 days."
+  ],
+  "mistakes": [
+   "Adding the times (6 + 3 days).",
+   "Averaging the times.",
+   "Adding the drain's rate instead of subtracting it.",
+   "Forgetting the part of the job already done."
+  ],
+  "exercises": [
+   {
+    "problem": "A takes 12 days and B takes 6 days. How long together?",
+    "answer": "4 days",
+    "hint": "1/12 + 1/6 = 1/4.",
+    "check": "1/(1/12+1/6)",
+    "expect": "4"
+   },
+   {
+    "problem": "A takes 20 days and B takes 30 days. How long together?",
+    "answer": "12 days",
+    "hint": "1/20 + 1/30 = 1/12.",
+    "check": "1/(1/20+1/30)",
+    "expect": "12"
+   },
+   {
+    "problem": "A pipe fills a tank in 6 hours and a drain empties it in 12 hours. How long to fill with both open?",
+    "answer": "12 hours",
+    "hint": "1/6 − 1/12 = 1/12.",
+    "check": "1/(1/6-1/12)",
+    "expect": "12"
+   }
+  ]
+ },
+ {
+  "id": "b3-buying-selling-profit",
+  "title": "Buying, selling, profit and loss",
+  "leaves": [
+   "B3/Financial problems/Buying and selling",
+   "B3/Financial problems/Profit and loss"
+  ],
+  "aliases": [
+   "markup",
+   "cost price",
+   "selling price",
+   "gain",
+   "percent profit",
+   "percent loss"
+  ],
+  "keywords": [
+   "cost price",
+   "selling price",
+   "profit",
+   "loss",
+   "percent profit",
+   "markup",
+   "retail"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Percentages/Percentage, base, and rate"
+  ],
+  "related": [
+   "B3/Financial problems/Budget allocation"
+  ],
+  "overview": "Profit and loss compare what something cost with what it sold for. Unless the problem says otherwise, the percent is taken on the cost price.",
+  "definition": "Profit = selling price − cost price (when positive). Loss = cost price − selling price (when positive). Percent profit = profit ÷ cost × 100, and percent loss = loss ÷ cost × 100.",
+  "when": "Use it for shop and resale problems, markups and 'sold at a loss' questions.",
+  "principles": [
+   "The base for a percent profit or loss is the cost price unless stated.",
+   "Selling price for a p% profit = cost × (1 + p/100); for a p% loss = cost × (1 − p/100).",
+   "To find the cost from the selling price, divide by the same factor.",
+   "Total profit = profit per item × number of items."
+  ],
+  "formulas": [
+   {
+    "name": "Percent profit",
+    "expr": "(SP − CP) ÷ CP × 100",
+    "note": ""
+   },
+   {
+    "name": "Selling price",
+    "expr": "SP = CP × (1 + profit%/100)",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Identify the cost price and the selling price.",
+   "Find the profit or loss in pesos.",
+   "Convert to a percent of the cost, or use the factor method.",
+   "Check the sign: profit means SP > CP."
+  ],
+  "examples": [
+   {
+    "problem": "An item bought for ₱800 is sold for ₱920. What is the percent profit?",
+    "steps": [
+     "Profit = 920 − 800 = 120.",
+     "120 ÷ 800 × 100 = 15."
+    ],
+    "answer": "15% profit",
+    "check": "(920-800)/800*100",
+    "expect": "15"
+   },
+   {
+    "problem": "A bag bought for ₱500 is sold for ₱425. What is the percent loss?",
+    "steps": [
+     "Loss = 500 − 425 = 75.",
+     "75 ÷ 500 × 100 = 15."
+    ],
+    "answer": "15% loss",
+    "check": "(500-425)/500*100",
+    "expect": "15"
+   },
+   {
+    "problem": "A shopkeeper pays ₱640 and wants a 25% profit. What is the selling price?",
+    "steps": [
+     "SP = 640 × 1.25.",
+     "640 × 1.25 = 800."
+    ],
+    "answer": "₱800",
+    "check": "640*1.25",
+    "expect": "800"
+   },
+   {
+    "problem": "A phone is sold for ₱540 at a 10% loss. What did it cost?",
+    "steps": [
+     "SP = 90% of the cost, so cost = 540 ÷ 0.9.",
+     "540 ÷ 0.9 = 600."
+    ],
+    "answer": "₱600",
+    "check": "540/0.9",
+    "expect": "600"
+   },
+   {
+    "problem": "A vendor buys 12 items at ₱30 each and sells all at ₱40 each. What is the total profit?",
+    "steps": [
+     "Profit per item = 40 − 30 = 10.",
+     "12 × 10 = 120."
+    ],
+    "answer": "₱120",
+    "check": "12*(40-30)",
+    "expect": "120"
+   }
+  ],
+  "alternatives": [
+   "Fraction method: a 25% profit means SP is 5/4 of CP: 640 × 5/4 = 800."
+  ],
+  "mistakes": [
+   "Taking the percent on the selling price instead of the cost.",
+   "Treating a 10% loss as SP = CP − 10 pesos.",
+   "Dividing by the wrong factor when finding the cost.",
+   "Forgetting to multiply by the number of items."
+  ],
+  "exercises": [
+   {
+    "problem": "An item costs ₱250 and sells for ₱300. What is the percent profit?",
+    "answer": "20%",
+    "hint": "Profit 50.",
+    "check": "(300-250)/250*100",
+    "expect": "20"
+   },
+   {
+    "problem": "What selling price gives a 12% profit on ₱1500?",
+    "answer": "₱1680",
+    "hint": "1500 × 1.12.",
+    "check": "1500*1.12",
+    "expect": "1680"
+   },
+   {
+    "problem": "An article sold for ₱990 gave a 10% profit. What was its cost?",
+    "answer": "₱900",
+    "hint": "990 ÷ 1.1.",
+    "check": "990/1.1",
+    "expect": "900"
+   }
+  ]
+ },
+ {
+  "id": "b3-budget-allocation",
+  "title": "Budget allocation",
+  "leaves": [
+   "B3/Financial problems/Budget allocation"
+  ],
+  "aliases": [
+   "monthly budget",
+   "percent of income",
+   "needs wants savings",
+   "how much is left",
+   "spending plan"
+  ],
+  "keywords": [
+   "budget",
+   "allocate",
+   "percent of income",
+   "remaining",
+   "expenses",
+   "savings"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Percentages/Percentage, base, and rate"
+  ],
+  "related": [
+   "B3/Financial problems/Buying and selling",
+   "B1/Ratio and proportion/Sharing quantities proportionally"
+  ],
+  "overview": "A budget splits an amount of money into parts by percent, fraction or ratio. The parts add up to the total, and what is not spent remains.",
+  "definition": "Each part of a budget is a share of the total: percent × total, fraction × total, or ratio part × (total ÷ sum of parts). Remaining = total − sum of the spent parts.",
+  "when": "Use it for salary, allowance and fund distribution problems, and for questions such as 'how much is left'.",
+  "principles": [
+   "Convert every share to the same total.",
+   "Percents of the same total add (50% + 30% + 20% = 100%).",
+   "'Percent of what remains' uses the remaining amount, not the original total.",
+   "Check that the parts plus the remainder equal the total."
+  ],
+  "formulas": [
+   {
+    "name": "Part by percent",
+    "expr": "part = total × percent ÷ 100",
+    "note": ""
+   },
+   {
+    "name": "Remaining",
+    "expr": "remaining = total × (1 − sum of fractions spent)",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Identify the total.",
+   "Compute each share.",
+   "Subtract the shares from the total for what remains.",
+   "If a later share is a percent of the remainder, use the remainder as its base."
+  ],
+  "examples": [
+   {
+    "problem": "A family with a monthly income of ₱24000 spends 50% on needs, 30% on wants and saves the rest. How much is spent on needs?",
+    "steps": [
+     "50% of 24000 = 24000 × 50 ÷ 100.",
+     "= 12000."
+    ],
+    "answer": "₱12000",
+    "check": "24000*50/100",
+    "expect": "12000"
+   },
+   {
+    "problem": "Out of ₱36000, 1/4 goes to rent and 1/3 to food. How much is left?",
+    "steps": [
+     "Spent fraction: 1/4 + 1/3 = 3/12 + 4/12 = 7/12.",
+     "Left: 5/12 of 36000 = 36000 × 5 ÷ 12 = 15000."
+    ],
+    "answer": "₱15000",
+    "check": "36000*(1-1/4-1/3)",
+    "expect": "15000"
+   },
+   {
+    "problem": "₱18000 is allocated to three projects in the ratio 2:3:1. How much does the second get?",
+    "steps": [
+     "Parts: 2 + 3 + 1 = 6, so one part is 18000 ÷ 6 = 3000.",
+     "Second: 3 × 3000 = 9000."
+    ],
+    "answer": "₱9000",
+    "check": "18000/6*3",
+    "expect": "9000"
+   },
+   {
+    "problem": "From ₱20000, ₱8000 goes to rent. Then 25% of what remains goes to food. How much is that?",
+    "steps": [
+     "Remaining after rent: 20000 − 8000 = 12000.",
+     "25% of 12000 = 12000 × 25 ÷ 100 = 3000."
+    ],
+    "answer": "₱3000",
+    "check": "(20000-8000)*25/100",
+    "expect": "3000"
+   }
+  ],
+  "alternatives": [
+   "Percent form of a fraction: 1/4 is 25% and 1/3 is about 33.3%; use fractions to avoid rounding."
+  ],
+  "mistakes": [
+   "Taking 'percent of the remainder' from the original total.",
+   "Adding percents that have different bases.",
+   "Rounding a fraction to a decimal too early.",
+   "Not checking that the parts add up."
+  ],
+  "exercises": [
+   {
+    "problem": "From ₱30000, 40% goes to rent. How much is that?",
+    "answer": "₱12000",
+    "hint": "30000 × 40 ÷ 100.",
+    "check": "30000*40/100",
+    "expect": "12000"
+   },
+   {
+    "problem": "₱15000 is shared 3:2. What is the larger share?",
+    "answer": "₱9000",
+    "hint": "One part is 3000.",
+    "check": "15000/5*3",
+    "expect": "9000"
+   },
+   {
+    "problem": "From ₱48000, 1/6 goes to transport and 1/4 to food. How much is left?",
+    "answer": "₱28000",
+    "hint": "7/12 remains.",
+    "check": "48000*(1-1/6-1/4)",
+    "expect": "28000"
+   }
+  ]
+ },
+ {
+  "id": "b3-ratio-distribution",
+  "title": "Ratio distribution problems",
+  "leaves": [
+   "B3/Quantity problems/Ratio distribution"
+  ],
+  "aliases": [
+   "divide in the ratio",
+   "coins in a ratio",
+   "shared in proportion",
+   "value of coins"
+  ],
+  "keywords": [
+   "ratio",
+   "divide",
+   "share",
+   "coins",
+   "value",
+   "parts"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Ratio and proportion/Sharing quantities proportionally"
+  ],
+  "related": [
+   "B3/Quantity problems/Mixtures"
+  ],
+  "overview": "A ratio distribution problem shares or splits a quantity by a ratio. When the items have different values (such as ₱5 and ₱10 coins), the ratio is of the number of items and you must convert it to value.",
+  "definition": "Quantity shared in the ratio a:b = parts a and b of the total ÷ (a + b). If items have values v1 and v2 in the ratio a:b, one group of a + b items is worth a × v1 + b × v2.",
+  "when": "Use it for sharing money, items or people in a ratio, and for coin problems.",
+  "principles": [
+   "Add the ratio parts to get the total number of parts.",
+   "One part = total ÷ total parts.",
+   "For coins, find the value of one group (the ratio set) and divide the total value by it.",
+   "Multiply the number of groups by each ratio term for the number of coins of each kind."
+  ],
+  "formulas": [
+   {
+    "name": "Share",
+    "expr": "share = total ÷ (a + b + …) × (its ratio term)",
+    "note": ""
+   },
+   {
+    "name": "Coin problems",
+    "expr": "number of groups = total value ÷ value of one group",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Write the ratio and add its terms.",
+   "Find the value of one part or one group.",
+   "Multiply by each ratio term.",
+   "Check that the shares or values add to the total."
+  ],
+  "examples": [
+   {
+    "problem": "₱45000 is shared among three siblings in the ratio 2:3:4. How much does the one with the largest share get?",
+    "steps": [
+     "Parts: 2 + 3 + 4 = 9, so one part is 45000 ÷ 9 = 5000.",
+     "Largest: 4 × 5000 = 20000."
+    ],
+    "answer": "₱20000",
+    "check": "45000/9*4",
+    "expect": "20000"
+   },
+   {
+    "problem": "A class of 40 has boys and girls in the ratio 3:2. How many boys are there?",
+    "steps": [
+     "Parts: 3 + 2 = 5, so one part is 40 ÷ 5 = 8.",
+     "Boys: 3 × 8 = 24."
+    ],
+    "answer": "24 boys",
+    "check": "40/5*3",
+    "expect": "24"
+   },
+   {
+    "problem": "A box holds ₱5 and ₱10 coins in the ratio 3:2, worth ₱2100 in all. How many ₱5 coins are there?",
+    "steps": [
+     "One group of 3 five-peso coins and 2 ten-peso coins is worth 3 × 5 + 2 × 10 = 35.",
+     "Number of groups: 2100 ÷ 35 = 60.",
+     "Five-peso coins: 3 × 60 = 180 (ten-peso coins: 2 × 60 = 120).",
+     "Check: 180 × 5 + 120 × 10 = 900 + 1200 = 2100."
+    ],
+    "answer": "180 coins",
+    "check": "2100/35*3",
+    "expect": "180"
+   }
+  ],
+  "alternatives": [
+   "For the class: boys are 3/5 of 40 = 24."
+  ],
+  "mistakes": [
+   "Using the ratio of numbers as a ratio of values in coin problems.",
+   "Dividing the total by the number of terms, not by the sum of the terms.",
+   "Not checking that the total value is right."
+  ],
+  "exercises": [
+   {
+    "problem": "Share 360 in the ratio 1:2:3. What is the largest part?",
+    "answer": "180",
+    "hint": "Parts: 6.",
+    "check": "360/6*3",
+    "expect": "180"
+   },
+   {
+    "problem": "21 pencils are shared in the ratio 4:3. What is the larger share?",
+    "answer": "12",
+    "hint": "One part is 3.",
+    "check": "21/7*4",
+    "expect": "12"
+   },
+   {
+    "problem": "A bag holds ₱1 and ₱5 coins in the ratio 5:3 with a total value of ₱400. How many ₱1 coins are there?",
+    "answer": "100",
+    "hint": "One group is worth 5 + 15 = 20.",
+    "check": "400/20*5",
+    "expect": "100"
+   }
+  ]
+ },
+ {
+  "id": "b3-mixtures",
+  "title": "Mixture problems",
+  "leaves": [
+   "B3/Quantity problems/Mixtures"
+  ],
+  "aliases": [
+   "mixing solutions",
+   "weighted price",
+   "concentration",
+   "dilute",
+   "blend"
+  ],
+  "keywords": [
+   "mixture",
+   "concentration",
+   "percent solution",
+   "price per kg",
+   "water added",
+   "dilution"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Percentages/Percentage, base, and rate"
+  ],
+  "related": [
+   "B3/Quantity problems/Average quantities"
+  ],
+  "overview": "A mixture combines amounts with different prices or concentrations. The result is a weighted average: add the totals, then divide by the total amount.",
+  "definition": "Mixture price = total cost ÷ total quantity. Concentration of a mixture = total amount of pure substance ÷ total volume × 100. Pure substance in a part = volume × concentration ÷ 100.",
+  "when": "Use it for blended goods (rice, coffee), salt or acid solutions, and dilution with water.",
+  "principles": [
+   "Add the quantities for the total amount.",
+   "Add the 'values' (cost, or pure substance) for the total value.",
+   "Divide the total value by the total amount.",
+   "Water has 0% concentration, so adding water leaves the pure substance unchanged."
+  ],
+  "formulas": [
+   {
+    "name": "Mixture price",
+    "expr": "(q1 × p1 + q2 × p2) ÷ (q1 + q2)",
+    "note": ""
+   },
+   {
+    "name": "Mixture concentration",
+    "expr": "(V1 × c1 + V2 × c2) ÷ (V1 + V2)",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Find the total value in each part (cost or pure amount).",
+   "Add the values and the quantities.",
+   "Divide the value by the quantity.",
+   "Check that the answer lies between the two starting values."
+  ],
+  "examples": [
+   {
+    "problem": "20 kg of rice at ₱40 per kg is mixed with 30 kg at ₱50 per kg. What is the price per kg of the mixture?",
+    "steps": [
+     "Cost: 20 × 40 + 30 × 50 = 800 + 1500 = 2300.",
+     "Quantity: 20 + 30 = 50 kg.",
+     "2300 ÷ 50 = 46."
+    ],
+    "answer": "₱46 per kg",
+    "check": "(20*40+30*50)/(20+30)",
+    "expect": "46"
+   },
+   {
+    "problem": "10 L of a 20% salt solution is mixed with 30 L of a 40% solution. What is the concentration of the mixture?",
+    "steps": [
+     "Salt: 10 × 20% = 2 L and 30 × 40% = 12 L, total 14 L.",
+     "Volume: 40 L.",
+     "14 ÷ 40 = 0.35, which is 35%."
+    ],
+    "answer": "35%",
+    "check": "(10*20+30*40)/40",
+    "expect": "35"
+   },
+   {
+    "problem": "4 L of water is added to 12 L of a 25% acid solution. What is the new concentration?",
+    "steps": [
+     "Acid: 12 × 25% = 3 L (unchanged).",
+     "New volume: 12 + 4 = 16 L.",
+     "3 ÷ 16 = 0.1875, which is 18.75%."
+    ],
+    "answer": "18.75%",
+    "check": "12*25/(12+4)",
+    "expect": "18.75"
+   },
+   {
+    "problem": "How many liters of water must be added to 8 L of a 30% solution to make it 20%?",
+    "steps": [
+     "Acid: 8 × 30% = 2.4 L.",
+     "The new volume V satisfies 2.4 = 20% × V, so V = 2.4 ÷ 0.2 = 12 L.",
+     "Water to add: 12 − 8 = 4 L."
+    ],
+    "answer": "4 L",
+    "check": "8*30/20-8",
+    "expect": "4"
+   }
+  ],
+  "alternatives": [
+   "Alligation: the mixture lies between the prices in the inverse ratio of the quantities: 20:30 pulls the price 40% of the way from 40 to 50, which is 46."
+  ],
+  "mistakes": [
+   "Averaging the two prices or concentrations without weighting them by quantity.",
+   "Forgetting that water adds volume but no pure substance.",
+   "Using the water added as the new volume.",
+   "Not checking that the answer lies between the values."
+  ],
+  "exercises": [
+   {
+    "problem": "5 kg at ₱60 per kg is mixed with 15 kg at ₱80 per kg. What is the price per kg?",
+    "answer": "₱75",
+    "hint": "(300 + 1200) ÷ 20.",
+    "check": "(5*60+15*80)/20",
+    "expect": "75"
+   },
+   {
+    "problem": "6 L of 50% juice is mixed with 4 L of 25% juice. What is the concentration?",
+    "answer": "40%",
+    "hint": "(300 + 100) ÷ 10.",
+    "check": "(6*50+4*25)/10",
+    "expect": "40"
+   },
+   {
+    "problem": "5 L of water is added to 15 L of a 40% solution. What is the new concentration?",
+    "answer": "30%",
+    "hint": "6 ÷ 20.",
+    "check": "15*40/20",
+    "expect": "30"
+   }
+  ]
+ },
+ {
+  "id": "b3-averages",
+  "title": "Average quantities",
+  "leaves": [
+   "B3/Quantity problems/Average quantities"
+  ],
+  "aliases": [
+   "mean",
+   "average score",
+   "weighted average",
+   "missing value",
+   "find the average"
+  ],
+  "keywords": [
+   "average",
+   "mean",
+   "total",
+   "number of values",
+   "weighted",
+   "missing score"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Division"
+  ],
+  "related": [
+   "B3/Quantity problems/Mixtures"
+  ],
+  "overview": "The average (mean) is the total of the values divided by how many there are. Working backwards from an average to a total solves most average problems.",
+  "definition": "Mean = (sum of the values) ÷ (number of values). So sum = mean × number of values. A weighted average of groups = (sum of group totals) ÷ (total number).",
+  "when": "Use it for test scores, finding a missing value, combining the averages of two groups, and how an average changes when a value is added.",
+  "principles": [
+   "Total = average × count.",
+   "A missing value = the required total − the total of the known values.",
+   "Do not average two averages directly unless the groups have equal size; weight by group size.",
+   "Adding a value above the mean raises the mean."
+  ],
+  "formulas": [
+   {
+    "name": "Mean",
+    "expr": "mean = sum ÷ n",
+    "note": ""
+   },
+   {
+    "name": "Weighted mean",
+    "expr": "(n1 × m1 + n2 × m2) ÷ (n1 + n2)",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Find the total of the known values (average × count).",
+   "Adjust for any added or removed value.",
+   "Divide by the new count if a new average is asked.",
+   "Check that the answer is between the smallest and largest values."
+  ],
+  "examples": [
+   {
+    "problem": "Find the mean of 78, 85, 92 and 85.",
+    "steps": [
+     "Sum: 78 + 85 + 92 + 85 = 340.",
+     "340 ÷ 4 = 85."
+    ],
+    "answer": "85",
+    "check": "(78+85+92+85)/4",
+    "expect": "85"
+   },
+   {
+    "problem": "The mean of 5 scores is 82. Four of the scores are 80, 85, 78 and 90. What is the fifth?",
+    "steps": [
+     "Total of all five: 82 × 5 = 410.",
+     "Four known: 80 + 85 + 78 + 90 = 333.",
+     "Fifth: 410 − 333 = 77."
+    ],
+    "answer": "77",
+    "check": "82*5-(80+85+78+90)",
+    "expect": "77"
+   },
+   {
+    "problem": "A class of 20 has an average of 80 and a class of 30 has an average of 90. What is the average of all 50 students?",
+    "steps": [
+     "Totals: 20 × 80 = 1600 and 30 × 90 = 2700.",
+     "(1600 + 2700) ÷ 50 = 4300 ÷ 50 = 86."
+    ],
+    "answer": "86",
+    "check": "(20*80+30*90)/50",
+    "expect": "86"
+   },
+   {
+    "problem": "The average of 6 numbers is 14. A seventh number, 21, is added. What is the new average?",
+    "steps": [
+     "Total of 6: 14 × 6 = 84.",
+     "New total: 84 + 21 = 105.",
+     "105 ÷ 7 = 15."
+    ],
+    "answer": "15",
+    "check": "(14*6+21)/7",
+    "expect": "15"
+   }
+  ],
+  "alternatives": [
+   "Shortcut: choose a guess for the mean, add up the differences and divide by n."
+  ],
+  "mistakes": [
+   "Averaging the two group averages (80 and 90 gives 85, not 86).",
+   "Dividing by the wrong count after adding a value.",
+   "Forgetting that the total is average × count.",
+   "Rounding before the last step."
+  ],
+  "exercises": [
+   {
+    "problem": "Find the mean of 12, 15, 18, 21 and 24.",
+    "answer": "18",
+    "hint": "Sum 90.",
+    "check": "(12+15+18+21+24)/5",
+    "expect": "18"
+   },
+   {
+    "problem": "The average of 4 tests is 76. What score on a fifth test gives an average of 80?",
+    "answer": "96",
+    "hint": "Needed total 400.",
+    "check": "80*5-76*4",
+    "expect": "96"
+   },
+   {
+    "problem": "10 students average 70 and 40 students average 90. What is the overall average?",
+    "answer": "86",
+    "hint": "(700 + 3600) ÷ 50.",
+    "check": "(10*70+40*90)/50",
+    "expect": "86"
+   }
+  ]
+ },
+ {
+  "id": "b3-unit-conversion",
+  "title": "Unit conversion",
+  "leaves": [
+   "B3/Quantity problems/Unit conversion"
+  ],
+  "aliases": [
+   "convert km to m",
+   "hours to minutes",
+   "metric units",
+   "square units",
+   "km/h to m/s"
+  ],
+  "keywords": [
+   "convert",
+   "unit",
+   "kilometer",
+   "meter",
+   "kilogram",
+   "hour",
+   "minute",
+   "per"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Multiplication"
+  ],
+  "related": [
+   "B1/Ratio and proportion/Unit rates"
+  ],
+  "overview": "Converting units means multiplying or dividing by a conversion factor so that the quantity stays the same but the unit changes.",
+  "definition": "Common metric factors: 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 L = 1000 mL, 1 h = 60 min, 1 min = 60 s. For area, square the factor (1 m² = 10000 cm²). 1 inch = 2.54 cm exactly.",
+  "when": "Use it whenever a problem mixes units, such as minutes with km/h, or centimeters with meters.",
+  "principles": [
+   "To go to a smaller unit, multiply (more of the smaller unit are needed).",
+   "To go to a larger unit, divide.",
+   "For squares of units, square the factor; for cubes, cube it.",
+   "Rates: convert the numerator and the denominator separately."
+  ],
+  "formulas": [
+   {
+    "name": "Length",
+    "expr": "1 km = 1000 m; 1 m = 100 cm",
+    "note": ""
+   },
+   {
+    "name": "Time",
+    "expr": "1 h = 60 min = 3600 s",
+    "note": ""
+   },
+   {
+    "name": "Speed",
+    "expr": "1 m/s = 3.6 km/h",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Write the conversion factor.",
+   "Decide whether to multiply or divide.",
+   "Compute and attach the new unit.",
+   "Check that the number is larger when the unit is smaller."
+  ],
+  "examples": [
+   {
+    "problem": "Convert 3.5 km to meters.",
+    "steps": [
+     "1 km = 1000 m.",
+     "3.5 × 1000 = 3500."
+    ],
+    "answer": "3500 m",
+    "check": "3.5*1000",
+    "expect": "3500"
+   },
+   {
+    "problem": "Convert 2.4 hours to minutes.",
+    "steps": [
+     "1 hour = 60 minutes.",
+     "2.4 × 60 = 144."
+    ],
+    "answer": "144 minutes",
+    "check": "2.4*60",
+    "expect": "144"
+   },
+   {
+    "problem": "Convert 5 m/s to km/h.",
+    "steps": [
+     "In one hour there are 3600 seconds, and 1000 m = 1 km.",
+     "5 × 3600 ÷ 1000 = 18."
+    ],
+    "answer": "18 km/h",
+    "check": "5*3600/1000",
+    "expect": "18"
+   },
+   {
+    "problem": "Convert 3 m² to cm².",
+    "steps": [
+     "1 m = 100 cm, so 1 m² = 100 × 100 = 10000 cm².",
+     "3 × 10000 = 30000."
+    ],
+    "answer": "30000 cm²",
+    "check": "3*10000",
+    "expect": "30000"
+   },
+   {
+    "problem": "How many centimeters are 10 inches?",
+    "steps": [
+     "1 inch = 2.54 cm.",
+     "10 × 2.54 = 25.4."
+    ],
+    "answer": "25.4 cm",
+    "check": "10*2.54",
+    "expect": "25.4"
+   }
+  ],
+  "alternatives": [
+   "Dimensional analysis: write the factor as a fraction so the unwanted unit cancels, e.g. 5 m/s × 3600 s/h × 1 km/1000 m."
+  ],
+  "mistakes": [
+   "Dividing when you should multiply, or the reverse.",
+   "Using the length factor for areas.",
+   "Mixing minutes and hours in a rate.",
+   "Dropping the unit."
+  ],
+  "exercises": [
+   {
+    "problem": "Convert 0.045 km to meters.",
+    "answer": "45 m",
+    "hint": "× 1000.",
+    "check": "0.045*1000",
+    "expect": "45"
+   },
+   {
+    "problem": "Convert 3 hours 25 minutes to minutes.",
+    "answer": "205 minutes",
+    "hint": "3 × 60 + 25.",
+    "check": "3*60+25",
+    "expect": "205"
+   },
+   {
+    "problem": "Convert 90 km/h to m/s.",
+    "answer": "25 m/s",
+    "hint": "90 × 1000 ÷ 3600.",
+    "check": "90*1000/3600",
+    "expect": "25"
+   }
+  ]
+ },
+ {
+  "id": "b3-words-to-equations",
+  "title": "Translating words into equations; one-variable equations",
+  "leaves": [
+   "B3/Basic algebra applications/Translating words into equations",
+   "B3/Basic algebra applications/One-variable equations"
+  ],
+  "aliases": [
+   "word problem to algebra",
+   "solve for x",
+   "linear equation",
+   "let x be",
+   "equation from a sentence"
+  ],
+  "keywords": [
+   "equation",
+   "variable",
+   "solve",
+   "more than",
+   "less than",
+   "twice",
+   "times",
+   "sum",
+   "difference"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Number systems/Integers"
+  ],
+  "related": [
+   "B3/Basic algebra applications/Number relationships",
+   "B3/Basic algebra applications/Consecutive integers"
+  ],
+  "overview": "Algebra turns a sentence into an equation with one unknown, which can then be solved step by step.",
+  "definition": "A variable (such as x) stands for the unknown number. Phrases translate as: 'sum, more than, increased by' → +; 'difference, less than, decreased by' → −; 'product, times, of' → ×; 'quotient, per' → ÷; 'is, equals, results in' → =. To solve, do the same operation to both sides until x is alone.",
+  "when": "Use it whenever a problem asks for an unknown number, price or age that is described by a relationship.",
+  "principles": [
+   "Say what the variable stands for.",
+   "'5 less than a number' is x − 5, not 5 − x.",
+   "Do the same to both sides of the equation.",
+   "Undo addition by subtracting, multiplication by dividing.",
+   "Check the solution in the original sentence."
+  ],
+  "formulas": [
+   {
+    "name": "Linear equation",
+    "expr": "ax + b = c, so x = (c − b) ÷ a",
+    "note": ""
+   },
+   {
+    "name": "Unknown on both sides",
+    "expr": "ax + b = cx + d, so x = (d − b) ÷ (a − c)",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Define the variable.",
+   "Translate the sentence into an equation.",
+   "Isolate the variable.",
+   "Check the answer in the words of the problem."
+  ],
+  "examples": [
+   {
+    "problem": "5 more than twice a number is 17. Find the number.",
+    "steps": [
+     "Twice the number: 2x. Five more: 2x + 5 = 17.",
+     "2x = 17 − 5 = 12.",
+     "x = 12 ÷ 2 = 6."
+    ],
+    "answer": "6",
+    "check": "(17-5)/2",
+    "expect": "6"
+   },
+   {
+    "problem": "Three times a number decreased by 4 equals 20. Find the number.",
+    "steps": [
+     "3x − 4 = 20.",
+     "3x = 20 + 4 = 24.",
+     "x = 24 ÷ 3 = 8."
+    ],
+    "answer": "8",
+    "check": "(20+4)/3",
+    "expect": "8"
+   },
+   {
+    "problem": "Half of a number plus 7 is 19. Find the number.",
+    "steps": [
+     "x/2 + 7 = 19.",
+     "x/2 = 19 − 7 = 12.",
+     "x = 12 × 2 = 24."
+    ],
+    "answer": "24",
+    "check": "(19-7)*2",
+    "expect": "24"
+   },
+   {
+    "problem": "Solve 5x − 3 = 2x + 12.",
+    "steps": [
+     "Subtract 2x from both sides: 3x − 3 = 12.",
+     "Add 3: 3x = 15.",
+     "x = 15 ÷ 3 = 5. Check: 5(5) − 3 = 22 and 2(5) + 12 = 22."
+    ],
+    "answer": "x = 5",
+    "check": "(12+3)/(5-2)",
+    "expect": "5"
+   },
+   {
+    "problem": "Ana has ₱20 more than Ben. Together they have ₱100. How much does Ben have?",
+    "steps": [
+     "Let Ben have x, so Ana has x + 20.",
+     "x + x + 20 = 100, so 2x = 80.",
+     "x = 80 ÷ 2 = 40."
+    ],
+    "answer": "₱40",
+    "check": "(100-20)/2",
+    "expect": "40"
+   }
+  ],
+  "alternatives": [
+   "Work backwards: for 2x + 5 = 17, undo +5 (get 12), then undo ×2 (get 6)."
+  ],
+  "mistakes": [
+   "Reversing 'less than': 5 less than x is x − 5.",
+   "Doing an operation on one side only.",
+   "Sign errors when moving terms across the equals sign.",
+   "Not checking the answer."
+  ],
+  "exercises": [
+   {
+    "problem": "Solve x + 15 = 2x − 5.",
+    "answer": "x = 20",
+    "hint": "Subtract x and add 5.",
+    "check": "15+5",
+    "expect": "20"
+   },
+   {
+    "problem": "A number divided by 3, minus 2, is 6. Find the number.",
+    "answer": "24",
+    "hint": "x/3 − 2 = 6.",
+    "check": "(6+2)*3",
+    "expect": "24"
+   },
+   {
+    "problem": "Twice the sum of a number and 3 is 22. Find the number.",
+    "answer": "8",
+    "hint": "2(x + 3) = 22.",
+    "check": "22/2-3",
+    "expect": "8"
+   }
+  ]
+ },
+ {
+  "id": "b3-consecutive-integers",
+  "title": "Consecutive integers",
+  "leaves": [
+   "B3/Basic algebra applications/Consecutive integers"
+  ],
+  "aliases": [
+   "consecutive even",
+   "consecutive odd",
+   "three numbers in a row",
+   "n, n+1, n+2"
+  ],
+  "keywords": [
+   "consecutive",
+   "even",
+   "odd",
+   "integers",
+   "sum",
+   "next number"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Number systems/Integers"
+  ],
+  "related": [
+   "B3/Basic algebra applications/One-variable equations"
+  ],
+  "overview": "Consecutive integers follow one another with a gap of 1. Consecutive even or odd integers have a gap of 2. Writing them with one variable turns a sum problem into a linear equation.",
+  "definition": "Consecutive integers: n, n + 1, n + 2, … Consecutive even integers (n even): n, n + 2, n + 4, … Consecutive odd integers (n odd): n, n + 2, n + 4, … The mean of an odd number of consecutive integers is the middle one.",
+  "when": "Use it for sums of numbers in a row such as 'three consecutive integers whose sum is 72'.",
+  "principles": [
+   "Let the smallest (or the middle) number be n.",
+   "Even and odd consecutive integers both differ by 2.",
+   "With an odd count of numbers, the middle number is the total ÷ the count.",
+   "The sum of k consecutive integers starting at n is k × n plus the sum of the gaps."
+  ],
+  "formulas": [
+   {
+    "name": "Three consecutive integers",
+    "expr": "n + (n + 1) + (n + 2) = 3n + 3",
+    "note": "Middle = sum ÷ 3."
+   },
+   {
+    "name": "Two consecutive even or odd",
+    "expr": "n + (n + 2) = 2n + 2",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Choose the variable for the smallest number.",
+   "Write the others with the right gap (1 or 2).",
+   "Set up the sum equation and solve.",
+   "List all the numbers and check the sum."
+  ],
+  "examples": [
+   {
+    "problem": "Three consecutive integers add up to 72. What is the smallest?",
+    "steps": [
+     "The middle number is 72 ÷ 3 = 24.",
+     "The numbers are 23, 24 and 25.",
+     "Check: 23 + 24 + 25 = 72."
+    ],
+    "answer": "23",
+    "check": "72/3-1",
+    "expect": "23"
+   },
+   {
+    "problem": "Two consecutive even integers add up to 74. What is the smaller?",
+    "steps": [
+     "n + (n + 2) = 74, so 2n + 2 = 74.",
+     "2n = 72, so n = 36 (and the other is 38)."
+    ],
+    "answer": "36",
+    "check": "(74-2)/2",
+    "expect": "36"
+   },
+   {
+    "problem": "Three consecutive odd integers add up to 87. What is the smallest?",
+    "steps": [
+     "The middle number is 87 ÷ 3 = 29.",
+     "The numbers are 27, 29 and 31."
+    ],
+    "answer": "27",
+    "check": "87/3-2",
+    "expect": "27"
+   },
+   {
+    "problem": "Four consecutive integers add up to 90. What is the largest?",
+    "steps": [
+     "n + (n + 1) + (n + 2) + (n + 3) = 4n + 6 = 90.",
+     "4n = 84, so n = 21 and the largest is 21 + 3 = 24."
+    ],
+    "answer": "24",
+    "check": "(90-6)/4+3",
+    "expect": "24"
+   }
+  ],
+  "alternatives": [
+   "Middle trick: for an odd count of consecutive numbers, the middle number is the mean, so start from sum ÷ count."
+  ],
+  "mistakes": [
+   "Using a gap of 1 for even or odd numbers.",
+   "Choosing n even when the problem asks for odd numbers.",
+   "Reporting the middle or the wrong number instead of the one asked for.",
+   "Not checking the sum."
+  ],
+  "exercises": [
+   {
+    "problem": "Five consecutive integers add up to 105. What is the smallest?",
+    "answer": "19",
+    "hint": "The middle number is 21.",
+    "check": "105/5-2",
+    "expect": "19"
+   },
+   {
+    "problem": "Two consecutive odd integers add up to 56. What is the smaller?",
+    "answer": "27",
+    "hint": "n + (n + 2) = 56.",
+    "check": "(56-2)/2",
+    "expect": "27"
+   },
+   {
+    "problem": "Three consecutive even integers add up to 108. What is the largest?",
+    "answer": "38",
+    "hint": "The middle is 36.",
+    "check": "108/3+2",
+    "expect": "38"
+   }
+  ]
+ },
+ {
+  "id": "b3-number-relationships",
+  "title": "Number relationship problems",
+  "leaves": [
+   "B3/Basic algebra applications/Number relationships"
+  ],
+  "aliases": [
+   "two numbers",
+   "sum and difference",
+   "digit problems",
+   "a number is more than another"
+  ],
+  "keywords": [
+   "sum",
+   "difference",
+   "digits",
+   "tens digit",
+   "units digit",
+   "relationship",
+   "two numbers"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Number systems/Integers"
+  ],
+  "related": [
+   "B3/Basic algebra applications/One-variable equations"
+  ],
+  "overview": "A number-relationship problem describes two or more unknown numbers by their sum, difference, ratio or digits. Express every number with one variable, then solve.",
+  "definition": "If two numbers have sum S and difference D, the larger is (S + D) ÷ 2 and the smaller is (S − D) ÷ 2. A two-digit number with tens digit t and units digit u equals 10t + u.",
+  "when": "Use it for 'two numbers whose sum is …', 'a number is 5 less than twice another', and digit problems.",
+  "principles": [
+   "Write one number as x and the other in terms of x.",
+   "A sentence such as 'is 4 more than 3 times' translates to y = 3x + 4.",
+   "In digit problems, the value of the number is 10 × tens + units.",
+   "Check both numbers against every statement."
+  ],
+  "formulas": [
+   {
+    "name": "Sum and difference",
+    "expr": "larger = (S + D) ÷ 2; smaller = (S − D) ÷ 2",
+    "note": ""
+   },
+   {
+    "name": "Two-digit number",
+    "expr": "10t + u",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Define the variable for one number.",
+   "Express the other numbers in terms of it.",
+   "Write the equation and solve.",
+   "Compute the other numbers and verify."
+  ],
+  "examples": [
+   {
+    "problem": "Two numbers have a sum of 45 and a difference of 9. What is the larger?",
+    "steps": [
+     "Larger = (45 + 9) ÷ 2.",
+     "54 ÷ 2 = 27 (the smaller is 18)."
+    ],
+    "answer": "27",
+    "check": "(45+9)/2",
+    "expect": "27"
+   },
+   {
+    "problem": "One number is 4 more than 3 times another and their sum is 40. Find the smaller.",
+    "steps": [
+     "Let the smaller be x, so the other is 3x + 4.",
+     "x + 3x + 4 = 40, so 4x = 36 and x = 9.",
+     "The other is 3 × 9 + 4 = 31."
+    ],
+    "answer": "9 (the other is 31)",
+    "check": "(40-4)/4",
+    "expect": "9"
+   },
+   {
+    "problem": "The digits of a two-digit number add up to 11, and the tens digit is 3 more than the units digit. What is the number?",
+    "steps": [
+     "t + u = 11 and t − u = 3, so t = (11 + 3) ÷ 2 = 7 and u = (11 − 3) ÷ 2 = 4.",
+     "The number is 10 × 7 + 4 = 74."
+    ],
+    "answer": "74",
+    "check": "(11+3)/2*10+(11-3)/2",
+    "expect": "74"
+   },
+   {
+    "problem": "Two numbers are in the ratio 3:5 and add up to 64. What is the smaller?",
+    "steps": [
+     "Parts: 3 + 5 = 8, so one part is 64 ÷ 8 = 8.",
+     "Smaller: 3 × 8 = 24 (the larger is 40)."
+    ],
+    "answer": "24",
+    "check": "64/8*3",
+    "expect": "24"
+   }
+  ],
+  "alternatives": [
+   "Guess and check works for small numbers, but the algebra method is faster and checks every case."
+  ],
+  "mistakes": [
+   "Using t + u as the value of the number (it is 10t + u).",
+   "Reversing 'more than' (4 more than 3x is 3x + 4).",
+   "Solving for one number and answering for the other.",
+   "Not checking all conditions."
+  ],
+  "exercises": [
+   {
+    "problem": "Two numbers have a sum of 58 and a difference of 14. What is the larger?",
+    "answer": "36",
+    "hint": "(58 + 14) ÷ 2.",
+    "check": "(58+14)/2",
+    "expect": "36"
+   },
+   {
+    "problem": "One number is 5 less than twice another and their sum is 31. Find the smaller.",
+    "answer": "12",
+    "hint": "x + 2x − 5 = 31.",
+    "check": "(31+5)/3",
+    "expect": "12"
+   },
+   {
+    "problem": "The digits of a two-digit number add up to 9 and the tens digit is twice the units digit. What is the number?",
+    "answer": "63",
+    "hint": "u = 3.",
+    "check": "9/3*2*10+9/3",
+    "expect": "63"
+   }
+  ]
+ },
+ {
+  "id": "b3-inequalities",
+  "title": "Basic inequalities",
+  "leaves": [
+   "B3/Basic algebra applications/Basic inequalities"
+  ],
+  "aliases": [
+   "at least",
+   "at most",
+   "more than",
+   "less than",
+   "solve for x inequality",
+   "flip the sign"
+  ],
+  "keywords": [
+   "inequality",
+   "at least",
+   "at most",
+   "greater than",
+   "less than",
+   "solution set",
+   "flip"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Number systems/Integers"
+  ],
+  "related": [
+   "B3/Basic algebra applications/One-variable equations"
+  ],
+  "overview": "An inequality compares two expressions with <, >, ≤ or ≥. It is solved like an equation, with one extra rule: multiplying or dividing by a negative number reverses the inequality sign.",
+  "definition": "Symbols: < less than, > greater than, ≤ at most (less than or equal to), ≥ at least (greater than or equal to). The solution is usually a set of values, such as x > 5.",
+  "when": "Use it for 'at least', 'at most', 'no more than', 'exceeds' and budget or limit problems.",
+  "principles": [
+   "Add or subtract the same number on both sides: the sign stays.",
+   "Multiply or divide both sides by a positive number: the sign stays.",
+   "Multiply or divide both sides by a negative number: the sign flips.",
+   "'At most' means ≤ and 'at least' means ≥.",
+   "In counting problems, the answer must be a whole number inside the solution."
+  ],
+  "formulas": [
+   {
+    "name": "Solve ax + b > c (a > 0)",
+    "expr": "x > (c − b) ÷ a",
+    "note": ""
+   },
+   {
+    "name": "Negative coefficient",
+    "expr": "−ax ≤ c gives x ≥ c ÷ (−a)",
+    "note": "The sign flips."
+   }
+  ],
+  "steps": [
+   "Translate the words into an inequality.",
+   "Isolate the variable, flipping the sign if you divide by a negative.",
+   "Write the solution, and take whole numbers when counting.",
+   "Test a value inside the solution to check."
+  ],
+  "examples": [
+   {
+    "problem": "Solve 3x − 5 > 10.",
+    "steps": [
+     "Add 5: 3x > 15.",
+     "Divide by 3: x > 5."
+    ],
+    "answer": "x > 5",
+    "check": "(10+5)/3",
+    "expect": "5"
+   },
+   {
+    "problem": "Solve −2x ≤ 8.",
+    "steps": [
+     "Divide both sides by −2 and flip the sign.",
+     "x ≥ 8 ÷ (−2) = −4."
+    ],
+    "answer": "x ≥ −4",
+    "check": "8/-2",
+    "expect": "-4"
+   },
+   {
+    "problem": "Each book costs ₱120 and a pen costs ₱30. With at most ₱510, what is the greatest number of books if one pen is bought?",
+    "steps": [
+     "120n + 30 ≤ 510, so 120n ≤ 480.",
+     "n ≤ 480 ÷ 120 = 4."
+    ],
+    "answer": "At most 4 books",
+    "check": "(510-30)/120",
+    "expect": "4"
+   },
+   {
+    "problem": "Solve 2(x + 3) < 14.",
+    "steps": [
+     "Divide by 2: x + 3 < 7.",
+     "Subtract 3: x < 4."
+    ],
+    "answer": "x < 4",
+    "check": "14/2-3",
+    "expect": "4"
+   }
+  ],
+  "alternatives": [
+   "Test a value: for x > 5 try 6: 3(6) − 5 = 13, which is greater than 10."
+  ],
+  "mistakes": [
+   "Not flipping the sign when dividing by a negative.",
+   "Using < when the problem says 'at most'.",
+   "Giving a non-whole number of items.",
+   "Writing the solution without the sign (x = 5)."
+  ],
+  "exercises": [
+   {
+    "problem": "Solve x/2 + 3 ≥ 7.",
+    "answer": "x ≥ 8",
+    "hint": "Subtract 3, then multiply by 2.",
+    "check": "(7-3)*2",
+    "expect": "8"
+   },
+   {
+    "problem": "Solve −3x > 12.",
+    "answer": "x < −4",
+    "hint": "Divide by −3 and flip the sign.",
+    "check": "12/-3",
+    "expect": "-4"
+   },
+   {
+    "problem": "A taxi charges ₱40 plus ₱10 per km. With a budget of ₱200, what is the longest trip in whole km?",
+    "answer": "16 km",
+    "hint": "10k + 40 ≤ 200.",
+    "check": "(200-40)/10",
+    "expect": "16"
+   }
+  ]
+ }
+]

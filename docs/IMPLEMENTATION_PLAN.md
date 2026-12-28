@@ -10,7 +10,7 @@ In scope now: Civil Service Examination (Professional). **Future scope, not to b
 |---|---|---|---|
 | 0 | Audit and roadmap | none | done |
 | 0.1 | Extensible architecture: `examinations`, subject scope, concept prerequisites, content-pack validator, hidden test exam | 0 | done 2026-12-27 |
-| 1 | Concept help panel: lesson content, `?` icon on every leaf, offline search | 0.1 | mechanism done 2026-12-27; content in progress (17 lessons, 30 of 473 leaves) |
+| 1 | Concept help panel: lesson content, `?` icon on every leaf, offline search | 0.1 | mechanism done 2026-12-27; content in progress (22 lessons, 38 of 473 leaves) |
 | 2 | Vocabulary etymology: licensed offline dataset, word panel, word families, roots and affixes | 0.1; licence check | medium |
 | 3 | Grammar feedback: structured rule, corrected sentence, second example, "your answer" line, for A2/A3 first | 0 | medium |
 | 4 | UI/UX redesign and gamification: XP, streaks, daily goals, achievements, learning path, dashboard | 1 to 3 give it content; XP needs events from the learning engine | large |

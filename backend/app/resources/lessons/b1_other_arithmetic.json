@@ -1,0 +1,704 @@
+[
+ {
+  "id": "b1-factors-multiples-primes",
+  "title": "Factors, multiples and prime numbers",
+  "leaves": [
+   "B1/Other arithmetic concepts/Factors and multiples",
+   "B1/Other arithmetic concepts/Prime and composite numbers"
+  ],
+  "aliases": [
+   "prime factorization",
+   "factor pairs",
+   "list of factors",
+   "composite number",
+   "multiples of",
+   "factor tree"
+  ],
+  "keywords": [
+   "factor",
+   "multiple",
+   "prime",
+   "composite",
+   "divides evenly",
+   "factor pair",
+   "1 is neither"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Multiplication",
+   "B1/Fundamental operations/Division"
+  ],
+  "related": [
+   "B1/Other arithmetic concepts/Divisibility rules",
+   "B1/Other arithmetic concepts/Greatest common divisor (GCD)"
+  ],
+  "overview": "A factor of a number divides it with no remainder. A multiple is what you get by multiplying it by a whole number. Primes have exactly two factors, and every other whole number above 1 is a product of primes.",
+  "definition": "a is a factor of n if n ÷ a is a whole number; then n is a multiple of a. A prime number has exactly two factors, 1 and itself (2, 3, 5, 7, 11, …). A composite number has more than two factors. The number 1 is neither prime nor composite.",
+  "when": "Use it to list factors or multiples, to test whether a number is prime, and as the first step in finding a GCD or LCM or in simplifying fractions.",
+  "principles": [
+   "Factors come in pairs that multiply to the number; stop when the pairs meet.",
+   "2 is the only even prime.",
+   "To test whether n is prime, try dividing by the primes up to the square root of n.",
+   "Every composite number has exactly one prime factorization, apart from order."
+  ],
+  "formulas": [
+   {
+    "name": "Factor pair",
+    "expr": "a × b = n",
+    "note": "Each pair gives two factors; a perfect square has one pair with a = b."
+   },
+   {
+    "name": "Multiples of a",
+    "expr": "a, 2a, 3a, 4a, …",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "To list factors, test 1, 2, 3, … in order and write each pair, stopping when the pairs meet.",
+   "To test for a prime, divide by 2, 3, 5, 7, … up to the square root of the number; any exact division shows it is composite.",
+   "For a prime factorization, keep dividing by the smallest prime that fits until the quotient is 1."
+  ],
+  "examples": [
+   {
+    "problem": "How many factors does 36 have?",
+    "steps": [
+     "Factor pairs: 1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6.",
+     "That is 5 pairs, but 6 × 6 repeats the same factor, so the count is 5 × 2 − 1 = 9.",
+     "The factors are 1, 2, 3, 4, 6, 9, 12, 18, 36."
+    ],
+    "answer": "9 factors",
+    "check": "5*2-1",
+    "expect": "9"
+   },
+   {
+    "problem": "Is 91 prime?",
+    "steps": [
+     "It is not divisible by 2, 3 or 5. Try 7: 7 × 13 = 91.",
+     "So 91 has factors other than 1 and 91."
+    ],
+    "answer": "No, 91 = 7 × 13, so it is composite",
+    "check": "7*13",
+    "expect": "91"
+   },
+   {
+    "problem": "Write the prime factorization of 84.",
+    "steps": [
+     "84 ÷ 2 = 42, 42 ÷ 2 = 21, 21 ÷ 3 = 7, and 7 is prime.",
+     "The primes are 2, 2, 3 and 7.",
+     "Check: 2 × 2 × 3 × 7 = 4 × 21 = 84."
+    ],
+    "answer": "84 = 2 × 2 × 3 × 7",
+    "check": "2*2*3*7",
+    "expect": "84"
+   },
+   {
+    "problem": "What are the first three multiples of 7 above 50?",
+    "steps": [
+     "7 × 7 = 49 is below 50, so start at 7 × 8 = 56.",
+     "The next two are 56 + 7 = 63 and 63 + 7 = 70."
+    ],
+    "answer": "56, 63 and 70",
+    "check": "7*8",
+    "expect": "56"
+   }
+  ],
+  "alternatives": [
+   "For a prime factorization, a factor tree splits the number into two factors, then splits each composite factor again until only primes are left."
+  ],
+  "mistakes": [
+   "Calling 1 a prime number.",
+   "Calling 2 composite, or forgetting that it is the only even prime.",
+   "Stopping a factor list too early, or counting the middle factor of a perfect square twice.",
+   "Mixing up factor and multiple: 3 is a factor of 12, and 12 is a multiple of 3."
+  ],
+  "exercises": [
+   {
+    "problem": "How many factors does 48 have?",
+    "answer": "10 factors",
+    "hint": "Pairs: 1 × 48, 2 × 24, 3 × 16, 4 × 12, 6 × 8. No pair repeats.",
+    "check": "5*2",
+    "expect": "10"
+   },
+   {
+    "problem": "Is 143 prime?",
+    "answer": "No, 143 = 11 × 13",
+    "hint": "Try 7, then 11.",
+    "check": "11*13",
+    "expect": "143"
+   },
+   {
+    "problem": "Write the prime factorization of 180.",
+    "answer": "180 = 2 × 2 × 3 × 3 × 5",
+    "hint": "180 ÷ 2 = 90, ÷ 2 = 45, ÷ 3 = 15, ÷ 3 = 5.",
+    "check": "2*2*3*3*5",
+    "expect": "180"
+   }
+  ]
+ },
+ {
+  "id": "b1-divisibility-rules",
+  "title": "Divisibility rules",
+  "leaves": [
+   "B1/Other arithmetic concepts/Divisibility rules"
+  ],
+  "aliases": [
+   "test for divisibility",
+   "divisible by 3",
+   "divisible by 9",
+   "divisible by 11"
+  ],
+  "keywords": [
+   "divisible",
+   "digit sum",
+   "last two digits",
+   "even",
+   "ends in 0 or 5",
+   "alternating sum"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Multiplication",
+   "B1/Fundamental operations/Division"
+  ],
+  "related": [
+   "B1/Other arithmetic concepts/Factors and multiples",
+   "B1/Other arithmetic concepts/Greatest common divisor (GCD)"
+  ],
+  "overview": "Divisibility rules let you tell whether a number divides evenly without doing the division. Each rule looks at the digits.",
+  "definition": "A number n is divisible by d when n ÷ d leaves no remainder. The rules: 2 (last digit even), 3 (digit sum divisible by 3), 4 (last two digits divisible by 4), 5 (last digit 0 or 5), 6 (divisible by 2 and 3), 8 (last three digits divisible by 8), 9 (digit sum divisible by 9), 10 (last digit 0), 11 (alternating digit sum divisible by 11).",
+  "when": "Use them to check factors quickly, to find prime factors, and to simplify fractions.",
+  "principles": [
+   "For 3 and 9, add all the digits; the number is divisible exactly when that sum is.",
+   "For 4, 8 and 25-style rules, only the last two or three digits matter.",
+   "A number divisible by two numbers that share no factor (such as 2 and 3) is divisible by their product (6).",
+   "For 11, add and subtract the digits alternately, starting from the left or the right; the number is divisible when the result is 0 or a multiple of 11."
+  ],
+  "formulas": [
+   {
+    "name": "Rule for 3 and 9",
+    "expr": "digit sum ÷ 3 (or ÷ 9) leaves no remainder",
+    "note": ""
+   },
+   {
+    "name": "Rule for 11",
+    "expr": "(sum of digits in odd places) − (sum in even places) is 0 or a multiple of 11",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Pick the divisor and the matching rule.",
+   "Apply it to the digits (sum them, or look at the last digits).",
+   "If the result still looks large, apply the rule again to the result.",
+   "State the conclusion."
+  ],
+  "examples": [
+   {
+    "problem": "Is 4716 divisible by 3?",
+    "steps": [
+     "Add the digits: 4 + 7 + 1 + 6 = 18.",
+     "18 is divisible by 3 (and by 9)."
+    ],
+    "answer": "Yes; the digit sum is 18, so it is divisible by 3 and by 9",
+    "check": "4+7+1+6",
+    "expect": "18"
+   },
+   {
+    "problem": "Is 3512 divisible by 4?",
+    "steps": [
+     "Look at the last two digits: 12.",
+     "12 ÷ 4 = 3, so 12 is divisible by 4."
+    ],
+    "answer": "Yes; the last two digits 12 = 4 × 3",
+    "check": "12/4",
+    "expect": "3"
+   },
+   {
+    "problem": "Is 8184 divisible by 11?",
+    "steps": [
+     "Alternate the signs: 8 − 1 + 8 − 4 = 11.",
+     "The result 11 is a multiple of 11."
+    ],
+    "answer": "Yes; 8 − 1 + 8 − 4 = 11",
+    "check": "8-1+8-4",
+    "expect": "11"
+   },
+   {
+    "problem": "Find the digit d so that 52d is divisible by 9.",
+    "steps": [
+     "The digit sum is 5 + 2 + d = 7 + d, which must be a multiple of 9.",
+     "7 + d = 9 gives d = 2.",
+     "Check: 522 ÷ 9 = 58."
+    ],
+    "answer": "d = 2 (5 + 2 + 2 = 9)",
+    "check": "5+2+2",
+    "expect": "9"
+   }
+  ],
+  "alternatives": [
+   "For divisibility by 6, test 2 and 3 separately, then combine."
+  ],
+  "mistakes": [
+   "Using the digit sum for 4 or 8 (those need the last digits).",
+   "Adding the digits for 11 instead of alternating signs.",
+   "Forgetting that a number must pass both tests for 6 (even and digit sum divisible by 3).",
+   "Treating a digit sum of 0 as a failure (0 is divisible by every number)."
+  ],
+  "exercises": [
+   {
+    "problem": "Is 7425 divisible by 3?",
+    "answer": "Yes; the digit sum is 18",
+    "hint": "Add 7 + 4 + 2 + 5.",
+    "check": "7+4+2+5",
+    "expect": "18"
+   },
+   {
+    "problem": "Is 1236 divisible by 6?",
+    "answer": "Yes; it is even and the digit sum is 12",
+    "hint": "Check 2 and 3.",
+    "check": "1+2+3+6",
+    "expect": "12"
+   },
+   {
+    "problem": "Find the largest digit d so that 7d2 is divisible by 3.",
+    "answer": "d = 9 (7 + 9 + 2 = 18)",
+    "hint": "7 + d + 2 must be a multiple of 3.",
+    "check": "7+9+2",
+    "expect": "18"
+   }
+  ]
+ },
+ {
+  "id": "b1-gcd-lcm",
+  "title": "Greatest common divisor and least common multiple",
+  "leaves": [
+   "B1/Other arithmetic concepts/Greatest common divisor (GCD)",
+   "B1/Other arithmetic concepts/Least common multiple (LCM)"
+  ],
+  "aliases": [
+   "GCF",
+   "HCF",
+   "greatest common factor",
+   "highest common factor",
+   "LCD",
+   "lowest common multiple"
+  ],
+  "keywords": [
+   "gcd",
+   "lcm",
+   "common factor",
+   "common multiple",
+   "prime factors",
+   "together again",
+   "equal pieces"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Other arithmetic concepts/Factors and multiples"
+  ],
+  "related": [
+   "B1/Other arithmetic concepts/Divisibility rules",
+   "B1/Other arithmetic concepts/Prime and composite numbers"
+  ],
+  "overview": "The GCD is the largest number that divides two numbers exactly. The LCM is the smallest number that both divide into. GCD problems are about splitting into equal groups; LCM problems are about events that repeat and meet again.",
+  "definition": "GCD(a, b) is the greatest whole number that is a factor of both. LCM(a, b) is the least positive number that is a multiple of both. For two numbers, GCD × LCM = a × b.",
+  "when": "Use the GCD to simplify fractions and ratios or to cut things into the largest equal pieces. Use the LCM to add fractions with different denominators or to find when repeating events coincide.",
+  "principles": [
+   "Prime factors: GCD takes the smaller power of each shared prime; LCM takes the larger power of every prime.",
+   "GCD × LCM = a × b, so LCM = a × b ÷ GCD.",
+   "Words like 'largest', 'greatest' or 'equal pieces' point to GCD; 'smallest', 'again together' or 'every … minutes' point to LCM."
+  ],
+  "formulas": [
+   {
+    "name": "Product rule",
+    "expr": "GCD(a, b) × LCM(a, b) = a × b",
+    "note": "For exactly two numbers."
+   },
+   {
+    "name": "LCM from GCD",
+    "expr": "LCM = a × b ÷ GCD",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Write each number as a product of primes.",
+   "GCD: multiply the primes they share, using the smaller power.",
+   "LCM: multiply all primes that appear, using the larger power (or use a × b ÷ GCD).",
+   "Decide from the wording which one the problem asks for."
+  ],
+  "examples": [
+   {
+    "problem": "Find the GCD of 48 and 36.",
+    "steps": [
+     "48 = 2 × 2 × 2 × 2 × 3 and 36 = 2 × 2 × 3 × 3.",
+     "Shared primes: 2 × 2 × 3.",
+     "2 × 2 × 3 = 12."
+    ],
+    "answer": "12",
+    "check": "2*2*3",
+    "expect": "12"
+   },
+   {
+    "problem": "Find the LCM of 12 and 18.",
+    "steps": [
+     "The GCD of 12 and 18 is 6.",
+     "LCM = 12 × 18 ÷ 6 = 216 ÷ 6 = 36."
+    ],
+    "answer": "36",
+    "check": "12*18/6",
+    "expect": "36"
+   },
+   {
+    "problem": "One bus leaves every 15 minutes and another every 20 minutes. They leave together at 6:00. After how many minutes do they leave together again?",
+    "steps": [
+     "'Together again' asks for the LCM of 15 and 20.",
+     "The GCD is 5, so the LCM is 15 × 20 ÷ 5 = 300 ÷ 5 = 60."
+    ],
+    "answer": "After 60 minutes (at 7:00)",
+    "check": "15*20/5",
+    "expect": "60"
+   },
+   {
+    "problem": "Ribbons 84 cm and 126 cm long are cut into equal pieces with none left over. What is the greatest possible length of a piece?",
+    "steps": [
+     "'Greatest' and 'equal pieces' ask for the GCD of 84 and 126.",
+     "84 = 2 × 2 × 3 × 7 and 126 = 2 × 3 × 3 × 7, so the GCD is 2 × 3 × 7 = 42."
+    ],
+    "answer": "42 cm",
+    "check": "2*3*7",
+    "expect": "42"
+   }
+  ],
+  "alternatives": [
+   "Listing: write multiples of each number until the first match (LCM), or list all factors and pick the largest shared one (GCD)."
+  ],
+  "mistakes": [
+   "Mixing up GCD and LCM in word problems.",
+   "Multiplying the numbers and calling it the LCM; that is only right when the GCD is 1.",
+   "Using the larger power for the GCD or the smaller power for the LCM.",
+   "Using GCD × LCM = a × b with three numbers (it only holds for two)."
+  ],
+  "exercises": [
+   {
+    "problem": "Find the GCD of 54 and 90.",
+    "answer": "18",
+    "hint": "54 = 2 × 3 × 3 × 3 and 90 = 2 × 3 × 3 × 5.",
+    "check": "2*3*3",
+    "expect": "18"
+   },
+   {
+    "problem": "Find the LCM of 8 and 12.",
+    "answer": "24",
+    "hint": "GCD is 4.",
+    "check": "8*12/4",
+    "expect": "24"
+   },
+   {
+    "problem": "Find the LCM of 4, 6 and 10.",
+    "answer": "60",
+    "hint": "Take the highest power of each prime: 2 × 2, 3 and 5.",
+    "check": "2*2*3*5",
+    "expect": "60"
+   }
+  ]
+ },
+ {
+  "id": "b1-exponents-roots",
+  "title": "Exponents and square roots",
+  "leaves": [
+   "B1/Other arithmetic concepts/Exponents",
+   "B1/Other arithmetic concepts/Square roots"
+  ],
+  "aliases": [
+   "powers",
+   "index",
+   "base",
+   "squared",
+   "cubed",
+   "radical",
+   "perfect squares",
+   "laws of exponents"
+  ],
+  "keywords": [
+   "exponent",
+   "power",
+   "base",
+   "square root",
+   "perfect square",
+   "negative exponent",
+   "zero exponent",
+   "radical"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Multiplication"
+  ],
+  "related": [
+   "B1/Other arithmetic concepts/Signed-number operations"
+  ],
+  "overview": "An exponent says how many times to multiply a number by itself. A square root undoes squaring: it asks which number multiplied by itself gives the original.",
+  "definition": "a^n (a to the power n) means a multiplied by itself n times. The square root √x of x ≥ 0 is the non-negative number whose square is x. Perfect squares are 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, …",
+  "when": "Use it for repeated multiplication, area problems, compound growth, scientific notation, and simplifying expressions.",
+  "principles": [
+   "a^m × a^n = a^(m + n) and a^m ÷ a^n = a^(m − n).",
+   "(a^m)^n = a^(m × n).",
+   "a^0 = 1 (for a ≠ 0) and a^(−n) = 1/a^n.",
+   "√(a × b) = √a × √b, and √(a²) = a for a ≥ 0.",
+   "A negative number squared is positive: (−3)² = 9."
+  ],
+  "formulas": [
+   {
+    "name": "Product of powers",
+    "expr": "a^m × a^n = a^(m + n)",
+    "note": "Same base only."
+   },
+   {
+    "name": "Negative exponent",
+    "expr": "a^(−n) = 1 ÷ a^n",
+    "note": ""
+   },
+   {
+    "name": "Square root",
+    "expr": "√(n²) = n for n ≥ 0",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Make the base the same before combining powers.",
+   "Add exponents when multiplying, subtract when dividing, multiply when raising a power to a power.",
+   "For a square root, look for a perfect square factor or for the two perfect squares around the number.",
+   "Evaluate and check by squaring."
+  ],
+  "examples": [
+   {
+    "problem": "Evaluate 2^5.",
+    "steps": [
+     "2^5 = 2 × 2 × 2 × 2 × 2.",
+     "2 × 2 = 4, × 2 = 8, × 2 = 16, × 2 = 32."
+    ],
+    "answer": "32",
+    "check": "2*2*2*2*2",
+    "expect": "32"
+   },
+   {
+    "problem": "Simplify 3^4 × 3^2.",
+    "steps": [
+     "Same base, so add the exponents: 4 + 2 = 6.",
+     "3^6 = 3 × 3 × 3 × 3 × 3 × 3 = 729."
+    ],
+    "answer": "3^6 = 729",
+    "check": "3*3*3*3*3*3",
+    "expect": "729"
+   },
+   {
+    "problem": "Evaluate 5^(−2).",
+    "steps": [
+     "A negative exponent means the reciprocal: 5^(−2) = 1 ÷ 5^2.",
+     "5^2 = 25, so the value is 1/25."
+    ],
+    "answer": "1/25",
+    "check": "1/(5*5)",
+    "expect": "1/25"
+   },
+   {
+    "problem": "Find √144.",
+    "steps": [
+     "Look for a number whose square is 144: 12 × 12 = 144.",
+     "So √144 = 12 (check: 144 ÷ 12 = 12)."
+    ],
+    "answer": "12",
+    "check": "144/12",
+    "expect": "12"
+   },
+   {
+    "problem": "Between which two whole numbers is √50?",
+    "steps": [
+     "The perfect squares near 50 are 49 and 64.",
+     "49 = 7 × 7 and 64 = 8 × 8, so √50 is between 7 and 8 (just above 7)."
+    ],
+    "answer": "Between 7 and 8, since 7 × 7 = 49",
+    "check": "7*7",
+    "expect": "49"
+   }
+  ],
+  "alternatives": [
+   "For a square root of a large perfect square, use the prime factorization and take one of each pair of primes."
+  ],
+  "mistakes": [
+   "Multiplying the base by the exponent (2^5 is 32, not 10).",
+   "Adding the exponents when the bases differ (2^3 × 3^2 is not 6^5).",
+   "Thinking a negative exponent makes the number negative.",
+   "Writing √(a + b) = √a + √b; that is false (√(9 + 16) = 5, not 7)."
+  ],
+  "exercises": [
+   {
+    "problem": "Evaluate 4^3.",
+    "answer": "64",
+    "hint": "4 × 4 × 4.",
+    "check": "4*4*4",
+    "expect": "64"
+   },
+   {
+    "problem": "Simplify 2^3 × 2^4 and evaluate.",
+    "answer": "2^7 = 128",
+    "hint": "Add the exponents.",
+    "check": "2*2*2*2*2*2*2",
+    "expect": "128"
+   },
+   {
+    "problem": "Evaluate 10^(−3).",
+    "answer": "1/1000",
+    "hint": "1 ÷ 10^3.",
+    "check": "1/(10*10*10)",
+    "expect": "1/1000"
+   },
+   {
+    "problem": "Find √225.",
+    "answer": "15",
+    "hint": "15 × 15.",
+    "check": "225/15",
+    "expect": "15"
+   }
+  ]
+ },
+ {
+  "id": "b1-signed-numbers",
+  "title": "Operations with signed numbers",
+  "leaves": [
+   "B1/Other arithmetic concepts/Signed-number operations"
+  ],
+  "aliases": [
+   "positive and negative numbers",
+   "integers addition",
+   "negative numbers",
+   "rules of signs",
+   "subtracting negatives"
+  ],
+  "keywords": [
+   "negative",
+   "positive",
+   "sign",
+   "opposite",
+   "absolute value",
+   "minus minus",
+   "temperature below zero"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Addition",
+   "B1/Fundamental operations/Subtraction"
+  ],
+  "related": [
+   "B1/Other arithmetic concepts/Exponents"
+  ],
+  "overview": "Signed numbers are numbers with a plus or minus sign, such as −7 or +4. Their operations follow a few sign rules that come from thinking of the number line.",
+  "definition": "A positive number lies to the right of 0 on the number line and a negative number to the left. The absolute value |a| is the distance from 0, so |−7| = 7. Opposites such as 5 and −5 add up to 0.",
+  "when": "Use it for temperatures, profit and loss, elevations, scores that can go below zero, and any calculation with negative values.",
+  "principles": [
+   "Same signs when adding: add the absolute values and keep the sign. Different signs: subtract the smaller absolute value from the larger and keep the sign of the larger.",
+   "Subtracting a number is the same as adding its opposite: a − (−b) = a + b.",
+   "Multiplying or dividing: same signs give a positive result, different signs give a negative result.",
+   "With several factors, an even number of negatives gives a positive product, an odd number gives a negative one."
+  ],
+  "formulas": [
+   {
+    "name": "Subtraction",
+    "expr": "a − b = a + (−b)",
+    "note": ""
+   },
+   {
+    "name": "Sign rules",
+    "expr": "(+)(+) = +, (−)(−) = +, (+)(−) = −, (−)(+) = −",
+    "note": "Same for division."
+   }
+  ],
+  "steps": [
+   "Rewrite any subtraction as addition of the opposite.",
+   "Add: compare signs and use the rule above. Multiply or divide: find the sign by counting negatives, then work with the absolute values.",
+   "Check with the number line or an estimate."
+  ],
+  "examples": [
+   {
+    "problem": "Evaluate −7 + 4.",
+    "steps": [
+     "The signs differ, so subtract the absolute values: 7 − 4 = 3.",
+     "The larger absolute value (7) belongs to −7, so the answer is negative: −3."
+    ],
+    "answer": "−3",
+    "check": "-7+4",
+    "expect": "-3"
+   },
+   {
+    "problem": "Evaluate 5 − (−3).",
+    "steps": [
+     "Subtracting −3 is the same as adding 3.",
+     "5 + 3 = 8."
+    ],
+    "answer": "8",
+    "check": "5+3",
+    "expect": "8"
+   },
+   {
+    "problem": "Evaluate (−6) × (−4).",
+    "steps": [
+     "Both signs are negative, so the product is positive.",
+     "6 × 4 = 24."
+    ],
+    "answer": "24",
+    "check": "6*4",
+    "expect": "24"
+   },
+   {
+    "problem": "Evaluate (−48) ÷ 6.",
+    "steps": [
+     "The signs differ, so the quotient is negative.",
+     "48 ÷ 6 = 8, so the answer is −8."
+    ],
+    "answer": "−8",
+    "check": "-48/6",
+    "expect": "-8"
+   },
+   {
+    "problem": "The temperature is −5 °C and rises by 12 degrees. What is it now?",
+    "steps": [
+     "Start at −5 and move 12 to the right: −5 + 12.",
+     "12 − 5 = 7, and the larger absolute value is positive."
+    ],
+    "answer": "7 °C",
+    "check": "-5+12",
+    "expect": "7"
+   }
+  ],
+  "alternatives": [
+   "Number line: for −5 + 12, start at −5, move 5 steps to reach 0, then 7 more steps to reach 7."
+  ],
+  "mistakes": [
+   "Writing 5 − (−3) = 2 (the double negative becomes a plus).",
+   "Giving the wrong sign when the signs differ in addition: take the sign of the number with the larger absolute value.",
+   "Forgetting that (−3)² = 9 but −3² = −9.",
+   "Applying 'two negatives make a positive' to addition: −3 + (−4) = −7."
+  ],
+  "exercises": [
+   {
+    "problem": "Evaluate −9 + 15.",
+    "answer": "6",
+    "hint": "Subtract 15 − 9; 15 is positive.",
+    "check": "-9+15",
+    "expect": "6"
+   },
+   {
+    "problem": "Evaluate (−3) × (−5) × (−2).",
+    "answer": "−30",
+    "hint": "Three negatives give a negative product: 3 × 5 × 2 = 30.",
+    "check": "-3*-5*-2",
+    "expect": "-30"
+   },
+   {
+    "problem": "Evaluate −2 − (−8).",
+    "answer": "6",
+    "hint": "−2 + 8.",
+    "check": "-2-(-8)",
+    "expect": "6"
+   }
+  ]
+ }
+]

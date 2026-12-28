@@ -1,0 +1,637 @@
+[
+ {
+  "id": "b1-ratio-simplify-equivalent",
+  "title": "Simplifying and equivalent ratios",
+  "leaves": [
+   "B1/Ratio and proportion/Simplifying ratios",
+   "B1/Ratio and proportion/Equivalent ratios"
+  ],
+  "aliases": [
+   "ratio in simplest form",
+   "reduce a ratio",
+   "a to b",
+   "missing term in a ratio"
+  ],
+  "keywords": [
+   "ratio",
+   "colon",
+   "simplest form",
+   "scale factor",
+   "same units",
+   "equal ratios"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fractions/Simplifying fractions"
+  ],
+  "related": [
+   "B1/Ratio and proportion/Direct proportion",
+   "B1/Ratio and proportion/Sharing quantities proportionally"
+  ],
+  "overview": "A ratio compares two quantities of the same kind. Like a fraction, it keeps its meaning when both terms are multiplied or divided by the same non-zero number, so every ratio has one simplest form and many equivalent forms.",
+  "definition": "The ratio a:b (read 'a to b') compares a with b. It can be written as the fraction a/b. Ratios a:b and c:d are equivalent when a/b = c/d. A ratio is in simplest form when its terms are whole numbers with no common factor except 1.",
+  "when": "Use it when a problem gives a comparison such as 3 to 5, asks for the ratio of two amounts, or gives one term of a ratio and asks for the other.",
+  "principles": [
+   "Multiplying or dividing both terms by the same non-zero number gives an equivalent ratio.",
+   "Both quantities must be in the same unit before you compare them.",
+   "The order matters: 3:5 is not 5:3.",
+   "To simplify, divide both terms by their greatest common divisor."
+  ],
+  "formulas": [
+   {
+    "name": "Equivalent ratios",
+    "expr": "a:b = (a × k):(b × k)",
+    "note": "k is any non-zero number."
+   },
+   {
+    "name": "Missing term",
+    "expr": "a:b = x:d, so x = a × d ÷ b",
+    "note": "Scale factor k = d ÷ b."
+   }
+  ],
+  "steps": [
+   "Write both quantities in the same unit.",
+   "If a term is a decimal or fraction, multiply both terms by a number that makes them whole.",
+   "Divide both terms by their greatest common divisor to simplify.",
+   "For a missing term, find the scale factor from the known pair and multiply the other term by it."
+  ],
+  "examples": [
+   {
+    "problem": "Simplify 18:24.",
+    "steps": [
+     "The greatest common divisor of 18 and 24 is 6.",
+     "18 ÷ 6 = 3 and 24 ÷ 6 = 4.",
+     "So 18:24 = 3:4."
+    ],
+    "answer": "3:4",
+    "check": "18/6",
+    "expect": "3"
+   },
+   {
+    "problem": "Simplify 1.5:4.5.",
+    "steps": [
+     "Multiply both terms by 10 to remove the decimals: 15:45.",
+     "The greatest common divisor of 15 and 45 is 15, so 15 ÷ 15 = 1 and 45 ÷ 15 = 3.",
+     "1.5:4.5 = 1:3."
+    ],
+    "answer": "1:3",
+    "check": "1.5*10/15",
+    "expect": "1"
+   },
+   {
+    "problem": "Simplify 40 cm : 2 m.",
+    "steps": [
+     "Change to the same unit: 2 m = 200 cm, so the ratio is 40:200.",
+     "Divide both terms by 40: 40 ÷ 40 = 1 and 200 ÷ 40 = 5.",
+     "40 cm : 2 m = 1:5."
+    ],
+    "answer": "1:5",
+    "check": "40/40",
+    "expect": "1"
+   },
+   {
+    "problem": "Find x if 3:5 = x:35.",
+    "steps": [
+     "The second term went from 5 to 35, so the scale factor is 35 ÷ 5 = 7.",
+     "Multiply the first term by the same factor: x = 3 × 7 = 21.",
+     "Check: 21:35 divided by 7 gives 3:5."
+    ],
+    "answer": "x = 21",
+    "check": "3*35/5",
+    "expect": "21"
+   }
+  ],
+  "alternatives": [
+   "Cross-multiply: from 3/5 = x/35 get 5x = 3 × 35 = 105, so x = 21."
+  ],
+  "mistakes": [
+   "Comparing quantities in different units (40 cm : 2 m is not 40:2).",
+   "Adding the same number to both terms. 3:5 and 4:6 are not equivalent; only multiplying or dividing keeps the ratio.",
+   "Writing the terms in the wrong order.",
+   "Stopping before the ratio is fully simplified."
+  ],
+  "exercises": [
+   {
+    "problem": "Simplify 45:60.",
+    "answer": "3:4",
+    "hint": "The greatest common divisor is 15.",
+    "check": "45/15",
+    "expect": "3"
+   },
+   {
+    "problem": "Find y if 7:9 = 28:y.",
+    "answer": "y = 36",
+    "hint": "28 ÷ 7 = 4, so multiply 9 by 4.",
+    "check": "9*28/7",
+    "expect": "36"
+   },
+   {
+    "problem": "Simplify 2/3 : 5/6.",
+    "answer": "4:5",
+    "hint": "Multiply both terms by 6 to clear the denominators: 4:5.",
+    "check": "2/3*6",
+    "expect": "4"
+   }
+  ]
+ },
+ {
+  "id": "b1-unit-rates",
+  "title": "Unit rates and best buy",
+  "leaves": [
+   "B1/Ratio and proportion/Unit rates"
+  ],
+  "aliases": [
+   "rate",
+   "per unit",
+   "speed",
+   "price per piece",
+   "better buy",
+   "cost per item"
+  ],
+  "keywords": [
+   "per",
+   "each",
+   "unit price",
+   "speed",
+   "km/h",
+   "rate",
+   "compare prices"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Division"
+  ],
+  "related": [
+   "B1/Ratio and proportion/Direct proportion",
+   "B1/Ratio and proportion/Equivalent ratios"
+  ],
+  "overview": "A unit rate tells how much of one quantity goes with exactly one unit of another, such as pesos per kilogram or kilometers per hour. Reducing rates to one unit makes them easy to compare.",
+  "definition": "A rate compares two quantities of different kinds. The unit rate is the rate with 1 in the denominator: unit rate = first quantity ÷ second quantity.",
+  "when": "Use it for speed, price per item, pay per day, or any 'per' comparison, and whenever you must decide which of two offers is cheaper.",
+  "principles": [
+   "Divide the amount by the number of units to get the rate per one unit.",
+   "To compare offers, convert both to the same unit rate.",
+   "A lower price per unit is the better buy; a higher speed is faster.",
+   "Units are part of the answer: write km/h, ₱ per piece, and so on."
+  ],
+  "formulas": [
+   {
+    "name": "Unit rate",
+    "expr": "rate = amount ÷ number of units",
+    "note": ""
+   },
+   {
+    "name": "Speed",
+    "expr": "speed = distance ÷ time",
+    "note": "Convert km/h to m/s by multiplying by 1000 and dividing by 3600."
+   }
+  ],
+  "steps": [
+   "Decide which quantity goes on top (the amount) and which is the unit (the 'per').",
+   "Divide the amount by the number of units.",
+   "For a comparison, compute the unit rate of each offer.",
+   "Pick the smaller price per unit, or the larger speed or output."
+  ],
+  "examples": [
+   {
+    "problem": "A bus travels 180 km in 3 hours. What is its speed?",
+    "steps": [
+     "Speed is distance per hour: 180 ÷ 3 = 60.",
+     "The unit is km per hour."
+    ],
+    "answer": "60 km/h",
+    "check": "180/3",
+    "expect": "60"
+   },
+   {
+    "problem": "Which is the better buy: 6 pieces for ₱72, or 10 pieces for ₱115?",
+    "steps": [
+     "First offer: 72 ÷ 6 = 12 pesos per piece.",
+     "Second offer: 115 ÷ 10 = 11.5 pesos per piece.",
+     "11.5 is less than 12, so the second offer is cheaper per piece."
+    ],
+    "answer": "The 10 pieces for ₱115 (₱11.5 each)",
+    "check": "115/10",
+    "expect": "11.5"
+   },
+   {
+    "problem": "Change 72 km/h to meters per second.",
+    "steps": [
+     "1 km = 1000 m and 1 hour = 3600 s.",
+     "72 × 1000 ÷ 3600 = 72000 ÷ 3600 = 20.",
+     "72 km/h = 20 m/s."
+    ],
+    "answer": "20 m/s",
+    "check": "72*1000/3600",
+    "expect": "20"
+   }
+  ],
+  "alternatives": [
+   "For km/h to m/s, divide by 3.6 (because 1000 ÷ 3600 = 1 ÷ 3.6): 72 ÷ 3.6 = 20."
+  ],
+  "mistakes": [
+   "Dividing in the wrong order (time ÷ distance gives hours per km, not km per hour).",
+   "Comparing total prices when the quantities differ.",
+   "Dropping the units from the answer.",
+   "Forgetting to convert minutes to hours before finding km/h."
+  ],
+  "exercises": [
+   {
+    "problem": "A typist types 45 pages in 15 minutes. How many pages per minute?",
+    "answer": "3 pages per minute",
+    "hint": "45 ÷ 15.",
+    "check": "45/15",
+    "expect": "3"
+   },
+   {
+    "problem": "A car uses 12 liters for 150 km. How many liters per 100 km?",
+    "answer": "8 liters",
+    "hint": "Find liters per km, then multiply by 100.",
+    "check": "12/150*100",
+    "expect": "8"
+   },
+   {
+    "problem": "Change 54 km/h to meters per second.",
+    "answer": "15 m/s",
+    "hint": "54 × 1000 ÷ 3600.",
+    "check": "54*1000/3600",
+    "expect": "15"
+   }
+  ]
+ },
+ {
+  "id": "b1-direct-proportion",
+  "title": "Direct proportion",
+  "leaves": [
+   "B1/Ratio and proportion/Direct proportion"
+  ],
+  "aliases": [
+   "directly proportional",
+   "varies directly",
+   "proportion",
+   "rule of three",
+   "cross multiplication"
+  ],
+  "keywords": [
+   "proportion",
+   "constant ratio",
+   "double",
+   "triple",
+   "unit method",
+   "cross multiply",
+   "more means more"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Ratio and proportion/Unit rates"
+  ],
+  "related": [
+   "B1/Ratio and proportion/Inverse proportion",
+   "B1/Ratio and proportion/Equivalent ratios"
+  ],
+  "overview": "Two quantities are in direct proportion when one increases at the same rate as the other: double one and the other doubles. Their ratio never changes.",
+  "definition": "y is directly proportional to x when y ÷ x is always the same number k (the constant of proportionality), so y = kx. Equivalent statement: x1/y1 = x2/y2.",
+  "when": "Use it when more of one thing means proportionally more of another: more items cost more, more time covers more distance at a steady speed, more people eat more food.",
+  "principles": [
+   "The ratio y ÷ x stays the same for every pair of values.",
+   "Doubling one quantity doubles the other; halving one halves the other.",
+   "A table of values through (0, 0) with a constant ratio is a direct proportion."
+  ],
+  "formulas": [
+   {
+    "name": "Constant of proportionality",
+    "expr": "k = y ÷ x",
+    "note": ""
+   },
+   {
+    "name": "Proportion equation",
+    "expr": "a/b = c/d, so d = b × c ÷ a",
+    "note": "Cross-multiply: a × d = b × c."
+   }
+  ],
+  "steps": [
+   "Check that more of one means proportionally more of the other.",
+   "Find the value of one unit (divide), or write the proportion a/b = c/d.",
+   "Multiply the unit value by the new quantity, or cross-multiply and solve.",
+   "Check that the answer is larger when the new quantity is larger."
+  ],
+  "examples": [
+   {
+    "problem": "6 notebooks cost ₱150. How much do 10 notebooks cost?",
+    "steps": [
+     "One notebook: 150 ÷ 6 = 25 pesos.",
+     "Ten notebooks: 25 × 10 = 250 pesos."
+    ],
+    "answer": "₱250",
+    "check": "150/6*10",
+    "expect": "250"
+   },
+   {
+    "problem": "Solve 4/9 = 12/x.",
+    "steps": [
+     "Cross-multiply: 4 × x = 9 × 12 = 108.",
+     "x = 108 ÷ 4 = 27."
+    ],
+    "answer": "x = 27",
+    "check": "9*12/4",
+    "expect": "27"
+   },
+   {
+    "problem": "3 cups of flour make 24 cookies. How many cups are needed for 40 cookies?",
+    "steps": [
+     "Flour per cookie: 3 ÷ 24 = 1/8 cup.",
+     "For 40 cookies: 1/8 × 40 = 5 cups."
+    ],
+    "answer": "5 cups",
+    "check": "3/24*40",
+    "expect": "5"
+   }
+  ],
+  "alternatives": [
+   "Scale factor: 40 cookies is 40 ÷ 24 = 5/3 times as many, so flour = 3 × 5/3 = 5 cups."
+  ],
+  "mistakes": [
+   "Using addition: 'six more notebooks costs ₱6 more' ignores that the price grows with every notebook.",
+   "Setting up the proportion upside down (a/b = d/c).",
+   "Using direct proportion when the quantities move in opposite directions (see inverse proportion).",
+   "Forgetting that the same unit must appear on the same side of each ratio."
+  ],
+  "exercises": [
+   {
+    "problem": "8 pens cost ₱96. How much do 15 pens cost?",
+    "answer": "₱180",
+    "hint": "96 ÷ 8 = 12 per pen.",
+    "check": "96/8*15",
+    "expect": "180"
+   },
+   {
+    "problem": "2 kg of rice costs ₱90. How much do 7 kg cost?",
+    "answer": "₱315",
+    "hint": "90 ÷ 2 = 45 per kilogram.",
+    "check": "90/2*7",
+    "expect": "315"
+   },
+   {
+    "problem": "Solve 5/8 = 15/x.",
+    "answer": "x = 24",
+    "hint": "Cross-multiply: 5x = 8 × 15.",
+    "check": "8*15/5",
+    "expect": "24"
+   }
+  ]
+ },
+ {
+  "id": "b1-inverse-proportion",
+  "title": "Inverse proportion",
+  "leaves": [
+   "B1/Ratio and proportion/Inverse proportion"
+  ],
+  "aliases": [
+   "inversely proportional",
+   "varies inversely",
+   "more means less",
+   "work and workers",
+   "speed and time"
+  ],
+  "keywords": [
+   "inverse",
+   "product constant",
+   "more workers fewer days",
+   "faster less time",
+   "reciprocal"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Ratio and proportion/Direct proportion"
+  ],
+  "related": [
+   "B1/Ratio and proportion/Unit rates"
+  ],
+  "overview": "Two quantities are in inverse proportion when one goes up exactly as the other goes down: double one and the other halves. Their product stays the same.",
+  "definition": "y is inversely proportional to x when x × y is always the same number k, so y = k/x. Equivalent statement: x1 × y1 = x2 × y2.",
+  "when": "Use it when more of one thing means less of another at a fixed total: more workers finish the same job in fewer days, a faster speed covers the same distance in less time, more people make the same food supply last fewer days.",
+  "principles": [
+   "The product x × y is the same for every pair of values.",
+   "Doubling one quantity halves the other; tripling one divides the other by 3.",
+   "Ask: if one quantity grows, does the other shrink? If yes, the proportion is inverse."
+  ],
+  "formulas": [
+   {
+    "name": "Constant product",
+    "expr": "k = x × y",
+    "note": "The total work, distance or supply."
+   },
+   {
+    "name": "Inverse proportion equation",
+    "expr": "x1 × y1 = x2 × y2, so y2 = x1 × y1 ÷ x2",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Decide whether more of one means less of the other.",
+   "Multiply the first pair to get the constant: workers × days, speed × time, people × days.",
+   "Divide the constant by the new quantity.",
+   "Check that the answer is smaller when the new quantity is larger."
+  ],
+  "examples": [
+   {
+    "problem": "6 workers finish a job in 10 days. How many days will 15 workers need, working at the same pace?",
+    "steps": [
+     "The total work is 6 × 10 = 60 worker-days.",
+     "15 workers: 60 ÷ 15 = 4 days.",
+     "More workers, fewer days: the answer is smaller, as expected."
+    ],
+    "answer": "4 days",
+    "check": "6*10/15",
+    "expect": "4"
+   },
+   {
+    "problem": "A car at 60 km/h takes 4 hours for a trip. How long at 80 km/h?",
+    "steps": [
+     "The distance is 60 × 4 = 240 km.",
+     "Time at 80 km/h: 240 ÷ 80 = 3 hours."
+    ],
+    "answer": "3 hours",
+    "check": "60*4/80",
+    "expect": "3"
+   },
+   {
+    "problem": "Food for 20 people lasts 12 days. How long will it last for 30 people?",
+    "steps": [
+     "The supply is 20 × 12 = 240 person-days.",
+     "For 30 people: 240 ÷ 30 = 8 days."
+    ],
+    "answer": "8 days",
+    "check": "20*12/30",
+    "expect": "8"
+   }
+  ],
+  "alternatives": [
+   "Scale factor: 15 workers is 15 ÷ 6 = 2.5 times as many, so the time is 10 ÷ 2.5 = 4 days."
+  ],
+  "mistakes": [
+   "Treating the problem as direct and multiplying (6 workers take 10 days, so 15 workers take 25 days is wrong).",
+   "Dividing the first pair instead of multiplying it.",
+   "Forgetting that every worker must work at the same pace for the rule to hold."
+  ],
+  "exercises": [
+   {
+    "problem": "5 machines finish an order in 18 hours. How many hours do 9 machines need?",
+    "answer": "10 hours",
+    "hint": "5 × 18 = 90 machine-hours.",
+    "check": "5*18/9",
+    "expect": "10"
+   },
+   {
+    "problem": "9 men build a wall in 20 days. How many days do 12 men need?",
+    "answer": "15 days",
+    "hint": "9 × 20 = 180 man-days.",
+    "check": "9*20/12",
+    "expect": "15"
+   },
+   {
+    "problem": "A tank is emptied in 6 hours by 4 pumps of equal power. How many hours with 3 pumps?",
+    "answer": "8 hours",
+    "hint": "Total is 4 × 6 = 24 pump-hours; fewer pumps take longer.",
+    "check": "4*6/3",
+    "expect": "8"
+   }
+  ]
+ },
+ {
+  "id": "b1-share-proportionally",
+  "title": "Sharing a quantity in a given ratio",
+  "leaves": [
+   "B1/Ratio and proportion/Sharing quantities proportionally"
+  ],
+  "aliases": [
+   "divide in the ratio",
+   "proportional division",
+   "partnership profit",
+   "share in ratio",
+   "parts method"
+  ],
+  "keywords": [
+   "divide",
+   "share",
+   "parts",
+   "total parts",
+   "profit",
+   "ratio of ages",
+   "difference"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Ratio and proportion/Simplifying ratios"
+  ],
+  "related": [
+   "B1/Ratio and proportion/Direct proportion"
+  ],
+  "overview": "To share a total in a given ratio, treat each term of the ratio as a number of equal parts. Find the value of one part, then multiply it by each term.",
+  "definition": "To divide N in the ratio a:b:c, there are a + b + c equal parts. One part is N ÷ (a + b + c). The shares are a, b and c times that part, and they add up to N.",
+  "when": "Use it for dividing money or profit among people, splitting a group by ratio, or finding two numbers from their ratio plus either their sum or their difference.",
+  "principles": [
+   "Add the ratio terms to get the total number of parts.",
+   "Value of one part = total ÷ total parts.",
+   "If you are given the difference instead of the total, one part = difference ÷ (difference of the ratio terms).",
+   "The shares must add up to the total; use that as a check."
+  ],
+  "formulas": [
+   {
+    "name": "One part (given total)",
+    "expr": "part = N ÷ (a + b + c)",
+    "note": ""
+   },
+   {
+    "name": "One part (given difference)",
+    "expr": "part = difference ÷ (a − b)",
+    "note": "For two terms a > b."
+   }
+  ],
+  "steps": [
+   "Add the ratio terms to find the total number of parts.",
+   "Divide the total (or the difference) to find one part.",
+   "Multiply the part by each ratio term to get each share.",
+   "Add the shares to check that they equal the total."
+  ],
+  "examples": [
+   {
+    "problem": "Divide ₱840 in the ratio 3:4:5.",
+    "steps": [
+     "Total parts: 3 + 4 + 5 = 12.",
+     "One part: 840 ÷ 12 = 70.",
+     "Shares: 3 × 70 = 210, 4 × 70 = 280, 5 × 70 = 350.",
+     "Check: 210 + 280 + 350 = 840."
+    ],
+    "answer": "₱210, ₱280 and ₱350",
+    "check": "840/12*3",
+    "expect": "210"
+   },
+   {
+    "problem": "Two partners invested ₱5000 and ₱7000 and share a profit of ₱18000 in proportion to their investments. How much does each get?",
+    "steps": [
+     "The investment ratio is 5000:7000 = 5:7, so there are 12 parts.",
+     "One part: 18000 ÷ 12 = 1500.",
+     "Shares: 5 × 1500 = 7500 and 7 × 1500 = 10500."
+    ],
+    "answer": "₱7500 and ₱10500",
+    "check": "18000/12*5",
+    "expect": "7500"
+   },
+   {
+    "problem": "Two ages are in the ratio 5:3 and differ by 18 years. Find both ages.",
+    "steps": [
+     "The ratio terms differ by 5 − 3 = 2 parts, and 2 parts are 18 years.",
+     "One part: 18 ÷ 2 = 9.",
+     "Ages: 5 × 9 = 45 and 3 × 9 = 27."
+    ],
+    "answer": "45 and 27 years",
+    "check": "18/(5-3)*5",
+    "expect": "45"
+   },
+   {
+    "problem": "The ratio of boys to girls is 4:5 and there are 36 pupils. How many boys are there?",
+    "steps": [
+     "Total parts: 4 + 5 = 9.",
+     "One part: 36 ÷ 9 = 4.",
+     "Boys: 4 × 4 = 16 (girls: 5 × 4 = 20)."
+    ],
+    "answer": "16 boys",
+    "check": "36/9*4",
+    "expect": "16"
+   }
+  ],
+  "alternatives": [
+   "Fraction method: the first share is a/(a + b + c) of the total, e.g. 3/12 × 840 = 210."
+  ],
+  "mistakes": [
+   "Dividing the total by the number of terms (3 here) instead of by the sum of the terms.",
+   "Using the difference of the ratio terms when the total is given, or the sum when the difference is given.",
+   "Giving the shares in the wrong order.",
+   "Not simplifying a ratio such as 5000:7000 first (it still works, but the numbers are bigger)."
+  ],
+  "exercises": [
+   {
+    "problem": "Divide ₱1200 in the ratio 1:2:3. What is the largest share?",
+    "answer": "₱600",
+    "hint": "Parts: 6; one part is 200.",
+    "check": "1200/6*3",
+    "expect": "600"
+   },
+   {
+    "problem": "Share 63 between two people in the ratio 2:7. What does the second person get?",
+    "answer": "49",
+    "hint": "Parts: 9; one part is 7.",
+    "check": "63/9*7",
+    "expect": "49"
+   },
+   {
+    "problem": "Two numbers are in the ratio 5:8 and differ by 24. What is the larger number?",
+    "answer": "64",
+    "hint": "The terms differ by 3 parts, so one part is 8.",
+    "check": "24/(8-5)*8",
+    "expect": "64"
+   }
+  ]
+ }
+]

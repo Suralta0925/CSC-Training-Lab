@@ -12,7 +12,7 @@ from app.repositories import settings as settings_repo
 from app.services import content_pack, lessons
 
 SEED_DIR = Path(__file__).resolve().parents[1] / "resources" / "seed"
-SEED_VERSION = 7  # 7: edges for the arithmetic lessons; 6: edges for the ratio lessons; 5: lesson prerequisites are copied into concept_prerequisites; 2: adds the legacy generated pool; 3: adds curated_questions_d.json (General Information, built by scripts/build_curated_d.py); 4: examinations and content packs
+SEED_VERSION = 8  # 8: edges for the foundations lessons; 7: edges for the arithmetic lessons; 6: edges for the ratio lessons; 5: lesson prerequisites are copied into concept_prerequisites; 2: adds the legacy generated pool; 3: adds curated_questions_d.json (General Information, built by scripts/build_curated_d.py); 4: examinations and content packs
 
 
 def load_curated(file: str = "curated_questions.json", source: str = "curated") -> list[QuestionDraft]:

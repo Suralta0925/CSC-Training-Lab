@@ -1,0 +1,893 @@
+[
+ {
+  "id": "a-paragraph-parts",
+  "title": "Topic sentence, supporting details and concluding sentence",
+  "leaves": [
+   "A5/Topic sentences",
+   "A5/Supporting details",
+   "A5/Concluding sentences"
+  ],
+  "aliases": [
+   "main idea sentence",
+   "controlling idea",
+   "examples and evidence",
+   "closing sentence",
+   "paragraph structure"
+  ],
+  "keywords": [
+   "topic sentence",
+   "supporting details",
+   "concluding sentence",
+   "main idea",
+   "example",
+   "evidence",
+   "paragraph"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A5/Paragraph coherence and cohesion",
+   "A6/Main idea identification"
+  ],
+  "overview": "A well-built paragraph has one main idea, stated in a topic sentence, developed by supporting details, and closed by a concluding sentence.",
+  "definition": "The topic sentence names the subject and what the paragraph says about it (the controlling idea). Supporting details (facts, examples, reasons, explanations) develop that idea. The concluding sentence restates the main idea in new words or draws a conclusion, without adding a new point.",
+  "when": "Use it to pick the best opening or closing sentence, and to judge whether a sentence supports the main idea.",
+  "principles": [
+   "The topic sentence is usually first, but it can also come last or in the middle.",
+   "It states the main idea broadly enough to cover all the details, and not so broadly that nothing is said.",
+   "Supporting details must relate directly to the topic sentence.",
+   "A concluding sentence summarizes or draws the point; it does not introduce a new topic.",
+   "A good topic sentence is a statement, not a question or a fact with no point of view (unless the paragraph reports facts).",
+   "Transitions such as for example, first, in addition and therefore link the details."
+  ],
+  "formulas": [],
+  "steps": [
+   "Read the whole paragraph and find what all the sentences have in common.",
+   "The topic sentence names that common idea.",
+   "The details give examples or reasons.",
+   "The concluding sentence wraps up that same idea."
+  ],
+  "examples": [
+   {
+    "problem": "Which is the best topic sentence for a paragraph that describes how regular exercise improves sleep, mood and energy?",
+    "options": [
+     "Exercise is done in many places.",
+     "Regular exercise offers several benefits for body and mind.",
+     "Many people go to the gym on Mondays.",
+     "Running is more popular than swimming."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is too general and says nothing about benefits.",
+     null,
+     "It is a narrow detail about one day, not the main idea.",
+     "It compares sports, which is not the topic of the paragraph."
+    ],
+    "steps": [
+     "The details are sleep, mood and energy.",
+     "The topic sentence must cover all three: benefits for body and mind."
+    ],
+    "answer": "Regular exercise offers several benefits for body and mind. is correct."
+   },
+   {
+    "problem": "Which sentence is the best concluding sentence for a paragraph on the benefits of reading?",
+    "options": [
+     "Another important topic is cooking.",
+     "In short, reading builds knowledge, vocabulary and focus.",
+     "Bookstores usually open at nine.",
+     "Some people prefer movies."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It introduces a new topic.",
+     null,
+     "It is an unrelated detail.",
+     "It introduces a different idea and does not conclude."
+    ],
+    "steps": [
+     "A concluding sentence restates the main idea.",
+     "In short, reading builds knowledge, vocabulary and focus."
+    ],
+    "answer": "In short, reading builds knowledge, vocabulary and focus. is correct."
+   },
+   {
+    "problem": "Which is a supporting detail for the topic sentence 'Recycling helps the environment'?",
+    "options": [
+     "Plastic bottles can take hundreds of years to decompose.",
+     "The recycling bins are blue.",
+     "Many people forget to take out the trash.",
+     "The city has a large population."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The colour of the bins does not show how recycling helps.",
+     "Forgetting the trash does not support the claim.",
+     "Population size does not show how recycling helps."
+    ],
+    "steps": [
+     "A detail must support the claim with a reason or an example.",
+     "Plastic bottles last for hundreds of years, so recycling reduces waste."
+    ],
+    "answer": "Plastic bottles can take hundreds of years to decompose. is correct."
+   }
+  ],
+  "alternatives": [
+   "Ask of each sentence: does it say the same idea as the topic sentence in a different way, or give an example of it?"
+  ],
+  "mistakes": [
+   "Choosing a topic sentence that is too narrow or too broad.",
+   "Using a concluding sentence that adds a new idea.",
+   "Treating an interesting but unrelated fact as support."
+  ],
+  "exercises": [
+   {
+    "problem": "Which is the best topic sentence for a paragraph on the dangers of texting while driving?",
+    "options": [
+     "Phones were invented in the twentieth century.",
+     "Texting while driving is dangerous because it takes attention away from the road.",
+     "Many people own cars.",
+     "Driving takes a lot of practice."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It does not state the danger.",
+     null,
+     "It is a general fact that does not state a point.",
+     "It does not state the main point about texting."
+    ],
+    "answer": "Texting while driving is dangerous because it takes attention away from the road. is correct.",
+    "hint": "The controlling idea is danger."
+   },
+   {
+    "problem": "Which sentence does not belong as the concluding sentence of a paragraph on saving money?",
+    "options": [
+     "Therefore, small savings add up over time.",
+     "In short, saving money starts with a plan.",
+     "Next month's top story is about travel.",
+     "Overall, regular saving makes a difference."
+    ],
+    "correct": 2,
+    "why_not": [
+     "It restates the idea.",
+     "It restates the idea.",
+     null,
+     "It restates the idea."
+    ],
+    "answer": "Next month's top story is about travel. is correct.",
+    "hint": "Look for the new topic."
+   },
+   {
+    "problem": "Which is a supporting detail for 'Teamwork improves productivity'?",
+    "options": [
+     "Teams that share tasks often finish projects faster.",
+     "Office chairs are expensive.",
+     "Some workers prefer quiet.",
+     "The company logo is blue."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Not related to the claim.",
+     "Not related to the claim.",
+     "Not related to the claim."
+    ],
+    "answer": "Teams that share tasks often finish projects faster. is correct.",
+    "hint": "Find the reason for the claim."
+   }
+  ]
+ },
+ {
+  "id": "a-time-space-importance",
+  "title": "Chronological, spatial and order-of-importance organization",
+  "leaves": [
+   "A5/Chronological organization",
+   "A5/Spatial organization",
+   "A5/Order of importance"
+  ],
+  "aliases": [
+   "time order",
+   "first then next",
+   "left to right",
+   "top to bottom",
+   "most important to least",
+   "climax"
+  ],
+  "keywords": [
+   "chronological",
+   "spatial",
+   "order of importance",
+   "sequence",
+   "first",
+   "next",
+   "finally",
+   "above",
+   "beside",
+   "most important"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A5/Sentence sequencing"
+  ],
+  "overview": "Writers arrange details in a clear pattern. Three common patterns are time order, space order and order of importance.",
+  "definition": "Chronological: details in the order they happened (first, then, after that, finally). Spatial: details in the order they are placed in space (near to far, left to right, top to bottom; words such as above, beside, behind). Order of importance: details from least to most important (building up) or most to least (journalism), signalled by most important, above all, equally important.",
+  "when": "Use it to identify the pattern a paragraph uses or to put sentences in order.",
+  "principles": [
+   "Time-order paragraphs use dates, times and signal words: first, next, then, later, finally.",
+   "Process explanations are chronological: step 1, step 2, and so on.",
+   "Space-order paragraphs describe a place or object from one point to another in a steady direction.",
+   "Order-of-importance paragraphs signal rank: most important, more significant, above all, least.",
+   "Identify the pattern by the signal words and by what links one sentence to the next."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the signal words.",
+   "Decide whether the link is time, place or rank.",
+   "Order the sentences by that link."
+  ],
+  "examples": [
+   {
+    "problem": "Which pattern does this paragraph use? 'First, mix the flour and eggs. Next, add the milk. After that, heat the pan. Finally, pour the batter.'",
+    "options": [
+     "spatial",
+     "chronological",
+     "order of importance",
+     "cause and effect"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It does not describe positions in space.",
+     null,
+     "It does not rank the steps by importance.",
+     "It does not explain why things happen."
+    ],
+    "steps": [
+     "Signal words: first, next, after that, finally.",
+     "Chronological."
+    ],
+    "answer": "chronological is correct."
+   },
+   {
+    "problem": "Which signal words belong to a spatial description?",
+    "options": [
+     "first, then, finally",
+     "above, beside, behind",
+     "most important, least important",
+     "because, therefore"
+    ],
+    "correct": 1,
+    "why_not": [
+     "They show time order.",
+     null,
+     "They show order of importance.",
+     "They show cause and effect."
+    ],
+    "steps": [
+     "Spatial order uses position words.",
+     "above, beside, behind."
+    ],
+    "answer": "above, beside, behind is correct."
+   },
+   {
+    "problem": "A paragraph ends with 'Above all, honesty is the most valued quality in a leader.' What pattern is it likely to use?",
+    "options": [
+     "chronological",
+     "spatial",
+     "order of importance",
+     "compare and contrast"
+    ],
+    "correct": 2,
+    "why_not": [
+     "Nothing in the sentence shows time order.",
+     "Nothing in the sentence shows position in space.",
+     null,
+     "Nothing in the sentence compares two things."
+    ],
+    "steps": [
+     "'Above all' and 'most valued' rank qualities.",
+     "Order of importance."
+    ],
+    "answer": "order of importance is correct."
+   }
+  ],
+  "alternatives": [
+   "Put a number on each sentence by the order of time, place or rank, and see which numbering makes a clear line."
+  ],
+  "mistakes": [
+   "Treating a how-to paragraph as order of importance.",
+   "Missing the time words in a story.",
+   "Using a spatial order that jumps around the scene."
+  ],
+  "exercises": [
+   {
+    "problem": "'Behind the house is a garden. Beside the garden stands a shed. Next to the shed is a pond.' The pattern is ___.",
+    "options": [
+     "chronological",
+     "spatial",
+     "cause and effect",
+     "order of importance"
+    ],
+    "correct": 1,
+    "why_not": [
+     "There are no time words.",
+     null,
+     "Nothing explains why things happen.",
+     "Nothing ranks the objects."
+    ],
+    "answer": "spatial is correct.",
+    "hint": "Position words."
+   },
+   {
+    "problem": "Which signal word suggests chronological order?",
+    "options": [
+     "meanwhile",
+     "above",
+     "most importantly",
+     "in contrast"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'above' shows position in space.",
+     "'most importantly' shows rank.",
+     "'in contrast' shows contrast."
+    ],
+    "answer": "meanwhile is correct.",
+    "hint": "Which word tells when?"
+   },
+   {
+    "problem": "'The least serious problem is noise. A bigger issue is traffic. The most serious problem is pollution.' The pattern is ___.",
+    "options": [
+     "spatial",
+     "chronological",
+     "order of importance",
+     "compare and contrast"
+    ],
+    "correct": 2,
+    "why_not": [
+     "Nothing shows positions in space.",
+     "Nothing shows time order.",
+     null,
+     "Nothing compares two things point by point."
+    ],
+    "answer": "order of importance is correct.",
+    "hint": "The items are ranked."
+   }
+  ]
+ },
+ {
+  "id": "a-logical-patterns",
+  "title": "Cause and effect, compare and contrast, problem and solution",
+  "leaves": [
+   "A5/Cause-and-effect organization",
+   "A5/Compare-and-contrast organization",
+   "A5/Problem-and-solution organization"
+  ],
+  "aliases": [
+   "reasons and results",
+   "similarities and differences",
+   "how to fix",
+   "because therefore",
+   "whereas"
+  ],
+  "keywords": [
+   "cause",
+   "effect",
+   "compare",
+   "contrast",
+   "problem",
+   "solution",
+   "because",
+   "therefore",
+   "similarly",
+   "however",
+   "as a result"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A2/Transitional words",
+   "A5/Paragraph coherence and cohesion"
+  ],
+  "overview": "These patterns organize ideas by how they relate: one thing leads to another, two things are alike or different, or a difficulty is followed by a way to fix it.",
+  "definition": "Cause and effect explains why something happens and what results (because, since, as a result, therefore, consequently). Compare and contrast shows similarities and differences (similarly, likewise, both; however, but, whereas, on the other hand). Problem and solution states a problem and proposes a way to solve it (the problem is, one solution is, to solve this).",
+  "when": "Use it to name the pattern, choose a fitting transition, or place a sentence.",
+  "principles": [
+   "Cause-and-effect signals: because, since, due to, as a result, so, therefore, consequently, leads to.",
+   "Compare signals: similarly, likewise, both, also, in the same way.",
+   "Contrast signals: however, but, yet, whereas, although, on the other hand, unlike.",
+   "Problem-and-solution paragraphs state the problem first, then offer one or more solutions and often the result.",
+   "Point-by-point comparison discusses one feature at a time for both items; block comparison discusses one item completely, then the other.",
+   "Check the direction of a causal link: which happened first and which is the result."
+  ],
+  "formulas": [],
+  "steps": [
+   "Look at the signal words.",
+   "Decide how the ideas relate.",
+   "Name or complete the pattern."
+  ],
+  "examples": [
+   {
+    "problem": "Which pattern is this? 'Many students arrive late because the buses are delayed. As a result, first-period classes start without them.'",
+    "options": [
+     "compare and contrast",
+     "cause and effect",
+     "problem and solution",
+     "chronological"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It does not compare two things.",
+     null,
+     "It does not propose a fix.",
+     "It does not list steps in time order."
+    ],
+    "steps": [
+     "'Because' and 'as a result' link cause and effect.",
+     "Cause and effect."
+    ],
+    "answer": "cause and effect is correct."
+   },
+   {
+    "problem": "Which transition best fits? 'Ana prefers city life; her brother, ___, enjoys the countryside.'",
+    "options": [
+     "therefore",
+     "however",
+     "similarly",
+     "as a result"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'therefore' shows result; the two preferences are in contrast.",
+     null,
+     "'similarly' shows likeness; they differ.",
+     "'as a result' shows result."
+    ],
+    "steps": [
+     "The preferences differ.",
+     "However."
+    ],
+    "answer": "however is correct."
+   },
+   {
+    "problem": "Which sentence is the best opening for a problem-and-solution paragraph?",
+    "options": [
+     "Flooding is a serious problem in many low-lying communities.",
+     "Rice is a staple food.",
+     "Last summer was hot.",
+     "Many people like to swim."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is a general fact that does not state a problem to solve.",
+     "It does not state a problem.",
+     "It does not state a problem."
+    ],
+    "steps": [
+     "A problem-and-solution paragraph starts with the problem.",
+     "Flooding is a serious problem."
+    ],
+    "answer": "Flooding is a serious problem in many low-lying communities. is correct."
+   }
+  ],
+  "alternatives": [
+   "Ask: 'why?' (cause and effect), 'how are they alike or different?' (compare and contrast), or 'how can it be fixed?' (problem and solution)."
+  ],
+  "mistakes": [
+   "Reversing cause and effect.",
+   "Using a contrast word between similar items.",
+   "Starting a problem-and-solution paragraph with the solution."
+  ],
+  "exercises": [
+   {
+    "problem": "Which transition fits? 'Both laptops are light; ___, one has a longer battery life.'",
+    "options": [
+     "however",
+     "similarly",
+     "therefore",
+     "for example"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'similarly' shows likeness, but the sentence adds a difference.",
+     "'therefore' shows a result, which does not fit.",
+     "'for example' introduces an example, which does not fit."
+    ],
+    "answer": "however is correct.",
+    "hint": "The second part adds a difference."
+   },
+   {
+    "problem": "Which phrase signals a solution?",
+    "options": [
+     "One way to solve this is to",
+     "Because of this",
+     "In contrast",
+     "Meanwhile"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'Because of this' shows a cause.",
+     "'In contrast' shows a difference.",
+     "'Meanwhile' shows time."
+    ],
+    "answer": "One way to solve this is to is correct.",
+    "hint": "Which phrase starts a fix?"
+   },
+   {
+    "problem": "Which pattern is: 'Cats are independent. Dogs, on the other hand, need constant company.'?",
+    "options": [
+     "cause and effect",
+     "compare and contrast",
+     "chronological",
+     "spatial"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It does not explain a result.",
+     null,
+     "It has no time order.",
+     "It has no positions in space."
+    ],
+    "answer": "compare and contrast is correct.",
+    "hint": "On the other hand."
+   }
+  ]
+ },
+ {
+  "id": "a-irrelevant-sentences",
+  "title": "Identifying irrelevant sentences",
+  "leaves": [
+   "A5/Identifying irrelevant sentences"
+  ],
+  "aliases": [
+   "odd one out",
+   "does not belong",
+   "off-topic",
+   "unrelated sentence"
+  ],
+  "keywords": [
+   "irrelevant",
+   "unity",
+   "off-topic",
+   "does not belong",
+   "topic",
+   "related",
+   "remove"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A5/Topic sentences"
+  ],
+  "overview": "A paragraph has unity when every sentence supports its main idea. An irrelevant sentence is about something else, or about a different aspect, and should be removed.",
+  "definition": "Find the main idea (usually in the topic sentence). A sentence is irrelevant if it neither explains, supports nor illustrates that idea, even if it is true or interesting.",
+  "when": "Use it for items that ask which sentence does not belong or should be deleted.",
+  "principles": [
+   "First state the main idea in your own words.",
+   "Test each sentence: does it explain, give an example of, or give a reason for the main idea?",
+   "A sentence on the same subject but a different point can still be irrelevant.",
+   "A sentence that only shares a word with the topic may be irrelevant.",
+   "A transition or concluding sentence can be relevant even if it adds no new fact."
+  ],
+  "formulas": [],
+  "steps": [
+   "Read the whole paragraph.",
+   "State the main idea.",
+   "Check each sentence against it.",
+   "Choose the one that does not fit."
+  ],
+  "examples": [
+   {
+    "problem": "(1) Regular exercise improves heart health. (2) It also helps people sleep better. (3) My cousin lives in Cebu. (4) Moreover, it lowers stress. Which sentence is irrelevant?",
+    "options": [
+     "Sentence 1",
+     "Sentence 2",
+     "Sentence 3",
+     "Sentence 4"
+    ],
+    "correct": 2,
+    "why_not": [
+     "It states the main idea.",
+     "It gives another benefit of exercise.",
+     null,
+     "It gives another benefit of exercise."
+    ],
+    "steps": [
+     "The main idea: benefits of exercise.",
+     "Sentence 3 is about a cousin's home."
+    ],
+    "answer": "Sentence 3 is correct."
+   },
+   {
+    "problem": "(1) Bamboo is a useful plant. (2) Its stems are used to build houses and furniture. (3) Bamboo shoots are eaten in many dishes. (4) The weather in March is usually hot. Which sentence does not belong?",
+    "options": [
+     "Sentence 1",
+     "Sentence 2",
+     "Sentence 3",
+     "Sentence 4"
+    ],
+    "correct": 3,
+    "why_not": [
+     "It states the main idea.",
+     "It gives a use of bamboo.",
+     "It gives a use of bamboo.",
+     null
+    ],
+    "steps": [
+     "Main idea: uses of bamboo.",
+     "Sentence 4 is about weather."
+    ],
+    "answer": "Sentence 4 is correct."
+   },
+   {
+    "problem": "(1) Public libraries offer free access to books. (2) Many also offer computers and internet. (3) Libraries began in ancient times. (4) Community programs at libraries teach new skills. Which sentence is least related to the services libraries offer today?",
+    "options": [
+     "Sentence 1",
+     "Sentence 2",
+     "Sentence 3",
+     "Sentence 4"
+    ],
+    "correct": 2,
+    "why_not": [
+     "It names a current service.",
+     "It names a current service.",
+     null,
+     "It names a current service."
+    ],
+    "steps": [
+     "The paragraph is about what libraries offer today.",
+     "Sentence 3 is about history."
+    ],
+    "answer": "Sentence 3 is correct."
+   }
+  ],
+  "alternatives": [
+   "Cross out one sentence at a time: if the paragraph still makes sense and nothing is lost, that sentence is probably irrelevant."
+  ],
+  "mistakes": [
+   "Keeping a sentence just because it mentions the topic word.",
+   "Removing a sentence that explains a detail.",
+   "Forgetting the main idea after the first sentence."
+  ],
+  "exercises": [
+   {
+    "problem": "(1) Typhoons cause flooding in many provinces. (2) Heavy rain can destroy crops. (3) My favourite food is adobo. (4) Strong winds damage houses. Which sentence is irrelevant?",
+    "options": [
+     "Sentence 1",
+     "Sentence 2",
+     "Sentence 3",
+     "Sentence 4"
+    ],
+    "correct": 2,
+    "why_not": [
+     "It states a typhoon effect.",
+     "It states a typhoon effect.",
+     null,
+     "It states a typhoon effect."
+    ],
+    "answer": "Sentence 3 is correct.",
+    "hint": "The topic is the effects of typhoons."
+   },
+   {
+    "problem": "(1) Time management is a key skill. (2) A daily to-do list helps people focus. (3) Many cities have heavy traffic. (4) Setting deadlines keeps tasks on track. Which sentence does not belong?",
+    "options": [
+     "Sentence 1",
+     "Sentence 2",
+     "Sentence 3",
+     "Sentence 4"
+    ],
+    "correct": 2,
+    "why_not": [
+     "It states the main idea.",
+     "It supports the main idea.",
+     null,
+     "It supports the main idea."
+    ],
+    "answer": "Sentence 3 is correct.",
+    "hint": "Find the unrelated point."
+   },
+   {
+    "problem": "(1) Honesty builds trust. (2) Customers return to honest shops. (3) Trust makes teams work well together. (4) The store sells shoes. Which sentence is irrelevant?",
+    "options": [
+     "Sentence 1",
+     "Sentence 2",
+     "Sentence 3",
+     "Sentence 4"
+    ],
+    "correct": 3,
+    "why_not": [
+     "It states the main idea.",
+     "It gives an effect of honesty.",
+     "It gives an effect of honesty.",
+     null
+    ],
+    "answer": "Sentence 4 is correct.",
+    "hint": "Does it say anything about honesty?"
+   }
+  ]
+ },
+ {
+  "id": "a-sequencing-coherence",
+  "title": "Sentence sequencing, coherence and cohesion",
+  "leaves": [
+   "A5/Sentence sequencing",
+   "A5/Paragraph coherence and cohesion"
+  ],
+  "aliases": [
+   "arrange the sentences",
+   "correct order",
+   "transition words",
+   "pronoun reference",
+   "logical flow",
+   "connect ideas"
+  ],
+  "keywords": [
+   "sequence",
+   "order",
+   "coherence",
+   "cohesion",
+   "transition",
+   "pronoun",
+   "repetition",
+   "flow",
+   "opening sentence"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A5/Topic sentences",
+   "A2/Transitional words"
+  ],
+  "overview": "Sentence sequencing means putting scrambled sentences into a logical order. Coherence is a paragraph's logical flow; cohesion is the set of linking devices (transitions, pronouns, repeated key words) that connect the sentences.",
+  "definition": "To order sentences, find the opening (a general statement or an introduction), follow the links between sentences (pronouns, transitions, repeated words), and end with a conclusion. Cohesive devices include transitional words, pronouns that refer back (it, they, this), repeated key terms, and parallel structure.",
+  "when": "Use it for 'arrange the sentences' items and for questions about what links two sentences.",
+  "principles": [
+   "The opening sentence introduces the subject by name (not with a pronoun that needs an earlier noun).",
+   "A sentence with 'this', 'these', 'it' or 'they' must come after the sentence that names what they refer to.",
+   "Transitions such as first, next, however, finally and as a result show the order.",
+   "A conclusion often starts with in short, therefore, overall or in conclusion.",
+   "General ideas come before specific ones; a question is followed by its answer; a cause comes before its effect.",
+   "Read the final order aloud to check that it flows."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the sentence that introduces the topic by name.",
+   "Link the others using pronouns, signal words and logic.",
+   "Put the conclusion last.",
+   "Reread."
+  ],
+  "examples": [
+   {
+    "problem": "Which order is best? (A) It then goes into the bank. (B) A paycheck arrives first. (C) Finally, part of it is saved.",
+    "options": [
+     "BAC",
+     "ABC",
+     "CBA",
+     "BCA"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It starts with 'It', which has no earlier noun to refer to.",
+     "It starts with the final step.",
+     "'Finally' comes before 'then', so the order of steps is wrong."
+    ],
+    "steps": [
+     "B names the paycheck, A uses 'It' for it, and C ends with 'Finally'.",
+     "BAC."
+    ],
+    "answer": "BAC is correct."
+   },
+   {
+    "problem": "Which sentence best follows: 'The Philippines has thousands of islands.'?",
+    "options": [
+     "These islands attract many tourists every year.",
+     "Bananas are sold at the market.",
+     "Therefore, tourists like islands.",
+     "It is warm in the summer."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It does not connect to the islands.",
+     "'Therefore' wrongly shows a result.",
+     "'It' has no clear reference, and the sentence does not connect to the islands."
+    ],
+    "steps": [
+     "The next sentence should refer back to the islands.",
+     "'These islands' links back."
+    ],
+    "answer": "These islands attract many tourists every year. is correct."
+   },
+   {
+    "problem": "Which word best links the sentences? 'The plan was approved. ___, work began.'",
+    "options": [
+     "However",
+     "Soon after",
+     "In contrast",
+     "For example"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'However' shows contrast.",
+     null,
+     "'In contrast' shows contrast.",
+     "'For example' introduces an example."
+    ],
+    "steps": [
+     "Work follows approval in time.",
+     "Soon after."
+    ],
+    "answer": "Soon after is correct."
+   }
+  ],
+  "alternatives": [
+   "Look for sentences that cannot stand first (they start with 'This', 'It' or 'However'); those must come after a sentence they refer to."
+  ],
+  "mistakes": [
+   "Opening with a sentence that has a pronoun with no antecedent.",
+   "Putting the conclusion before the details.",
+   "Ignoring signal words such as 'first' and 'finally'."
+  ],
+  "exercises": [
+   {
+    "problem": "Which order is best? (A) Then pour hot water. (B) First, put the tea bag in a cup. (C) Finally, remove the bag and enjoy.",
+    "options": [
+     "ABC",
+     "BAC",
+     "CBA",
+     "BCA"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It starts with 'Then', which needs an earlier step.",
+     null,
+     "It starts with the final step.",
+     "It places the final step before 'Then'."
+    ],
+    "answer": "BAC is correct.",
+    "hint": "First, then, finally."
+   },
+   {
+    "problem": "Which sentence has the clearest link to 'Many students struggle to focus.'?",
+    "options": [
+     "One reason is the noise around them.",
+     "Rice is grown in wet fields.",
+     "Some schools are old.",
+     "Finally, the bell rings."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is about rice farming and does not connect to students.",
+     "It is about school buildings and does not connect to focus.",
+     "'Finally' wrongly shows the last step and says nothing about focus."
+    ],
+    "answer": "One reason is the noise around them. is correct.",
+    "hint": "Link to the problem."
+   },
+   {
+    "problem": "Which pronoun best links the sentences? 'The committee met on Friday. ___ approved the budget.'",
+    "options": [
+     "It",
+     "He",
+     "She",
+     "We"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'He' refers to a man, but the committee is a group.",
+     "'She' refers to a woman, but the committee is a group.",
+     "'We' changes the speaker and does not fit."
+    ],
+    "answer": "It is correct.",
+    "hint": "The committee acts as one unit."
+   }
+  ]
+ }
+]

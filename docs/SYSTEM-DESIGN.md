@@ -95,7 +95,7 @@ One user, one process, one file. Load is not a problem: a request is a few index
 | Mastery thresholds fixed in code | simple, explainable | per-student tuning | the data shows they are wrong |
 
 ### 5.1 Tech debt: what is fixed and what is not
-See [TECH-DEBT.md](TECH-DEBT.md) for the item-by-item result. In short: pinned dependencies, ruff, mypy, ESLint, Prettier and CI exist and pass; the code is formatted; progress, analytics and userdata have no SQL; the suite runs in about 50 seconds; six pages gained tests. Still open and needing a person: review of stored questions (D3) and a rehearsal on the owner's real backup (D2).
+See [TECH-DEBT.md](TECH-DEBT.md) for the item-by-item result. In short: pinned dependencies, ruff, mypy, ESLint, Prettier and CI exist and pass; the code is formatted; progress, analytics and userdata have no SQL; the suite runs in about 50 seconds; six pages gained tests. Still open and needing a person: the owner's review of a sample of stored questions (D3). D2 is closed: no real data exists yet; rehearse on a real backup before the first schema change after real use begins.
 
 ## 6. Continuation design (Phases 2 to 6)
 
@@ -137,7 +137,7 @@ A second examination is a content pack: manifest, namespaced subject codes and l
 
 ## 7. Open risks, in order
 1. Stored question correctness is unverified by a person (D3).
-2. No rehearsal on the owner's real database (D2).
+2. No rehearsal on a real user database (D2): none exists yet. Rehearse before the first schema change after real use begins.
 3. Lesson coverage is 24 of 473 categories; the help button says so honestly elsewhere.
 4. Question identity by hash (A2) will hurt once content is edited often; add a stable id before Phase 3 edits many stored questions.
 5. Browser, screen-reader, macOS and Windows checks have not been run.

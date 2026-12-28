@@ -3,7 +3,7 @@
 Main checkpoint for the learning-experience overhaul started 2026-12-27. Older status (generator coverage, content counts): [STATUS.md](STATUS.md). Roadmap: [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md). History: [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md).
 
 ## Current state
-- 2026-12-28: tech-debt remediation done except two items that need a person (review of stored questions, rehearsal on the owner's real backup). See [TECH-DEBT.md](TECH-DEBT.md); the design and the plan for Phases 2 to 6 are in [SYSTEM-DESIGN.md](SYSTEM-DESIGN.md).
+- 2026-12-28: tech-debt remediation done except the owner's sample review of stored questions (the owner confirmed there is no real data to rehearse on). See [TECH-DEBT.md](TECH-DEBT.md); the design and the plan for Phases 2 to 6 are in [SYSTEM-DESIGN.md](SYSTEM-DESIGN.md).
 - Active phase: **Phase 1 (concept help panel): mechanism done, content in progress.** Phases 0 and 0.1 done.
 - Completed phases: none of the overhaul yet. The earlier migration work is complete up to C (Analytical) generators; see STATUS.md.
 - Baseline at start: `main` at `2004f65`, 497 backend tests passing, 32 frontend tests (counts from the last runs; not rerun at audit time).

@@ -1,0 +1,1126 @@
+[
+ {
+  "id": "a-subject-predicate-phrases",
+  "title": "Subject, predicate and phrases",
+  "leaves": [
+   "A4/Subject and predicate",
+   "A4/Phrase identification"
+  ],
+  "aliases": [
+   "complete subject",
+   "simple subject",
+   "verb phrase",
+   "prepositional phrase",
+   "participial phrase",
+   "infinitive phrase",
+   "gerund phrase"
+  ],
+  "keywords": [
+   "subject",
+   "predicate",
+   "phrase",
+   "prepositional",
+   "participial",
+   "infinitive",
+   "gerund",
+   "appositive"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A4/Independent clauses"
+  ],
+  "overview": "Every sentence has a subject (who or what the sentence is about) and a predicate (what is said about the subject). A phrase is a group of words that works as one part of speech but has no subject-verb pair of its own.",
+  "definition": "The complete subject is the simple subject plus its modifiers; the complete predicate is the verb plus everything that completes it. A phrase lacks a subject-verb pair: prepositional (in the office), participial (walking quickly), gerund (reading novels), infinitive (to finish early), appositive (my brother, a nurse).",
+  "when": "Use it to find the subject or verb, or to name a phrase in a sentence.",
+  "principles": [
+   "Find the verb first, then ask 'who or what + verb?' to find the subject.",
+   "The subject is never inside a prepositional phrase.",
+   "A prepositional phrase starts with a preposition and ends with a noun or pronoun (in the box, after lunch).",
+   "A gerund phrase acts as a noun (Reading novels is fun); a participial phrase acts as an adjective (The man reading novels is my uncle).",
+   "An infinitive phrase starts with to + verb and can act as a noun, adjective or adverb.",
+   "An appositive renames the noun next to it."
+  ],
+  "formulas": [],
+  "steps": [
+   "Underline the verb.",
+   "Ask who or what does it to get the subject.",
+   "Everything else belongs to the predicate.",
+   "Name any group of words by its first word and its job."
+  ],
+  "examples": [
+   {
+    "problem": "In 'The tall manager of the branch approved the request', what is the simple subject?",
+    "options": [
+     "branch",
+     "manager",
+     "request",
+     "approved"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'branch' is the object of the preposition 'of', so it cannot be the subject.",
+     null,
+     "'request' receives the action, so it is the object, not the subject.",
+     "'approved' is the verb."
+    ],
+    "steps": [
+     "Ask: who approved?",
+     "The manager."
+    ],
+    "answer": "manager is correct."
+   },
+   {
+    "problem": "In 'Reading novels improves vocabulary', what is 'Reading novels'?",
+    "options": [
+     "a prepositional phrase",
+     "a gerund phrase",
+     "an infinitive phrase",
+     "an appositive"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It has no preposition at the start.",
+     null,
+     "An infinitive phrase starts with 'to' + verb, which this phrase does not.",
+     "It does not rename a noun beside it."
+    ],
+    "steps": [
+     "An -ing word that acts as a noun starts the phrase.",
+     "Gerund phrase."
+    ],
+    "answer": "a gerund phrase is correct."
+   },
+   {
+    "problem": "What is the underlined phrase in 'We stayed after the meeting'?",
+    "options": [
+     "gerund phrase",
+     "prepositional phrase",
+     "participial phrase",
+     "appositive"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It has no -ing noun.",
+     null,
+     "It has no -ing or -ed word describing a noun.",
+     "It does not rename a noun."
+    ],
+    "steps": [
+     "It starts with 'after', a preposition.",
+     "Prepositional phrase."
+    ],
+    "answer": "prepositional phrase is correct."
+   },
+   {
+    "problem": "Which part is the complete predicate in 'The new employees attended the orientation yesterday'?",
+    "options": [
+     "The new employees",
+     "attended the orientation yesterday",
+     "The new employees attended",
+     "orientation yesterday"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is the complete subject.",
+     null,
+     "It leaves out the object and the time word that belong to the predicate.",
+     "It leaves out the verb."
+    ],
+    "steps": [
+     "The predicate starts with the verb.",
+     "attended the orientation yesterday."
+    ],
+    "answer": "attended the orientation yesterday is correct."
+   }
+  ],
+  "alternatives": [
+   "Cross out each prepositional phrase first; what remains makes the subject and verb easier to see."
+  ],
+  "mistakes": [
+   "Choosing a noun inside a prepositional phrase as the subject.",
+   "Calling a gerund phrase a participial phrase.",
+   "Confusing the simple subject with the complete subject."
+  ],
+  "exercises": [
+   {
+    "problem": "In 'The report on sales was late', the simple subject is ___.",
+    "options": [
+     "sales",
+     "report",
+     "late",
+     "was"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'sales' is the object of 'on'.",
+     null,
+     "'late' describes the report.",
+     "'was' is the verb."
+    ],
+    "answer": "report is correct.",
+    "hint": "Ignore 'on sales'."
+   },
+   {
+    "problem": "'To finish early' in 'To finish early is her goal' is ___.",
+    "options": [
+     "a prepositional phrase",
+     "an infinitive phrase",
+     "a gerund phrase",
+     "an appositive"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It does not start with a preposition.",
+     null,
+     "It does not start with an -ing word.",
+     "It does not rename a noun."
+    ],
+    "answer": "an infinitive phrase is correct.",
+    "hint": "It starts with 'to' + verb."
+   },
+   {
+    "problem": "In 'Ana, my cousin, won', 'my cousin' is ___.",
+    "options": [
+     "a gerund phrase",
+     "an appositive",
+     "an infinitive phrase",
+     "a prepositional phrase"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It has no -ing word.",
+     null,
+     "It has no 'to' + verb.",
+     "It has no preposition."
+    ],
+    "answer": "an appositive is correct.",
+    "hint": "It renames Ana."
+   }
+  ]
+ },
+ {
+  "id": "a-clauses",
+  "title": "Independent and dependent clauses",
+  "leaves": [
+   "A4/Independent clauses",
+   "A4/Dependent clauses"
+  ],
+  "aliases": [
+   "main clause",
+   "subordinate clause",
+   "relative clause",
+   "noun clause",
+   "adverb clause"
+  ],
+  "keywords": [
+   "clause",
+   "independent",
+   "dependent",
+   "subordinate",
+   "because",
+   "who",
+   "which",
+   "that"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A4/Subject and predicate"
+  ],
+  "overview": "A clause has its own subject and verb. An independent clause can stand alone as a sentence; a dependent clause cannot, because it starts with a word that makes it depend on a main clause.",
+  "definition": "Independent clause: subject + verb + complete thought ('The office closed.'). Dependent clause: begins with a subordinating conjunction (because, although, if, when, while, since, unless) or a relative pronoun (who, whom, whose, which, that) and cannot stand alone. Dependent clauses act as adverb, adjective or noun clauses.",
+  "when": "Use it to identify clauses and to build or fix sentences with complex structure.",
+  "principles": [
+   "Look for a subject + verb pair: that is a clause.",
+   "If the clause makes sense by itself, it is independent.",
+   "Subordinators (because, although, if, when, while, since, unless, after, before) mark an adverb clause.",
+   "Relative pronouns (who, which, that) start an adjective clause that describes a noun.",
+   "A noun clause acts as a subject or object (What she said surprised me).",
+   "A dependent clause alone is a fragment."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find each subject-verb pair.",
+   "Check whether the group of words starts with a subordinator or a relative pronoun.",
+   "If yes, it is dependent."
+  ],
+  "examples": [
+   {
+    "problem": "Which group of words is a dependent clause?",
+    "options": [
+     "The meeting ended.",
+     "Because the meeting ended",
+     "Please close the door.",
+     "She smiled."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It has a subject and a verb and can stand alone.",
+     null,
+     "It is a command with an understood subject and stands alone.",
+     "It has a subject and a verb and can stand alone."
+    ],
+    "steps": [
+     "Look for a subordinator.",
+     "'Because' makes the clause dependent."
+    ],
+    "answer": "Because the meeting ended is correct."
+   },
+   {
+    "problem": "In 'The man who called yesterday is my uncle', 'who called yesterday' is ___.",
+    "options": [
+     "an independent clause",
+     "an adjective clause",
+     "an adverb clause",
+     "a noun clause"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It cannot stand alone as a sentence.",
+     null,
+     "It describes 'man' rather than telling when, why or how the main action happened.",
+     "It does not act as a subject or an object."
+    ],
+    "steps": [
+     "It starts with the relative pronoun 'who'.",
+     "It describes 'man': an adjective clause."
+    ],
+    "answer": "an adjective clause is correct."
+   },
+   {
+    "problem": "In 'She left because it was late', 'because it was late' is ___.",
+    "options": [
+     "an independent clause",
+     "an adverb clause",
+     "an adjective clause",
+     "a prepositional phrase"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It cannot stand alone.",
+     null,
+     "It does not describe a noun.",
+     "It has its own subject 'it' and verb 'was', so it is a clause, not a phrase."
+    ],
+    "steps": [
+     "It tells why she left.",
+     "Adverb clause."
+    ],
+    "answer": "an adverb clause is correct."
+   }
+  ],
+  "alternatives": [
+   "Add a period after the group: if it sounds unfinished, it is dependent."
+  ],
+  "mistakes": [
+   "Treating a dependent clause as a sentence.",
+   "Calling a phrase a clause: a clause needs both a subject and a verb.",
+   "Missing that 'that' can start a noun clause."
+  ],
+  "exercises": [
+   {
+    "problem": "Which is an independent clause?",
+    "options": [
+     "Although she was tired",
+     "The clerk filed the form",
+     "When the bell rang",
+     "Who sits beside me"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It starts with 'although' and cannot stand alone.",
+     null,
+     "It starts with 'when' and cannot stand alone.",
+     "It starts with 'who' and cannot stand alone."
+    ],
+    "answer": "The clerk filed the form is correct.",
+    "hint": "Can it stand alone?"
+   },
+   {
+    "problem": "In 'I know that he is honest', 'that he is honest' is ___.",
+    "options": [
+     "an adverb clause",
+     "a noun clause",
+     "an adjective clause",
+     "a phrase"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It does not tell when, why or how.",
+     null,
+     "It does not describe a noun: it is what I know.",
+     "It has a subject and a verb."
+    ],
+    "answer": "a noun clause is correct.",
+    "hint": "What do I know?"
+   },
+   {
+    "problem": "In 'If it rains, we will stay home', the dependent clause is ___.",
+    "options": [
+     "we will stay home",
+     "If it rains",
+     "will stay",
+     "stay home"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is the independent clause.",
+     null,
+     "It lacks a subject and is not a clause.",
+     "It lacks a subject and is not a clause."
+    ],
+    "answer": "If it rains is correct.",
+    "hint": "Which clause starts with 'if'?"
+   }
+  ]
+ },
+ {
+  "id": "a-sentence-types",
+  "title": "Simple, compound, complex and compound-complex sentences",
+  "leaves": [
+   "A4/Simple sentences",
+   "A4/Compound sentences",
+   "A4/Complex sentences",
+   "A4/Compound-complex sentences"
+  ],
+  "aliases": [
+   "types of sentences",
+   "one independent clause",
+   "two independent clauses",
+   "subordinate clause"
+  ],
+  "keywords": [
+   "simple",
+   "compound",
+   "complex",
+   "compound-complex",
+   "clause",
+   "conjunction",
+   "semicolon"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A4/Independent clauses",
+   "A2/Conjunctions"
+  ],
+  "overview": "Sentences are classified by the number and kind of clauses they contain.",
+  "definition": "Simple: one independent clause. Compound: two or more independent clauses joined by a comma + coordinating conjunction or a semicolon. Complex: one independent clause + one or more dependent clauses. Compound-complex: two or more independent clauses + at least one dependent clause.",
+  "when": "Use it to name a sentence's structure or to combine sentences in a requested pattern.",
+  "principles": [
+   "Count the independent clauses and the dependent clauses.",
+   "A simple sentence can have a compound subject or compound verb ('Ana and Ben sang and danced') and still be simple.",
+   "Compound: independent + independent.",
+   "Complex: independent + dependent.",
+   "Compound-complex: at least two independent clauses and at least one dependent clause."
+  ],
+  "formulas": [],
+  "steps": [
+   "Mark each clause.",
+   "Label each as independent or dependent.",
+   "Match the count to the type."
+  ],
+  "examples": [
+   {
+    "problem": "'The manager signed the form.' is ___.",
+    "options": [
+     "compound",
+     "complex",
+     "simple",
+     "compound-complex"
+    ],
+    "correct": 2,
+    "why_not": [
+     "It has only one independent clause, so nothing is joined.",
+     "It has no dependent clause.",
+     null,
+     "It has no dependent clause and only one independent clause."
+    ],
+    "steps": [
+     "Count the clauses: one.",
+     "Simple."
+    ],
+    "answer": "simple is correct."
+   },
+   {
+    "problem": "'She studied hard, and she passed the exam.' is ___.",
+    "options": [
+     "simple",
+     "compound",
+     "complex",
+     "compound-complex"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It has two independent clauses.",
+     null,
+     "It has no dependent clause.",
+     "It has no dependent clause."
+    ],
+    "steps": [
+     "Two independent clauses are joined by 'and'.",
+     "Compound."
+    ],
+    "answer": "compound is correct."
+   },
+   {
+    "problem": "'Although it rained, the event continued.' is ___.",
+    "options": [
+     "simple",
+     "compound",
+     "complex",
+     "compound-complex"
+    ],
+    "correct": 2,
+    "why_not": [
+     "It has a dependent clause.",
+     "It has one independent clause, not two.",
+     null,
+     "It has only one independent clause."
+    ],
+    "steps": [
+     "One dependent clause + one independent clause.",
+     "Complex."
+    ],
+    "answer": "complex is correct."
+   },
+   {
+    "problem": "'When the bell rang, the students left, and the teacher locked the room.' is ___.",
+    "options": [
+     "simple",
+     "compound",
+     "complex",
+     "compound-complex"
+    ],
+    "correct": 3,
+    "why_not": [
+     "It has more than one clause.",
+     "It has a dependent clause, so it is not only compound.",
+     "It has two independent clauses, so it is not only complex.",
+     null
+    ],
+    "steps": [
+     "Dependent: 'When the bell rang'. Independent: 'the students left' and 'the teacher locked the room'.",
+     "Compound-complex."
+    ],
+    "answer": "compound-complex is correct."
+   }
+  ],
+  "alternatives": [
+   "Circle the words that start a dependent clause (because, although, when, if, who, which, that) and count the rest."
+  ],
+  "mistakes": [
+   "Calling a sentence compound because it has a compound subject.",
+   "Missing a dependent clause inside a long sentence.",
+   "Confusing 'complex' with 'long'."
+  ],
+  "exercises": [
+   {
+    "problem": "'I like coffee, but my sister likes tea.' is ___.",
+    "options": [
+     "simple",
+     "compound",
+     "complex",
+     "compound-complex"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It has two independent clauses.",
+     null,
+     "It has no dependent clause.",
+     "It has no dependent clause."
+    ],
+    "answer": "compound is correct.",
+    "hint": "Two independent clauses, joined by 'but'."
+   },
+   {
+    "problem": "'The students who passed the exam were happy.' is ___.",
+    "options": [
+     "simple",
+     "compound",
+     "complex",
+     "compound-complex"
+    ],
+    "correct": 2,
+    "why_not": [
+     "It has a dependent clause 'who passed the exam'.",
+     "It has only one independent clause.",
+     null,
+     "It has only one independent clause."
+    ],
+    "answer": "complex is correct.",
+    "hint": "Is there a dependent clause?"
+   },
+   {
+    "problem": "'Ana and Ben sang and danced.' is ___.",
+    "options": [
+     "simple",
+     "compound",
+     "complex",
+     "compound-complex"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It has one subject-verb unit with compound parts, not two independent clauses.",
+     "It has no dependent clause.",
+     "It has no dependent clause."
+    ],
+    "answer": "simple is correct.",
+    "hint": "Count the subject-verb sets."
+   }
+  ]
+ },
+ {
+  "id": "a-active-passive",
+  "title": "Active and passive voice",
+  "leaves": [
+   "A4/Active and passive voice"
+  ],
+  "aliases": [
+   "by the agent",
+   "was done by",
+   "be + past participle",
+   "change the voice"
+  ],
+  "keywords": [
+   "active",
+   "passive",
+   "voice",
+   "by",
+   "past participle",
+   "agent",
+   "object",
+   "subject"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A2/Verb tense consistency"
+  ],
+  "overview": "In active voice the subject does the action; in passive voice the subject receives the action. Test items ask you to change from one to the other without changing the meaning or the tense.",
+  "definition": "Active: 'The clerk filed the report.' Passive: 'The report was filed by the clerk.' Form: object of the active sentence becomes the subject + a form of be (in the same tense) + past participle + (by the agent).",
+  "when": "Use it for sentence transformation and for choosing the best sentence.",
+  "principles": [
+   "Make the object of the active sentence the new subject.",
+   "Use the same tense of 'be': is/are (present), was/were (past), will be (future), has/have been (present perfect).",
+   "The main verb becomes a past participle.",
+   "The old subject becomes the agent after 'by' (it can be dropped if unimportant).",
+   "Only verbs with an object (transitive verbs) can become passive.",
+   "Modal passives: can be done, must be submitted, should be checked."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the subject, verb and object.",
+   "Move the object to the front.",
+   "Add the matching form of 'be' + the past participle.",
+   "Add 'by + the old subject' if needed."
+  ],
+  "examples": [
+   {
+    "problem": "The passive form of 'The committee approved the plan' is ___.",
+    "options": [
+     "The plan approved the committee.",
+     "The plan was approved by the committee.",
+     "The plan is approved by the committee.",
+     "The plan has been approving by the committee."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It reverses the meaning.",
+     null,
+     "It changes the tense from past to present.",
+     "'has been approving' is not a correct passive form."
+    ],
+    "steps": [
+     "The tense is simple past.",
+     "was + approved."
+    ],
+    "answer": "The plan was approved by the committee. is correct."
+   },
+   {
+    "problem": "The active form of 'The documents will be signed by the director' is ___.",
+    "options": [
+     "The director signs the documents.",
+     "The director will sign the documents.",
+     "The director signed the documents.",
+     "The director will be signing the documents."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It changes the tense from future to present.",
+     null,
+     "It changes the tense from future to past.",
+     "It changes the tense to future continuous."
+    ],
+    "steps": [
+     "Keep the future tense.",
+     "will sign."
+    ],
+    "answer": "The director will sign the documents. is correct."
+   },
+   {
+    "problem": "Which sentence is passive?",
+    "options": [
+     "The workers repaired the road.",
+     "The road was repaired.",
+     "The road looks new.",
+     "The workers will repair it."
+    ],
+    "correct": 1,
+    "why_not": [
+     "The subject 'workers' does the action: active.",
+     null,
+     "'looks' is a linking verb: active.",
+     "The subject 'workers' does the action: active."
+    ],
+    "steps": [
+     "Look for 'be' + past participle with the subject receiving the action.",
+     "'was repaired'."
+    ],
+    "answer": "The road was repaired. is correct."
+   }
+  ],
+  "alternatives": [
+   "Check: the tense of 'be' in the passive must match the tense of the active verb."
+  ],
+  "mistakes": [
+   "Changing the tense during the transformation.",
+   "Using the base form instead of the past participle.",
+   "Trying to make an intransitive verb passive ('The sun was risen')."
+  ],
+  "exercises": [
+   {
+    "problem": "The passive form of 'They have finished the project' is ___.",
+    "options": [
+     "The project is finished by them.",
+     "The project has been finished by them.",
+     "The project was finished by them.",
+     "The project has finished by them."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It changes present perfect to simple present.",
+     null,
+     "It changes present perfect to simple past.",
+     "'has finished' is active in form and lacks 'been'."
+    ],
+    "answer": "The project has been finished by them. is correct.",
+    "hint": "Present perfect passive: has been + participle."
+   },
+   {
+    "problem": "The passive form of 'The teacher is checking the papers' is ___.",
+    "options": [
+     "The papers are checked by the teacher.",
+     "The papers are being checked by the teacher.",
+     "The papers were being checked by the teacher.",
+     "The papers have been checked by the teacher."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It changes present continuous to simple present.",
+     null,
+     "It changes present to past.",
+     "It changes continuous to perfect."
+    ],
+    "answer": "The papers are being checked by the teacher. is correct.",
+    "hint": "Present continuous passive: is/are being + participle."
+   },
+   {
+    "problem": "Which sentence is active?",
+    "options": [
+     "The letter was written by Ana.",
+     "Ana wrote the letter.",
+     "The letter had been written.",
+     "The letter is being written."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'was written' is passive.",
+     null,
+     "'had been written' is passive.",
+     "'is being written' is passive."
+    ],
+    "answer": "Ana wrote the letter. is correct.",
+    "hint": "The subject does the action."
+   }
+  ]
+ },
+ {
+  "id": "a-direct-indirect",
+  "title": "Direct and indirect speech",
+  "leaves": [
+   "A4/Direct and indirect speech"
+  ],
+  "aliases": [
+   "reported speech",
+   "said that",
+   "asked if",
+   "backshift",
+   "quotation to reported"
+  ],
+  "keywords": [
+   "direct",
+   "indirect",
+   "reported speech",
+   "said",
+   "asked",
+   "told",
+   "backshift",
+   "quotation"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A2/Verb tense consistency"
+  ],
+  "overview": "Direct speech gives the exact words in quotation marks. Indirect (reported) speech tells what was said without quoting, and usually changes the tense, pronouns and time or place words.",
+  "definition": "Direct: Ana said, \"I am tired.\" Indirect: Ana said that she was tired. When the reporting verb is past (said, told, asked), the tense usually moves back one step (present → past, will → would, can → could, present perfect → past perfect).",
+  "when": "Use it for sentence transformation items.",
+  "principles": [
+   "Remove the quotation marks and, for a statement, add 'that'.",
+   "Change pronouns to fit the new speaker's view (I → he/she).",
+   "Move the tense back: am/is → was; do/does → did; will → would; can → could; has/have → had; was/did → had been/had done.",
+   "Change time and place words: now → then, today → that day, tomorrow → the next day, yesterday → the day before, here → there, this → that.",
+   "Questions: use if or whether (yes/no) or the question word (wh-), and normal statement word order with no question mark.",
+   "Commands: 'told/asked + object + to + verb' (not to + verb for negatives: told him not to).",
+   "No tense change is needed if the reporting verb is present or the statement is a general truth."
+  ],
+  "formulas": [],
+  "steps": [
+   "Identify what type it is: statement, question or command.",
+   "Pick the reporting verb.",
+   "Change the tense, pronouns and time words.",
+   "Use statement word order and drop quotation marks."
+  ],
+  "examples": [
+   {
+    "problem": "Convert: He said, \"I will call you tomorrow.\"",
+    "options": [
+     "He said that he will call you tomorrow.",
+     "He said that he would call me the next day.",
+     "He said that he would call you tomorrow.",
+     "He said that he calls me the next day."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It does not shift 'will' to 'would', and 'you' should become 'me'.",
+     null,
+     "'you' should become 'me' and 'tomorrow' should become 'the next day'.",
+     "It changes the tense wrongly and loses the future meaning."
+    ],
+    "steps": [
+     "will → would, you → me, tomorrow → the next day.",
+     "He said that he would call me the next day."
+    ],
+    "answer": "He said that he would call me the next day. is correct."
+   },
+   {
+    "problem": "Convert: She asked, \"Where do you live?\"",
+    "options": [
+     "She asked where I live.",
+     "She asked where did I live.",
+     "She asked where I lived.",
+     "She asked that where I lived."
+    ],
+    "correct": 2,
+    "why_not": [
+     "The tense has not moved back one step after a past reporting verb.",
+     "It keeps the question word order 'did I live' instead of statement order.",
+     null,
+     "'that' is not used with questions."
+    ],
+    "steps": [
+     "Statement order, past tense.",
+     "She asked where I lived."
+    ],
+    "answer": "She asked where I lived. is correct."
+   },
+   {
+    "problem": "Convert: The teacher said, \"Open your books.\"",
+    "options": [
+     "The teacher said to open your books.",
+     "The teacher told us to open our books.",
+     "The teacher told us opening our books.",
+     "The teacher asked that we open our books."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'said to open' is not the correct reporting form for a command, and 'your' should change.",
+     null,
+     "'opening' is not the correct form after 'told us'.",
+     "'asked that we open' is not the standard indirect form for this command."
+    ],
+    "steps": [
+     "A command becomes 'told + object + to + verb'.",
+     "told us to open our books."
+    ],
+    "answer": "The teacher told us to open our books. is correct."
+   },
+   {
+    "problem": "Convert: He asked, \"Have you finished?\"",
+    "options": [
+     "He asked if I had finished.",
+     "He asked if have I finished.",
+     "He asked if I have finished.",
+     "He asked that I had finished."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It keeps question word order.",
+     "The tense has not moved back to the past perfect.",
+     "'that' is not used with a yes/no question."
+    ],
+    "steps": [
+     "Yes/no question → if + statement order.",
+     "Present perfect → past perfect."
+    ],
+    "answer": "He asked if I had finished. is correct."
+   }
+  ],
+  "alternatives": [
+   "Ask: who is speaking now, and when? Pronouns and time words shift from the original speaker's moment to the reporter's."
+  ],
+  "mistakes": [
+   "Keeping question word order in the reported question.",
+   "Forgetting to change 'tomorrow' and 'here'.",
+   "Using 'that' with a question or a command."
+  ],
+  "exercises": [
+   {
+    "problem": "Convert: She said, \"I am busy now.\"",
+    "options": [
+     "She said that she is busy now.",
+     "She said that she was busy then.",
+     "She said that she was busy now.",
+     "She said that I was busy then."
+    ],
+    "correct": 1,
+    "why_not": [
+     "The tense and time word have not changed.",
+     null,
+     "'now' should become 'then'.",
+     "The pronoun 'I' should become 'she'."
+    ],
+    "answer": "She said that she was busy then. is correct.",
+    "hint": "am → was, now → then, I → she."
+   },
+   {
+    "problem": "Convert: He said, \"We can finish today.\"",
+    "options": [
+     "He said that they could finish that day.",
+     "He said that they can finish today.",
+     "He said that we could finish that day.",
+     "He said that they could finish today."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'can' and 'today' have not changed.",
+     "'we' should become 'they'.",
+     "'today' should become 'that day'."
+    ],
+    "answer": "He said that they could finish that day. is correct.",
+    "hint": "can → could."
+   },
+   {
+    "problem": "Convert: \"Don't be late,\" the manager told them.",
+    "options": [
+     "The manager told them not to be late.",
+     "The manager told them to not being late.",
+     "The manager told them don't be late.",
+     "The manager said them not to be late."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'to not being' is not the correct form.",
+     "A command is reported with 'to', not in direct form.",
+     "'said them' is not correct: use 'told them'."
+    ],
+    "answer": "The manager told them not to be late. is correct.",
+    "hint": "told + object + not to + verb."
+   }
+  ]
+ },
+ {
+  "id": "a-transformation-arrangement",
+  "title": "Sentence transformation and logical arrangement",
+  "leaves": [
+   "A4/Sentence transformation",
+   "A4/Logical arrangement of sentence components"
+  ],
+  "aliases": [
+   "rewrite the sentence",
+   "same meaning",
+   "word order",
+   "combine sentences",
+   "rearrange the words"
+  ],
+  "keywords": [
+   "transform",
+   "rewrite",
+   "combine",
+   "order",
+   "subject",
+   "verb",
+   "object",
+   "adverb",
+   "arrange"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A4/Simple sentences",
+   "A4/Active and passive voice"
+  ],
+  "overview": "Sentence transformation means rewriting a sentence in a different structure without changing the meaning. Logical arrangement means putting the parts of a sentence in an order that is grammatical and clear.",
+  "definition": "Typical transformations: combine two sentences into one, change a clause to a phrase, change the voice or the kind of sentence, and begin with a different word. The standard English order is subject + verb + object, with adverbs of time or place usually at the end and an opening phrase before the subject.",
+  "when": "Use it for items that ask for 'the best way to rewrite' or 'the correct order of words or parts'.",
+  "principles": [
+   "Keep the meaning, tense and main facts.",
+   "Make one idea the main clause and the less important idea a dependent clause or phrase.",
+   "Basic order: subject → verb → object → place → time.",
+   "An opening adverbial phrase is followed by a comma.",
+   "Adjectives come before the noun, in a natural order (opinion, size, age, colour, origin, material).",
+   "Do not leave out any fact or add a new one."
+  ],
+  "formulas": [],
+  "steps": [
+   "Identify the main idea and the details.",
+   "Choose the structure you must use.",
+   "Rewrite and check that every fact is kept."
+  ],
+  "examples": [
+   {
+    "problem": "Combine: 'The clerk was tired. He finished the report.'",
+    "options": [
+     "The clerk was tired, he finished the report.",
+     "Although the clerk was tired, he finished the report.",
+     "The clerk was tired because he finished the report.",
+     "The clerk was tired so he finished the report."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is a comma splice.",
+     null,
+     "It reverses the cause: finishing the report did not make him tired in the original meaning.",
+     "'so' implies that being tired made him finish, which changes the meaning."
+    ],
+    "steps": [
+     "Tiredness and finishing are in contrast.",
+     "Use 'although'."
+    ],
+    "answer": "Although the clerk was tired, he finished the report. is correct."
+   },
+   {
+    "problem": "Which is the best order?",
+    "options": [
+     "to the office in the morning Ana walks.",
+     "Ana walks to the office in the morning.",
+     "Ana in the morning walks to the office.",
+     "In the morning to the office Ana walks."
+    ],
+    "correct": 1,
+    "why_not": [
+     "The subject and verb come last, which is not standard order.",
+     null,
+     "'in the morning' interrupts the verb and its object phrase.",
+     "The order is not natural: the subject and verb should come first or after a comma."
+    ],
+    "steps": [
+     "Subject + verb + place + time.",
+     "Ana walks to the office in the morning."
+    ],
+    "answer": "Ana walks to the office in the morning. is correct."
+   },
+   {
+    "problem": "Rewrite with the same meaning: 'Although he was sick, he came to work.'",
+    "options": [
+     "He was sick, so he came to work.",
+     "He came to work even though he was sick.",
+     "He came to work because he was sick.",
+     "He was sick because he came to work."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'so' shows result, not contrast.",
+     null,
+     "'because' gives a reason, which changes the meaning.",
+     "It reverses the cause."
+    ],
+    "steps": [
+     "The meaning is contrast.",
+     "'even though' keeps the contrast."
+    ],
+    "answer": "He came to work even though he was sick. is correct."
+   }
+  ],
+  "alternatives": [
+   "After rewriting, check the three things in the original: who, what, and when."
+  ],
+  "mistakes": [
+   "Changing the meaning (a different connector).",
+   "Leaving out a detail.",
+   "Putting the adverb between a verb and its object."
+  ],
+  "exercises": [
+   {
+    "problem": "Combine: 'The road was flooded. The buses stopped.'",
+    "options": [
+     "The road was flooded, the buses stopped.",
+     "Because the road was flooded, the buses stopped.",
+     "The road was flooded although the buses stopped.",
+     "The buses stopped, the road was flooded."
+    ],
+    "correct": 1,
+    "why_not": [
+     "A comma splice.",
+     null,
+     "It reverses the logical relationship.",
+     "A comma splice."
+    ],
+    "answer": "Because the road was flooded, the buses stopped. is correct.",
+    "hint": "The flood caused the stop."
+   },
+   {
+    "problem": "Which is the correct order?",
+    "options": [
+     "She sings beautifully every night.",
+     "Beautifully every night she sings.",
+     "She every night sings beautifully.",
+     "Sings she beautifully every night."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The order is unnatural for standard sentences.",
+     "The adverb interrupts the verb and its modifier.",
+     "The word order is a question form and not a statement."
+    ],
+    "answer": "She sings beautifully every night. is correct.",
+    "hint": "Subject + verb + manner + time."
+   },
+   {
+    "problem": "Rewrite: 'The teacher praised the students who worked hard.'",
+    "options": [
+     "The hard-working students were praised by the teacher.",
+     "The teacher was praised by the hard-working students.",
+     "The students praised the hard-working teacher.",
+     "The hard-working teacher praised the students."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It reverses who praised whom.",
+     "It reverses who praised whom.",
+     "It changes who worked hard."
+    ],
+    "answer": "The hard-working students were praised by the teacher. is correct.",
+    "hint": "Keep who did what."
+   }
+  ]
+ }
+]

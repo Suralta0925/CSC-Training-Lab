@@ -90,8 +90,9 @@ def build(db: Session, now: datetime | None = None) -> dict:
             causes[err] += 1
 
     leaves = []
+    statuses = progress.leaf_statuses(db, {cid: counts.get(cid, 0) or 5 for cid in by_leaf})
     for cid, L in by_leaf.items():
-        st = progress.leaf_status(db, cid, counts.get(cid, 0) or 5)
+        st = statuses[cid]
         leaves.append(
             {
                 "key": L["key"],

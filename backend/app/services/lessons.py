@@ -49,6 +49,19 @@ def leaf_keys_with_lessons() -> set[str]:
     return {k for x in load_all() for k in x["leaves"]}
 
 
+def prerequisite_edges() -> list[dict]:
+    """Lesson files are the source of truth for prerequisites; this feeds them into concept_prerequisites at seed time."""
+    seen: set[tuple[str, str]] = set()
+    out = []
+    for lesson in load_all():
+        for leaf in lesson["leaves"]:
+            for req in lesson.get("prerequisites", []):
+                if req != leaf and (leaf, req) not in seen:
+                    seen.add((leaf, req))
+                    out.append({"concept": leaf, "requires": req})
+    return out
+
+
 def _fields(lesson: dict) -> list[tuple[int, str]]:
     """(weight, text) pairs to search. Titles, aliases and formulas count more than body text."""
     f = (

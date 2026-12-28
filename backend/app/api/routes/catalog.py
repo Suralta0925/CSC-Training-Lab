@@ -75,9 +75,9 @@ def progress_overview(db: Session = Depends(get_session)):
     counts = repo.counts_by_category(db)
     leaves = {}
     mine = [p for p in repo.all_progress(db) if p.category_id in cats]  # only the current examination's categories
+    statuses = progress.leaf_statuses(db, {p.category_id: counts.get(p.category_id, 0) or 5 for p in mine})
     for p in mine:
-        c = cats[p.category_id]
-        leaves[c.leaf_key] = progress.leaf_status(db, c.id, counts.get(c.id, 0) or 5)
+        leaves[cats[p.category_id].leaf_key] = statuses[p.category_id]
     attempts = sum(p.attempts for p in mine)
     correct = sum(p.correct for p in mine)
     return {

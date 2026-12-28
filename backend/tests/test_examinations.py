@@ -52,11 +52,11 @@ FIXTURE_PACK = {
 
 
 @pytest.fixture()
-def seeded(engine):
-    with Session(engine) as s:
+def seeded(seeded_engine):
+    with Session(seeded_engine) as s:
         seed.ensure_seeded(s)
         s.commit()
-    return engine
+    return seeded_engine
 
 
 def pack():

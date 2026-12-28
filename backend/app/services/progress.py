@@ -68,16 +68,34 @@ def mistake_status(s: QuestionStat) -> str | None:
     return "consistent" if s.streak >= 3 else "recovering"
 
 
-def leaf_status(db: Session, category_id: int, pool_size: int) -> dict:
+def leaf_statuses(db: Session, pool_sizes: dict[int, int]) -> dict[int, dict]:
+    """leaf_status for many categories with two queries in total (no per-leaf round trips)."""
+    answers = repo.all_category_answers(db)
+    distinct = repo.distinct_question_counts(db)
+    return {
+        cid: leaf_status(db, cid, pool, answers=answers.get(cid, []), distinct=distinct.get(cid, 0))
+        for cid, pool in pool_sizes.items()
+    }
+
+
+def leaf_status(
+    db: Session,
+    category_id: int,
+    pool_size: int,
+    answers: list | None = None,
+    distinct: int | None = None,
+) -> dict:
     """Mastery: >= 6 answers over >= 2 days, >= 85% of the last 10, enough distinct questions, one correct non-easy item."""
-    answers = repo.category_answers(db, category_id)
+    if answers is None:
+        answers = repo.category_answers(db, category_id)
     n = len(answers)
     if n == 0:
         return {"code": "none", "label": "Not started", "attempts": 0, "recent": None}
     days = {a[1].date() for a in answers}
     recent_list = answers[-10:]
     recent = sum(1 for a in recent_list if a[0]) / len(recent_list)
-    distinct = db.query(QuestionStat).filter(QuestionStat.category_id == category_id).count()
+    if distinct is None:
+        distinct = db.query(QuestionStat).filter(QuestionStat.category_id == category_id).count()
     need = min(5, pool_size)
     hard = any(a[0] and a[2] > 1 for a in answers)
     info = {"attempts": n, "recent": round(recent, 3), "days": len(days), "distinct_questions": distinct}

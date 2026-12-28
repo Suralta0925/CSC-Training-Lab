@@ -40,8 +40,8 @@ def calc(expr: str) -> Fraction:
 
 
 @pytest.fixture()
-def db(engine):
-    with Session(engine) as s:
+def db(seeded_engine):
+    with Session(seeded_engine) as s:
         seed.ensure_seeded(s)
         s.commit()
         yield s
@@ -195,3 +195,14 @@ def test_search_edge_cases(db, client, engine):
     assert lessons.search(db, "percent AND nonsenseword") == []  # all words must match
     assert len(lessons.search(db, "a", limit=3)) <= 3
     assert client.get("/api/lessons/search", params={"q": "x" * 500}).status_code == 200
+
+
+def test_lesson_prerequisites_are_stored_as_acyclic_edges(db):
+    from app.services import content_pack, lessons
+
+    edges = lessons.prerequisite_edges()
+    assert edges, "the lesson files declare prerequisites"
+    for leaf_key in {e["concept"] for e in edges}:
+        stored = set(content_pack.prerequisites_of(db, leaf_key))
+        assert {e["requires"] for e in edges if e["concept"] == leaf_key} <= stored
+    assert not content_pack._cycle({(e["concept"], e["requires"]) for e in edges})

@@ -89,16 +89,36 @@ def counted():
     return or_(ExamSession.deadline_at.is_(None), ExamSession.submitted_at.is_not(None))
 
 
-def category_answers(db: Session, category_id: int) -> list[tuple[bool | None, datetime, int]]:
-    """(is_correct, answered_at, difficulty) for every answered question in a category, oldest first."""
-    rows = db.execute(
-        select(UserAnswer.is_correct, UserAnswer.answered_at, SessionQuestion.snapshot_json)
+def _answers_query(*where):
+    return (
+        select(
+            SessionQuestion.category_id, UserAnswer.is_correct, UserAnswer.answered_at, SessionQuestion.snapshot_json
+        )
         .join(SessionQuestion, SessionQuestion.id == UserAnswer.session_question_id)
         .join(ExamSession, ExamSession.id == SessionQuestion.session_id)
-        .where(SessionQuestion.category_id == category_id, UserAnswer.is_correct.is_not(None), counted())
+        .where(*where, UserAnswer.is_correct.is_not(None), counted())
         .order_by(UserAnswer.answered_at, UserAnswer.id)
-    ).all()
-    return [(r[0], r[1], r[2].get("difficulty", 1)) for r in rows]
+    )
+
+
+def category_answers(db: Session, category_id: int) -> list[tuple[bool | None, datetime, int]]:
+    """(is_correct, answered_at, difficulty) for every answered question in a category, oldest first."""
+    rows = db.execute(_answers_query(SessionQuestion.category_id == category_id)).all()
+    return [(r[1], r[2], r[3].get("difficulty", 1)) for r in rows]
+
+
+def all_category_answers(db: Session) -> dict[int, list[tuple[bool | None, datetime, int]]]:
+    """category_answers for every category in one query."""
+    out: dict[int, list[tuple[bool | None, datetime, int]]] = {}
+    for cid, ok, at, snap in db.execute(_answers_query()).all():
+        out.setdefault(cid, []).append((ok, at, snap.get("difficulty", 1)))
+    return out
+
+
+def distinct_question_counts(db: Session) -> dict[int, int]:
+    """Number of distinct questions ever answered, per category."""
+    rows = db.execute(select(QuestionStat.category_id, func.count()).group_by(QuestionStat.category_id)).all()
+    return {cid: n for cid, n in rows}
 
 
 def progress(db: Session, category_id: int) -> StudyProgress | None:

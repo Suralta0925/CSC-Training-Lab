@@ -3,6 +3,7 @@
 Reconstructed from `git log` and the documents in `docs/`. Dates are commit dates. Types: **feature**, **fix**, **data**, **architecture**, **docs**.
 
 ## 2026-12-29
+- **content** Five Verbal paragraph-organization lessons (`resources/lessons/a_paragraphs.json`): topic, supporting and concluding sentences; time, space and importance order; cause-effect, compare-contrast and problem-solution; irrelevant sentences; sentence sequencing and cohesion. All 12 A5 leaves are written. 134 of 473 categories now have a lesson.
 - **content** Six Verbal sentence-structure lessons (`resources/lessons/a_structure.json`): subject, predicate and phrases; independent and dependent clauses; simple, compound, complex and compound-complex sentences; active and passive voice; direct and indirect speech; sentence transformation and arrangement. They cover the remaining 12 A4 leaves, so A2 (grammar leaves), A3 and A4 are written. 122 of 473 categories now have a lesson.
 - **content** Twelve Verbal grammar lessons (`resources/lessons/a_grammar.json`): subject-verb agreement, tense, pronouns, prepositions, articles, parallel structure, modifiers, negatives and redundancy, fragments and run-ons, conjunctions and transitions, punctuation and capitalization, word forms. They cover 25 A2, A3 and A4 leaves. Language items cannot be recomputed, so each carries `options`, `correct` and a `why_not` reason for every wrong option; the tests check that these are consistent, not that the grammar is right. 110 of 473 categories now have a lesson.
 

@@ -1,0 +1,590 @@
+[
+ {
+  "id": "b1-four-operations",
+  "title": "Addition, subtraction, multiplication and division",
+  "leaves": [
+   "B1/Fundamental operations/Addition",
+   "B1/Fundamental operations/Subtraction",
+   "B1/Fundamental operations/Multiplication",
+   "B1/Fundamental operations/Division"
+  ],
+  "aliases": [
+   "basic operations",
+   "arithmetic operations",
+   "long division",
+   "column addition",
+   "carrying and borrowing",
+   "regrouping",
+   "remainder"
+  ],
+  "keywords": [
+   "sum",
+   "difference",
+   "product",
+   "quotient",
+   "remainder",
+   "dividend",
+   "divisor",
+   "carry",
+   "borrow"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "B1/Fundamental operations/Order of operations (PEMDAS)",
+   "B1/Number systems/Integers"
+  ],
+  "overview": "The four operations combine two numbers into one. Addition and subtraction undo each other, and so do multiplication and division. Accuracy on these is the base for every other topic in the exam.",
+  "definition": "Addition gives the sum, subtraction the difference, multiplication the product and division the quotient. In a ÷ b = q remainder r, a is the dividend, b the divisor, and a = b × q + r with 0 ≤ r < b.",
+  "when": "Use them in every calculation: totals, change, area, rates, averages, percent and ratio problems.",
+  "principles": [
+   "Add and subtract digits in columns from the right, carrying or borrowing when a column goes past 9 or below 0.",
+   "Multiplication is repeated addition; split one factor into tens and ones and add the partial products.",
+   "Division is repeated subtraction; check it by multiplying the quotient by the divisor and adding the remainder.",
+   "Addition and multiplication can be done in any order (3 + 5 = 5 + 3); subtraction and division cannot.",
+   "Check an answer by the inverse operation."
+  ],
+  "formulas": [
+   {
+    "name": "Division check",
+    "expr": "dividend = divisor × quotient + remainder",
+    "note": ""
+   },
+   {
+    "name": "Distributive property",
+    "expr": "a × (b + c) = a × b + a × c",
+    "note": "Used to split 47 × 36 into 47 × 30 + 47 × 6."
+   }
+  ],
+  "steps": [
+   "Line the digits up by place value for addition and subtraction.",
+   "For multiplication, multiply by each digit of the second number and add the partial products.",
+   "For division, divide, multiply, subtract and bring down the next digit; repeat.",
+   "Check with the inverse operation or a rough estimate."
+  ],
+  "examples": [
+   {
+    "problem": "Add 487 + 356.",
+    "steps": [
+     "Ones: 7 + 6 = 13, write 3 and carry 1.",
+     "Tens: 8 + 5 + 1 = 14, write 4 and carry 1.",
+     "Hundreds: 4 + 3 + 1 = 8.",
+     "The sum is 843."
+    ],
+    "answer": "843",
+    "check": "487+356",
+    "expect": "843"
+   },
+   {
+    "problem": "Subtract 1000 − 468.",
+    "steps": [
+     "Borrowing across the zeros: 1000 − 468 is the same as 999 − 468 + 1.",
+     "999 − 468 = 531, and 531 + 1 = 532.",
+     "Check: 532 + 468 = 1000."
+    ],
+    "answer": "532",
+    "check": "1000-468",
+    "expect": "532"
+   },
+   {
+    "problem": "Multiply 47 × 36.",
+    "steps": [
+     "47 × 30 = 1410.",
+     "47 × 6 = 282.",
+     "1410 + 282 = 1692."
+    ],
+    "answer": "1692",
+    "check": "47*30+47*6",
+    "expect": "1692"
+   },
+   {
+    "problem": "Divide 1512 ÷ 18.",
+    "steps": [
+     "18 goes into 151 eight times (18 × 8 = 144), remainder 7; bring down 2 to make 72.",
+     "18 goes into 72 four times (18 × 4 = 72), remainder 0.",
+     "The quotient is 84. Check: 18 × 84 = 1512."
+    ],
+    "answer": "84",
+    "check": "1512/18",
+    "expect": "84"
+   },
+   {
+    "problem": "Divide 175 ÷ 12 and state the remainder.",
+    "steps": [
+     "12 × 14 = 168, which is the largest multiple of 12 not above 175.",
+     "The remainder is 175 − 168 = 7."
+    ],
+    "answer": "14 remainder 7",
+    "check": "175-12*14",
+    "expect": "7"
+   }
+  ],
+  "alternatives": [
+   "Mental addition: round one number up and compensate, e.g. 487 + 356 = 487 + 400 − 44 = 843."
+  ],
+  "mistakes": [
+   "Forgetting to carry or to borrow.",
+   "Misaligned place values.",
+   "Dropping a zero in a partial product when multiplying by tens.",
+   "Giving a remainder equal to or larger than the divisor.",
+   "Dividing in the wrong order (a ÷ b is not b ÷ a)."
+  ],
+  "exercises": [
+   {
+    "problem": "Add 638 + 295.",
+    "answer": "933",
+    "hint": "Ones: 8 + 5 = 13.",
+    "check": "638+295",
+    "expect": "933"
+   },
+   {
+    "problem": "Subtract 5000 − 1763.",
+    "answer": "3237",
+    "hint": "5000 − 1763 = 4999 − 1763 + 1.",
+    "check": "5000-1763",
+    "expect": "3237"
+   },
+   {
+    "problem": "Multiply 68 × 25.",
+    "answer": "1700",
+    "hint": "68 × 100 ÷ 4.",
+    "check": "68*25",
+    "expect": "1700"
+   },
+   {
+    "problem": "Divide 2184 ÷ 24.",
+    "answer": "91",
+    "hint": "24 × 90 = 2160.",
+    "check": "2184/24",
+    "expect": "91"
+   }
+  ]
+ },
+ {
+  "id": "b1-order-of-operations",
+  "title": "Order of operations (PEMDAS)",
+  "leaves": [
+   "B1/Fundamental operations/Order of operations (PEMDAS)"
+  ],
+  "aliases": [
+   "PEMDAS",
+   "BODMAS",
+   "GEMDAS",
+   "order of evaluation",
+   "operation precedence"
+  ],
+  "keywords": [
+   "parentheses",
+   "exponents",
+   "multiplication and division",
+   "addition and subtraction",
+   "left to right",
+   "grouping symbols"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Multiplication"
+  ],
+  "related": [
+   "B1/Other arithmetic concepts/Exponents",
+   "B1/Other arithmetic concepts/Signed-number operations"
+  ],
+  "overview": "When an expression has more than one operation, a fixed order decides which to do first, so that everyone gets the same answer.",
+  "definition": "PEMDAS: Parentheses (and other grouping symbols), Exponents, then Multiplication and Division together from left to right, then Addition and Subtraction together from left to right.",
+  "when": "Use it whenever an expression mixes operations, in arithmetic items and in word problems that you translate into one expression.",
+  "principles": [
+   "Work inside parentheses first, innermost first.",
+   "Multiplication and division have the same rank; do them left to right as they appear, and do the same for addition and subtraction.",
+   "'MD' and 'AS' are not strict orders: 48 ÷ 6 × 2 is (48 ÷ 6) × 2 = 16, not 48 ÷ 12.",
+   "A fraction bar groups the top and the bottom."
+  ],
+  "formulas": [
+   {
+    "name": "Rank",
+    "expr": "( ) → exponents → × and ÷ (left to right) → + and − (left to right)",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Circle the parentheses and evaluate each from the inside out.",
+   "Evaluate exponents and roots.",
+   "Multiply and divide from left to right.",
+   "Add and subtract from left to right."
+  ],
+  "examples": [
+   {
+    "problem": "Evaluate 8 + 2 × 5.",
+    "steps": [
+     "Multiplication comes before addition: 2 × 5 = 10.",
+     "8 + 10 = 18."
+    ],
+    "answer": "18",
+    "check": "8+2*5",
+    "expect": "18"
+   },
+   {
+    "problem": "Evaluate (8 + 2) × 5.",
+    "steps": [
+     "Parentheses first: 8 + 2 = 10.",
+     "10 × 5 = 50."
+    ],
+    "answer": "50",
+    "check": "(8+2)*5",
+    "expect": "50"
+   },
+   {
+    "problem": "Evaluate 20 − 12 ÷ 4 + 3.",
+    "steps": [
+     "Division first: 12 ÷ 4 = 3.",
+     "Then left to right: 20 − 3 = 17, and 17 + 3 = 20."
+    ],
+    "answer": "20",
+    "check": "20-12/4+3",
+    "expect": "20"
+   },
+   {
+    "problem": "Evaluate 48 ÷ 6 × 2.",
+    "steps": [
+     "Division and multiplication have equal rank, so go left to right.",
+     "48 ÷ 6 = 8, and 8 × 2 = 16."
+    ],
+    "answer": "16",
+    "check": "48/6*2",
+    "expect": "16"
+   },
+   {
+    "problem": "Evaluate 3 × (4 + 2)^2 − 10.",
+    "steps": [
+     "Parentheses: 4 + 2 = 6.",
+     "Exponent: 6^2 = 36.",
+     "Multiply: 3 × 36 = 108.",
+     "Subtract: 108 − 10 = 98."
+    ],
+    "answer": "98",
+    "check": "3*(4+2)*(4+2)-10",
+    "expect": "98"
+   }
+  ],
+  "alternatives": [
+   "Where a calculator or the test paper uses brackets, treat [ ] and { } exactly like ( )."
+  ],
+  "mistakes": [
+   "Adding before multiplying (8 + 2 × 5 is 18, not 50).",
+   "Always doing multiplication before division, instead of left to right.",
+   "Ignoring the exponent before multiplying: 3 × 6^2 is 3 × 36, not 18^2.",
+   "Forgetting to apply a minus sign to a whole bracket."
+  ],
+  "exercises": [
+   {
+    "problem": "Evaluate 15 − 3 × 4.",
+    "answer": "3",
+    "hint": "Multiply first.",
+    "check": "15-3*4",
+    "expect": "3"
+   },
+   {
+    "problem": "Evaluate (7 + 5) × (9 − 6).",
+    "answer": "36",
+    "hint": "Both brackets first.",
+    "check": "(7+5)*(9-6)",
+    "expect": "36"
+   },
+   {
+    "problem": "Evaluate 100 ÷ 5 ÷ 2.",
+    "answer": "10",
+    "hint": "Left to right.",
+    "check": "100/5/2",
+    "expect": "10"
+   },
+   {
+    "problem": "Evaluate 2 + 36 ÷ (3 + 3) × 2.",
+    "answer": "14",
+    "hint": "Bracket 6, then 36 ÷ 6 = 6, × 2 = 12, + 2.",
+    "check": "2+36/(3+3)*2",
+    "expect": "14"
+   }
+  ]
+ },
+ {
+  "id": "b1-natural-whole-integers",
+  "title": "Natural numbers, whole numbers and integers",
+  "leaves": [
+   "B1/Number systems/Natural numbers",
+   "B1/Number systems/Whole numbers",
+   "B1/Number systems/Integers"
+  ],
+  "aliases": [
+   "counting numbers",
+   "positive integers",
+   "set of integers",
+   "Z",
+   "N",
+   "W",
+   "number line"
+  ],
+  "keywords": [
+   "natural",
+   "whole",
+   "integer",
+   "zero",
+   "negative",
+   "counting",
+   "set"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "B1/Number systems/Rational numbers",
+   "B1/Other arithmetic concepts/Signed-number operations"
+  ],
+  "overview": "These three sets build on each other. Natural numbers are the counting numbers, whole numbers add zero, and integers add the negatives.",
+  "definition": "Natural numbers: 1, 2, 3, … Whole numbers: 0, 1, 2, 3, … Integers: …, −3, −2, −1, 0, 1, 2, 3, … Each set is inside the next: natural ⊂ whole ⊂ integers.",
+  "when": "Use it to classify a number, to answer 'smallest set' questions, and to count items in a range.",
+  "principles": [
+   "0 is a whole number and an integer but not a natural number (in the convention used by most exam reviewers).",
+   "Every natural number is whole, and every whole number is an integer.",
+   "There is no largest natural number and no smallest integer.",
+   "Subtraction can leave the natural numbers (3 − 5 = −2), but the integers are closed under +, − and ×."
+  ],
+  "formulas": [
+   {
+    "name": "Count of integers from a to b",
+    "expr": "b − a + 1",
+    "note": "Includes both ends."
+   }
+  ],
+  "steps": [
+   "Ask: is it a counting number (1, 2, 3 …)? Then it is natural, whole and an integer.",
+   "Is it 0? Then it is whole and an integer.",
+   "Is it a negative whole value? Then it is an integer only.",
+   "Anything with a fraction or decimal part that is not a whole value is not an integer."
+  ],
+  "examples": [
+   {
+    "problem": "How many integers are there from −3 to 4, including both ends?",
+    "steps": [
+     "Count = 4 − (−3) + 1.",
+     "4 + 3 + 1 = 8.",
+     "They are −3, −2, −1, 0, 1, 2, 3, 4."
+    ],
+    "answer": "8 integers",
+    "check": "4-(-3)+1",
+    "expect": "8"
+   },
+   {
+    "problem": "What is the sum of the first 10 natural numbers?",
+    "steps": [
+     "Pair the numbers: 1 + 10, 2 + 9, … gives 5 pairs of 11.",
+     "Or use n(n + 1) ÷ 2 = 10 × 11 ÷ 2 = 55."
+    ],
+    "answer": "55",
+    "check": "10*11/2",
+    "expect": "55"
+   },
+   {
+    "problem": "Is 7 − 12 a natural number, a whole number or an integer?",
+    "steps": [
+     "7 − 12 = −5.",
+     "A negative value is not natural and not whole, but it is an integer."
+    ],
+    "answer": "−5: an integer, but not a whole or natural number",
+    "check": "7-12",
+    "expect": "-5"
+   },
+   {
+    "problem": "How many whole numbers are less than 6?",
+    "steps": [
+     "The whole numbers start at 0: 0, 1, 2, 3, 4, 5.",
+     "The count is 5 − 0 + 1 = 6."
+    ],
+    "answer": "6",
+    "check": "5-0+1",
+    "expect": "6"
+   }
+  ],
+  "alternatives": [
+   "Number line: natural numbers are the dots to the right of 0, whole numbers add the dot at 0, integers add the dots to the left."
+  ],
+  "mistakes": [
+   "Calling 0 a natural number in an exam that defines natural numbers as 1, 2, 3 …",
+   "Calling every positive number an integer (2.5 is not).",
+   "Counting the ends wrongly: from −3 to 4 there are 8 integers, not 7.",
+   "Thinking −5 is a whole number."
+  ],
+  "exercises": [
+   {
+    "problem": "How many whole numbers are there from 0 to 50, inclusive?",
+    "answer": "51",
+    "hint": "Use b − a + 1.",
+    "check": "50-0+1",
+    "expect": "51"
+   },
+   {
+    "problem": "Evaluate −4 − 9 and name the smallest of these sets that contains it: natural, whole, integers.",
+    "answer": "−13; integers",
+    "hint": "Both numbers are negative, so add 4 and 9 and keep the minus sign.",
+    "check": "-4-9",
+    "expect": "-13"
+   },
+   {
+    "problem": "What is the sum of the first 20 natural numbers?",
+    "answer": "210",
+    "hint": "20 × 21 ÷ 2.",
+    "check": "20*21/2",
+    "expect": "210"
+   }
+  ]
+ },
+ {
+  "id": "b1-rational-irrational-real",
+  "title": "Rational, irrational and real numbers",
+  "leaves": [
+   "B1/Number systems/Rational numbers",
+   "B1/Number systems/Irrational numbers",
+   "B1/Number systems/Real numbers"
+  ],
+  "aliases": [
+   "fraction numbers",
+   "repeating decimal",
+   "terminating decimal",
+   "pi",
+   "square root of 2",
+   "non-repeating decimal",
+   "Q",
+   "R"
+  ],
+  "keywords": [
+   "rational",
+   "irrational",
+   "real",
+   "terminating",
+   "repeating",
+   "non-terminating",
+   "pi",
+   "surd"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fractions/Simplifying fractions"
+  ],
+  "related": [
+   "B1/Number systems/Integers",
+   "B1/Other arithmetic concepts/Exponents"
+  ],
+  "overview": "A rational number can be written as a fraction of two integers. An irrational number cannot; its decimal never ends and never repeats. Together they make up the real numbers, which fill the whole number line.",
+  "definition": "Rational: any number a/b with integers a and b, b ≠ 0. Its decimal form either ends (0.75) or repeats (0.333…). Irrational: a real number that is not rational, such as π and √2. Real numbers: all rational and irrational numbers.",
+  "when": "Use it to classify numbers, to convert decimals into fractions, and to decide whether a square root is exact.",
+  "principles": [
+   "Every integer is rational (5 = 5/1), and so is every terminating or repeating decimal.",
+   "The square root of a whole number that is not a perfect square is irrational (√2, √20, √7).",
+   "The square root of a perfect square is rational (√49 = 7).",
+   "Sets: natural ⊂ whole ⊂ integers ⊂ rational ⊂ real, and irrational numbers are real but not rational.",
+   "Between any two real numbers there are infinitely many rational and irrational numbers."
+  ],
+  "formulas": [
+   {
+    "name": "Repeating decimal to fraction",
+    "expr": "x = 0.dd…: 100x − x = dd, so x = dd/99",
+    "note": "For one repeating digit: x = 0.d…, x = d/9."
+   },
+   {
+    "name": "Terminating decimal to fraction",
+    "expr": "0.abc = abc/1000",
+    "note": "Then simplify."
+   }
+  ],
+  "steps": [
+   "Rational? Try to write it as a fraction of integers (a terminating or repeating decimal always can be).",
+   "For a square root, check whether the number under the root is a perfect square.",
+   "For a repeating decimal, multiply by 10 or 100 and subtract to cancel the repeating part.",
+   "Real numbers: anything on the number line; non-real values such as √(−4) are outside this topic."
+  ],
+  "examples": [
+   {
+    "problem": "Write 0.75 as a fraction in simplest form.",
+    "steps": [
+     "0.75 = 75/100.",
+     "Divide both by 25: 75 ÷ 25 = 3 and 100 ÷ 25 = 4."
+    ],
+    "answer": "3/4",
+    "check": "75/100",
+    "expect": "3/4"
+   },
+   {
+    "problem": "Write 0.333… as a fraction.",
+    "steps": [
+     "Let x = 0.333…, so 10x = 3.333….",
+     "Subtract: 10x − x = 3, so 9x = 3.",
+     "x = 3/9 = 1/3."
+    ],
+    "answer": "1/3",
+    "check": "3/9",
+    "expect": "1/3"
+   },
+   {
+    "problem": "Is √20 rational or irrational?",
+    "steps": [
+     "4 × 4 = 16 and 5 × 5 = 25, so 20 lies between two consecutive perfect squares and is not one itself.",
+     "So √20 is not a whole number, and the root of a non-perfect square is irrational."
+    ],
+    "answer": "Irrational (it lies between 4 and 5 because 4 × 4 = 16 and 5 × 5 = 25)",
+    "check": "4*4",
+    "expect": "16"
+   },
+   {
+    "problem": "Classify 22/7, π, √49 and −2.5.",
+    "steps": [
+     "22/7 is a fraction of integers: rational.",
+     "√49 = 7 because 7 × 7 = 49: rational.",
+     "−2.5 = −5/2 ends: rational.",
+     "π does not end or repeat: irrational."
+    ],
+    "answer": "Rational: 22/7, √49 (= 7), −2.5. Irrational: π. All are real numbers (49 = 7 × 7).",
+    "check": "7*7",
+    "expect": "49"
+   },
+   {
+    "problem": "Find a rational number between 1/2 and 3/4.",
+    "steps": [
+     "The average of two numbers lies between them: (1/2 + 3/4) ÷ 2.",
+     "1/2 + 3/4 = 5/4, and 5/4 ÷ 2 = 5/8."
+    ],
+    "answer": "5/8",
+    "check": "(1/2+3/4)/2",
+    "expect": "5/8"
+   }
+  ],
+  "alternatives": [
+   "Terminating test: a fraction in lowest terms has a terminating decimal exactly when its denominator has only the prime factors 2 and 5."
+  ],
+  "mistakes": [
+   "Saying that π equals 22/7 (22/7 is only an approximation; π is irrational).",
+   "Calling a repeating decimal irrational.",
+   "Thinking every square root is irrational (√49 = 7).",
+   "Forgetting that integers are rational."
+  ],
+  "exercises": [
+   {
+    "problem": "Write 0.6 as a fraction in simplest form.",
+    "answer": "3/5",
+    "hint": "6/10, divide by 2.",
+    "check": "6/10",
+    "expect": "3/5"
+   },
+   {
+    "problem": "Write 0.1212… as a fraction in simplest form.",
+    "answer": "4/33",
+    "hint": "Let x = 0.1212…; 100x − x = 12, so x = 12/99.",
+    "check": "12/99",
+    "expect": "4/33"
+   },
+   {
+    "problem": "Is √81 rational or irrational?",
+    "answer": "Rational: √81 = 9 because 9 × 9 = 81",
+    "hint": "Is 81 a perfect square?",
+    "check": "9*9",
+    "expect": "81"
+   }
+  ]
+ }
+]

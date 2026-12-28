@@ -28,8 +28,8 @@ All open items in [TODO.md](TODO.md) (T3 D-content, T3b, T4, T5, T8-T10, L1-L4) 
 
 ## Phase 1 status
 - Done: `?` button on every category (subject page rows, category page), side panel with the full lesson layout, "Learn and search" in the navigation, offline search by name, alias, keyword and formula, honest "no lesson yet" state, prerequisites and related links that open other lessons.
-- Content written: 26 Numerical lessons (Percentages 4, Fractions 5, Decimals 3, Ratio and proportion 5, Other arithmetic 5, Operations and number systems 4). Covers 49 of 473 leaves: all 47 B1 categories plus 2 B3 financial ones. B1 is complete. Status `authored`: arithmetic is recomputed by tests, wording has not been reviewed by a teacher.
-- Missing content (not invented): lessons for the other 424 leaves. Priority order: B2 sequences (12), B3 word problems (24 remaining), then Verbal grammar (A2 to A4) and vocabulary through Phase 2/3, then Analytical, then General Information.
+- Content written: 31 Numerical lessons (B1: Percentages 4, Fractions 5, Decimals 3, Ratio and proportion 5, Other arithmetic 5, Operations and number systems 4; B2 sequences 5). Covers 61 of 473 leaves: all 47 B1 and all 12 B2 categories plus 2 B3 financial ones. B1 and B2 are complete. Status `authored`: arithmetic is recomputed by tests, wording has not been reviewed by a teacher.
+- Missing content (not invented): lessons for the other 412 leaves. Priority order: B3 word problems (34 left of 36), then Verbal grammar (A2 to A4) and vocabulary through Phase 2/3, then Analytical, then General Information.
 
 ## Next exact action
 Write the next Numerical lesson batch (B1 ratio and proportion, then other arithmetic, fundamental operations, number systems), following `resources/lessons/b1_percentages.json` (every example needs `check` and `expect` so the test recomputes it). Then B1 ratio and other arithmetic, B2, B3. Interleave Phase 3 (sentence-correction feedback) when lesson writing needs a pause.

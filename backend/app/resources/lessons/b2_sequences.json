@@ -1,0 +1,671 @@
+[
+ {
+  "id": "b2-arithmetic-sequences",
+  "title": "Arithmetic sequences: increasing and decreasing patterns",
+  "leaves": [
+   "B2/Arithmetic sequences",
+   "B2/Increasing patterns",
+   "B2/Decreasing patterns"
+  ],
+  "aliases": [
+   "constant difference",
+   "add the same number",
+   "common difference",
+   "nth term",
+   "linear pattern",
+   "counting by"
+  ],
+  "keywords": [
+   "arithmetic",
+   "common difference",
+   "nth term",
+   "increasing",
+   "decreasing",
+   "step"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Addition"
+  ],
+  "related": [
+   "B2/Geometric sequences",
+   "B2/Difference patterns"
+  ],
+  "overview": "In an arithmetic sequence the same number is added each time. If it is positive the pattern increases; if it is negative the pattern decreases.",
+  "definition": "A sequence a1, a2, a3, … is arithmetic when a(n+1) − a(n) = d for every n. The number d is the common difference. The nth term is a(n) = a1 + (n − 1) × d.",
+  "when": "Use it to extend a pattern, to find a far-away term without listing everything, and to find which term equals a given number.",
+  "principles": [
+   "Subtract neighbouring terms; if the difference is always the same, the sequence is arithmetic.",
+   "d > 0 means increasing, d < 0 means decreasing.",
+   "To reach term n from term 1 you add d exactly (n − 1) times.",
+   "To find the position of a value v: n = (v − a1) ÷ d + 1, and n must be a whole number."
+  ],
+  "formulas": [
+   {
+    "name": "nth term",
+    "expr": "a(n) = a1 + (n − 1) × d",
+    "note": ""
+   },
+   {
+    "name": "Position of a value",
+    "expr": "n = (v − a1) ÷ d + 1",
+    "note": "If n is not a whole number, v is not in the sequence."
+   }
+  ],
+  "steps": [
+   "Subtract two neighbouring terms to get d.",
+   "Check that other neighbours give the same d.",
+   "Use a(n) = a1 + (n − 1)d for a far term, or add d to continue the list.",
+   "For a position question, solve for n and check it is a positive whole number."
+  ],
+  "examples": [
+   {
+    "problem": "Find the 20th term of 5, 9, 13, 17, …",
+    "steps": [
+     "The common difference is 9 − 5 = 4.",
+     "a(20) = 5 + (20 − 1) × 4 = 5 + 76.",
+     "5 + 76 = 81."
+    ],
+    "answer": "81",
+    "check": "5+19*4",
+    "expect": "81"
+   },
+   {
+    "problem": "Find the 12th term of 100, 93, 86, …",
+    "steps": [
+     "The common difference is 93 − 100 = −7, so the pattern decreases.",
+     "a(12) = 100 + 11 × (−7) = 100 − 77.",
+     "100 − 77 = 23."
+    ],
+    "answer": "23",
+    "check": "100-11*7",
+    "expect": "23"
+   },
+   {
+    "problem": "Which term of 5, 9, 13, … equals 77?",
+    "steps": [
+     "n = (77 − 5) ÷ 4 + 1.",
+     "72 ÷ 4 = 18, and 18 + 1 = 19."
+    ],
+    "answer": "The 19th term",
+    "check": "(77-5)/4+1",
+    "expect": "19"
+   },
+   {
+    "problem": "What number comes next in 3, 8, 13, 18, …?",
+    "steps": [
+     "The common difference is 5.",
+     "18 + 5 = 23."
+    ],
+    "answer": "23",
+    "check": "18+5",
+    "expect": "23"
+   }
+  ],
+  "alternatives": [
+   "Linear idea: a(n) = d × n + (a1 − d). For 5, 9, 13 this is 4n + 1, so a(20) = 81."
+  ],
+  "mistakes": [
+   "Using n instead of n − 1 in the formula (that gives the 21st term).",
+   "Losing the sign of d in a decreasing pattern.",
+   "Checking only one pair of neighbours.",
+   "Accepting a position that is not a whole number."
+  ],
+  "exercises": [
+   {
+    "problem": "Find the 15th term of 7, 12, 17, …",
+    "answer": "77",
+    "hint": "d = 5; 7 + 14 × 5.",
+    "check": "7+14*5",
+    "expect": "77"
+   },
+   {
+    "problem": "Find the 10th term of 90, 83, 76, …",
+    "answer": "27",
+    "hint": "d = −7; 90 − 9 × 7.",
+    "check": "90-9*7",
+    "expect": "27"
+   },
+   {
+    "problem": "Which term of 4, 10, 16, … equals 100?",
+    "answer": "The 17th term",
+    "hint": "(100 − 4) ÷ 6 + 1.",
+    "check": "(100-4)/6+1",
+    "expect": "17"
+   }
+  ]
+ },
+ {
+  "id": "b2-geometric-sequences",
+  "title": "Geometric sequences: multiplication and division patterns",
+  "leaves": [
+   "B2/Geometric sequences",
+   "B2/Multiplication and division patterns"
+  ],
+  "aliases": [
+   "common ratio",
+   "multiply by the same number",
+   "exponential pattern",
+   "halving",
+   "doubling",
+   "tripling"
+  ],
+  "keywords": [
+   "geometric",
+   "common ratio",
+   "multiply",
+   "divide",
+   "double",
+   "halve"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Multiplication"
+  ],
+  "related": [
+   "B2/Arithmetic sequences",
+   "B2/Square and cube number patterns"
+  ],
+  "overview": "In a geometric sequence each term is the previous one multiplied by the same number. Dividing by a number is multiplying by its reciprocal, so halving patterns are geometric too.",
+  "definition": "A sequence is geometric when a(n+1) ÷ a(n) = r for every n. The number r is the common ratio. The nth term is a(n) = a1 × r^(n − 1).",
+  "when": "Use it for doubling, tripling, halving and percent-growth patterns, and to find a far term.",
+  "principles": [
+   "Divide neighbouring terms; if the quotient is constant, the sequence is geometric.",
+   "r > 1 grows quickly; 0 < r < 1 shrinks (dividing by 2 is r = 1/2).",
+   "To reach term n from term 1 you multiply by r exactly (n − 1) times.",
+   "Growth is much faster than in an arithmetic pattern."
+  ],
+  "formulas": [
+   {
+    "name": "nth term",
+    "expr": "a(n) = a1 × r^(n − 1)",
+    "note": ""
+   },
+   {
+    "name": "Common ratio",
+    "expr": "r = a(n+1) ÷ a(n)",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Divide the second term by the first to get r.",
+   "Check with another pair.",
+   "Multiply by r repeatedly, or use a1 × r^(n − 1).",
+   "For a dividing pattern, divide by the same number each time."
+  ],
+  "examples": [
+   {
+    "problem": "Find the 7th term of 3, 6, 12, 24, …",
+    "steps": [
+     "The common ratio is 6 ÷ 3 = 2.",
+     "a(7) = 3 × 2^6 = 3 × 64.",
+     "3 × 64 = 192."
+    ],
+    "answer": "192",
+    "check": "3*2*2*2*2*2*2",
+    "expect": "192"
+   },
+   {
+    "problem": "Find the 6th term of 800, 400, 200, …",
+    "steps": [
+     "Each term is divided by 2.",
+     "a(6) = 800 ÷ 2^5 = 800 ÷ 32.",
+     "800 ÷ 32 = 25."
+    ],
+    "answer": "25",
+    "check": "800/2/2/2/2/2",
+    "expect": "25"
+   },
+   {
+    "problem": "What comes next in 2, 6, 18, …?",
+    "steps": [
+     "The common ratio is 6 ÷ 2 = 3.",
+     "18 × 3 = 54."
+    ],
+    "answer": "54",
+    "check": "18*3",
+    "expect": "54"
+   },
+   {
+    "problem": "Find the 5th term of 5, 15, 45, …",
+    "steps": [
+     "r = 15 ÷ 5 = 3.",
+     "a(5) = 5 × 3^4 = 5 × 81.",
+     "5 × 81 = 405."
+    ],
+    "answer": "405",
+    "check": "5*3*3*3*3",
+    "expect": "405"
+   }
+  ],
+  "alternatives": [
+   "List the terms: multiply by r, one step at a time, when n is small (4 or 5 steps)."
+  ],
+  "mistakes": [
+   "Using the difference instead of the ratio (2, 6, 18 is not +4).",
+   "Using r^n instead of r^(n − 1) in a(n).",
+   "Adding r instead of multiplying.",
+   "For a dividing pattern, forgetting to divide again at every step."
+  ],
+  "exercises": [
+   {
+    "problem": "Find the 6th term of 4, 8, 16, …",
+    "answer": "128",
+    "hint": "r = 2; 4 × 2^5.",
+    "check": "4*2*2*2*2*2",
+    "expect": "128"
+   },
+   {
+    "problem": "Find the 5th term of 1620, 540, 180, …",
+    "answer": "20",
+    "hint": "Divide by 3 each time: 1620 ÷ 81.",
+    "check": "1620/3/3/3/3",
+    "expect": "20"
+   },
+   {
+    "problem": "What comes next in 7, 14, 28, …?",
+    "answer": "56",
+    "hint": "r = 2.",
+    "check": "28*2",
+    "expect": "56"
+   }
+  ]
+ },
+ {
+  "id": "b2-difference-patterns",
+  "title": "Difference patterns and second differences",
+  "leaves": [
+   "B2/Difference patterns",
+   "B2/Second-difference patterns"
+  ],
+  "aliases": [
+   "differences of differences",
+   "method of differences",
+   "growing differences",
+   "quadratic pattern",
+   "increasing steps"
+  ],
+  "keywords": [
+   "difference",
+   "second difference",
+   "step grows",
+   "next term",
+   "pattern of gaps"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Addition"
+  ],
+  "related": [
+   "B2/Arithmetic sequences",
+   "B2/Square and cube number patterns"
+  ],
+  "overview": "When the terms do not change by a constant, look at the differences between terms. If those differences form a simple pattern, you can extend it. If the differences themselves have a constant difference, the second difference is constant.",
+  "definition": "The first differences of a sequence are a(n+1) − a(n). The second differences are the differences of those. If the second differences are constant, the sequence is quadratic in n (for example the square numbers: first differences 3, 5, 7, … and second difference 2).",
+  "when": "Use it when a sequence is neither arithmetic nor geometric, for example 2, 5, 11, 20 where the gaps grow.",
+  "principles": [
+   "Write the gaps under the sequence, then the gaps of the gaps.",
+   "If the first differences are constant, the sequence is arithmetic.",
+   "If the second differences are constant, extend the first differences by that constant, then add to the last term.",
+   "Add each new difference to the previous term to get the next term."
+  ],
+  "formulas": [
+   {
+    "name": "Next term",
+    "expr": "a(n+1) = a(n) + (next first difference)",
+    "note": "The next first difference = last first difference + second difference."
+   }
+  ],
+  "steps": [
+   "Compute the first differences.",
+   "If they are not constant, compute the second differences.",
+   "Continue the pattern of the gaps.",
+   "Add the new gap to the last term."
+  ],
+  "examples": [
+   {
+    "problem": "Find the next term of 2, 5, 11, 20, 32, …",
+    "steps": [
+     "First differences: 3, 6, 9, 12.",
+     "These grow by 3 each time (second difference 3), so the next first difference is 15.",
+     "32 + 15 = 47."
+    ],
+    "answer": "47",
+    "check": "32+15",
+    "expect": "47"
+   },
+   {
+    "problem": "Find the next term of 1, 4, 10, 19, …",
+    "steps": [
+     "First differences: 3, 6, 9.",
+     "The gaps grow by 3, so the next gap is 12.",
+     "19 + 12 = 31."
+    ],
+    "answer": "31",
+    "check": "19+12",
+    "expect": "31"
+   },
+   {
+    "problem": "Find the next term of 3, 4, 7, 12, 19, …",
+    "steps": [
+     "First differences: 1, 3, 5, 7.",
+     "Second difference: 2, so the next first difference is 9.",
+     "19 + 9 = 28."
+    ],
+    "answer": "28",
+    "check": "19+9",
+    "expect": "28"
+   }
+  ],
+  "alternatives": [
+   "The sequence 3, 4, 7, 12, 19 equals (n − 1)² + 3, which agrees with its constant second difference of 2."
+  ],
+  "mistakes": [
+   "Stopping after the first differences when they are not constant.",
+   "Adding the second difference to the last term instead of to the last gap.",
+   "Making an arithmetic slip in one gap and then finding a false pattern."
+  ],
+  "exercises": [
+   {
+    "problem": "Find the next term of 4, 6, 10, 16, 24, …",
+    "answer": "34",
+    "hint": "Gaps: 2, 4, 6, 8, so the next gap is 10.",
+    "check": "24+10",
+    "expect": "34"
+   },
+   {
+    "problem": "Find the next term of 1, 2, 4, 7, 11, …",
+    "answer": "16",
+    "hint": "Gaps 1, 2, 3, 4, next gap is 5.",
+    "check": "11+5",
+    "expect": "16"
+   },
+   {
+    "problem": "Find the next term of 5, 6, 9, 14, 21, …",
+    "answer": "30",
+    "hint": "Gaps 1, 3, 5, 7, next gap is 9.",
+    "check": "21+9",
+    "expect": "30"
+   }
+  ]
+ },
+ {
+  "id": "b2-alternating-combined",
+  "title": "Alternating sequences and combined operations",
+  "leaves": [
+   "B2/Alternating sequences",
+   "B2/Combined operations"
+  ],
+  "aliases": [
+   "two interleaved patterns",
+   "two rules",
+   "multiply then add",
+   "alternate operations",
+   "zigzag pattern"
+  ],
+  "keywords": [
+   "alternating",
+   "interleaved",
+   "two rules",
+   "combined",
+   "multiply and add"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Addition",
+   "B1/Fundamental operations/Multiplication"
+  ],
+  "related": [
+   "B2/Arithmetic sequences",
+   "B2/Geometric sequences"
+  ],
+  "overview": "Some patterns use two rules: either the terms in odd and even places follow separate patterns, or each step combines two operations such as multiply then add.",
+  "definition": "In an alternating sequence the odd-place terms (1st, 3rd, 5th, …) form one pattern and the even-place terms form another, or the operation alternates (+5, −2, +5, −2, …). In a combined-operation sequence each term is obtained from the previous one by two operations, for example a(n+1) = 2 × a(n) + 1.",
+  "when": "Use it when the plain difference or ratio test fails, but the pattern is clearly regular.",
+  "principles": [
+   "Split the sequence into odd places and even places and look at each separately.",
+   "If the operation alternates, write the rule for each step (+5, −2, +5, …).",
+   "For combined operations, test with the first two terms (what do I do to 1 to get 3?), then confirm with the next pair.",
+   "Always confirm the rule on every given pair."
+  ],
+  "formulas": [
+   {
+    "name": "Combined rule",
+    "expr": "a(n+1) = m × a(n) + c",
+    "note": "Find m and c from two steps."
+   }
+  ],
+  "steps": [
+   "Try the difference and ratio tests; if both fail, separate odd and even places.",
+   "For one rule, test pairs with a single operation, then two operations.",
+   "Check the rule on every term given.",
+   "Apply it to find the next term."
+  ],
+  "examples": [
+   {
+    "problem": "Find the next term of 2, 5, 4, 7, 6, 9, 8, …",
+    "steps": [
+     "The odd places are 2, 4, 6, 8, so each is 2 more than before.",
+     "The even places are 5, 7, 9, so they rise by 2 as well.",
+     "The 8th term (even place) is 9 + 2 = 11."
+    ],
+    "answer": "11",
+    "check": "9+2",
+    "expect": "11"
+   },
+   {
+    "problem": "Find the next term of 4, 8, 5, 10, 7, 14, …",
+    "steps": [
+     "The rule alternates: ×2 (4 to 8), −3 (8 to 5), ×2 (5 to 10), −3 (10 to 7), ×2 (7 to 14).",
+     "The next step is −3: 14 − 3 = 11."
+    ],
+    "answer": "11",
+    "check": "14-3",
+    "expect": "11"
+   },
+   {
+    "problem": "Find the next term of 1, 3, 7, 15, 31, …",
+    "steps": [
+     "1 to 3: ×2 then +1; 3 to 7: ×2 then +1; the rule is ×2 + 1.",
+     "31 × 2 + 1 = 62 + 1 = 63."
+    ],
+    "answer": "63",
+    "check": "31*2+1",
+    "expect": "63"
+   }
+  ],
+  "alternatives": [
+   "For the combined rule, the differences 2, 4, 8, 16 double, which also shows the ×2 + 1 rule."
+  ],
+  "mistakes": [
+   "Using the odd-place pattern for the even places.",
+   "Testing a combined rule on only one pair.",
+   "Missing that the operation alternates and applying the same one each time."
+  ],
+  "exercises": [
+   {
+    "problem": "Find the next term of 3, 10, 5, 12, 7, 14, …",
+    "answer": "9",
+    "hint": "Odd places 3, 5, 7; the next is 9.",
+    "check": "7+2",
+    "expect": "9"
+   },
+   {
+    "problem": "Find the next term of 2, 5, 11, 23, …",
+    "answer": "47",
+    "hint": "×2 + 1.",
+    "check": "23*2+1",
+    "expect": "47"
+   },
+   {
+    "problem": "Find the next term of 10, 5, 15, 10, 30, 25, …",
+    "answer": "75",
+    "hint": "Alternate −5 and ×3: after 25 comes ×3.",
+    "check": "25*3",
+    "expect": "75"
+   }
+  ]
+ },
+ {
+  "id": "b2-squares-fibonacci-missing",
+  "title": "Square, cube and Fibonacci-type patterns; missing numbers",
+  "leaves": [
+   "B2/Square and cube number patterns",
+   "B2/Fibonacci-type sequences",
+   "B2/Missing-number problems"
+  ],
+  "aliases": [
+   "perfect squares",
+   "perfect cubes",
+   "sum of the two previous",
+   "fill in the blank",
+   "find the missing term",
+   "n squared"
+  ],
+  "keywords": [
+   "square",
+   "cube",
+   "Fibonacci",
+   "missing number",
+   "sum of previous two",
+   "n squared plus"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Multiplication"
+  ],
+  "related": [
+   "B2/Arithmetic sequences",
+   "B2/Geometric sequences",
+   "B2/Difference patterns"
+  ],
+  "overview": "Some patterns are built from well-known sequences: squares (1, 4, 9, 16, …), cubes (1, 8, 27, 64, …) and Fibonacci-type sequences where each term is the sum of the two before it. A missing number problem asks you to find the rule first and then fill the gap.",
+  "definition": "Square numbers: n × n. Cube numbers: n × n × n. A Fibonacci-type sequence has a(n+2) = a(n) + a(n+1); the classic one starts 1, 1, 2, 3, 5, 8, 13, 21, … but any two starting numbers work.",
+  "when": "Use it when the terms look like squares or cubes (possibly shifted, such as n² + 1), when each term equals the sum of the two before it, or when a number is missing in a regular pattern.",
+  "principles": [
+   "Recognise squares: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100. Cubes: 1, 8, 27, 64, 125, 216.",
+   "A shifted pattern such as 2, 5, 10, 17, 26 is n² + 1.",
+   "Fibonacci-type test: does the third term equal the sum of the first two?",
+   "For a missing term, find the rule from the visible terms and apply it to the gap, then check the terms after the gap."
+  ],
+  "formulas": [
+   {
+    "name": "Square and cube",
+    "expr": "n², n³",
+    "note": ""
+   },
+   {
+    "name": "Fibonacci-type",
+    "expr": "a(n+2) = a(n) + a(n+1)",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Compare the terms with squares and cubes.",
+   "Test the sum-of-previous-two rule.",
+   "If not, use the difference or ratio tests.",
+   "Fill the gap and check the terms after it."
+  ],
+  "examples": [
+   {
+    "problem": "What comes next in 1, 4, 9, 16, 25, …?",
+    "steps": [
+     "These are 1², 2², 3², 4², 5².",
+     "The next is 6² = 36."
+    ],
+    "answer": "36",
+    "check": "6*6",
+    "expect": "36"
+   },
+   {
+    "problem": "What comes next in 1, 8, 27, 64, …?",
+    "steps": [
+     "These are 1³, 2³, 3³, 4³.",
+     "The next is 5³ = 125."
+    ],
+    "answer": "125",
+    "check": "5*5*5",
+    "expect": "125"
+   },
+   {
+    "problem": "What comes next in 2, 5, 10, 17, 26, …?",
+    "steps": [
+     "Compare with squares: 1, 4, 9, 16, 25. Each term is one more than a square, n² + 1.",
+     "The 6th term is 6² + 1 = 37."
+    ],
+    "answer": "37",
+    "check": "6*6+1",
+    "expect": "37"
+   },
+   {
+    "problem": "What comes next in 4, 7, 11, 18, 29, …?",
+    "steps": [
+     "4 + 7 = 11, 7 + 11 = 18, 11 + 18 = 29: each term is the sum of the previous two.",
+     "18 + 29 = 47."
+    ],
+    "answer": "47",
+    "check": "18+29",
+    "expect": "47"
+   },
+   {
+    "problem": "Find the missing number in 3, 7, __, 15, 19.",
+    "steps": [
+     "The common difference is 7 − 3 = 4, and 15 + 4 = 19 confirms it.",
+     "The missing term is 7 + 4 = 11, and 11 + 4 = 15 fits."
+    ],
+    "answer": "11",
+    "check": "7+4",
+    "expect": "11"
+   },
+   {
+    "problem": "Find the missing number in 5, 8, __, 21.",
+    "steps": [
+     "Try the sum rule: if the missing term is 5 + 8 = 13, then 8 + 13 = 21, which matches.",
+     "The missing term is 13."
+    ],
+    "answer": "13",
+    "check": "5+8",
+    "expect": "13"
+   }
+  ],
+  "alternatives": [
+   "Cubes can also be found by the differences method: 1, 8, 27, 64 has third differences of 6."
+  ],
+  "mistakes": [
+   "Mixing up squares and cubes.",
+   "Forgetting a shift (n² + 1, n² − 1) and answering with the plain square.",
+   "Applying the sum rule when the sequence is not Fibonacci-type; always verify on all terms.",
+   "Filling a gap with a value that fits only the left side of the gap."
+  ],
+  "exercises": [
+   {
+    "problem": "What comes next in 3, 6, 11, 18, 27, …?",
+    "answer": "38",
+    "hint": "Squares plus 2: 1 + 2, 4 + 2, 9 + 2, ... next is 6² + 2.",
+    "check": "6*6+2",
+    "expect": "38"
+   },
+   {
+    "problem": "What comes next in 2, 3, 5, 8, 13, …?",
+    "answer": "21",
+    "hint": "Sum of the previous two.",
+    "check": "8+13",
+    "expect": "21"
+   },
+   {
+    "problem": "Find the missing number in 2, 6, __, 54.",
+    "answer": "18",
+    "hint": "Multiply by 3.",
+    "check": "6*3",
+    "expect": "18"
+   },
+   {
+    "problem": "Find the missing number in 1, 8, 27, __, 125.",
+    "answer": "64",
+    "hint": "The cubes.",
+    "check": "4*4*4",
+    "expect": "64"
+   }
+  ]
+ }
+]

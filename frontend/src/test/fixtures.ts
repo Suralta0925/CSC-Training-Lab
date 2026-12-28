@@ -96,3 +96,62 @@ export const analytics = (over: Partial<Analytics> = {}): Analytics => ({
   bank: { questions: 3420, categories: 473 },
   ...over,
 });
+
+export const mistake = (over: Partial<import('../types/api').Mistake> = {}): import('../types/api').Mistake => ({
+  hash: 'h1',
+  leaf: 'A1/Synonyms',
+  stem: 'Which word means happy?',
+  status: 'wrong',
+  attempts: 3,
+  correct: 1,
+  streak: 0,
+  due_at: null,
+  ...over,
+});
+export const summary = (
+  over: Partial<import('../types/api').SessionSummary> = {},
+): import('../types/api').SessionSummary => ({
+  id: 1,
+  mode: 'mixed',
+  label: 'Mixed practice',
+  started_at: '2026-12-23T09:00:00',
+  submitted_at: '2026-12-23T09:20:00',
+  score: 7,
+  total: 10,
+  ...over,
+});
+export const subjectsFixture = (): import('../types/api').Subject[] => [
+  {
+    code: 'A',
+    name: 'Verbal Ability',
+    description: 'Words and sentences',
+    topics: [
+      {
+        code: 'A1',
+        name: 'Vocabulary',
+        leaves: [{ key: 'A1/Synonyms', name: 'Synonyms', group: null, curated: 12, generated: true, lesson: false }],
+      },
+    ],
+  },
+  {
+    code: 'B',
+    name: 'Numerical Ability',
+    description: 'Numbers',
+    topics: [
+      {
+        code: 'B1',
+        name: 'Arithmetic',
+        leaves: [
+          {
+            key: 'B1/Percentages/Rate',
+            name: 'Rate',
+            group: 'Percentages',
+            curated: 5,
+            generated: false,
+            lesson: true,
+          },
+        ],
+      },
+    ],
+  },
+];

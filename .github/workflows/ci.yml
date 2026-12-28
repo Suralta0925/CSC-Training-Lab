@@ -43,7 +43,7 @@ jobs:
       - run: pnpm lint
       - run: pnpm format:check
       - run: pnpm exec tsc --noEmit
-      - run: pnpm test
+      - run: pnpm test:coverage
       - run: pnpm build
       - name: Production dependency audit
         run: pnpm audit --prod

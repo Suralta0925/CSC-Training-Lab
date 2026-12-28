@@ -10,8 +10,8 @@ Measured after the work; the review below is the baseline from 2026-12-27.
 | # | Result | Status |
 |---|---|---|
 | D1 | `backend/constraints.txt` (full freeze from a clean venv) used by `scripts/setup.sh` and CI; runtime and dev requirements split | Done |
-| D2 | Upgrade 0003 to 0004 rehearsed on synthetic data made by the old code (`scripts/rehearsal/`): old rows unchanged, 37 prerequisite rows added, app starts. Not done on the owner's real backup | **Partly: needs the owner's backup** |
-| D3 | `scripts/verify_stored.py` scans all 3,902 stored questions (0 errors, 14 repeated-content warnings that seeding ignores) and writes a 100-per-subject review sheet. Validator coverage 65% to 100%. Nobody has checked the facts | **Partly: needs a human reviewer** |
+| D2 | Upgrade 0003 to 0004 rehearsed on synthetic data made by the old code (`scripts/rehearsal/`): old rows unchanged, 37 prerequisite rows added, app starts. Not done on the owner's real backup | **Closed 2026-12-28:** the owner confirmed no real data exists yet. Repeat the rehearsal on a real backup before the first schema change after real use begins |
+| D3 | `scripts/verify_stored.py` scans all 3,902 stored questions (0 errors, 14 repeated-content warnings that seeding ignores) and writes a 100-per-subject review sheet. Validator coverage 65% to 100%. Nobody has checked the facts | **Partly:** the owner is the only reviewer for now (a friend may help later). Run `verify_stored.py --out review.csv` and review the sheet |
 | D4 | `react-router-dom` 7.18.8; `pnpm audit --prod` reports nothing | Done |
 | D5 | ruff, mypy (74 files), ESLint, Prettier, `.github/workflows/ci.yml` (lint, format, types, tests with coverage floors, build, audit). The workflow has not run on GitHub yet | Done locally; first CI run pending |
 | D6 | Lesson prerequisites are copied into `concept_prerequisites` at seed time (seed version 5); lesson files stay authoritative (D17) | Done |
@@ -67,6 +67,6 @@ Not measured: frontend coverage, browser behaviour on the full 150-item mock, sc
 - **Phase B, during Phases 1 to 4.** D6 before the learning-path work; D7 write tests for the six pages before the UI redesign starts; D8 when the suite passes five minutes under CI; D9 make `PROJECT_STATUS.md` the single status page and have the other files point to it.
 - **Phase C, Phase 6 or a quiet week.** D3 sampled review (for example 100 random stored questions per subject, errors logged in `CONTENT-SOURCES.md`); D10 one formatting commit; D11 L1 and T8; D12 as files are touched; D13 with a React 19 and Router 7 decision; D14 on measurement.
 
-## Decisions needed from the owner
-- D3 needs a person. Who can review a sample (a teacher, a classmate who has passed the exam)?
-- D2 needs the real backup, or confirmation that no real data exists yet.
+## Decisions from the owner (2026-12-28)
+- D3: the owner reviews the sample himself; a friend may take over later. Error rate from the sample decides whether a full review is needed.
+- D2: no real data exists yet, so there is nothing to rehearse on.

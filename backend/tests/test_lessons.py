@@ -147,7 +147,7 @@ def test_examples_state_numbers_the_steps_use():
 def test_lookup_by_any_covered_leaf():
     a = lessons.for_leaf("B1/Percentages/Discounts")
     assert a is lessons.for_leaf("B3/Financial problems/Discounts") and a["id"] == "b1-percent-trade"
-    assert lessons.for_leaf("A1/Synonyms") is None
+    assert lessons.for_leaf("C1/Synonym relationships") is None
 
 
 def test_api_lesson_for_covered_and_uncovered_and_unknown(client, engine):
@@ -161,8 +161,8 @@ def test_api_lesson_for_covered_and_uncovered_and_unknown(client, engine):
         "B1/Percentages/Simple interest",
         "B3/Financial problems/Simple interest",
     }
-    none = client.get("/api/lesson", params={"key": "A1/Synonyms"}).json()
-    assert none["lesson"] is None and none["leaf"]["name"] == "Synonyms"
+    none = client.get("/api/lesson", params={"key": "C1/Synonym relationships"}).json()
+    assert none["lesson"] is None and none["leaf"]["name"] == "Synonym relationships"
     assert client.get("/api/lesson", params={"key": "Z9/none"}).status_code == 404
 
 
@@ -173,7 +173,7 @@ def test_subjects_marks_which_leaves_have_lessons(client, engine):
     flags = {
         lf["key"]: lf["lesson"] for s in client.get("/api/subjects").json() for t in s["topics"] for lf in t["leaves"]
     }
-    assert flags["B1/Percentages/Discounts"] is True and flags["A1/Synonyms"] is False
+    assert flags["B1/Percentages/Discounts"] is True and flags["C1/Synonym relationships"] is False
     assert sum(flags.values()) == len(lessons.leaf_keys_with_lessons())
 
 
@@ -187,7 +187,7 @@ def test_subjects_marks_which_leaves_have_lessons(client, engine):
         ("VAT", "B1/Percentages/Discounts"),
         ("successive discounts", "B1/Percentages/Discounts"),
         ("percent change", "B1/Percentages/Percentage increase and decrease"),
-        ("principal", "B1/Percentages/Simple interest"),
+        ("principal interest", "B1/Percentages/Simple interest"),
     ],
 )
 def test_search_finds_by_name_alias_formula_and_keyword(db, query, first_key):
@@ -198,8 +198,8 @@ def test_search_finds_by_name_alias_formula_and_keyword(db, query, first_key):
 
 
 def test_search_lists_concepts_without_lessons_after_lessons(db):
-    hits = lessons.search(db, "synonyms")
-    assert any(h["leaf_key"] == "A1/Synonyms" and not h["has_lesson"] for h in hits)
+    hits = lessons.search(db, "synonym relationships")
+    assert any(h["leaf_key"] == "C1/Synonym relationships" and not h["has_lesson"] for h in hits)
     mixed = lessons.search(db, "discounts")
     flags = [h["has_lesson"] for h in mixed]
     assert flags == sorted(flags, reverse=True), "lessons must come before bare concepts"

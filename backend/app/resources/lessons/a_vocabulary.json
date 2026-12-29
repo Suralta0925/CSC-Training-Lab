@@ -1,0 +1,1561 @@
+[
+ {
+  "id": "a-synonyms-antonyms",
+  "title": "Synonyms and antonyms",
+  "leaves": [
+   "A1/Synonyms",
+   "A1/Antonyms"
+  ],
+  "aliases": [
+   "same meaning",
+   "opposite meaning",
+   "closest in meaning",
+   "opposite of"
+  ],
+  "keywords": [
+   "synonym",
+   "antonym",
+   "similar",
+   "opposite",
+   "meaning",
+   "closest"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A1/Word knowledge/Denotation and connotation"
+  ],
+  "overview": "Synonyms are words with the same or nearly the same meaning. Antonyms are words with opposite meanings. Test items ask for the word closest or most opposite in meaning to a given word.",
+  "definition": "Synonyms rarely match exactly: they can differ in strength or feeling (big, huge, enormous). An antonym must be the opposite along the same scale (hot–cold, generous–stingy). A word can have several meanings, so the sentence or the part of speech decides which synonym or antonym applies.",
+  "when": "Use it for vocabulary items that ask for the closest meaning or the opposite.",
+  "principles": [
+   "Say the word in a short phrase to fix its meaning and part of speech.",
+   "Test each choice by substituting it in the phrase.",
+   "For antonyms, find the word that is opposite along the same scale, not just different.",
+   "Eliminate choices that are related but not the same (a doctor is not a synonym of a nurse).",
+   "If a word has two meanings, pick the one the question's context suggests.",
+   "Prefixes help: the prefix un-, in-, dis- often makes an antonym (happy–unhappy), but not always (flammable–inflammable are the same)."
+  ],
+  "formulas": [],
+  "steps": [
+   "Define the word in your own words.",
+   "Compare each choice to your definition.",
+   "Choose the closest (synonym) or the clearest opposite (antonym)."
+  ],
+  "examples": [
+   {
+    "problem": "Which word is closest in meaning to 'scarce'?",
+    "options": [
+     "plentiful",
+     "rare",
+     "expensive",
+     "ordinary"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is the opposite of scarce.",
+     null,
+     "Something scarce may be costly, but that is a different meaning.",
+     "It is not the same meaning as scarce."
+    ],
+    "steps": [
+     "Scarce means not available in large amounts.",
+     "Rare."
+    ],
+    "answer": "rare is correct."
+   },
+   {
+    "problem": "Which word is most nearly the opposite of 'generous'?",
+    "options": [
+     "kind",
+     "selfish",
+     "honest",
+     "wealthy"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is close to generous, not opposite.",
+     null,
+     "It is unrelated to giving.",
+     "Wealth is not the opposite of generosity."
+    ],
+    "steps": [
+     "Generous means willing to give.",
+     "Selfish."
+    ],
+    "answer": "selfish is correct."
+   },
+   {
+    "problem": "Which word is closest in meaning to 'reluctant'?",
+    "options": [
+     "eager",
+     "unwilling",
+     "tired",
+     "angry"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is the opposite of reluctant.",
+     null,
+     "Being tired is a different state.",
+     "Being angry is a different state."
+    ],
+    "steps": [
+     "Reluctant means not willing to do something.",
+     "Unwilling."
+    ],
+    "answer": "unwilling is correct."
+   },
+   {
+    "problem": "Which word is most nearly the opposite of 'expand'?",
+    "options": [
+     "grow",
+     "stretch",
+     "shrink",
+     "spread"
+    ],
+    "correct": 2,
+    "why_not": [
+     "It is close in meaning to expand.",
+     "It is close in meaning to expand.",
+     null,
+     "It is close in meaning to expand."
+    ],
+    "steps": [
+     "Expand means to get bigger.",
+     "Shrink."
+    ],
+    "answer": "shrink is correct."
+   }
+  ],
+  "alternatives": [
+   "Make a quick sentence with the word and see which choice can replace it without changing the meaning."
+  ],
+  "mistakes": [
+   "Picking a related word that is not a synonym.",
+   "Choosing a word with a different meaning of the same spelling.",
+   "Picking an unrelated opposite instead of the true antonym."
+  ],
+  "exercises": [
+   {
+    "problem": "Which word is closest in meaning to 'diligent'?",
+    "options": [
+     "lazy",
+     "hard-working",
+     "clever",
+     "quiet"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is the opposite of diligent.",
+     null,
+     "Clever means smart, not hard-working.",
+     "Quiet describes sound, not effort."
+    ],
+    "answer": "hard-working is correct.",
+    "hint": "Diligent describes steady effort."
+   },
+   {
+    "problem": "Which word is most nearly the opposite of 'ancient'?",
+    "options": [
+     "old",
+     "modern",
+     "valuable",
+     "strong"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is close in meaning to ancient.",
+     null,
+     "Value is not an opposite.",
+     "Strength is not an opposite."
+    ],
+    "answer": "modern is correct.",
+    "hint": "Ancient means very old."
+   },
+   {
+    "problem": "Which word is closest in meaning to 'conceal'?",
+    "options": [
+     "hide",
+     "show",
+     "find",
+     "protect"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is the opposite of conceal.",
+     "It is the opposite action of conceal.",
+     "Protecting is not the same as hiding."
+    ],
+    "answer": "hide is correct.",
+    "hint": "Conceal means to keep out of sight."
+   }
+  ]
+ },
+ {
+  "id": "a-homonyms-homophones",
+  "title": "Homonyms and homophones",
+  "leaves": [
+   "A1/Homonyms",
+   "A1/Homophones"
+  ],
+  "aliases": [
+   "sound alike",
+   "same spelling different meaning",
+   "their there they're",
+   "to too two"
+  ],
+  "keywords": [
+   "homophone",
+   "homonym",
+   "sound",
+   "spelling",
+   "meaning",
+   "their",
+   "there",
+   "to",
+   "too"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A1/Word knowledge/Commonly confused words"
+  ],
+  "overview": "Homophones sound alike but differ in spelling and meaning (their, there, they're). Homonyms (in the usual exam sense) are words with the same spelling and sound but different meanings (bat the animal, bat for baseball).",
+  "definition": "Homophones: to/too/two, here/hear, write/right, see/sea, principal/principle. Homonyms: bank (money, river), bark (tree, dog), light (weight, brightness), watch (look, timepiece). The sentence tells which word or meaning is needed.",
+  "when": "Use it to pick the right spelling in a sentence or the right meaning of a word that has several.",
+  "principles": [
+   "Read the whole sentence before choosing a homophone.",
+   "Ask what the word needs to mean here.",
+   "Test: their = belonging to them; there = place; they're = they are.",
+   "For homonyms, look for clue words that point to one meaning.",
+   "Do not choose by sound alone: homophones sound the same, so only meaning and spelling decide."
+  ],
+  "formulas": [],
+  "steps": [
+   "Identify the part of speech needed.",
+   "Find the meaning from the sentence.",
+   "Choose the spelling or meaning that fits."
+  ],
+  "examples": [
+   {
+    "problem": "The students left ___ bags in the classroom.",
+    "options": [
+     "there",
+     "their",
+     "they're",
+     "thier"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'there' means in that place.",
+     null,
+     "'they're' means 'they are'.",
+     "It is a misspelling."
+    ],
+    "steps": [
+     "The bags belong to the students.",
+     "their."
+    ],
+    "answer": "their is correct."
+   },
+   {
+    "problem": "In which sentence does 'bank' mean the side of a river?",
+    "options": [
+     "She deposited money in the bank.",
+     "The boat docked at the bank of the river.",
+     "The bank closes at five.",
+     "He works at a bank."
+    ],
+    "correct": 1,
+    "why_not": [
+     "Here 'bank' is a place for money.",
+     null,
+     "Here 'bank' is a place for money.",
+     "Here 'bank' is a place for money."
+    ],
+    "steps": [
+     "Look for river clues.",
+     "The boat docked at the bank of the river."
+    ],
+    "answer": "The boat docked at the bank of the river. is correct."
+   },
+   {
+    "problem": "Please ___ the answer on the board.",
+    "options": [
+     "right",
+     "write",
+     "rite",
+     "wright"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'right' means correct or a direction.",
+     null,
+     "'rite' is a ceremony.",
+     "'wright' is a maker, as in playwright."
+    ],
+    "steps": [
+     "The sentence needs a verb that means to put words on a surface.",
+     "write."
+    ],
+    "answer": "write is correct."
+   },
+   {
+    "problem": "Which pair are homophones?",
+    "options": [
+     "bat and ball",
+     "sea and see",
+     "run and ran",
+     "light and heavy"
+    ],
+    "correct": 1,
+    "why_not": [
+     "They sound different.",
+     null,
+     "They are two forms of one verb.",
+     "They are opposites."
+    ],
+    "steps": [
+     "Homophones sound the same but are spelled differently.",
+     "sea and see."
+    ],
+    "answer": "sea and see is correct."
+   }
+  ],
+  "alternatives": [
+   "Say the sentence aloud with each homophone replaced by its meaning: 'belonging to them' for their."
+  ],
+  "mistakes": [
+   "Mixing their, there and they're.",
+   "Choosing by sound only.",
+   "Using the wrong meaning of a homonym."
+  ],
+  "exercises": [
+   {
+    "problem": "It was ___ late to catch the bus.",
+    "options": [
+     "to",
+     "too",
+     "two",
+     "tu"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'to' is a preposition.",
+     null,
+     "'two' is the number 2.",
+     "It is a misspelling."
+    ],
+    "answer": "too is correct.",
+    "hint": "The word means 'very' or 'more than enough'."
+   },
+   {
+    "problem": "The wind ___ the trees.",
+    "options": [
+     "blue",
+     "blew",
+     "blow",
+     "blewed"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'blue' is a colour.",
+     null,
+     "'blow' is the present form; the sentence needs the past.",
+     "'blewed' is not a word."
+    ],
+    "answer": "blew is correct.",
+    "hint": "Past tense of blow."
+   },
+   {
+    "problem": "Which meaning of 'bark' fits: 'The dog began to bark loudly'?",
+    "options": [
+     "the outer covering of a tree",
+     "the sound a dog makes",
+     "a type of boat",
+     "to peel something"
+    ],
+    "correct": 1,
+    "why_not": [
+     "The sentence is about a dog.",
+     null,
+     "A boat is a different word, spelled barque.",
+     "Peeling is not the meaning here."
+    ],
+    "answer": "the sound a dog makes is correct.",
+    "hint": "Look at 'dog' and 'loudly'."
+   }
+  ]
+ },
+ {
+  "id": "a-context-clues",
+  "title": "Context clues: definition, synonym, antonym, example and inference",
+  "leaves": [
+   "A1/Context clues/Definition clues",
+   "A1/Context clues/Synonym clues",
+   "A1/Context clues/Antonym clues",
+   "A1/Context clues/Example clues",
+   "A1/Context clues/Inference clues"
+  ],
+  "aliases": [
+   "restatement clue",
+   "contrast clue",
+   "general clue",
+   "unknown word",
+   "find the meaning from the sentence"
+  ],
+  "keywords": [
+   "context clue",
+   "definition",
+   "restatement",
+   "synonym",
+   "antonym",
+   "contrast",
+   "example",
+   "inference",
+   "unknown word"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A6/Contextual vocabulary"
+  ],
+  "overview": "A context clue is a hint in the sentence that tells you what an unknown word means. There are five common kinds.",
+  "definition": "Definition clue: the meaning is given right after the word, often with commas, dashes, 'is', 'means' or 'that is'. Synonym clue: a similar word appears nearby. Antonym (contrast) clue: an opposite word with but, unlike, however or although. Example clue: examples follow, introduced by such as, like, including. Inference clue: no direct clue, so you combine the details and the situation.",
+  "when": "Use it to work out the meaning of a word that you do not know.",
+  "principles": [
+   "Definition: look for commas, dashes, 'is', 'means', 'that is', 'which is'.",
+   "Synonym: look for 'or', 'also called', 'in other words', 'similar'.",
+   "Antonym: look for 'but', 'however', 'unlike', 'although', 'on the other hand' and use the opposite meaning.",
+   "Example: look for 'such as', 'for example', 'including' and find what the examples have in common.",
+   "Inference: read the sentences before and after and ask what must be true.",
+   "Confirm by replacing the unknown word with your guess."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the unknown word.",
+   "Look for punctuation or signal words near it.",
+   "Decide the kind of clue.",
+   "Predict the meaning and test it."
+  ],
+  "examples": [
+   {
+    "problem": "A herbivore, an animal that eats only plants, was grazing. What kind of clue helps define 'herbivore'?",
+    "options": [
+     "definition",
+     "antonym",
+     "example",
+     "inference"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "No opposite word is given.",
+     "No list of examples is given.",
+     "The meaning is stated directly, so no guessing is needed."
+    ],
+    "steps": [
+     "The phrase after the comma explains the word.",
+     "Definition clue."
+    ],
+    "answer": "definition is correct."
+   },
+   {
+    "problem": "Unlike his frugal brother, Leo spends money freely. What does 'frugal' mean?",
+    "options": [
+     "careful with money",
+     "fond of travel",
+     "tall",
+     "angry"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Nothing in the sentence is about travel.",
+     "The sentence does not describe height.",
+     "The sentence does not describe anger."
+    ],
+    "steps": [
+     "'Unlike' signals an antonym clue: Leo spends freely.",
+     "Frugal is the opposite: careful with money."
+    ],
+    "answer": "careful with money is correct."
+   },
+   {
+    "problem": "She enjoys aquatic sports such as swimming, diving and water polo. What does 'aquatic' mean?",
+    "options": [
+     "related to water",
+     "related to air",
+     "related to ice",
+     "related to fire"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The examples are done in water, not air.",
+     "The examples are not about ice.",
+     "The examples are not about fire."
+    ],
+    "steps": [
+     "The examples are swimming, diving and water polo.",
+     "They all happen in water."
+    ],
+    "answer": "related to water is correct."
+   },
+   {
+    "problem": "The lecture was so tedious that half of the audience began to yawn and check their watches. What does 'tedious' mean?",
+    "options": [
+     "boring",
+     "exciting",
+     "short",
+     "funny"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Yawning does not suggest excitement.",
+     "The sentence does not say it was short.",
+     "Nothing suggests humour."
+    ],
+    "steps": [
+     "Yawning and checking watches are clues.",
+     "Boring."
+    ],
+    "answer": "boring is correct."
+   }
+  ],
+  "alternatives": [
+   "Replace the word with your guess; if the sentence still makes sense, the guess is probably right."
+  ],
+  "mistakes": [
+   "Ignoring a contrast word such as 'unlike'.",
+   "Choosing a meaning because it sounds like another word.",
+   "Using outside knowledge and ignoring the clue."
+  ],
+  "exercises": [
+   {
+    "problem": "The explorer was famished, that is, extremely hungry, after the long trek. 'Famished' means ___.",
+    "options": [
+     "extremely hungry",
+     "very tired",
+     "lost",
+     "cold"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The definition says hungry.",
+     "The sentence does not say lost.",
+     "The sentence does not say cold."
+    ],
+    "answer": "extremely hungry is correct.",
+    "hint": "Look after 'that is'."
+   },
+   {
+    "problem": "Though the manager was usually gregarious, today she was quiet and kept to herself. 'Gregarious' means ___.",
+    "options": [
+     "sociable",
+     "angry",
+     "tall",
+     "lazy"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The contrast is with quiet, not with anger.",
+     "The sentence is not about height.",
+     "The sentence is not about laziness."
+    ],
+    "answer": "sociable is correct.",
+    "hint": "Quiet is the opposite."
+   },
+   {
+    "problem": "The store sells perishable goods like milk, fish and fruit. 'Perishable' means ___.",
+    "options": [
+     "likely to spoil quickly",
+     "very expensive",
+     "imported",
+     "heavy"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Prices are not mentioned.",
+     "Where the goods come from is not mentioned.",
+     "Weight is not mentioned."
+    ],
+    "answer": "likely to spoil quickly is correct.",
+    "hint": "What do milk, fish and fruit have in common?"
+   }
+  ]
+ },
+ {
+  "id": "a-denotation-connotation",
+  "title": "Denotation and connotation",
+  "leaves": [
+   "A1/Word knowledge/Denotation and connotation"
+  ],
+  "aliases": [
+   "dictionary meaning",
+   "emotional meaning",
+   "positive or negative word",
+   "word choice"
+  ],
+  "keywords": [
+   "denotation",
+   "connotation",
+   "positive",
+   "negative",
+   "neutral",
+   "slim",
+   "skinny",
+   "connote"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A1/Synonyms"
+  ],
+  "overview": "Denotation is the literal, dictionary meaning of a word. Connotation is the feeling or idea that the word suggests beyond its literal meaning.",
+  "definition": "Words with the same denotation can carry different connotations. 'Slim' and 'skinny' both describe a thin person; 'slim' is positive and 'skinny' is negative or neutral. 'Thrifty' (positive) and 'stingy' (negative) both mean careful with money.",
+  "when": "Use it for items that ask which word has a positive, negative or neutral feeling, or which word best fits a tone.",
+  "principles": [
+   "Ask: what does the word literally mean? (denotation).",
+   "Ask: what feeling does it carry? (connotation).",
+   "Choose the word whose feeling matches the sentence's tone.",
+   "Positive, negative and neutral are the three common connotations.",
+   "Connotation can change with culture and context."
+  ],
+  "formulas": [],
+  "steps": [
+   "Identify the literal meaning.",
+   "Rate the feeling: positive, neutral or negative.",
+   "Compare it with the tone the sentence needs."
+  ],
+  "examples": [
+   {
+    "problem": "Which word has the most positive connotation?",
+    "options": [
+     "stubborn",
+     "determined",
+     "pushy",
+     "bossy"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It suggests an unwelcome insistence.",
+     null,
+     "It suggests an annoying insistence.",
+     "It suggests an annoying kind of control."
+    ],
+    "steps": [
+     "All four describe a firm person.",
+     "Determined is admiring."
+    ],
+    "answer": "determined is correct."
+   },
+   {
+    "problem": "Which word has a negative connotation for 'cheap'?",
+    "options": [
+     "affordable",
+     "inexpensive",
+     "economical",
+     "stingy"
+    ],
+    "correct": 3,
+    "why_not": [
+     "It is positive.",
+     "It is neutral or positive.",
+     "It is positive.",
+     null
+    ],
+    "steps": [
+     "Look for the word that criticizes.",
+     "Stingy."
+    ],
+    "answer": "stingy is correct."
+   },
+   {
+    "problem": "Which word best fits a polite request? 'Would you please ___ the door?'",
+    "options": [
+     "slam",
+     "close",
+     "bang",
+     "kick"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It suggests anger or force.",
+     null,
+     "It suggests noise and force.",
+     "It suggests violence."
+    ],
+    "steps": [
+     "The tone is polite.",
+     "close."
+    ],
+    "answer": "close is correct."
+   }
+  ],
+  "alternatives": [
+   "Ask 'would a person be pleased or upset to be described by this word?'"
+  ],
+  "mistakes": [
+   "Treating all synonyms as interchangeable.",
+   "Ignoring the tone of the sentence.",
+   "Confusing connotation with the dictionary meaning."
+  ],
+  "exercises": [
+   {
+    "problem": "Which word has the same denotation but a more positive connotation than 'nosy'?",
+    "options": [
+     "curious",
+     "meddling",
+     "prying",
+     "snooping"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is negative.",
+     "It is negative.",
+     "It is negative."
+    ],
+    "answer": "curious is correct.",
+    "hint": "Which one is not critical?"
+   },
+   {
+    "problem": "Which word is most neutral for 'house'?",
+    "options": [
+     "dwelling",
+     "palace",
+     "shack",
+     "mansion"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It suggests grandeur.",
+     "It suggests poverty.",
+     "It suggests great wealth."
+    ],
+    "answer": "dwelling is correct.",
+    "hint": "Pick the plain word."
+   },
+   {
+    "problem": "Which sentence has the most negative tone?",
+    "options": [
+     "The boy is thin.",
+     "The boy is slim.",
+     "The boy is scrawny.",
+     "The boy is lean."
+    ],
+    "correct": 2,
+    "why_not": [
+     "It is neutral.",
+     "It is positive.",
+     null,
+     "It is neutral or positive."
+    ],
+    "answer": "The boy is scrawny. is correct.",
+    "hint": "Which word is critical?"
+   }
+  ]
+ },
+ {
+  "id": "a-idioms-figurative",
+  "title": "Idiomatic expressions and figurative language",
+  "leaves": [
+   "A1/Word knowledge/Idiomatic expressions",
+   "A1/Word knowledge/Figurative language"
+  ],
+  "aliases": [
+   "simile",
+   "metaphor",
+   "personification",
+   "hyperbole",
+   "sayings",
+   "not literal"
+  ],
+  "keywords": [
+   "idiom",
+   "simile",
+   "metaphor",
+   "personification",
+   "hyperbole",
+   "irony",
+   "figurative",
+   "literal"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A1/Word knowledge/Denotation and connotation"
+  ],
+  "overview": "Figurative language says one thing to mean another. An idiom is a fixed expression whose meaning cannot be worked out from its separate words.",
+  "definition": "Simile: compares with like or as (as brave as a lion). Metaphor: says one thing is another (Time is money). Personification: gives human qualities to a non-human thing (the wind whispered). Hyperbole: strong exaggeration (I'm so hungry I could eat a horse). Irony: the opposite of what is meant. Idiom: 'break the ice' (start a friendly conversation), 'spill the beans' (reveal a secret), 'under the weather' (feeling ill), 'a piece of cake' (very easy), 'once in a blue moon' (very rarely), 'bite the bullet' (face something unpleasant), 'cost an arm and a leg' (be very expensive).",
+  "when": "Use it to give the meaning of an expression or to name the figure of speech.",
+  "principles": [
+   "Idioms must be learned as whole units; the words alone mislead.",
+   "Simile uses like or as; metaphor does not.",
+   "Personification gives a person's actions to a thing.",
+   "Hyperbole is deliberate exaggeration, not a lie.",
+   "Check the sentence to see whether the words make sense literally; if not, it is probably figurative."
+  ],
+  "formulas": [],
+  "steps": [
+   "Check if the words make literal sense.",
+   "If not, look for the figure of speech or the idiom's known meaning.",
+   "Choose the meaning that fits the sentence."
+  ],
+  "examples": [
+   {
+    "problem": "What does 'spill the beans' mean?",
+    "options": [
+     "to drop food",
+     "to reveal a secret",
+     "to cook dinner",
+     "to waste money"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is the literal meaning, not the idiom.",
+     null,
+     "It has nothing to do with cooking.",
+     "It has nothing to do with money."
+    ],
+    "steps": [
+     "It is an idiom.",
+     "To reveal a secret."
+    ],
+    "answer": "to reveal a secret is correct."
+   },
+   {
+    "problem": "'The classroom was a zoo.' is an example of ___.",
+    "options": [
+     "a simile",
+     "a metaphor",
+     "personification",
+     "an idiom"
+    ],
+    "correct": 1,
+    "why_not": [
+     "There is no 'like' or 'as'.",
+     null,
+     "The classroom is not given human qualities.",
+     "It is not a fixed expression with a hidden meaning."
+    ],
+    "steps": [
+     "It says one thing is another.",
+     "Metaphor."
+    ],
+    "answer": "a metaphor is correct."
+   },
+   {
+    "problem": "'The old door groaned as it opened.' is an example of ___.",
+    "options": [
+     "hyperbole",
+     "personification",
+     "simile",
+     "irony"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is not an exaggeration.",
+     null,
+     "It has no 'like' or 'as'.",
+     "It does not say the opposite of what is meant."
+    ],
+    "steps": [
+     "Doors cannot groan.",
+     "Personification."
+    ],
+    "answer": "personification is correct."
+   },
+   {
+    "problem": "What does 'under the weather' mean?",
+    "options": [
+     "standing in the rain",
+     "feeling ill",
+     "travelling",
+     "being hungry"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is the literal meaning.",
+     null,
+     "It has nothing to do with travel.",
+     "It has nothing to do with hunger."
+    ],
+    "steps": [
+     "It is an idiom.",
+     "Feeling ill."
+    ],
+    "answer": "feeling ill is correct."
+   }
+  ],
+  "alternatives": [
+   "Replace the expression with its literal meaning; if the sentence then makes sense, you have found the meaning."
+  ],
+  "mistakes": [
+   "Taking an idiom literally.",
+   "Confusing simile and metaphor.",
+   "Calling every strong statement hyperbole."
+  ],
+  "exercises": [
+   {
+    "problem": "'She is as busy as a bee.' is ___.",
+    "options": [
+     "a metaphor",
+     "a simile",
+     "personification",
+     "an idiom"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It uses 'as', so it is a comparison with as.",
+     null,
+     "A bee is not given human qualities.",
+     "The phrase is a simile, not a fixed idiom."
+    ],
+    "answer": "a simile is correct.",
+    "hint": "Look for 'as'."
+   },
+   {
+    "problem": "What does 'a piece of cake' mean?",
+    "options": [
+     "very easy",
+     "a sweet food",
+     "dangerous",
+     "expensive"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is the literal meaning.",
+     "It has nothing to do with danger.",
+     "It has nothing to do with price."
+    ],
+    "answer": "very easy is correct.",
+    "hint": "It is an idiom."
+   },
+   {
+    "problem": "'I have told you a million times!' is ___.",
+    "options": [
+     "hyperbole",
+     "simile",
+     "personification",
+     "a metaphor"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It has no comparison.",
+     "Nothing is given human qualities.",
+     "It does not say that one thing is another."
+    ],
+    "answer": "hyperbole is correct.",
+    "hint": "It is an exaggeration."
+   }
+  ]
+ },
+ {
+  "id": "a-confused-words",
+  "title": "Commonly confused words",
+  "leaves": [
+   "A1/Word knowledge/Commonly confused words"
+  ],
+  "aliases": [
+   "affect effect",
+   "accept except",
+   "advice advise",
+   "principal principle",
+   "than then",
+   "lose loose"
+  ],
+  "keywords": [
+   "confused",
+   "affect",
+   "effect",
+   "accept",
+   "except",
+   "advice",
+   "advise",
+   "principal",
+   "principle",
+   "than",
+   "then"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A1/Homophones"
+  ],
+  "overview": "Some pairs of words look or sound alike but have different meanings. Choosing the wrong one changes the sentence.",
+  "definition": "affect (verb: to influence) / effect (noun: a result); accept (receive) / except (apart from); advice (noun) / advise (verb); principal (head of a school; main) / principle (a rule or belief); then (time) / than (comparison); lose (fail to keep) / loose (not tight); complement (completes) / compliment (praise); stationary (not moving) / stationery (writing paper); farther (distance) / further (more); council (a group) / counsel (advice); breath (noun) / breathe (verb).",
+  "when": "Use it to pick the correct word in a sentence.",
+  "principles": [
+   "Decide the part of speech needed.",
+   "Learn the pair by a memory hook (a in advice is a noun like 'ice').",
+   "'Then' is about time; 'than' compares.",
+   "'Affect' is usually a verb and 'effect' usually a noun.",
+   "Read the sentence with your choice to check that it fits."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the blank's part of speech.",
+   "Recall the meanings of the pair.",
+   "Choose and reread."
+  ],
+  "examples": [
+   {
+    "problem": "The new law will ___ many workers.",
+    "options": [
+     "affect",
+     "effect",
+     "effects",
+     "effected"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'effect' is usually a noun, but a verb is needed.",
+     "'effects' is a noun.",
+     "'effected' means brought about, not influenced."
+    ],
+    "steps": [
+     "The sentence needs a verb meaning to influence.",
+     "affect."
+    ],
+    "answer": "affect is correct."
+   },
+   {
+    "problem": "Everyone ___ Ben came to the party.",
+    "options": [
+     "accept",
+     "except",
+     "expect",
+     "excerpt"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'accept' means to receive.",
+     null,
+     "'expect' means to look forward to.",
+     "'excerpt' means a passage."
+    ],
+    "steps": [
+     "The sentence means 'apart from Ben'.",
+     "except."
+    ],
+    "answer": "except is correct."
+   },
+   {
+    "problem": "She is taller ___ her brother.",
+    "options": [
+     "then",
+     "than",
+     "that",
+     "them"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'then' refers to time.",
+     null,
+     "'that' does not make a comparison.",
+     "'them' is a pronoun."
+    ],
+    "steps": [
+     "The sentence compares two people.",
+     "than."
+    ],
+    "answer": "than is correct."
+   },
+   {
+    "problem": "The school ___ announced the new schedule.",
+    "options": [
+     "principle",
+     "principal",
+     "principel",
+     "principals"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'principle' means a rule.",
+     null,
+     "It is a misspelling.",
+     "The plural does not match 'announced' for one head."
+    ],
+    "steps": [
+     "The head of a school is the principal.",
+     "principal."
+    ],
+    "answer": "principal is correct."
+   }
+  ],
+  "alternatives": [
+   "Memory hooks: the principal is your pal; a complement completes; stationery is paper (e as in envelope)."
+  ],
+  "mistakes": [
+   "Using 'then' for comparison.",
+   "Using 'effect' as a verb for 'influence'.",
+   "Mixing up advice (noun) and advise (verb)."
+  ],
+  "exercises": [
+   {
+    "problem": "I need your ___ before I decide.",
+    "options": [
+     "advise",
+     "advice",
+     "advices",
+     "adviced"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'advise' is a verb.",
+     null,
+     "'advice' is uncountable and has no plural.",
+     "It is a misspelling."
+    ],
+    "answer": "advice is correct.",
+    "hint": "A noun is needed."
+   },
+   {
+    "problem": "Take care not to ___ your keys.",
+    "options": [
+     "loose",
+     "lose",
+     "loss",
+     "lost"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'loose' means not tight.",
+     null,
+     "'loss' is a noun.",
+     "'lost' is the past form."
+    ],
+    "answer": "lose is correct.",
+    "hint": "A verb meaning to fail to keep."
+   },
+   {
+    "problem": "The teacher gave her a warm ___ on her speech.",
+    "options": [
+     "complement",
+     "compliment",
+     "complemant",
+     "complimant"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'complement' means something that completes.",
+     null,
+     "It is a misspelling.",
+     "It is a misspelling."
+    ],
+    "answer": "compliment is correct.",
+    "hint": "Praise."
+   }
+  ]
+ },
+ {
+  "id": "a-prefixes-suffixes-roots",
+  "title": "Prefixes, suffixes and root words",
+  "leaves": [
+   "A1/Word knowledge/Prefixes and suffixes",
+   "A1/Word knowledge/Root words"
+  ],
+  "aliases": [
+   "word parts",
+   "affix",
+   "meaning of root",
+   "un re dis",
+   "-able -ful -less"
+  ],
+  "keywords": [
+   "prefix",
+   "suffix",
+   "root",
+   "affix",
+   "base word",
+   "meaning",
+   "un",
+   "re",
+   "pre",
+   "dis",
+   "port",
+   "dict",
+   "spect"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A3/Incorrect word forms"
+  ],
+  "overview": "Many English words are built from word parts: a root or base carries the core meaning, a prefix before it and a suffix after it change the meaning or the part of speech. Knowing common parts lets you work out unfamiliar words.",
+  "definition": "Common prefixes: un-, in-, im-, il-, ir-, non-, dis- (not or opposite); re- (again); pre- (before); post- (after); mis- (wrongly); sub- (under); inter- (between); anti- (against); co- (with); trans- (across); over- (too much). Common suffixes: -able, -ible (can be); -ful (full of); -less (without); -ness (state of); -tion, -ment (act or result); -er, -or (one who); -ly (in a way). Common roots: port (carry), dict (say), spect (look), scrib or script (write), aud (hear), vis or vid (see), mit or miss (send), struct (build), rupt (break), ject (throw), tract (pull), cred (believe), bio (life), geo (earth), graph (write), tele (far), phon (sound).",
+  "when": "Use it for items that ask the meaning of a word or word part, or ask you to build a word.",
+  "principles": [
+   "Split the word: prefix + root + suffix.",
+   "Use the meaning of each part to build the meaning of the whole.",
+   "A prefix changes meaning; a suffix often changes the part of speech.",
+   "Check with context: some words do not follow the pattern.",
+   "Spelling may change when parts join (happy → happiness)."
+  ],
+  "formulas": [],
+  "steps": [
+   "Cut off the prefix and the suffix.",
+   "Find the meaning of the root.",
+   "Combine the parts.",
+   "Check against the sentence."
+  ],
+  "examples": [
+   {
+    "problem": "What does the prefix in 'misunderstand' mean?",
+    "options": [
+     "again",
+     "wrongly",
+     "before",
+     "under"
+    ],
+    "correct": 1,
+    "why_not": [
+     "That is the meaning of re-.",
+     null,
+     "That is the meaning of pre-.",
+     "That is the meaning of sub-."
+    ],
+    "steps": [
+     "The prefix is mis-.",
+     "Wrongly."
+    ],
+    "answer": "wrongly is correct."
+   },
+   {
+    "problem": "What does the suffix in 'careless' mean?",
+    "options": [
+     "full of",
+     "without",
+     "more",
+     "one who"
+    ],
+    "correct": 1,
+    "why_not": [
+     "That is the meaning of -ful.",
+     null,
+     "That is the meaning of -er in a comparison.",
+     "That is the meaning of -er or -or as a person."
+    ],
+    "steps": [
+     "The suffix is -less.",
+     "Without."
+    ],
+    "answer": "without is correct."
+   },
+   {
+    "problem": "The root 'spect' means 'look'. What does 'spectator' most likely mean?",
+    "options": [
+     "one who looks on",
+     "one who writes",
+     "one who hears",
+     "one who builds"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'writes' is the meaning of scrib or graph.",
+     "'hears' is the meaning of aud.",
+     "'builds' is the meaning of struct."
+    ],
+    "steps": [
+     "Spect = look, -or = one who.",
+     "One who looks on."
+    ],
+    "answer": "one who looks on is correct."
+   },
+   {
+    "problem": "The root 'port' means 'carry'. What does 'transport' most likely mean?",
+    "options": [
+     "carry across",
+     "carry again",
+     "write across",
+     "look across"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'again' is the meaning of re-.",
+     "'write' is not part of this word.",
+     "'look' is not part of this word."
+    ],
+    "steps": [
+     "Trans- means across, port means carry.",
+     "Carry across."
+    ],
+    "answer": "carry across is correct."
+   }
+  ],
+  "alternatives": [
+   "Make a small table: prefix | root | suffix, and give each a meaning before combining them."
+  ],
+  "mistakes": [
+   "Assuming every in- means 'not' (invaluable means very valuable).",
+   "Ignoring the root's meaning.",
+   "Forgetting that spelling can change when parts are joined."
+  ],
+  "exercises": [
+   {
+    "problem": "Which word means 'to do again'?",
+    "options": [
+     "undo",
+     "redo",
+     "predo",
+     "misdo"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'un-' reverses an action.",
+     null,
+     "It is not a word.",
+     "It is not a standard word."
+    ],
+    "answer": "redo is correct.",
+    "hint": "Which prefix means again?"
+   },
+   {
+    "problem": "What does 'unbelievable' mean?",
+    "options": [
+     "not able to be believed",
+     "able to believe",
+     "believe again",
+     "before believing"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The prefix un- makes it negative.",
+     "The prefix is un-, not re-.",
+     "The prefix is un-, not pre-."
+    ],
+    "answer": "not able to be believed is correct.",
+    "hint": "un- + believe + -able."
+   },
+   {
+    "problem": "The root 'dict' means 'say'. What does 'predict' most likely mean?",
+    "options": [
+     "say beforehand",
+     "say again",
+     "say against",
+     "say under"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'again' is the meaning of re-.",
+     "'against' is the meaning of anti-.",
+     "'under' is the meaning of sub-."
+    ],
+    "answer": "say beforehand is correct.",
+    "hint": "pre- + dict."
+   }
+  ]
+ },
+ {
+  "id": "a-filipino-vocabulary",
+  "title": "Filipino vocabulary and word meanings",
+  "leaves": [
+   "A1/Word knowledge/Filipino vocabulary and word meanings"
+  ],
+  "aliases": [
+   "kasingkahulugan",
+   "kasalungat",
+   "salawikain",
+   "idyoma",
+   "kahulugan ng salita",
+   "salitang magkatulad"
+  ],
+  "keywords": [
+   "kahulugan",
+   "kasingkahulugan",
+   "kasalungat",
+   "idyoma",
+   "salita",
+   "Filipino",
+   "bukas-palad",
+   "balat-sibuyas"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A1/Synonyms"
+  ],
+  "overview": "Filipino vocabulary items ask for the meaning of a word, a synonym (kasingkahulugan), an antonym (kasalungat) or the meaning of an idiom (idyoma).",
+  "definition": "Common pairs: maganda – marikit (beautiful), masaya – masigla or magalak (happy), malungkot – nalulumbay (sad); antonyms: malinis – marumi, mataas – mababa, matapang – duwag, masipag – tamad. Common idioms: balat-sibuyas (easily hurt), bukas-palad (generous), kapit-tuko (holding on very tightly), matigas ang ulo (stubborn), butas ang bulsa (without money), makapal ang mukha (shameless), ilaw ng tahanan (mother), haligi ng tahanan (father), nagbibilang ng poste (unemployed), anak-pawis (a poor, hard-working person).",
+  "when": "Use it for Filipino vocabulary items.",
+  "principles": [
+   "Read the whole Filipino sentence to understand the context.",
+   "For synonyms and antonyms, think of the meaning first, then match.",
+   "Idioms (idyoma) are not literal: balat-sibuyas does not mean 'onion skin'.",
+   "Look at affixes (mag-, -um-, -in-, -an) which change the use of the root word.",
+   "Compare each choice with the sentence."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the key word.",
+   "Decide whether it asks for a synonym, an antonym or an idiom's meaning.",
+   "Choose the best answer from the context."
+  ],
+  "examples": [
+   {
+    "problem": "Ano ang kahulugan ng 'bukas-palad'?",
+    "options": [
+     "mapagbigay",
+     "madamot",
+     "galit",
+     "mahiyain"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Ito ang kabaligtaran ng bukas-palad.",
+     "Hindi ito tungkol sa galit.",
+     "Hindi ito tungkol sa pagkamahiyain."
+    ],
+    "steps": [
+     "Ang bukas-palad ay laging handang magbigay.",
+     "Mapagbigay."
+    ],
+    "answer": "mapagbigay is correct."
+   },
+   {
+    "problem": "Ano ang kasingkahulugan ng 'maganda'?",
+    "options": [
+     "pangit",
+     "marikit",
+     "mabaho",
+     "maliit"
+    ],
+    "correct": 1,
+    "why_not": [
+     "Ito ang kasalungat ng maganda.",
+     null,
+     "Hindi ito kahawig ng ibig sabihin ng maganda.",
+     "Hindi ito kahawig ng ibig sabihin ng maganda."
+    ],
+    "steps": [
+     "Hanapin ang salitang magkapareho ang kahulugan.",
+     "Marikit."
+    ],
+    "answer": "marikit is correct."
+   },
+   {
+    "problem": "Ano ang kasalungat ng 'masipag'?",
+    "options": [
+     "tamad",
+     "matalino",
+     "mabait",
+     "malakas"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Hindi ito kabaligtaran ng masipag.",
+     "Hindi ito kabaligtaran ng masipag.",
+     "Hindi ito kabaligtaran ng masipag."
+    ],
+    "steps": [
+     "Ang masipag ay masigasig sa trabaho.",
+     "Tamad."
+    ],
+    "answer": "tamad is correct."
+   },
+   {
+    "problem": "Ano ang kahulugan ng 'balat-sibuyas'?",
+    "options": [
+     "madaling mapikon",
+     "mahilig magluto",
+     "matibay",
+     "malinis"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Hindi ito ang kahulugan ng idyoma.",
+     "Hindi ito ang kahulugan ng idyoma.",
+     "Hindi ito ang kahulugan ng idyoma."
+    ],
+    "steps": [
+     "Ang idyoma ay hindi literal.",
+     "Madaling mapikon."
+    ],
+    "answer": "madaling mapikon is correct."
+   }
+  ],
+  "alternatives": [
+   "Isipin muna ang kahulugan ng buong pangungusap bago pumili ng sagot."
+  ],
+  "mistakes": [
+   "Pagpili ng literal na kahulugan ng idyoma.",
+   "Paghahalo ng kasingkahulugan at kasalungat.",
+   "Hindi pagbasa sa buong pangungusap."
+  ],
+  "exercises": [
+   {
+    "problem": "Ano ang kahulugan ng 'butas ang bulsa'?",
+    "options": [
+     "walang pera",
+     "maraming pera",
+     "may sira ang damit",
+     "mahilig mamili"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Ito ang kabaligtaran ng kahulugan.",
+     "Hindi ito literal na tungkol sa sira ng damit.",
+     "Hindi ito ang kahulugan ng idyoma."
+    ],
+    "answer": "walang pera is correct.",
+    "hint": "Idyoma ito."
+   },
+   {
+    "problem": "Ano ang kasalungat ng 'malinis'?",
+    "options": [
+     "marumi",
+     "mabango",
+     "malaki",
+     "maliwanag"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Hindi ito kasalungat ng malinis.",
+     "Hindi ito kasalungat ng malinis.",
+     "Hindi ito kasalungat ng malinis."
+    ],
+    "answer": "marumi is correct.",
+    "hint": "Kabaligtaran ng malinis."
+   },
+   {
+    "problem": "Ano ang kahulugan ng 'ilaw ng tahanan'?",
+    "options": [
+     "ina",
+     "lampara",
+     "ama",
+     "kapitbahay"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Hindi ito literal na lampara.",
+     "Ang ama ay tinatawag na haligi ng tahanan.",
+     "Hindi ito ang kahulugan ng idyoma."
+    ],
+    "answer": "ina is correct.",
+    "hint": "Idyoma ito para sa isang magulang."
+   }
+  ]
+ }
+]

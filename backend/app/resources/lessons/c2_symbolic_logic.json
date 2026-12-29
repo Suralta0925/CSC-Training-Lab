@@ -1,0 +1,1689 @@
+[
+ {
+  "id": "c2-propositions",
+  "title": "Propositions: statements, truth values, simple and compound",
+  "leaves": [
+   "C2/Propositions/Statements and non-statements",
+   "C2/Propositions/True and false propositions",
+   "C2/Propositions/Simple propositions",
+   "C2/Propositions/Compound propositions"
+  ],
+  "aliases": [
+   "what is a statement",
+   "true or false sentence",
+   "atomic statement",
+   "compound statement"
+  ],
+  "keywords": [
+   "proposition",
+   "statement",
+   "true",
+   "false",
+   "simple",
+   "compound",
+   "sentence",
+   "command",
+   "question"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [],
+  "overview": "In logic, a proposition (statement) is a sentence that is either true or false, but not both. Questions, commands and exclamations are not propositions.",
+  "definition": "A simple (atomic) proposition makes one claim (Manila is a city). A compound proposition joins simple propositions with connectives such as and, or, not, if-then and if and only if. The truth value of a compound proposition depends on the truth values of its parts.",
+  "when": "Use it to decide whether a sentence is a proposition, whether it is true, and whether it is simple or compound.",
+  "principles": [
+   "A proposition can be judged true or false: 'Manila is in Luzon' (true), 'Cebu is in Luzon' (false).",
+   "Commands ('Close the door'), questions ('Is it raining?') and exclamations ('What a day!') are not propositions.",
+   "A sentence with an unknown that is not fixed ('x + 2 = 5') is not a proposition until the unknown is given a value.",
+   "A simple proposition cannot be split into smaller propositions.",
+   "A compound proposition contains connectives: and, or, not, if-then, if and only if.",
+   "The word 'not' or 'it is not the case that' makes a compound proposition of a simple one."
+  ],
+  "formulas": [],
+  "steps": [
+   "Ask: can this be called true or false?",
+   "If yes, look for connectives.",
+   "None: simple. One or more: compound."
+  ],
+  "examples": [
+   {
+    "problem": "Which of the following is a proposition?",
+    "options": [
+     "Close the door.",
+     "Is it raining?",
+     "Manila is the capital of the Philippines.",
+     "What a lovely day!"
+    ],
+    "correct": 2,
+    "why_not": [
+     "It is a command, so it is neither true nor false.",
+     "It is a question, so it is neither true nor false.",
+     null,
+     "It is an exclamation, so it is neither true nor false."
+    ],
+    "steps": [
+     "A proposition must be true or false.",
+     "Manila is the capital: a true statement."
+    ],
+    "answer": "Manila is the capital of the Philippines. is correct."
+   },
+   {
+    "problem": "Which statement is a false proposition?",
+    "options": [
+     "The Philippines has more than 7,000 islands.",
+     "A triangle has three sides.",
+     "Water boils at 50 °C at sea level.",
+     "Seven is a prime number."
+    ],
+    "correct": 2,
+    "why_not": [
+     "The claim is true, so it is not the false proposition.",
+     "The claim is true, so it is not the false proposition.",
+     null,
+     "The claim is true, so it is not the false proposition."
+    ],
+    "steps": [
+     "Check each claim.",
+     "Water boils at 100 °C at sea level, not 50 °C."
+    ],
+    "answer": "Water boils at 50 °C at sea level. is correct."
+   },
+   {
+    "problem": "Which sentence is a compound proposition?",
+    "options": [
+     "Ana is a teacher.",
+     "Ana is a teacher and Ben is a nurse.",
+     "The sky is blue.",
+     "Seven is odd."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It makes only one claim.",
+     null,
+     "It makes only one claim.",
+     "It makes only one claim."
+    ],
+    "steps": [
+     "Look for a connective.",
+     "'and' joins two claims."
+    ],
+    "answer": "Ana is a teacher and Ben is a nurse. is correct."
+   },
+   {
+    "problem": "Let p be 'Five is greater than three' (true) and q be 'Four is odd' (false). What is the truth value of 'p or q'?",
+    "options": [
+     "True",
+     "False",
+     "Cannot be determined",
+     "Both true and false"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'q' is false, but 'or' needs only one true part.",
+     "It is determined by the truth values of p and q.",
+     "A statement cannot be both true and false."
+    ],
+    "steps": [
+     "An 'or' statement is true when at least one part is true.",
+     "p is true, so 'p or q' is true."
+    ],
+    "answer": "True is correct.",
+    "logic": {
+     "kind": "eval",
+     "expr": "p or q",
+     "env": {
+      "p": true,
+      "q": false
+     }
+    }
+   }
+  ],
+  "alternatives": [
+   "Add 'It is true that' in front: if the sentence still makes sense as a claim, it is a proposition."
+  ],
+  "mistakes": [
+   "Treating a question or command as a proposition.",
+   "Calling a false statement a non-statement (it is a false proposition).",
+   "Calling a sentence with 'because' simple even though it joins two claims."
+  ],
+  "exercises": [
+   {
+    "problem": "Which is NOT a proposition?",
+    "options": [
+     "Seven is an even number.",
+     "Cebu is in Luzon.",
+     "Please sit down.",
+     "Two plus three equals five."
+    ],
+    "correct": 2,
+    "why_not": [
+     "It is a false proposition, but still a proposition.",
+     "It is a false proposition, but still a proposition.",
+     null,
+     "It is a true proposition."
+    ],
+    "answer": "Please sit down. is correct.",
+    "hint": "Commands are neither true nor false."
+   },
+   {
+    "problem": "Which is a simple proposition?",
+    "options": [
+     "Ana sings and Ben dances.",
+     "It is not raining and it is cold.",
+     "The river is wide.",
+     "If it rains, we stay home."
+    ],
+    "correct": 2,
+    "why_not": [
+     "It joins two claims with 'and'.",
+     "It joins claims with 'not' and 'and'.",
+     null,
+     "It joins two claims with 'if-then'."
+    ],
+    "answer": "The river is wide. is correct.",
+    "hint": "One claim, no connective."
+   },
+   {
+    "problem": "p is true and q is true. What is the truth value of 'p and q'?",
+    "options": [
+     "True",
+     "False",
+     "Cannot be determined",
+     "Both true and false"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Both parts are true, so the result is determined.",
+     "The result is determined by the truth table.",
+     "A statement cannot be both true and false."
+    ],
+    "answer": "True is correct.",
+    "logic": {
+     "kind": "eval",
+     "expr": "p and q",
+     "env": {
+      "p": true,
+      "q": true
+     }
+    },
+    "hint": "'And' needs both parts true."
+   }
+  ]
+ },
+ {
+  "id": "c2-connectives",
+  "title": "Logical connectives: and, or, not, if-then, if and only if",
+  "leaves": [
+   "C2/Logical connectives/AND (conjunction)",
+   "C2/Logical connectives/OR (disjunction)",
+   "C2/Logical connectives/NOT (negation)",
+   "C2/Logical connectives/IF-THEN (conditional)",
+   "C2/Logical connectives/IF AND ONLY IF (biconditional)"
+  ],
+  "aliases": [
+   "conjunction",
+   "disjunction",
+   "negation",
+   "conditional",
+   "biconditional",
+   "p only if q",
+   "neither nor"
+  ],
+  "keywords": [
+   "and",
+   "or",
+   "not",
+   "if then",
+   "only if",
+   "if and only if",
+   "connective",
+   "implication",
+   "symbol"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C2/Propositions/Compound propositions"
+  ],
+  "overview": "Connectives build compound propositions. Each has a symbol and a precise meaning, which can differ from everyday English.",
+  "definition": "Negation ¬p (not p). Conjunction p ∧ q (p and q). Disjunction p ∨ q (p or q, inclusive: at least one is true). Conditional p → q (if p then q; p is the antecedent, q the consequent). Biconditional p ↔ q (p if and only if q). 'p only if q' means p → q. 'Neither p nor q' means ¬p ∧ ¬q.",
+  "when": "Use it to translate sentences into symbols and to read symbolic statements.",
+  "principles": [
+   "'And', 'but', 'although' and 'while' all join claims as a conjunction.",
+   "'Or' in logic is inclusive unless 'exclusive or' is stated.",
+   "'If p then q', 'p implies q', 'q if p', 'p only if q' are all p → q.",
+   "'p if and only if q' means p → q and q → p together.",
+   "'Neither p nor q' = ¬p ∧ ¬q; 'not both p and q' = ¬(p ∧ q).",
+   "Precedence when brackets are missing: ¬, then ∧, then ∨, then →, then ↔."
+  ],
+  "formulas": [],
+  "steps": [
+   "Identify the simple statements and give each a letter.",
+   "Replace each connecting word with its symbol.",
+   "Use brackets to keep the meaning clear."
+  ],
+  "examples": [
+   {
+    "problem": "Let p: 'It rains' and q: 'The road is wet'. How is 'If it rains, then the road is wet' written?",
+    "options": [
+     "p → q",
+     "q → p",
+     "p ∧ q",
+     "p ∨ q"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It reverses the direction: it reads 'if the road is wet, then it rains'.",
+     "It says both are true, not that one leads to the other.",
+     "It says at least one is true, not that one leads to the other."
+    ],
+    "steps": [
+     "'If … then' is a conditional.",
+     "p → q."
+    ],
+    "answer": "p → q is correct."
+   },
+   {
+    "problem": "'The employee gets a bonus only if the target is met' is written (b: bonus, t: target met) as ___.",
+    "options": [
+     "b → t",
+     "t → b",
+     "b ↔ t",
+     "b ∧ t"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It reverses the direction: 'only if' puts the condition after the conclusion.",
+     "It is a biconditional, which says more than 'only if'.",
+     "It says both are true, not that one needs the other."
+    ],
+    "steps": [
+     "'p only if q' means p → q.",
+     "b → t."
+    ],
+    "answer": "b → t is correct."
+   },
+   {
+    "problem": "'Neither Ana nor Ben came' is written (p: Ana came, q: Ben came) as ___.",
+    "options": [
+     "¬p ∧ ¬q",
+     "¬(p ∧ q)",
+     "¬p ∨ ¬q",
+     "p ∨ q"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It says only that they did not both come.",
+     "It says at least one of them did not come.",
+     "It says at least one of them came."
+    ],
+    "steps": [
+     "'Neither … nor' means both did not come.",
+     "¬p ∧ ¬q."
+    ],
+    "answer": "¬p ∧ ¬q is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "not p and not q",
+     "option_exprs": [
+      "not p and not q",
+      "not (p and q)",
+      "not p or not q",
+      "p or q"
+     ]
+    }
+   },
+   {
+    "problem": "'It is not the case that both p and q are true' is written as ___.",
+    "options": [
+     "¬p ∧ ¬q",
+     "¬(p ∧ q)",
+     "p ∧ q",
+     "¬p → q"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It says that both are false.",
+     null,
+     "It says that both are true.",
+     "It is a conditional, not a negation of a conjunction."
+    ],
+    "steps": [
+     "'Not both' negates the whole conjunction.",
+     "¬(p ∧ q)."
+    ],
+    "answer": "¬(p ∧ q) is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "not (p and q)",
+     "option_exprs": [
+      "not p and not q",
+      "not (p and q)",
+      "p and q",
+      "not p -> q"
+     ]
+    }
+   }
+  ],
+  "alternatives": [
+   "Read the symbolic form back in words and compare with the original sentence."
+  ],
+  "mistakes": [
+   "Reversing 'only if'.",
+   "Writing 'neither … nor' as ¬(p ∧ q).",
+   "Treating 'or' as exclusive."
+  ],
+  "exercises": [
+   {
+    "problem": "'p if and only if q' is written as ___.",
+    "options": [
+     "p → q",
+     "q → p",
+     "p ↔ q",
+     "p ∧ q"
+    ],
+    "correct": 2,
+    "why_not": [
+     "It says only that p leads to q.",
+     "It says only that q leads to p.",
+     null,
+     "It says both are true, not that they depend on each other."
+    ],
+    "answer": "p ↔ q is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "p <-> q",
+     "option_exprs": [
+      "p -> q",
+      "q -> p",
+      "p <-> q",
+      "p and q"
+     ]
+    },
+    "hint": "Both directions."
+   },
+   {
+    "problem": "'Ana will pass if she studies' (s: studies, a: passes) is written as ___.",
+    "options": [
+     "a → s",
+     "s → a",
+     "s ∧ a",
+     "s ∨ a"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It reverses the direction.",
+     null,
+     "It says both are true.",
+     "It says at least one is true."
+    ],
+    "answer": "s → a is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "s -> a",
+     "option_exprs": [
+      "a -> s",
+      "s -> a",
+      "s and a",
+      "s or a"
+     ]
+    },
+    "hint": "The 'if' clause is the antecedent."
+   },
+   {
+    "problem": "'Not p or q' with p: it is hot and q: we swim, 'It is not hot, or we swim' is written as ___.",
+    "options": [
+     "¬(p ∨ q)",
+     "¬p ∨ q",
+     "¬p ∧ q",
+     "p → ¬q"
+    ],
+    "correct": 1,
+    "why_not": [
+     "The negation covers both parts.",
+     null,
+     "It uses 'and' instead of 'or'.",
+     "It means something else: if hot, we do not swim."
+    ],
+    "answer": "¬p ∨ q is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "not p or q",
+     "option_exprs": [
+      "not (p or q)",
+      "not p or q",
+      "not p and q",
+      "p -> not q"
+     ]
+    },
+    "hint": "Only p is negated."
+   }
+  ]
+ },
+ {
+  "id": "c2-truth-tables",
+  "title": "Truth tables for not, and, or, if-then and if and only if",
+  "leaves": [
+   "C2/Truth tables/Negation",
+   "C2/Truth tables/Conjunction",
+   "C2/Truth tables/Disjunction",
+   "C2/Truth tables/Conditional statements",
+   "C2/Truth tables/Biconditional statements"
+  ],
+  "aliases": [
+   "truth value of compound statement",
+   "T and F table",
+   "vacuous truth",
+   "when is a conditional false"
+  ],
+  "keywords": [
+   "truth table",
+   "true",
+   "false",
+   "negation",
+   "conjunction",
+   "disjunction",
+   "conditional",
+   "biconditional"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C2/Logical connectives/NOT (negation)"
+  ],
+  "overview": "A truth table lists every combination of truth values of the simple statements and gives the truth value of the compound statement for each combination.",
+  "definition": "¬p is true when p is false. p ∧ q is true only when both are true. p ∨ q is false only when both are false. p → q is false only when p is true and q is false. p ↔ q is true when p and q have the same truth value.",
+  "when": "Use it to find the truth value of a compound statement for given values, or to count the true rows.",
+  "principles": [
+   "With n simple statements there are 2ⁿ rows.",
+   "Conjunction: one false part makes it false.",
+   "Disjunction: one true part makes it true.",
+   "A conditional with a false antecedent is true (it is 'vacuously true').",
+   "Biconditional: both parts the same → true; different → false.",
+   "Work from the inside brackets outwards."
+  ],
+  "formulas": [],
+  "steps": [
+   "List the truth values of the simple statements.",
+   "Evaluate inner parts first.",
+   "Apply the connective's rule."
+  ],
+  "examples": [
+   {
+    "problem": "p is true and q is false. What is the truth value of p ∧ q?",
+    "options": [
+     "True",
+     "False",
+     "Cannot be determined",
+     "Both true and false"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'And' needs both parts true, and q is false.",
+     null,
+     "The values of p and q are given.",
+     "A statement cannot be both true and false."
+    ],
+    "steps": [
+     "'And' needs both parts true.",
+     "q is false, so the conjunction is false."
+    ],
+    "answer": "False is correct.",
+    "logic": {
+     "kind": "eval",
+     "expr": "p and q",
+     "env": {
+      "p": true,
+      "q": false
+     }
+    }
+   },
+   {
+    "problem": "p is true and q is false. What is the truth value of p → q?",
+    "options": [
+     "True",
+     "False",
+     "Cannot be determined",
+     "Both true and false"
+    ],
+    "correct": 1,
+    "why_not": [
+     "The conditional is false when p is true and q is false.",
+     null,
+     "The values are given.",
+     "A statement cannot be both true and false."
+    ],
+    "steps": [
+     "A conditional is false only when the antecedent is true and the consequent is false.",
+     "That is exactly this case."
+    ],
+    "answer": "False is correct.",
+    "logic": {
+     "kind": "eval",
+     "expr": "p -> q",
+     "env": {
+      "p": true,
+      "q": false
+     }
+    }
+   },
+   {
+    "problem": "p is false and q is true. What is the truth value of p → q?",
+    "options": [
+     "True",
+     "False",
+     "Cannot be determined",
+     "Both true and false"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "A false antecedent makes the conditional true.",
+     "The values are given.",
+     "A statement cannot be both true and false."
+    ],
+    "steps": [
+     "A conditional with a false antecedent is true.",
+     "p is false, so the conditional is true."
+    ],
+    "answer": "True is correct.",
+    "logic": {
+     "kind": "eval",
+     "expr": "p -> q",
+     "env": {
+      "p": false,
+      "q": true
+     }
+    }
+   },
+   {
+    "problem": "In the truth table of p ↔ q, how many rows are true?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "correct": 1,
+    "why_not": [
+     "There are two matching rows, not one.",
+     null,
+     "There are two matching rows, not three.",
+     "There are two matching rows, not four."
+    ],
+    "steps": [
+     "There are 4 rows.",
+     "p ↔ q is true when p and q match: both true, or both false, so 2 rows."
+    ],
+    "answer": "2 is correct.",
+    "logic": {
+     "kind": "count",
+     "expr": "p <-> q"
+    }
+   }
+  ],
+  "alternatives": [
+   "A conditional is a promise: it is broken (false) only when the 'if' part happens and the 'then' part does not."
+  ],
+  "mistakes": [
+   "Saying a conditional with a false antecedent is false.",
+   "Treating 'or' as exclusive.",
+   "Forgetting the 2ⁿ rows."
+  ],
+  "exercises": [
+   {
+    "problem": "p is false and q is false. What is the truth value of p ∨ q?",
+    "options": [
+     "True",
+     "False",
+     "Cannot be determined",
+     "Both true and false"
+    ],
+    "correct": 1,
+    "why_not": [
+     "Both parts are false, so the result is determined.",
+     null,
+     "The values are given.",
+     "A statement cannot be both true and false."
+    ],
+    "answer": "False is correct.",
+    "logic": {
+     "kind": "eval",
+     "expr": "p or q",
+     "env": {
+      "p": false,
+      "q": false
+     }
+    },
+    "hint": "'Or' is false only when both parts are false."
+   },
+   {
+    "problem": "p is false and q is false. What is the truth value of p ↔ q?",
+    "options": [
+     "True",
+     "False",
+     "Cannot be determined",
+     "Both true and false"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The values are the same, so the result is determined.",
+     "The values are given.",
+     "A statement cannot be both true and false."
+    ],
+    "answer": "True is correct.",
+    "logic": {
+     "kind": "eval",
+     "expr": "p <-> q",
+     "env": {
+      "p": false,
+      "q": false
+     }
+    },
+    "hint": "Same values give true."
+   },
+   {
+    "problem": "In the truth table of p → q, how many rows are true?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "correct": 2,
+    "why_not": [
+     "Three of the four rows are true, not one.",
+     "Three of the four rows are true, not two.",
+     null,
+     "One row (p true, q false) is false, so not all four are true."
+    ],
+    "answer": "3 is correct.",
+    "logic": {
+     "kind": "count",
+     "expr": "p -> q"
+    },
+    "hint": "Only one row is false."
+   }
+  ]
+ },
+ {
+  "id": "c2-equivalences",
+  "title": "Logical equivalences: De Morgan, double negation and conditional",
+  "leaves": [
+   "C2/Logical equivalences/De Morgan's laws",
+   "C2/Logical equivalences/Double negation",
+   "C2/Logical equivalences/Conditional equivalence"
+  ],
+  "aliases": [
+   "equivalent statements",
+   "same truth table",
+   "negate and",
+   "negate or",
+   "if then as or"
+  ],
+  "keywords": [
+   "equivalent",
+   "De Morgan",
+   "double negation",
+   "conditional",
+   "negation",
+   "truth table"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C2/Truth tables/Conjunction"
+  ],
+  "overview": "Two statements are logically equivalent when they have the same truth value in every case. Equivalences let you rewrite a statement in a different form.",
+  "definition": "De Morgan's laws: ¬(p ∧ q) ≡ ¬p ∨ ¬q and ¬(p ∨ q) ≡ ¬p ∧ ¬q. Double negation: ¬¬p ≡ p. Conditional: p → q ≡ ¬p ∨ q.",
+  "when": "Use it to negate compound statements and to rewrite conditionals.",
+  "principles": [
+   "To negate 'and' or 'or', flip the connective and negate each part.",
+   "Two negatives cancel: not (not p) = p.",
+   "'If p then q' is the same as 'not p or q'.",
+   "The negation of 'if p then q' is 'p and not q'.",
+   "Check an equivalence by comparing the truth tables, row by row."
+  ],
+  "formulas": [],
+  "steps": [
+   "Identify the connective to negate.",
+   "Apply the law.",
+   "Verify with a truth table if unsure."
+  ],
+  "examples": [
+   {
+    "problem": "Which statement is equivalent to ¬(p ∧ q)?",
+    "options": [
+     "¬p ∧ ¬q",
+     "¬p ∨ ¬q",
+     "p ∨ q",
+     "p ∧ q"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is false when only one of them is false, but ¬(p ∧ q) is true then.",
+     null,
+     "It is true when both are true, but ¬(p ∧ q) is false then.",
+     "It is the opposite of ¬(p ∧ q)."
+    ],
+    "steps": [
+     "De Morgan: negate the 'and'.",
+     "¬p ∨ ¬q."
+    ],
+    "answer": "¬p ∨ ¬q is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "not (p and q)",
+     "option_exprs": [
+      "not p and not q",
+      "not p or not q",
+      "p or q",
+      "p and q"
+     ]
+    }
+   },
+   {
+    "problem": "Which statement is equivalent to ¬(p ∨ q)?",
+    "options": [
+     "¬p ∨ ¬q",
+     "¬p ∧ ¬q",
+     "p ∧ q",
+     "p ∨ q"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is true when only one is false, unlike ¬(p ∨ q).",
+     null,
+     "It is true when both are true, unlike ¬(p ∨ q).",
+     "It is the opposite of ¬(p ∨ q)."
+    ],
+    "steps": [
+     "De Morgan: negate the 'or'.",
+     "¬p ∧ ¬q."
+    ],
+    "answer": "¬p ∧ ¬q is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "not (p or q)",
+     "option_exprs": [
+      "not p or not q",
+      "not p and not q",
+      "p and q",
+      "p or q"
+     ]
+    }
+   },
+   {
+    "problem": "Which statement is equivalent to p → q?",
+    "options": [
+     "p ∧ ¬q",
+     "¬p ∨ q",
+     "¬p ∧ q",
+     "q → p"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is the negation of p → q.",
+     null,
+     "It is true only in one row, unlike p → q.",
+     "It is the converse, which is not equivalent."
+    ],
+    "steps": [
+     "A conditional is false only if p is true and q is false.",
+     "¬p ∨ q."
+    ],
+    "answer": "¬p ∨ q is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "p -> q",
+     "option_exprs": [
+      "p and not q",
+      "not p or q",
+      "not p and q",
+      "q -> p"
+     ]
+    }
+   },
+   {
+    "problem": "Are '¬(p ∧ q)' and '¬p ∧ ¬q' equivalent?",
+    "options": [
+     "Equivalent",
+     "Not equivalent",
+     "Only when p is true",
+     "Only when q is true"
+    ],
+    "correct": 1,
+    "why_not": [
+     "They differ when p is true and q is false.",
+     null,
+     "They are not equivalent for a single value of p.",
+     "They are not equivalent for a single value of q."
+    ],
+    "steps": [
+     "Compare them when p is true and q is false.",
+     "¬(p ∧ q) is true there, but ¬p ∧ ¬q is false."
+    ],
+    "answer": "Not equivalent is correct.",
+    "logic": {
+     "kind": "equiv",
+     "a": "not (p and q)",
+     "b": "not p and not q"
+    }
+   }
+  ],
+  "alternatives": [
+   "To negate a statement with 'and', think 'at least one is false'; to negate 'or', think 'both are false'."
+  ],
+  "mistakes": [
+   "Negating each part but keeping the connective.",
+   "Treating 'if p then q' as 'if q then p'.",
+   "Forgetting that two negatives cancel."
+  ],
+  "exercises": [
+   {
+    "problem": "¬¬p is equivalent to ___.",
+    "options": [
+     "¬p",
+     "p",
+     "p ∧ ¬p",
+     "p ∨ ¬p"
+    ],
+    "correct": 1,
+    "why_not": [
+     "One negation reverses the truth value.",
+     null,
+     "It is always false.",
+     "It is always true."
+    ],
+    "answer": "p is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "not not p",
+     "option_exprs": [
+      "not p",
+      "p",
+      "p and not p",
+      "p or not p"
+     ]
+    },
+    "hint": "Two negatives cancel."
+   },
+   {
+    "problem": "Which is equivalent to 'It is not true that Ana is present or Ben is present'?",
+    "options": [
+     "Ana is absent or Ben is absent",
+     "Ana is absent and Ben is absent",
+     "Ana is present and Ben is present",
+     "Ana is present or Ben is present"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is true when only one is absent.",
+     null,
+     "It says both are present.",
+     "It is the opposite statement."
+    ],
+    "answer": "Ana is absent and Ben is absent is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "not (p or q)",
+     "option_exprs": [
+      "not p or not q",
+      "not p and not q",
+      "p and q",
+      "p or q"
+     ]
+    },
+    "hint": "De Morgan."
+   },
+   {
+    "problem": "Are 'p → q' and '¬p ∨ q' equivalent?",
+    "options": [
+     "Equivalent",
+     "Not equivalent",
+     "Only when p is true",
+     "Only when q is false"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "They have the same truth table.",
+     "They are equivalent for all values, so 'only when' is wrong.",
+     "They are equivalent for all values, so 'only when' is wrong."
+    ],
+    "answer": "Equivalent is correct.",
+    "hint": "Compare the truth tables.",
+    "logic": {
+     "kind": "equiv",
+     "a": "p -> q",
+     "b": "not p or q"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c2-contrapositive-converse",
+  "title": "Contrapositive, converse and inverse",
+  "leaves": [
+   "C2/Logical equivalences/Contrapositive",
+   "C2/Logical equivalences/Converse and inverse"
+  ],
+  "aliases": [
+   "reverse and negate",
+   "if q then p",
+   "if not p then not q",
+   "related conditionals"
+  ],
+  "keywords": [
+   "contrapositive",
+   "converse",
+   "inverse",
+   "conditional",
+   "antecedent",
+   "consequent",
+   "equivalent"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C2/Logical equivalences/Conditional equivalence"
+  ],
+  "overview": "From a conditional 'If p then q' you can form three related conditionals. Only one of them always has the same truth value as the original.",
+  "definition": "Converse: q → p (swap the parts). Inverse: ¬p → ¬q (negate both parts). Contrapositive: ¬q → ¬p (swap and negate). The contrapositive is equivalent to the original. The converse and the inverse are equivalent to each other but not to the original.",
+  "when": "Use it to rewrite a conditional or to check which statement must be true if the original is true.",
+  "principles": [
+   "Contrapositive = swap and negate: always equivalent.",
+   "Converse and inverse can be false even when the original is true.",
+   "If the original is true, its contrapositive is true; its converse is not guaranteed.",
+   "The converse and the inverse have the same truth value as each other.",
+   "'p only if q' is p → q, so its contrapositive is ¬q → ¬p."
+  ],
+  "formulas": [],
+  "steps": [
+   "Mark the antecedent p and the consequent q.",
+   "Write the form you need.",
+   "Translate back into words."
+  ],
+  "examples": [
+   {
+    "problem": "The contrapositive of 'If a number is divisible by 4, then it is even' is ___.",
+    "options": [
+     "If a number is even, then it is divisible by 4.",
+     "If a number is not divisible by 4, then it is not even.",
+     "If a number is not even, then it is not divisible by 4.",
+     "A number is divisible by 4 and is even."
+    ],
+    "correct": 2,
+    "why_not": [
+     "It is the converse.",
+     "It is the inverse.",
+     null,
+     "It is a conjunction, not a conditional."
+    ],
+    "steps": [
+     "p: divisible by 4; q: even. Swap and negate.",
+     "¬q → ¬p."
+    ],
+    "answer": "If a number is not even, then it is not divisible by 4. is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "p -> q",
+     "option_exprs": [
+      "q -> p",
+      "not p -> not q",
+      "not q -> not p",
+      "p and q"
+     ]
+    }
+   },
+   {
+    "problem": "The converse of 'If it rains, the game is cancelled' is ___.",
+    "options": [
+     "If it rains, then the game is cancelled.",
+     "If the game is cancelled, then it rains.",
+     "If the game is not cancelled, then it does not rain.",
+     "It rains and the game is cancelled."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is the original statement, not its converse.",
+     null,
+     "It is the contrapositive.",
+     "It is a conjunction, not a conditional."
+    ],
+    "steps": [
+     "Swap the parts.",
+     "If the game is cancelled, then it rains."
+    ],
+    "answer": "If the game is cancelled, then it rains. is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "q -> p",
+     "option_exprs": [
+      "p -> q",
+      "q -> p",
+      "not q -> not p",
+      "p and q"
+     ]
+    }
+   },
+   {
+    "problem": "The inverse of 'If a shape is a square, then it has four sides' is ___.",
+    "options": [
+     "If a shape is a square, then it has four sides.",
+     "If a shape is not a square, then it does not have four sides.",
+     "If a shape does not have four sides, then it is not a square.",
+     "A shape is a square or has four sides."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is the original statement, not its inverse.",
+     null,
+     "It is the contrapositive.",
+     "It is a disjunction, not a conditional."
+    ],
+    "steps": [
+     "Negate both parts.",
+     "If a shape is not a square, then it does not have four sides."
+    ],
+    "answer": "If a shape is not a square, then it does not have four sides. is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "not p -> not q",
+     "option_exprs": [
+      "p -> q",
+      "not p -> not q",
+      "not q -> not p",
+      "p or q"
+     ]
+    }
+   },
+   {
+    "problem": "Is the converse of p → q equivalent to p → q?",
+    "options": [
+     "Equivalent",
+     "Not equivalent",
+     "Equivalent only if p is true",
+     "Equivalent only if q is true"
+    ],
+    "correct": 1,
+    "why_not": [
+     "They differ when p is false and q is true.",
+     null,
+     "They are not equivalent for a single value of p.",
+     "They are not equivalent for a single value of q."
+    ],
+    "steps": [
+     "Compare them when p is false and q is true.",
+     "p → q is true there, but q → p is false."
+    ],
+    "answer": "Not equivalent is correct.",
+    "logic": {
+     "kind": "equiv",
+     "a": "p -> q",
+     "b": "q -> p"
+    }
+   }
+  ],
+  "alternatives": [
+   "A true conditional and its contrapositive are two ways of saying the same thing; the converse says something new."
+  ],
+  "mistakes": [
+   "Treating the converse as the contrapositive.",
+   "Negating only one part for the inverse.",
+   "Assuming that a true conditional has a true converse."
+  ],
+  "exercises": [
+   {
+    "problem": "Is the contrapositive of p → q equivalent to p → q?",
+    "options": [
+     "Equivalent",
+     "Not equivalent",
+     "Only when q is false",
+     "Only when p is true"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "They are equivalent in every row, so 'not equivalent' is wrong.",
+     "They are equivalent in every row, so 'only when' is wrong.",
+     "They are equivalent in every row, so 'only when' is wrong."
+    ],
+    "answer": "Equivalent is correct.",
+    "hint": "Swap and negate.",
+    "logic": {
+     "kind": "equiv",
+     "a": "p -> q",
+     "b": "not q -> not p"
+    }
+   },
+   {
+    "problem": "Are the converse and the inverse of p → q equivalent to each other?",
+    "options": [
+     "Equivalent",
+     "Not equivalent",
+     "Only when p is true",
+     "Only when q is true"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "They are equivalent in every row, so 'not equivalent' is wrong.",
+     "They are equivalent in every row, so 'only when' is wrong.",
+     "They are equivalent in every row, so 'only when' is wrong."
+    ],
+    "answer": "Equivalent is correct.",
+    "hint": "Compare q → p with ¬p → ¬q.",
+    "logic": {
+     "kind": "equiv",
+     "a": "q -> p",
+     "b": "not p -> not q"
+    }
+   },
+   {
+    "problem": "The contrapositive of 'If it is a mammal, then it is warm-blooded' is ___.",
+    "options": [
+     "If it is warm-blooded, then it is a mammal.",
+     "If it is not a mammal, then it is not warm-blooded.",
+     "If it is not warm-blooded, then it is not a mammal.",
+     "It is a mammal and not warm-blooded."
+    ],
+    "correct": 2,
+    "why_not": [
+     "It is the converse.",
+     "It is the inverse.",
+     null,
+     "It is the negation of the statement."
+    ],
+    "answer": "If it is not warm-blooded, then it is not a mammal. is correct.",
+    "logic": {
+     "kind": "choose",
+     "target": "p -> q",
+     "option_exprs": [
+      "q -> p",
+      "not p -> not q",
+      "not q -> not p",
+      "p and not q"
+     ]
+    },
+    "hint": "Swap and negate."
+   }
+  ]
+ },
+ {
+  "id": "c2-valid-arguments",
+  "title": "Valid and invalid arguments, modus ponens and modus tollens",
+  "leaves": [
+   "C2/Argument validity/Valid and invalid arguments",
+   "C2/Argument validity/Premises and conclusions",
+   "C2/Argument validity/Modus ponens",
+   "C2/Argument validity/Modus tollens"
+  ],
+  "aliases": [
+   "premise and conclusion",
+   "does the conclusion follow",
+   "affirming the consequent",
+   "denying the antecedent",
+   "deductive argument"
+  ],
+  "keywords": [
+   "argument",
+   "premise",
+   "conclusion",
+   "valid",
+   "invalid",
+   "modus ponens",
+   "modus tollens",
+   "follows"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C2/Logical equivalences/Contrapositive"
+  ],
+  "overview": "An argument has premises (the statements given) and a conclusion (what is claimed to follow). An argument is valid when the conclusion must be true whenever all the premises are true.",
+  "definition": "Valid does not mean the conclusion is true; it means the form guarantees it. Modus ponens: p → q, p, therefore q. Modus tollens: p → q, ¬q, therefore ¬p. Two common invalid forms are affirming the consequent (p → q, q, therefore p) and denying the antecedent (p → q, ¬p, therefore ¬q).",
+  "when": "Use it to judge whether a conclusion follows from the premises.",
+  "principles": [
+   "Find the conclusion first (words such as therefore, so, thus, hence).",
+   "Write the premises and the conclusion in symbols.",
+   "Valid: no way for all premises to be true and the conclusion false.",
+   "Test by trying to make the premises true and the conclusion false: if you can, the argument is invalid.",
+   "Validity depends on the form, not on whether the statements are true in real life.",
+   "Modus ponens and modus tollens are valid; the two forms above are invalid."
+  ],
+  "formulas": [],
+  "steps": [
+   "Mark the premises and the conclusion.",
+   "Translate into symbols.",
+   "Check the form or test with a truth table."
+  ],
+  "examples": [
+   {
+    "problem": "If it rains, the game is cancelled. It rains. Therefore, the game is cancelled. Is the argument valid?",
+    "options": [
+     "Valid",
+     "Invalid",
+     "Sound",
+     "Cannot be tested"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Validity is not the same as soundness (true premises).",
+     "It is valid: the premises are given as true.",
+     "Form can be tested by a truth table."
+    ],
+    "steps": [
+     "Form: p → q, p, so q. This is modus ponens.",
+     "Modus ponens is always valid."
+    ],
+    "answer": "Valid is correct.",
+    "logic": {
+     "kind": "valid",
+     "premises": [
+      "p -> q",
+      "p"
+     ],
+     "conclusion": "q"
+    }
+   },
+   {
+    "problem": "If the alarm rings, everyone leaves. Everyone left. Therefore, the alarm rang. Is the argument valid?",
+    "options": [
+     "Valid",
+     "Invalid",
+     "Sound",
+     "Cannot be tested"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is not valid: the form is wrong.",
+     null,
+     "Soundness is not the question.",
+     "It can be tested by a truth table."
+    ],
+    "steps": [
+     "Form: p → q, q, so p. This is affirming the consequent.",
+     "Everyone could have left for another reason, so the conclusion does not have to follow."
+    ],
+    "answer": "Invalid is correct.",
+    "logic": {
+     "kind": "valid",
+     "premises": [
+      "p -> q",
+      "q"
+     ],
+     "conclusion": "p"
+    }
+   },
+   {
+    "problem": "If Ana studies, she passes. Ana did not pass. Therefore, Ana did not study. Is the argument valid?",
+    "options": [
+     "Valid",
+     "Invalid",
+     "Sound",
+     "Cannot be tested"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is valid, so 'invalid' is wrong.",
+     "Soundness is not the question.",
+     "It can be tested by a truth table."
+    ],
+    "steps": [
+     "Form: p → q, ¬q, so ¬p. This is modus tollens.",
+     "Modus tollens is always valid."
+    ],
+    "answer": "Valid is correct.",
+    "logic": {
+     "kind": "valid",
+     "premises": [
+      "p -> q",
+      "not q"
+     ],
+     "conclusion": "not p"
+    }
+   },
+   {
+    "problem": "In 'All employees must wear an ID. Ben is an employee. So Ben must wear an ID', what is the conclusion?",
+    "options": [
+     "All employees must wear an ID.",
+     "Ben is an employee.",
+     "Ben must wear an ID.",
+     "Employees must work."
+    ],
+    "correct": 2,
+    "why_not": [
+     "It is a premise.",
+     "It is a premise.",
+     null,
+     "It is not stated in the argument."
+    ],
+    "steps": [
+     "The word 'So' introduces the conclusion.",
+     "Ben must wear an ID."
+    ],
+    "answer": "Ben must wear an ID. is correct."
+   }
+  ],
+  "alternatives": [
+   "Try to build a counterexample: make the premises true and the conclusion false. If you can, the argument is invalid."
+  ],
+  "mistakes": [
+   "Calling an argument valid because the conclusion is true.",
+   "Treating affirming the consequent as valid.",
+   "Missing the conclusion indicator (therefore, so, thus)."
+  ],
+  "exercises": [
+   {
+    "problem": "If the road is flooded, school is suspended. School is not suspended. Therefore, the road is not flooded. Is the argument valid?",
+    "options": [
+     "Valid",
+     "Invalid",
+     "Sound",
+     "Cannot be tested"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is valid, so 'invalid' is wrong.",
+     "Soundness is not the question.",
+     "It can be tested by a truth table."
+    ],
+    "answer": "Valid is correct.",
+    "logic": {
+     "kind": "valid",
+     "premises": [
+      "p -> q",
+      "not q"
+     ],
+     "conclusion": "not p"
+    },
+    "hint": "This is modus tollens."
+   },
+   {
+    "problem": "If you work hard, you will succeed. You did not work hard. Therefore, you will not succeed. Is the argument valid?",
+    "options": [
+     "Valid",
+     "Invalid",
+     "Sound",
+     "Cannot be tested"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is not valid: the form is wrong.",
+     null,
+     "Soundness is not the question.",
+     "It can be tested by a truth table."
+    ],
+    "answer": "Invalid is correct.",
+    "logic": {
+     "kind": "valid",
+     "premises": [
+      "p -> q",
+      "not p"
+     ],
+     "conclusion": "not q"
+    },
+    "hint": "Denying the antecedent."
+   },
+   {
+    "problem": "If the battery is dead, the car will not start. The battery is dead. Therefore, the car will not start. Is the argument valid?",
+    "options": [
+     "Valid",
+     "Invalid",
+     "Sound",
+     "Cannot be tested"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Soundness is not the question; this form is valid.",
+     "The form is valid, so 'invalid' is wrong.",
+     "It can be tested by a truth table."
+    ],
+    "answer": "Valid is correct.",
+    "logic": {
+     "kind": "valid",
+     "premises": [
+      "p -> q",
+      "p"
+     ],
+     "conclusion": "q"
+    },
+    "hint": "Modus ponens."
+   }
+  ]
+ },
+ {
+  "id": "c2-syllogisms-fallacies",
+  "title": "Syllogisms and logical fallacies",
+  "leaves": [
+   "C2/Argument validity/Syllogisms",
+   "C2/Argument validity/Logical fallacies"
+  ],
+  "aliases": [
+   "all a are b",
+   "hypothetical syllogism",
+   "disjunctive syllogism",
+   "faulty reasoning",
+   "bandwagon",
+   "ad hominem"
+  ],
+  "keywords": [
+   "syllogism",
+   "fallacy",
+   "hasty generalization",
+   "ad hominem",
+   "false dilemma",
+   "circular reasoning",
+   "bandwagon",
+   "straw man",
+   "slippery slope"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C2/Argument validity/Valid and invalid arguments"
+  ],
+  "overview": "A syllogism is an argument with two premises and a conclusion. A fallacy is an error in reasoning that makes an argument weak or invalid even if it sounds convincing.",
+  "definition": "Categorical syllogism: All A are B; All B are C; therefore all A are C (valid). Hypothetical syllogism: p → q, q → r, so p → r. Disjunctive syllogism: p ∨ q, ¬p, so q. Common fallacies: hasty generalization (conclusion from too few cases), ad hominem (attacking the person), false dilemma (only two options offered), circular reasoning (conclusion assumed in a premise), bandwagon (everyone does it, so it is right), straw man (misrepresenting a view to attack it), slippery slope (an unlikely chain of consequences), appeal to authority.",
+  "when": "Use it to complete or test a syllogism and to name the fallacy in an argument.",
+  "principles": [
+   "In 'All A are B', everything in A is inside B, but B may be larger than A.",
+   "Two premises 'All A are C' and 'All B are C' do not link A and B.",
+   "A hypothetical syllogism chains conditionals.",
+   "A disjunctive syllogism eliminates one option to leave the other.",
+   "Name the fallacy by what the argument does wrong, not by whether its conclusion is true.",
+   "Affirming the consequent and denying the antecedent are formal fallacies."
+  ],
+  "formulas": [],
+  "steps": [
+   "Write the premises.",
+   "Check that the middle term links the two parts.",
+   "If the reasoning is weak, name the fallacy."
+  ],
+  "examples": [
+   {
+    "problem": "If it rains, the field is wet. If the field is wet, the game is delayed. Therefore, if it rains, the game is delayed. Is the argument valid?",
+    "options": [
+     "Valid",
+     "Invalid",
+     "Sound",
+     "Cannot be tested"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is valid: soundness is not the question.",
+     "The form is valid, so 'invalid' is wrong.",
+     "It can be tested by a truth table."
+    ],
+    "steps": [
+     "This is a hypothetical syllogism: the chain of conditionals is valid.",
+     "Chains of conditionals are valid."
+    ],
+    "answer": "Valid is correct.",
+    "logic": {
+     "kind": "valid",
+     "premises": [
+      "p -> q",
+      "q -> r"
+     ],
+     "conclusion": "p -> r"
+    }
+   },
+   {
+    "problem": "Either Ana or Ben is on duty. Ana is not on duty. Therefore, Ben is on duty. Is the argument valid?",
+    "options": [
+     "Valid",
+     "Invalid",
+     "Sound",
+     "Cannot be tested"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is valid: soundness is not the question.",
+     "The form is valid, so 'invalid' is wrong.",
+     "It can be tested by a truth table."
+    ],
+    "steps": [
+     "This is a disjunctive syllogism: eliminating one option leaves the other.",
+     "The form is valid."
+    ],
+    "answer": "Valid is correct.",
+    "logic": {
+     "kind": "valid",
+     "premises": [
+      "p or q",
+      "not p"
+     ],
+     "conclusion": "q"
+    }
+   },
+   {
+    "problem": "'Everyone is buying this phone, so it must be the best.' Which fallacy is this?",
+    "options": [
+     "bandwagon",
+     "ad hominem",
+     "false dilemma",
+     "circular reasoning"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It does not attack a person.",
+     "It does not offer only two options.",
+     "It does not assume its own conclusion."
+    ],
+    "steps": [
+     "Popularity is used as proof.",
+     "Bandwagon."
+    ],
+    "answer": "bandwagon is correct."
+   },
+   {
+    "problem": "'You can't trust his budget plan: he failed in his own business.' Which fallacy is this?",
+    "options": [
+     "ad hominem",
+     "hasty generalization",
+     "slippery slope",
+     "bandwagon"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It does not draw a conclusion from too few cases.",
+     "It does not predict a chain of extreme results.",
+     "It does not use popularity as proof."
+    ],
+    "steps": [
+     "It attacks the person, not the plan.",
+     "Ad hominem."
+    ],
+    "answer": "ad hominem is correct."
+   }
+  ],
+  "alternatives": [
+   "Ask: what exactly is the speaker using as 'proof'? A crowd, a person's character, two options, or the conclusion itself?"
+  ],
+  "mistakes": [
+   "Calling a true conclusion proof of a valid argument.",
+   "Confusing hasty generalization with bandwagon.",
+   "Treating affirming the consequent as valid."
+  ],
+  "exercises": [
+   {
+    "problem": "If a number is divisible by 6, it is even. This number is even. Therefore, it is divisible by 6. Is the argument valid?",
+    "options": [
+     "Valid",
+     "Invalid",
+     "Sound",
+     "Cannot be tested"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is not valid: the form is wrong.",
+     null,
+     "Soundness is not the question.",
+     "It can be tested by a truth table."
+    ],
+    "answer": "Invalid is correct.",
+    "logic": {
+     "kind": "valid",
+     "premises": [
+      "p -> q",
+      "q"
+     ],
+     "conclusion": "p"
+    },
+    "hint": "Affirming the consequent."
+   },
+   {
+    "problem": "'Either we ban all cars or we accept heavy pollution.' Which fallacy is this?",
+    "options": [
+     "false dilemma",
+     "ad hominem",
+     "bandwagon",
+     "circular reasoning"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It does not attack a person.",
+     "It does not use popularity.",
+     "It does not assume its conclusion."
+    ],
+    "answer": "false dilemma is correct.",
+    "hint": "Only two options are given."
+   },
+   {
+    "problem": "'I met two rude clerks at that office, so everyone who works there is rude.' Which fallacy is this?",
+    "options": [
+     "hasty generalization",
+     "bandwagon",
+     "false dilemma",
+     "straw man"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It does not use popularity as proof.",
+     "It does not offer only two options.",
+     "It does not misrepresent someone's view."
+    ],
+    "answer": "hasty generalization is correct.",
+    "hint": "Too few cases."
+   }
+  ]
+ }
+]

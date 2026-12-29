@@ -11,6 +11,8 @@ import pytest
 from app.services import lessons, seed
 from sqlalchemy.orm import Session
 
+from . import logic_check
+
 SYLLABUS = {lf["key"] for s in json.loads((seed.SEED_DIR / "syllabus.json").read_text()) for lf in s["leaves"]}
 OPS = {
     ast.Add: operator.add,
@@ -130,6 +132,14 @@ def test_every_worked_example_and_exercise_is_recomputed(lesson):
             assert 0 <= ok < len(opts) and item["answer"].startswith(opts[ok]), f"{item['problem']}: answer != option"
             assert len(why) == len(opts) and why[ok] is None, f"{item['problem']}: why_not misaligned"
             assert all(w and len(w) > 12 for i, w in enumerate(why) if i != ok), f"{item['problem']}: explain each wrong option"
+            if "logic" in item:
+                got = logic_check.verdict(item["logic"])
+                if item["logic"]["kind"] == "choose":
+                    assert got == ok, f"{item['problem']}: the equivalent option is {got}, the answer says {ok}"
+                elif item["logic"]["kind"] == "count":
+                    assert str(got) in re.findall(r"\d+", opts[ok])[:1], f"{item['problem']}: computed {got}"
+                else:
+                    assert opts[ok].lower().rstrip(".") == got, f"{item['problem']}: computed {got!r}, said {opts[ok]!r}"
         if "round" in item:
             n += 1
             value, places, expect = item["round"]
@@ -232,3 +242,25 @@ def test_lesson_prerequisites_are_stored_as_acyclic_edges(db):
         stored = set(content_pack.prerequisites_of(db, leaf_key))
         assert {e["requires"] for e in edges if e["concept"] == leaf_key} <= stored
     assert not content_pack._cycle({(e["concept"], e["requires"]) for e in edges})
+
+
+def test_logic_checker_knows_the_standard_results():
+    lc = logic_check
+    assert lc.equivalent("not (p and q)", "not p or not q")  # De Morgan
+    assert lc.equivalent("p -> q", "not q -> not p")  # contrapositive
+    assert not lc.equivalent("p -> q", "q -> p")  # converse is not equivalent
+    assert not lc.equivalent("p -> q", "not p -> not q")  # inverse is not equivalent
+    assert lc.equivalent("q -> p", "not p -> not q")  # converse and inverse are equivalent to each other
+    assert lc.valid(["p -> q", "p"], "q")  # modus ponens
+    assert lc.valid(["p -> q", "not q"], "not p")  # modus tollens
+    assert not lc.valid(["p -> q", "q"], "p")  # affirming the consequent
+    assert not lc.valid(["p -> q", "not p"], "not q")  # denying the antecedent
+    assert lc.valid(["p -> q", "q -> r"], "p -> r")  # hypothetical syllogism
+    assert lc.valid(["p or q", "not p"], "q")  # disjunctive syllogism
+    assert [lc.count_true(e) for e in ("p and q", "p or q", "p -> q", "p <-> q", "not p")] == [1, 3, 3, 2, 1]
+    assert lc.classify("p or not p") == "tautology" and lc.classify("p and not p") == "contradiction"
+    assert lc.classify("p -> q") == "contingency"
+    assert lc.value("p -> q -> r", {"p": True, "q": False, "r": False}) is True  # right associative: p -> (q -> r)
+    assert lc.value("not p and q", {"p": False, "q": True}) is True  # not binds tighter than and
+    with pytest.raises(AssertionError):
+        lc.parse("p ? q")

@@ -1,0 +1,1185 @@
+[
+ {
+  "id": "c4-assumptions-basic",
+  "title": "Explicit and implicit statements, unstated assumptions and hidden premises",
+  "leaves": [
+   "C4/Explicit versus implicit statements",
+   "C4/Unstated assumptions",
+   "C4/Recognizing hidden premises"
+  ],
+  "aliases": [
+   "what is taken for granted",
+   "what is not said",
+   "missing premise",
+   "enthymeme",
+   "taken for granted"
+  ],
+  "keywords": [
+   "explicit",
+   "implicit",
+   "assumption",
+   "unstated",
+   "hidden premise",
+   "stated",
+   "taken for granted",
+   "argument"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A6/Explicit information"
+  ],
+  "overview": "Every argument rests on some things it says outright (explicit) and some it leaves unsaid (implicit). An assumption is an unstated belief that the argument needs in order to work. Spotting it means asking, 'What must be true for this conclusion to follow?'",
+  "definition": "An explicit statement is written or said directly. An implicit statement is suggested but not stated. An unstated assumption (hidden premise) is an implicit premise that links the stated evidence to the conclusion. An argument with a missing premise is sometimes called an enthymeme.",
+  "when": "Use it for questions that ask what an argument assumes or takes for granted.",
+  "principles": [
+   "Find the conclusion first, then the stated reasons.",
+   "Ask what bridges the gap between the reasons and the conclusion.",
+   "An assumption is not stated in the passage; if it is written, it is a premise, not an assumption.",
+   "Test a possible assumption by denying it: if the argument collapses, the assumption is needed.",
+   "An assumption usually links two ideas in the argument: the evidence term and the conclusion term.",
+   "Do not confuse an assumption with a consequence, a summary or new information."
+  ],
+  "formulas": [],
+  "steps": [
+   "Mark the conclusion and the stated reasons.",
+   "State the gap between them.",
+   "Choose the statement that fills the gap without adding new topics."
+  ],
+  "examples": [
+   {
+    "problem": "'The seminar was cancelled because the speaker fell ill.' Which statement is explicit?",
+    "options": [
+     "The speaker fell ill.",
+     "The seminar was important.",
+     "The audience was disappointed.",
+     "The speaker is elderly."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is not stated; it may or may not be true.",
+     "It is not stated; it may or may not be true.",
+     "It is not stated; it may or may not be true."
+    ],
+    "steps": [
+     "Explicit means written directly.",
+     "The sentence states that the speaker fell ill."
+    ],
+    "answer": "The speaker fell ill. is correct."
+   },
+   {
+    "problem": "'We should hire Ben because he scored highest on the exam.' What is the assumption?",
+    "options": [
+     "The exam score predicts how well a person will do the job.",
+     "Ben is the only applicant.",
+     "The exam was easy.",
+     "Other applicants dislike Ben."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The argument does not need Ben to be the only applicant; it compares applicants.",
+     "How easy the exam was is not needed for the argument to work.",
+     "The argument is about the score, not about what others think of him."
+    ],
+    "steps": [
+     "The gap is between 'scored highest' and 'should be hired'.",
+     "The exam score must predict job performance."
+    ],
+    "answer": "The exam score predicts how well a person will do the job. is correct."
+   },
+   {
+    "problem": "'Ben is a minor, so he cannot vote.' Which hidden premise completes the argument?",
+    "options": [
+     "Minors cannot vote.",
+     "Ben is under eighteen.",
+     "Voting is important.",
+     "Ben wants to vote."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is another way of saying Ben is a minor, which is already stated.",
+     "It is not needed for the conclusion to follow.",
+     "It is not needed for the conclusion to follow."
+    ],
+    "steps": [
+     "The reason links 'minor' to 'cannot vote'.",
+     "Minors cannot vote."
+    ],
+    "answer": "Minors cannot vote. is correct."
+   },
+   {
+    "problem": "'The lights are off in the office, so nobody is working there.' What does it assume?",
+    "options": [
+     "People do not work in an office with the lights off.",
+     "The office is large.",
+     "It is night.",
+     "The lights are broken."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The size of the office does not link the lights to the work.",
+     "The argument does not mention the time.",
+     "The argument does not say the lights are broken."
+    ],
+    "steps": [
+     "The link is between lights off and no work.",
+     "People need the lights on to work."
+    ],
+    "answer": "People do not work in an office with the lights off. is correct."
+   }
+  ],
+  "alternatives": [
+   "Say 'This argument works only if ___.' The best completion is the assumption."
+  ],
+  "mistakes": [
+   "Choosing a restatement of the premise.",
+   "Choosing a statement about a different topic.",
+   "Calling a stated fact an assumption."
+  ],
+  "exercises": [
+   {
+    "problem": "'Anyone who runs every day is healthy. Ana runs every day, so she is healthy.' Which is explicit?",
+    "options": [
+     "Ana runs every day.",
+     "Ana is happy.",
+     "Running is easy.",
+     "Ana is young."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is not stated.",
+     "It is not stated.",
+     "It is not stated."
+    ],
+    "answer": "Ana runs every day. is correct.",
+    "hint": "Look for what is written."
+   },
+   {
+    "problem": "'This brand of shoes is expensive, so it must be of good quality.' What does the argument assume?",
+    "options": [
+     "Higher price means better quality.",
+     "Shoes should be cheap.",
+     "The shoes are popular.",
+     "The seller is honest."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The argument does not claim shoes should be cheap.",
+     "Popularity is not needed.",
+     "Honesty of the seller is not needed."
+    ],
+    "answer": "Higher price means better quality. is correct.",
+    "hint": "Link between price and quality."
+   },
+   {
+    "problem": "'Ana is a civil servant, so she must follow the Code of Conduct.' Which hidden premise completes it?",
+    "options": [
+     "All civil servants must follow the Code of Conduct.",
+     "Ana likes her job.",
+     "Codes of conduct are long.",
+     "Civil servants earn well."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is not needed to reach the conclusion.",
+     "It is not needed to reach the conclusion.",
+     "It is not needed to reach the conclusion."
+    ],
+    "answer": "All civil servants must follow the Code of Conduct. is correct.",
+    "hint": "Link 'civil servant' to 'must follow'."
+   }
+  ]
+ },
+ {
+  "id": "c4-necessary-sufficient",
+  "title": "Necessary and sufficient assumptions",
+  "leaves": [
+   "C4/Necessary assumptions",
+   "C4/Sufficient assumptions"
+  ],
+  "aliases": [
+   "must be true for the argument",
+   "guarantees the conclusion",
+   "negation test",
+   "required assumption"
+  ],
+  "keywords": [
+   "necessary",
+   "sufficient",
+   "assumption",
+   "negation",
+   "guarantee",
+   "conclusion",
+   "must be true"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C4/Unstated assumptions"
+  ],
+  "overview": "A necessary assumption is something the argument cannot do without; a sufficient assumption is enough to make the conclusion follow for sure. They answer different questions.",
+  "definition": "Necessary: if it were false, the argument would fall apart. Test: negate it; if the conclusion no longer follows, it is necessary. Sufficient: if it is added to the premises, the conclusion must be true. A sufficient assumption is often strong (a general rule); a necessary assumption is often weak (something minimal).",
+  "when": "Use it for questions that say 'must be assumed', 'depends on', 'required', or 'if true, would guarantee'.",
+  "principles": [
+   "Necessary: apply the negation test.",
+   "Sufficient: add it to the premises and ask 'does the conclusion now have to be true?'",
+   "A necessary assumption need not guarantee the conclusion.",
+   "A sufficient assumption need not be necessary.",
+   "Wrong choices often shift the topic or are too extreme (always, never, all).",
+   "A necessary assumption is usually weak ('some', 'at least'); a sufficient one is often a strong rule ('all', 'every')."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the conclusion and premises.",
+   "Decide whether the question wants necessary or sufficient.",
+   "Apply the negation test or the guarantee test."
+  ],
+  "examples": [
+   {
+    "problem": "'The company will succeed because it has a unique product.' Which is a necessary assumption?",
+    "options": [
+     "Customers want the product.",
+     "All unique products succeed.",
+     "The company has no competitors at all.",
+     "The product is cheap."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is too strong: it is sufficient-style, and the argument does not require it to be true for all products.",
+     "It is too strong: the argument does not require that there are no competitors at all.",
+     "The argument does not need the product to be cheap."
+    ],
+    "steps": [
+     "Negate each: if customers do not want the product, the argument fails.",
+     "Customers want the product."
+    ],
+    "answer": "Customers want the product. is correct."
+   },
+   {
+    "problem": "'Ana studied hard, so she will pass the exam.' Which assumption would be sufficient to make the conclusion follow?",
+    "options": [
+     "Anyone who studies hard will pass the exam.",
+     "Ana is tired.",
+     "The exam is on Monday.",
+     "Some students pass without studying."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It says nothing about studying hard and passing.",
+     "It says nothing about studying hard and passing.",
+     "It does not link studying hard with passing."
+    ],
+    "steps": [
+     "Add it to the premise: Ana studied hard.",
+     "If anyone who studies hard passes, Ana passes."
+    ],
+    "answer": "Anyone who studies hard will pass the exam. is correct."
+   },
+   {
+    "problem": "Which negation test shows that 'Customers want the product' is necessary for 'The company will succeed because it has a unique product'?",
+    "options": [
+     "If customers do not want the product, a unique product will not lead to success.",
+     "If the product is unique, the company will succeed.",
+     "If customers want the product, the company will fail.",
+     "If the product is cheap, customers will want it."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It restates the argument, not the negation.",
+     "It reverses the meaning and does not test the assumption.",
+     "It brings in an unrelated claim about price."
+    ],
+    "steps": [
+     "Negate the assumption and see whether the argument still works.",
+     "Without customer demand, uniqueness alone does not produce success."
+    ],
+    "answer": "If customers do not want the product, a unique product will not lead to success. is correct."
+   }
+  ],
+  "alternatives": [
+   "Necessary = 'must be true'; sufficient = 'enough to prove it'. Negation test for necessary; add-and-check for sufficient."
+  ],
+  "mistakes": [
+   "Confusing necessary and sufficient.",
+   "Choosing an extreme statement as a necessary assumption.",
+   "Skipping the negation test."
+  ],
+  "exercises": [
+   {
+    "problem": "'Ben is taller than 6 feet, so he can play centre.' Which is necessary?",
+    "options": [
+     "Centres need to be tall.",
+     "Ben is a good shooter.",
+     "Ben is young.",
+     "All tall people play centre."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is not needed for the conclusion.",
+     "It is not needed for the conclusion.",
+     "It is too strong and not needed for the conclusion."
+    ],
+    "answer": "Centres need to be tall. is correct.",
+    "hint": "Negation test."
+   },
+   {
+    "problem": "'Rain is forecast tomorrow, so the picnic will be cancelled.' Which would be sufficient?",
+    "options": [
+     "Any picnic is cancelled when rain is forecast.",
+     "Rain is bad.",
+     "Picnics are fun.",
+     "It rained yesterday."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It does not link rain with cancellation.",
+     "It does not link rain with cancellation.",
+     "It does not link rain with cancellation."
+    ],
+    "answer": "Any picnic is cancelled when rain is forecast. is correct.",
+    "hint": "Add it to the premise."
+   },
+   {
+    "problem": "An assumption is necessary for an argument if ___.",
+    "options": [
+     "the argument fails when it is false",
+     "it guarantees the conclusion",
+     "it is stated in the passage",
+     "it is always true"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "That describes a sufficient assumption.",
+     "An assumption is unstated by definition.",
+     "Necessary assumptions need not be always true; they need to be true for this argument."
+    ],
+    "answer": "the argument fails when it is false is correct.",
+    "hint": "Negation test."
+   }
+  ]
+ },
+ {
+  "id": "c4-evidence-claims-evaluating",
+  "title": "Evidence versus assumptions, unsupported claims and evaluating arguments",
+  "leaves": [
+   "C4/Distinguishing evidence from assumptions",
+   "C4/Identifying unsupported claims",
+   "C4/Evaluating arguments"
+  ],
+  "aliases": [
+   "strengthen weaken",
+   "does the evidence support",
+   "proof",
+   "opinion without proof",
+   "how strong is the argument"
+  ],
+  "keywords": [
+   "evidence",
+   "assumption",
+   "claim",
+   "support",
+   "strengthen",
+   "weaken",
+   "unsupported",
+   "evaluate",
+   "counterexample"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C4/Unstated assumptions"
+  ],
+  "overview": "An argument gives a claim and reasons for it. To evaluate it, separate what is stated as evidence from what is merely assumed, and check whether the claim goes beyond the evidence.",
+  "definition": "Evidence: facts, data or examples stated in support. Assumption: an unstated belief needed by the argument. Unsupported claim: a statement offered without evidence, or a conclusion stronger than the evidence. To strengthen an argument, support its assumption or add relevant evidence; to weaken it, undermine its assumption or show an alternative explanation.",
+  "when": "Use it for questions that ask what strengthens or weakens an argument, which statement is evidence, or which claim lacks support.",
+  "principles": [
+   "Evidence is stated and checkable; assumptions are not stated.",
+   "A claim with no reason (only 'everybody knows') is unsupported.",
+   "A conclusion stronger than the evidence (all, always, never) is poorly supported.",
+   "To weaken a causal argument, offer another cause or show the cause occurs without the effect.",
+   "To strengthen it, rule out other causes or add data showing the same link.",
+   "Irrelevant facts neither strengthen nor weaken."
+  ],
+  "formulas": [],
+  "steps": [
+   "Mark claim, evidence and assumption.",
+   "Ask what would make the assumption false (weaken) or more likely (strengthen).",
+   "Choose the statement with a direct effect on that link."
+  ],
+  "examples": [
+   {
+    "problem": "'Sales rose 20% after the new ad ran, so the ad worked.' Which statement is the evidence?",
+    "options": [
+     "Sales rose 20% after the ad ran.",
+     "The ad worked.",
+     "Nothing else affected sales.",
+     "Ads are always effective."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is the conclusion.",
+     "It is an unstated assumption.",
+     "It is an unstated, extreme assumption."
+    ],
+    "steps": [
+     "The evidence is the observed fact.",
+     "Sales rose 20% after the ad ran."
+    ],
+    "answer": "Sales rose 20% after the ad ran. is correct."
+   },
+   {
+    "problem": "For the same argument, which fact most weakens it?",
+    "options": [
+     "A competitor closed its shops the same month.",
+     "The ad cost ₱50,000.",
+     "The ad was colourful.",
+     "Sales were 100 pesos per item."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The cost does not affect whether the ad caused the rise.",
+     "The colours do not affect the link.",
+     "The price does not affect the link."
+    ],
+    "steps": [
+     "Look for another cause of the rise.",
+     "A competitor's closing could explain the rise."
+    ],
+    "answer": "A competitor closed its shops the same month. is correct."
+   },
+   {
+    "problem": "Which statement is an unsupported claim?",
+    "options": [
+     "This policy is the best ever made.",
+     "The policy was passed in 2020.",
+     "The policy affects 500 offices.",
+     "The policy took effect in March."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It can be checked.",
+     "It can be checked.",
+     "It can be checked."
+    ],
+    "steps": [
+     "Look for a claim with no support or a checkable fact.",
+     "'Best ever' is a claim with no evidence."
+    ],
+    "answer": "This policy is the best ever made. is correct."
+   },
+   {
+    "problem": "'Everyone in my office likes the new schedule, so the whole company likes it.' What is wrong?",
+    "options": [
+     "It generalizes from one office to the whole company.",
+     "It uses numbers.",
+     "It mentions a schedule.",
+     "It mentions an office."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Using numbers is not the problem.",
+     "The topic is not the problem.",
+     "The place is not the problem."
+    ],
+    "steps": [
+     "The evidence covers one office only.",
+     "The conclusion goes beyond the evidence."
+    ],
+    "answer": "It generalizes from one office to the whole company. is correct."
+   }
+  ],
+  "alternatives": [
+   "Ask: what would I need to see to doubt the conclusion? A statement that supplies it weakens; one that removes it strengthens."
+  ],
+  "mistakes": [
+   "Treating the conclusion as evidence.",
+   "Choosing an irrelevant fact to weaken.",
+   "Accepting a claim because it sounds confident."
+  ],
+  "exercises": [
+   {
+    "problem": "Which statement would strengthen 'The new ad raised sales'?",
+    "options": [
+     "Sales in stores without the ad stayed the same.",
+     "Prices were lowered during the ad.",
+     "The ad was long.",
+     "Ads cost money."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "A price cut gives another explanation for the rise.",
+     "Length is not relevant.",
+     "Cost is not relevant."
+    ],
+    "answer": "Sales in stores without the ad stayed the same. is correct.",
+    "hint": "Ruling out other causes strengthens."
+   },
+   {
+    "problem": "Which is evidence, not an assumption?",
+    "options": [
+     "A survey of 300 workers found that 240 prefer the new schedule.",
+     "The workers are honest.",
+     "The survey was fair.",
+     "Everyone prefers it."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is an unstated belief.",
+     "It is an unstated belief.",
+     "It is a sweeping claim."
+    ],
+    "answer": "A survey of 300 workers found that 240 prefer the new schedule. is correct.",
+    "hint": "Evidence is stated and checkable."
+   },
+   {
+    "problem": "'A famous actor uses this brand, so it is safe.' What is the weakness?",
+    "options": [
+     "Fame does not show safety.",
+     "It names an actor.",
+     "It names a brand.",
+     "It mentions safety."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Naming an actor is not the flaw.",
+     "Naming a brand is not the flaw.",
+     "Mentioning safety is not the flaw."
+    ],
+    "answer": "Fame does not show safety. is correct.",
+    "hint": "Is the evidence relevant?"
+   }
+  ]
+ },
+ {
+  "id": "c5-deductive-inductive-inference",
+  "title": "Deductive reasoning, inductive reasoning and inference",
+  "leaves": [
+   "C5/Deductive reasoning",
+   "C5/Inductive reasoning",
+   "C5/Inference"
+  ],
+  "aliases": [
+   "certain conclusion",
+   "probable conclusion",
+   "general to specific",
+   "specific to general",
+   "reasonable guess"
+  ],
+  "keywords": [
+   "deductive",
+   "inductive",
+   "inference",
+   "certain",
+   "probable",
+   "general",
+   "specific",
+   "generalization"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C2/Argument validity/Valid and invalid arguments",
+   "A6/Making inferences"
+  ],
+  "overview": "Deductive reasoning moves from general rules to specific cases and gives a certain conclusion if the premises are true. Inductive reasoning moves from specific observations to a general conclusion that is probable, not certain. An inference is any conclusion drawn from available information.",
+  "definition": "Deductive: 'All birds have feathers. A sparrow is a bird. So a sparrow has feathers.' Inductive: 'The sun has risen every day so far, so it will rise tomorrow.' Inductive conclusions are stronger with more and more varied cases; deductive conclusions are valid or invalid, not strong or weak.",
+  "when": "Use it to classify an argument or to choose the conclusion that follows from given statements.",
+  "principles": [
+   "Deductive: if the premises are true and the form is valid, the conclusion must be true.",
+   "Inductive: more evidence makes the conclusion more likely but never certain.",
+   "Look for a general rule applied to a case (deductive) or a general rule drawn from cases (inductive).",
+   "An inference must be supported by the information; avoid extreme words.",
+   "A single counterexample defeats a universal inductive generalization."
+  ],
+  "formulas": [],
+  "steps": [
+   "Ask whether the conclusion is certain or only likely.",
+   "Check the direction: general to specific or specific to general.",
+   "Choose the conclusion that follows."
+  ],
+  "examples": [
+   {
+    "problem": "'All employees must wear an ID. Ben is an employee. Therefore, Ben must wear an ID.' This is ___.",
+    "options": [
+     "deductive reasoning",
+     "inductive reasoning",
+     "an assumption",
+     "a fallacy"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It applies a general rule to a case, not the reverse.",
+     "It is a complete argument, not an assumption.",
+     "The reasoning is valid, so it is not a fallacy."
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"deductive reasoning\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "deductive reasoning is correct."
+   },
+   {
+    "problem": "'The first ten cars I saw were red, so most cars are red.' This is ___.",
+    "options": [
+     "inductive reasoning, and a weak one",
+     "deductive reasoning",
+     "a valid syllogism",
+     "a certain conclusion"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It goes from cases to a general claim, which is induction.",
+     "It is not a syllogism.",
+     "Inductive conclusions are never certain."
+    ],
+    "steps": [
+     "Specific cases lead to a general claim.",
+     "Inductive, and weak because the sample is small and not varied."
+    ],
+    "answer": "inductive reasoning, and a weak one is correct."
+   },
+   {
+    "problem": "The streets are wet and the sky is dark. Which inference is best supported?",
+    "options": [
+     "It probably rained.",
+     "It is certainly night.",
+     "The streets were cleaned yesterday.",
+     "It will rain forever."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It goes beyond the evidence.",
+     "It is not supported by the facts given.",
+     "It is far too strong."
+    ],
+    "steps": [
+     "Choose the likely, supported inference.",
+     "It probably rained."
+    ],
+    "answer": "It probably rained. is correct."
+   },
+   {
+    "problem": "Which pair is correctly matched?",
+    "options": [
+     "Deductive: general to specific",
+     "Inductive: general to specific",
+     "Deductive: specific to general",
+     "Inductive: certain conclusion"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Induction goes from specific cases to a general claim.",
+     "Deduction goes from general to specific.",
+     "Inductive conclusions are probable."
+    ],
+    "steps": [
+     "Remember the direction.",
+     "Deductive reasoning applies a general rule to a case."
+    ],
+    "answer": "Deductive: general to specific is correct."
+   }
+  ],
+  "alternatives": [
+   "Deduction: 'if the rule holds, the case must follow.' Induction: 'what I have seen suggests a rule.'"
+  ],
+  "mistakes": [
+   "Calling an inductive argument certain.",
+   "Mixing up the directions.",
+   "Choosing an inference that goes beyond the information."
+  ],
+  "exercises": [
+   {
+    "problem": "'Every metal I have tested expands when heated, so all metals expand when heated.' This is ___.",
+    "options": [
+     "inductive",
+     "deductive",
+     "a syllogism",
+     "a definition"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It generalizes from tests.",
+     "It is not a syllogism.",
+     "It is not a definition."
+    ],
+    "answer": "inductive is correct.",
+    "hint": "From cases to a general claim."
+   },
+   {
+    "problem": "'All mammals are warm-blooded. Whales are mammals. So whales are warm-blooded.' This is ___.",
+    "options": [
+     "deductive",
+     "inductive",
+     "a guess",
+     "an assumption"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It applies a rule to a case.",
+     "The conclusion is certain, so it is not a guess.",
+     "It is a complete argument."
+    ],
+    "answer": "deductive is correct.",
+    "hint": "General to specific."
+   },
+   {
+    "problem": "A shop's lights are off and its door is locked at noon on a weekday. Which inference is best supported?",
+    "options": [
+     "It may be closed.",
+     "It is bankrupt.",
+     "It will never open again.",
+     "The owner is on holiday for a year."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It goes beyond the evidence.",
+     "It goes beyond the evidence.",
+     "It goes beyond the evidence."
+    ],
+    "answer": "It may be closed. is correct.",
+    "hint": "Choose the cautious inference."
+   }
+  ]
+ },
+ {
+  "id": "c5-deduction-syllogism-conditional",
+  "title": "Logical deductions, syllogistic reasoning and conditional reasoning",
+  "leaves": [
+   "C5/Logical deductions",
+   "C5/Syllogistic reasoning",
+   "C5/Conditional reasoning"
+  ],
+  "aliases": [
+   "who is tallest",
+   "all a are b",
+   "if then reasoning",
+   "what must be true",
+   "necessarily true"
+  ],
+  "keywords": [
+   "deduction",
+   "must be true",
+   "syllogism",
+   "all",
+   "some",
+   "no",
+   "conditional",
+   "if then",
+   "modus ponens",
+   "taller"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C2/Argument validity/Syllogisms",
+   "C2/Argument validity/Modus ponens"
+  ],
+  "overview": "These items give statements and ask what must be true. The answer is the conclusion that follows with certainty; anything merely possible is not enough.",
+  "definition": "Logical deduction: combine the statements (orderings, groups) to reach a certain result. Syllogistic reasoning: All A are B; All B are C, so All A are C. 'Some' statements are weaker: 'Some A are B' does not tell us about all A. Conditional reasoning: from 'if p then q', p gives q (valid) and not q gives not p (valid), but q does not give p and not p does not give not q (invalid).",
+  "when": "Use it for 'which conclusion must follow' questions with orderings, groups and conditionals.",
+  "principles": [
+   "Choose only what must be true, not what could be true.",
+   "For orderings, chain the comparisons (A > B and B > C gives A > C).",
+   "'All A are B' does not mean 'All B are A'.",
+   "A 'some' statement never proves an 'all' conclusion.",
+   "Two negative premises prove nothing in a categorical syllogism.",
+   "Conditional: affirming the consequent and denying the antecedent are invalid."
+  ],
+  "formulas": [],
+  "steps": [
+   "Write the statements in short form.",
+   "Chain them.",
+   "Test each choice: must it be true?"
+  ],
+  "examples": [
+   {
+    "problem": "Ana is taller than Ben. Ben is taller than Carla. Who is the shortest?",
+    "options": [
+     "Ana",
+     "Ben",
+     "Carla",
+     "Cannot be determined"
+    ],
+    "correct": 2,
+    "why_not": [
+     "Ana is taller than both.",
+     "Ben is taller than Carla.",
+     null,
+     "The chain Ana > Ben > Carla fixes the order."
+    ],
+    "steps": [
+     "Chain: Ana > Ben > Carla.",
+     "Carla is shortest."
+    ],
+    "answer": "Carla is correct."
+   },
+   {
+    "problem": "All nurses are trained. All trained people can give first aid. Which must be true?",
+    "options": [
+     "All nurses can give first aid.",
+     "All people who can give first aid are nurses.",
+     "Some nurses are not trained.",
+     "No nurse can give first aid."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It reverses the second premise: 'All B are A' does not follow.",
+     "It contradicts the first premise.",
+     "It contradicts the chain of premises."
+    ],
+    "steps": [
+     "Chain: nurses → trained → can give first aid.",
+     "All nurses can give first aid."
+    ],
+    "answer": "All nurses can give first aid. is correct."
+   },
+   {
+    "problem": "All dogs are animals. All cats are animals. Which conclusion follows?",
+    "options": [
+     "No conclusion about dogs and cats follows.",
+     "All dogs are cats.",
+     "All cats are dogs.",
+     "Some dogs are cats."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Two groups can lie inside the same larger group without overlapping.",
+     "Two groups can lie inside the same larger group without overlapping.",
+     "Two groups can lie inside the same larger group without overlapping."
+    ],
+    "steps": [
+     "Both are inside 'animals'.",
+     "The premises do not connect dogs and cats."
+    ],
+    "answer": "No conclusion about dogs and cats follows. is correct."
+   },
+   {
+    "problem": "If the office is closed, the clerks are on leave. The clerks are on leave. Therefore, the office is closed. Is the argument valid?",
+    "options": [
+     "Valid",
+     "Invalid",
+     "Sound",
+     "Cannot be tested"
+    ],
+    "correct": 1,
+    "why_not": [
+     "The form is not valid.",
+     null,
+     "Soundness is not the question here.",
+     "The argument can be tested with a truth table."
+    ],
+    "steps": [
+     "The form is affirming the consequent, which is invalid.",
+     "The clerks could be on leave while the office is open."
+    ],
+    "answer": "Invalid is correct.",
+    "logic": {
+     "kind": "valid",
+     "premises": [
+      "p -> q",
+      "q"
+     ],
+     "conclusion": "p"
+    }
+   }
+  ],
+  "alternatives": [
+   "Draw the groups as circles: if you can draw the premises with the conclusion false, the conclusion does not follow."
+  ],
+  "mistakes": [
+   "Choosing what could be true instead of what must be true.",
+   "Reversing 'All A are B'.",
+   "Treating 'some' as 'all'."
+  ],
+  "exercises": [
+   {
+    "problem": "Ben finished before Ana. Ana finished before Carla. Who finished last?",
+    "options": [
+     "Ben",
+     "Ana",
+     "Carla",
+     "Cannot be determined"
+    ],
+    "correct": 2,
+    "why_not": [
+     "Ben finished first.",
+     "Ana finished in the middle.",
+     null,
+     "The chain Ben, Ana, Carla gives the order."
+    ],
+    "answer": "Carla is correct.",
+    "hint": "Chain the order."
+   },
+   {
+    "problem": "All clerks are employees. Some employees are managers. Which must be true?",
+    "options": [
+     "No conclusion about clerks and managers follows.",
+     "All clerks are managers.",
+     "Some clerks are managers.",
+     "No clerk is a manager."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The premises do not connect clerks and managers.",
+     "The premises do not connect clerks and managers.",
+     "The premises do not connect clerks and managers."
+    ],
+    "answer": "No conclusion about clerks and managers follows. is correct.",
+    "hint": "Draw circles."
+   },
+   {
+    "problem": "If it rains, the field is wet. The field is not wet. Therefore, it did not rain. Is the argument valid?",
+    "options": [
+     "Valid",
+     "Invalid",
+     "Sound",
+     "Cannot be tested"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is valid, so 'invalid' is wrong.",
+     "Soundness is not the question.",
+     "It can be tested by a truth table."
+    ],
+    "answer": "Valid is correct.",
+    "logic": {
+     "kind": "valid",
+     "premises": [
+      "p -> q",
+      "not q"
+     ],
+     "conclusion": "not p"
+    },
+    "hint": "Modus tollens."
+   }
+  ]
+ },
+ {
+  "id": "c5-supported-conclusions",
+  "title": "Cause-and-effect conclusions, supported conclusions and what cannot be established",
+  "leaves": [
+   "C5/Cause-and-effect conclusions",
+   "C5/Identifying conclusions supported by evidence",
+   "C5/Identifying conclusions that cannot be established"
+  ],
+  "aliases": [
+   "which conclusion is supported",
+   "cannot be determined from the data",
+   "overgeneralization",
+   "not enough information"
+  ],
+  "keywords": [
+   "conclusion",
+   "supported",
+   "evidence",
+   "cannot be established",
+   "cause",
+   "effect",
+   "overgeneralize",
+   "not enough information"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C4/Distinguishing evidence from assumptions"
+  ],
+  "overview": "A supported conclusion goes no further than the evidence. A conclusion that cannot be established adds claims the information does not contain. For cause and effect, show that the cause came first and that other causes are unlikely.",
+  "definition": "Supported: follows directly from the stated information. Cannot be established: may be true or false, but the information does not say. Contradicted: the information shows it is false. A causal conclusion needs more than a link in time or a correlation.",
+  "when": "Use it for questions that list facts and ask which conclusion is supported, or which cannot be drawn.",
+  "principles": [
+   "Check each conclusion against the facts, not against what you know.",
+   "Extreme words (all, none, always, never, only) are rarely supported.",
+   "'Most' of 40 means more than 20; it does not mean 'all'.",
+   "'After' does not mean 'because'.",
+   "If the facts neither confirm nor deny a statement, it cannot be established.",
+   "A conclusion about a larger group cannot be drawn from a small, unrepresentative sample."
+  ],
+  "formulas": [],
+  "steps": [
+   "Read the facts.",
+   "Classify each choice: supported, contradicted, or not established.",
+   "Choose the one the question asks for."
+  ],
+  "examples": [
+   {
+    "problem": "Fact: 'Most of the 40 employees surveyed use public transport.' Which conclusion is supported?",
+    "options": [
+     "More than 20 of the surveyed employees use public transport.",
+     "All employees in the country use public transport.",
+     "None of the employees drive.",
+     "Public transport is cheap."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The survey covers 40 employees, not the whole country.",
+     "'Most' does not mean 'all', so some may drive.",
+     "The facts say nothing about cost."
+    ],
+    "steps": [
+     "'Most' of 40 means more than half of 40.",
+     "More than 20."
+    ],
+    "answer": "More than 20 of the surveyed employees use public transport. is correct."
+   },
+   {
+    "problem": "Fact: 'After the new traffic rule, accidents fell by 15%.' Which conclusion cannot be established?",
+    "options": [
+     "The rule caused the fall.",
+     "Accidents fell after the rule started.",
+     "The number of accidents was lower after the rule.",
+     "The fall was 15%."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is stated: accidents fell after the rule.",
+     "It follows from the stated fall.",
+     "It is stated: the fall was 15%."
+    ],
+    "steps": [
+     "Timing alone does not show cause.",
+     "Other causes could also have lowered accidents."
+    ],
+    "answer": "The rule caused the fall. is correct."
+   },
+   {
+    "problem": "Facts: 'All the 12 samples tested were contaminated. The samples were taken from one river.' Which conclusion is supported?",
+    "options": [
+     "The river water that was sampled was contaminated.",
+     "All rivers in the country are contaminated.",
+     "The river is safe.",
+     "Contamination comes from factories."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It generalizes beyond one river.",
+     "It contradicts the facts.",
+     "The cause is not given."
+    ],
+    "steps": [
+     "Stay within the facts.",
+     "The sampled water was contaminated."
+    ],
+    "answer": "The river water that was sampled was contaminated. is correct."
+   },
+   {
+    "problem": "Fact: 'The store is closed on Sundays.' Which conclusion cannot be established?",
+    "options": [
+     "The owner takes Sundays off.",
+     "The store is closed on Sundays.",
+     "The store is closed at least one day a week.",
+     "The store is not open every day of the week."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is stated directly in the fact.",
+     "It follows from the fact: Sunday is one such day.",
+     "It follows from the fact: it is closed on Sundays."
+    ],
+    "steps": [
+     "The facts do not say why the store is closed.",
+     "The owner's reason is not established."
+    ],
+    "answer": "The owner takes Sundays off. is correct."
+   }
+  ],
+  "alternatives": [
+   "Ask: where in the passage does it say this? If you cannot point to it or derive it, it is not established."
+  ],
+  "mistakes": [
+   "Using outside knowledge.",
+   "Accepting 'after' as 'because'.",
+   "Treating 'most' as 'all'."
+  ],
+  "exercises": [
+   {
+    "problem": "Fact: 'The survey of 30 students found that 24 like the new canteen.' Which is supported?",
+    "options": [
+     "Most of the surveyed students like the canteen.",
+     "All students in the school like the canteen.",
+     "The canteen is the best in the city.",
+     "The students cooked the food."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It generalizes beyond the 30 students.",
+     "The facts do not compare canteens.",
+     "The facts do not say who cooked the food."
+    ],
+    "answer": "Most of the surveyed students like the canteen. is correct.",
+    "hint": "24 of 30."
+   },
+   {
+    "problem": "Fact: 'Sales rose after the new manager arrived.' Which cannot be established?",
+    "options": [
+     "The manager caused the rise.",
+     "Sales rose after the manager arrived.",
+     "The manager arrived before the rise.",
+     "Sales were higher later."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is stated.",
+     "It follows from the order of events.",
+     "It follows from the rise."
+    ],
+    "answer": "The manager caused the rise. is correct.",
+    "hint": "Order does not prove cause."
+   },
+   {
+    "problem": "Fact: 'Some of the applicants are engineers.' Which is supported?",
+    "options": [
+     "At least one applicant is an engineer.",
+     "All applicants are engineers.",
+     "No applicant is an engineer.",
+     "Most applicants are engineers."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'Some' does not mean 'all'.",
+     "It contradicts the fact.",
+     "'Some' does not tell how many."
+    ],
+    "answer": "At least one applicant is an engineer. is correct.",
+    "hint": "'Some' means at least one."
+   }
+  ]
+ }
+]

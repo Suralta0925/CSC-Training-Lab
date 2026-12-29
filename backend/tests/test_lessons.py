@@ -138,6 +138,9 @@ def test_every_worked_example_and_exercise_is_recomputed(lesson):
                     assert got == ok, f"{item['problem']}: the equivalent option is {got}, the answer says {ok}"
                 elif item["logic"]["kind"] == "count":
                     assert str(got) in re.findall(r"\d+", opts[ok])[:1], f"{item['problem']}: computed {got}"
+                elif item["logic"]["kind"] == "num":
+                    first = re.findall(r"-?\d+(?:\.\d+)?", opts[ok])[:1]
+                    assert first and Fraction(first[0]) == got, f"{item['problem']}: computed {got}, said {opts[ok]!r}"
                 else:
                     assert opts[ok].lower().rstrip(".") == got, f"{item['problem']}: computed {got!r}, said {opts[ok]!r}"
         if "round" in item:
@@ -264,3 +267,17 @@ def test_logic_checker_knows_the_standard_results():
     assert lc.value("not p and q", {"p": False, "q": True}) is True  # not binds tighter than and
     with pytest.raises(AssertionError):
         lc.parse("p ? q")
+
+
+def test_turn_and_number_checkers():
+    lc = logic_check
+    assert lc.turn("up", ["cw90"]) == "right" and lc.turn("up", ["cw270"]) == "left"
+    assert lc.turn("up", ["cw90", "fliplr"]) == "left"  # turn first, then mirror
+    assert lc.turn("up", ["fliplr", "cw90"]) == "right"  # the order matters
+    assert lc.turn("right", ["flipud"]) == "right" and lc.turn("up", ["flipud"]) == "down"
+    assert lc.turn("left", ["cw180"]) == "right"
+    assert lc.number("(18 * 3) / 2") == 27 and lc.number("7 / 2") == lc.number("3.5")
+    with pytest.raises(AssertionError):
+        lc.number("2 ** 3")
+    with pytest.raises(AssertionError):
+        lc.turn("up", ["spin"])

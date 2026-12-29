@@ -1,0 +1,889 @@
+[
+ {
+  "id": "c3-sequences-patterns",
+  "title": "Shape, number and symbol sequences; missing figures",
+  "leaves": [
+   "C3/Shape sequences",
+   "C3/Pattern recognition",
+   "C3/Number and symbol patterns",
+   "C3/Missing figures"
+  ],
+  "aliases": [
+   "what comes next",
+   "complete the pattern",
+   "repeating pattern",
+   "growing pattern",
+   "missing piece in a grid"
+  ],
+  "keywords": [
+   "sequence",
+   "pattern",
+   "next",
+   "missing",
+   "repeat",
+   "rule",
+   "grid",
+   "growing"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C3/Odd-one-out problems"
+  ],
+  "overview": "In a sequence question you find the rule that links the items and apply it to the next (or missing) one. Rules can repeat, grow, alternate or combine two changes. (Figures are shown here with text symbols such as ▲ ■ ●.)",
+  "definition": "A repeating pattern cycles through a fixed set (▲ ■ ● ▲ ■ ●). A growing pattern changes by a fixed step (3, 4, 5, 6 sides) or a fixed multiplier (2, 6, 18, 54). An alternating pattern applies two rules in turns (+5, ×2, +5, ×2). In a grid, a missing figure follows the rule of its row, its column or the whole grid.",
+  "when": "Use it for 'what comes next' and 'which figure is missing' items.",
+  "principles": [
+   "Write down what changes from one item to the next: shape, number, position, shading or direction.",
+   "Check differences (add) and ratios (multiply) for numbers.",
+   "If nothing changes steadily, look for two interleaved patterns (odd and even positions).",
+   "Letters follow the alphabet: A, C, E, G steps by 2.",
+   "In grids, check rows and columns for repetition or a checkerboard pattern.",
+   "Test the rule on every given term before applying it."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find what changes.",
+   "State the rule in one sentence.",
+   "Check it on all the given terms.",
+   "Apply it to the unknown term."
+  ],
+  "examples": [
+   {
+    "problem": "▲ ■ ● ▲ ■ ● ▲ ■ ? What comes next?",
+    "options": [
+     "●",
+     "▲",
+     "■",
+     "◆"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "▲ would start the cycle again, but the cycle is ▲ ■ ● and ■ was just shown.",
+     "■ was just shown; the cycle continues with a different shape.",
+     "◆ never appears in the pattern."
+    ],
+    "steps": [
+     "The cycle is ▲ ■ ● (length 3).",
+     "After ■ comes ●."
+    ],
+    "answer": "● is correct."
+   },
+   {
+    "problem": "Sides of shapes: triangle 3, square 4, pentagon 5, hexagon 6. How many sides does the next shape have?",
+    "options": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "correct": 2,
+    "why_not": [
+     "The sequence is already past 5.",
+     "6 is the last term given, not the next one.",
+     null,
+     "The step is +1, so the next is 7, not 8."
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"7\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "7 is correct.",
+    "logic": {
+     "kind": "num",
+     "expr": "6+1"
+    }
+   },
+   {
+    "problem": "What comes next? 2, 6, 18, 54, ?",
+    "options": [
+     "108",
+     "162",
+     "72",
+     "216"
+    ],
+    "correct": 1,
+    "why_not": [
+     "Doubling 54 would break the rule ×3.",
+     null,
+     "The rule is ×3: 2 → 6 → 18 → 54, so the next is 54 × 3 = 162; 72 is 54 + 18.",
+     "The multiplier is 3, not 4."
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"162\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "162 is correct.",
+    "logic": {
+     "kind": "num",
+     "expr": "54*3"
+    }
+   },
+   {
+    "problem": "Grid. Row 1: ■ □ ■. Row 2: □ ■ □. Row 3: ■ □ ? Which figure is missing?",
+    "options": [
+     "■",
+     "□",
+     "●",
+     "▲"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "□ would repeat the neighbour on its left, breaking the checkerboard.",
+     "● does not appear in the grid.",
+     "▲ does not appear in the grid."
+    ],
+    "steps": [
+     "The grid alternates ■ and □ like a checkerboard.",
+     "Row 3 repeats Row 1: ■ □ ■."
+    ],
+    "answer": "■ is correct."
+   }
+  ],
+  "alternatives": [
+   "Say the rule aloud and test it on the first pair, the second pair and the last pair."
+  ],
+  "mistakes": [
+   "Using a rule that fits only some terms.",
+   "Missing two interleaved patterns.",
+   "Confusing 'add 2' with 'multiply by 2'."
+  ],
+  "exercises": [
+   {
+    "problem": "▲ ▲ ■ ▲ ▲ ■ ▲ ▲ ? What comes next?",
+    "options": [
+     "■",
+     "▲",
+     "●",
+     "◆"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The block ▲ ▲ already has two triangles, so the next item is not another ▲.",
+     "● never appears in the pattern.",
+     "◆ never appears in the pattern."
+    ],
+    "answer": "■ is correct.",
+    "hint": "The block is ▲ ▲ ■."
+   },
+   {
+    "problem": "What comes next? 1, 4, 9, 16, ?",
+    "options": [
+     "20",
+     "25",
+     "24",
+     "32"
+    ],
+    "correct": 1,
+    "why_not": [
+     "The differences are 3, 5, 7, so the next difference is 9, not 4.",
+     null,
+     "The differences grow by 2: the next difference is 9, giving 25, not 24.",
+     "The terms are squares, so the next is 5², not 32."
+    ],
+    "answer": "25 is correct.",
+    "hint": "Squares.",
+    "logic": {
+     "kind": "num",
+     "expr": "5*5"
+    }
+   },
+   {
+    "problem": "What comes next? 5, 10, 8, 16, 14, ?",
+    "options": [
+     "12",
+     "28",
+     "22",
+     "30"
+    ],
+    "correct": 1,
+    "why_not": [
+     "The rule alternates ×2 and −2; after −2 comes ×2, not −2 again.",
+     null,
+     "The step after 14 is ×2, not +8.",
+     "The step after 14 is ×2, not +16."
+    ],
+    "answer": "28 is correct.",
+    "hint": "Two rules in turns.",
+    "logic": {
+     "kind": "num",
+     "expr": "14*2"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c3-rotation-reflection-symmetry",
+  "title": "Rotations, reflections and symmetry",
+  "leaves": [
+   "C3/Rotations",
+   "C3/Reflections",
+   "C3/Symmetry"
+  ],
+  "aliases": [
+   "turn the figure",
+   "mirror image",
+   "flip",
+   "line of symmetry",
+   "clockwise"
+  ],
+  "keywords": [
+   "rotation",
+   "clockwise",
+   "reflection",
+   "mirror",
+   "flip",
+   "symmetry",
+   "line of symmetry",
+   "degrees"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C3/Visual transformations"
+  ],
+  "overview": "A rotation turns a figure around a point; a reflection flips it over a mirror line; a figure has symmetry if a line (or a turn) maps it onto itself. A figure is shown here by an arrow's direction. (Arrows are described in words.)",
+  "definition": "Clockwise 90° moves up → right → down → left → up. A turn of 180° reverses the direction; 270° clockwise equals 90° anticlockwise. A reflection in a vertical mirror line swaps left and right; a reflection in a horizontal line swaps up and down. A line of symmetry splits a figure into two mirror halves. A square has 4 lines of symmetry, a rectangle (not a square) 2, an equilateral triangle 3, a regular pentagon 5.",
+  "when": "Use it to find the position of a figure after a turn or flip, or to count lines of symmetry.",
+  "principles": [
+   "Turn one quarter (90°) at a time.",
+   "Clockwise: top goes to the right.",
+   "Anticlockwise 90° is the same as clockwise 270°.",
+   "A reflection reverses only the direction across the mirror line; the other direction stays the same.",
+   "A regular polygon with n sides has n lines of symmetry.",
+   "Order matters when a turn and a flip are combined."
+  ],
+  "formulas": [],
+  "steps": [
+   "Mark the starting direction.",
+   "Apply each step in order.",
+   "Compare with the options."
+  ],
+  "examples": [
+   {
+    "problem": "An arrow points up. It is turned 90° clockwise. Where does it point?",
+    "options": [
+     "Up",
+     "Right",
+     "Down",
+     "Left"
+    ],
+    "correct": 1,
+    "why_not": [
+     "The result is right, not up.",
+     null,
+     "The result is right, not down.",
+     "The result is right, not left."
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"Right\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "Right is correct.",
+    "logic": {
+     "kind": "turn",
+     "start": "up",
+     "ops": [
+      "cw90"
+     ]
+    }
+   },
+   {
+    "problem": "An arrow points left. It is turned 180°. Where does it point?",
+    "options": [
+     "Up",
+     "Right",
+     "Down",
+     "Left"
+    ],
+    "correct": 1,
+    "why_not": [
+     "The result is right, not up.",
+     null,
+     "The result is right, not down.",
+     "The result is right, not left."
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"Right\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "Right is correct.",
+    "logic": {
+     "kind": "turn",
+     "start": "left",
+     "ops": [
+      "cw180"
+     ]
+    }
+   },
+   {
+    "problem": "An arrow points up. It is reflected in a horizontal mirror line. Where does it point?",
+    "options": [
+     "Up",
+     "Right",
+     "Down",
+     "Left"
+    ],
+    "correct": 2,
+    "why_not": [
+     "The result is down, not up.",
+     "The result is down, not right.",
+     null,
+     "The result is down, not left."
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"Down\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "Down is correct.",
+    "logic": {
+     "kind": "turn",
+     "start": "up",
+     "ops": [
+      "flipud"
+     ]
+    }
+   },
+   {
+    "problem": "How many lines of symmetry does a square have?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "correct": 3,
+    "why_not": [
+     "A square has more than one line: two through the sides' middles and two diagonals.",
+     "A rectangle (not a square) has 2, but a square also has its two diagonals.",
+     "An equilateral triangle has 3, but a square has 4.",
+     null
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"4\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "4 is correct.",
+    "logic": {
+     "kind": "num",
+     "expr": "4"
+    }
+   }
+  ],
+  "alternatives": [
+   "Rotate your head or the page, not the figure on paper, when checking by eye."
+  ],
+  "mistakes": [
+   "Turning anticlockwise when clockwise is asked.",
+   "Mixing up the horizontal and vertical mirror lines.",
+   "Forgetting the diagonals of a square."
+  ],
+  "exercises": [
+   {
+    "problem": "An arrow points down. It is turned 270° clockwise. Where does it point?",
+    "options": [
+     "Up",
+     "Right",
+     "Down",
+     "Left"
+    ],
+    "correct": 1,
+    "why_not": [
+     "The result is right, not up.",
+     null,
+     "The result is right, not down.",
+     "The result is right, not left."
+    ],
+    "answer": "Right is correct.",
+    "hint": "Three quarter turns.",
+    "logic": {
+     "kind": "turn",
+     "start": "down",
+     "ops": [
+      "cw270"
+     ]
+    }
+   },
+   {
+    "problem": "An arrow points right. It is reflected in a vertical mirror line. Where does it point?",
+    "options": [
+     "Up",
+     "Right",
+     "Down",
+     "Left"
+    ],
+    "correct": 3,
+    "why_not": [
+     "The result is left, not up.",
+     "The result is left, not right.",
+     "The result is left, not down.",
+     null
+    ],
+    "answer": "Left is correct.",
+    "hint": "Left and right are swapped.",
+    "logic": {
+     "kind": "turn",
+     "start": "right",
+     "ops": [
+      "fliplr"
+     ]
+    }
+   },
+   {
+    "problem": "How many lines of symmetry does an equilateral triangle have?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "6"
+    ],
+    "correct": 2,
+    "why_not": [
+     "It has more than one: one from each vertex.",
+     "It has more than two: one from each vertex gives three.",
+     null,
+     "It has three lines, not six."
+    ],
+    "answer": "3 is correct.",
+    "hint": "One per vertex.",
+    "logic": {
+     "kind": "num",
+     "expr": "3"
+    }
+   }
+  ]
+ },
+ {
+  "id": "c3-classification-analogy-odd-one-out",
+  "title": "Figure classification, figure analogies and odd-one-out",
+  "leaves": [
+   "C3/Figure classification",
+   "C3/Figure analogy",
+   "C3/Odd-one-out problems"
+  ],
+  "aliases": [
+   "which belongs",
+   "a is to b as c is to d for shapes",
+   "which does not belong",
+   "group the figures"
+  ],
+  "keywords": [
+   "classify",
+   "group",
+   "analogy",
+   "odd one out",
+   "property",
+   "common",
+   "does not belong"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C1/Part-to-whole relationships"
+  ],
+  "overview": "These items ask you to find a property shared by some figures and not others, or a change that links one pair of figures and must be repeated on another pair. (Figures are described with words and symbols.)",
+  "definition": "Classification: find the common property (number of sides, closed or open, symmetrical or not, shaded or not). Figure analogy: the change from A to B (turn, flip, shading, size, count) must be applied to C to get D. Odd one out: all but one share a property; name the property first.",
+  "when": "Use it to choose the figure that belongs, the figure that completes an analogy, or the odd one out.",
+  "principles": [
+   "List the properties: sides, corners, curves, symmetry, shading, size, direction.",
+   "The property must hold for all the members of the group and fail for the odd one.",
+   "For analogies, describe the change A → B exactly, then apply it to C.",
+   "If two properties fit, pick the simpler one that separates exactly one figure.",
+   "Check each remaining choice against the property."
+  ],
+  "formulas": [],
+  "steps": [
+   "List the properties of each figure.",
+   "Find the one shared by the group.",
+   "Apply it to the choices."
+  ],
+  "examples": [
+   {
+    "problem": "Which figure belongs with the triangle, the square and the pentagon?",
+    "options": [
+     "hexagon",
+     "circle",
+     "straight line",
+     "arc"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "A circle has no straight sides, unlike the polygons in the group.",
+     "A straight line is not a closed shape with straight sides.",
+     "An arc is a curved piece and is not a closed polygon."
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"hexagon\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "hexagon is correct."
+   },
+   {
+    "problem": "An arrow pointing up becomes an arrow pointing down. By the same change, an arrow pointing left becomes an arrow pointing ___.",
+    "options": [
+     "Up",
+     "Right",
+     "Down",
+     "Left"
+    ],
+    "correct": 1,
+    "why_not": [
+     "The result is right, not up.",
+     null,
+     "The result is right, not down.",
+     "The result is right, not left."
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"Right\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "Right is correct.",
+    "logic": {
+     "kind": "turn",
+     "start": "left",
+     "ops": [
+      "cw180"
+     ]
+    }
+   },
+   {
+    "problem": "Which does not belong: square, rectangle, rhombus, circle?",
+    "options": [
+     "circle",
+     "square",
+     "rectangle",
+     "rhombus"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It has four straight sides like the others in the group.",
+     "It has four straight sides like the others in the group.",
+     "It has four straight sides like the others in the group."
+    ],
+    "steps": [
+     "The property is 'four straight sides'.",
+     "A circle has none."
+    ],
+    "answer": "circle is correct."
+   },
+   {
+    "problem": "Which does not belong: 2, 4, 6, 9, 10?",
+    "options": [
+     "9",
+     "2",
+     "4",
+     "10"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It is even like the others in the group.",
+     "It is even like the others in the group.",
+     "It is even like the others in the group."
+    ],
+    "steps": [
+     "The property is 'even number'.",
+     "9 is odd."
+    ],
+    "answer": "9 is correct."
+   }
+  ],
+  "alternatives": [
+   "Name the property in words before looking at the options: 'all have ___'."
+  ],
+  "mistakes": [
+   "Picking a property that fits two odd figures.",
+   "Applying only part of the change in an analogy.",
+   "Choosing a property that is true of all the figures."
+  ],
+  "exercises": [
+   {
+    "problem": "Which figure belongs with ▲, ◣ and ◥?",
+    "options": [
+     "a four-sided figure",
+     "a figure with three straight sides",
+     "a circle",
+     "a curved line"
+    ],
+    "correct": 1,
+    "why_not": [
+     "A four-sided figure has four sides, not three.",
+     null,
+     "A circle has no straight sides.",
+     "A curved line has no straight sides."
+    ],
+    "answer": "a figure with three straight sides is correct.",
+    "hint": "Count the straight sides."
+   },
+   {
+    "problem": "An arrow pointing right becomes an arrow pointing left. By the same change (a 180° turn), an arrow pointing up becomes an arrow pointing ___.",
+    "options": [
+     "Up",
+     "Right",
+     "Down",
+     "Left"
+    ],
+    "correct": 2,
+    "why_not": [
+     "The result is down, not up.",
+     "The result is down, not right.",
+     null,
+     "The result is down, not left."
+    ],
+    "answer": "Down is correct.",
+    "hint": "Apply the same change.",
+    "logic": {
+     "kind": "turn",
+     "start": "up",
+     "ops": [
+      "cw180"
+     ]
+    }
+   },
+   {
+    "problem": "Which does not belong: triangle, square, hexagon, circle?",
+    "options": [
+     "circle",
+     "triangle",
+     "square",
+     "hexagon"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It has straight sides like the others in the group.",
+     "It has straight sides like the others in the group.",
+     "It has straight sides like the others in the group."
+    ],
+    "answer": "circle is correct.",
+    "hint": "Which has no straight sides?"
+   }
+  ]
+ },
+ {
+  "id": "c3-spatial-visual",
+  "title": "Spatial relationships and visual transformations",
+  "leaves": [
+   "C3/Spatial relationships",
+   "C3/Visual transformations"
+  ],
+  "aliases": [
+   "above below left right",
+   "inside outside",
+   "combined turn and flip",
+   "several steps"
+  ],
+  "keywords": [
+   "spatial",
+   "above",
+   "below",
+   "left",
+   "right",
+   "inside",
+   "overlap",
+   "transformation",
+   "sequence of steps"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C3/Rotations"
+  ],
+  "overview": "Spatial items describe where figures are relative to one another. Visual-transformation items apply several changes (turns, flips, shifts) one after another.",
+  "definition": "Spatial relations: above/below, left/right, inside/outside, overlapping, adjacent. They are transitive for order: if A is above B and B is above C, then A is above C. In a sequence of transformations, apply the steps in order; a turn followed by a flip generally differs from the flip followed by the turn.",
+  "when": "Use it for 'which figure is in the middle', 'what must be true' and multi-step change items.",
+  "principles": [
+   "Draw a quick sketch of the positions.",
+   "Chain relations: if A is left of B and B is left of C, then A is left of C.",
+   "A figure inside another figure that is inside a third is also inside the third.",
+   "Apply transformations strictly in the order given.",
+   "Track one reference feature (the top of the figure) through each step.",
+   "Check the result by trying the steps in the reverse order: if it differs, the order matters."
+  ],
+  "formulas": [],
+  "steps": [
+   "Sketch or list the positions.",
+   "Apply each relation or step in turn.",
+   "Compare with the options."
+  ],
+  "examples": [
+   {
+    "problem": "The circle is to the left of the square. The triangle is to the right of the square. Which shape is in the middle?",
+    "options": [
+     "square",
+     "circle",
+     "triangle",
+     "cannot be determined"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The circle is on the left end.",
+     "The triangle is on the right end.",
+     "The positions are given, so the middle shape can be found."
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"square\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "square is correct."
+   },
+   {
+    "problem": "A is above B. B is above C. D is below C. Which is at the bottom?",
+    "options": [
+     "D",
+     "A",
+     "B",
+     "C"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "A is above B and C, so it is at the top.",
+     "B is above C, so it is not at the bottom.",
+     "D is below C, so C is not at the bottom."
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"D\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "D is correct."
+   },
+   {
+    "problem": "An arrow pointing up is turned 90° clockwise and then flipped left to right. Where does it point?",
+    "options": [
+     "Up",
+     "Right",
+     "Down",
+     "Left"
+    ],
+    "correct": 3,
+    "why_not": [
+     "The result is left, not up.",
+     "The result is left, not right.",
+     "The result is left, not down.",
+     null
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"Left\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "Left is correct.",
+    "logic": {
+     "kind": "turn",
+     "start": "up",
+     "ops": [
+      "cw90",
+      "fliplr"
+     ]
+    }
+   },
+   {
+    "problem": "An arrow pointing up is flipped left to right and then turned 90° clockwise. Where does it point?",
+    "options": [
+     "Up",
+     "Right",
+     "Down",
+     "Left"
+    ],
+    "correct": 1,
+    "why_not": [
+     "The result is right, not up.",
+     null,
+     "The result is right, not down.",
+     "The result is right, not left."
+    ],
+    "steps": [
+     "Compare each choice with the information given.",
+     "Only \"Right\" fits; the reasons for the other choices show why they do not."
+    ],
+    "answer": "Right is correct.",
+    "logic": {
+     "kind": "turn",
+     "start": "up",
+     "ops": [
+      "fliplr",
+      "cw90"
+     ]
+    }
+   }
+  ],
+  "alternatives": [
+   "The same two steps in a different order can give a different result: always keep the given order."
+  ],
+  "mistakes": [
+   "Changing the order of the steps.",
+   "Placing a figure without checking all the relations.",
+   "Assuming a middle position that is not given."
+  ],
+  "exercises": [
+   {
+    "problem": "The small circle is inside the square. The square is inside the large circle. Which statement must be true?",
+    "options": [
+     "The small circle is inside the large circle.",
+     "The large circle is inside the square.",
+     "The square is inside the small circle.",
+     "The small circle is outside the square."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It contradicts the given relation.",
+     "It contradicts the given relation.",
+     "It contradicts the given relation."
+    ],
+    "answer": "The small circle is inside the large circle. is correct.",
+    "hint": "Inside is transitive."
+   },
+   {
+    "problem": "An arrow pointing up is turned 180° and then flipped top to bottom. Where does it point?",
+    "options": [
+     "Up",
+     "Right",
+     "Down",
+     "Left"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The result is up, not right.",
+     "The result is up, not down.",
+     "The result is up, not left."
+    ],
+    "answer": "Up is correct.",
+    "hint": "One step at a time.",
+    "logic": {
+     "kind": "turn",
+     "start": "up",
+     "ops": [
+      "cw180",
+      "flipud"
+     ]
+    }
+   },
+   {
+    "problem": "Ana is left of Ben. Ben is left of Carla. Who is at the right end?",
+    "options": [
+     "Carla",
+     "Ana",
+     "Ben",
+     "cannot be determined"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Ana is at the left end.",
+     "Ben is in the middle.",
+     "The order is fixed by the given relations."
+    ],
+    "answer": "Carla is correct.",
+    "hint": "Chain the relations."
+   }
+  ]
+ }
+]

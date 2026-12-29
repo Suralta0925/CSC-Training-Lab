@@ -6,8 +6,11 @@ Precedence from tightest: not, and, or, ->, <->.
 
 from __future__ import annotations
 
+import ast
 import itertools
+import operator
 import re
+from fractions import Fraction
 
 _TOKEN = re.compile(r"<->|->|\(|\)|[A-Za-z_]\w*")
 
@@ -138,6 +141,45 @@ def classify(expr: str) -> str:
     return "tautology" if n == total else "contradiction" if n == 0 else "contingency"
 
 
+DIRS = ["up", "right", "down", "left"]
+
+
+def turn(start: str, ops: list[str]) -> str:
+    """Direction of an arrow after clockwise turns (cw90, cw180, cw270) and mirror flips (fliplr, flipud)."""
+    i = DIRS.index(start)
+    for op in ops:
+        if op.startswith("cw"):
+            assert op in {"cw90", "cw180", "cw270"}, op
+            i = (i + int(op[2:]) // 90) % 4
+        elif op == "fliplr":
+            i = {1: 3, 3: 1}.get(i, i)
+        elif op == "flipud":
+            i = {0: 2, 2: 0}.get(i, i)
+        else:
+            raise AssertionError(f"unknown operation {op!r}")
+    return DIRS[i]
+
+
+_OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv}
+
+
+def number(expr: str) -> Fraction:
+    """Exact value of a plain arithmetic expression (+ - * / and brackets only)."""
+
+    def walk(n):
+        if isinstance(n, ast.Expression):
+            return walk(n.body)
+        if isinstance(n, ast.Constant) and isinstance(n.value, (int, float)):
+            return Fraction(str(n.value))
+        if isinstance(n, ast.BinOp) and type(n.op) in _OPS:
+            return _OPS[type(n.op)](walk(n.left), walk(n.right))
+        if isinstance(n, ast.UnaryOp) and isinstance(n.op, ast.USub):
+            return -walk(n.operand)
+        raise AssertionError(f"unsupported expression {expr!r}")
+
+    return walk(ast.parse(expr, mode="eval"))
+
+
 def verdict(logic: dict) -> str | int:
     """The answer that the logic check computes for an item. `choose` returns the index of the only option
     equivalent to the target, so it needs a 'correct' option that matches that index."""
@@ -150,6 +192,10 @@ def verdict(logic: dict) -> str | int:
         return "valid" if valid(logic["premises"], logic["conclusion"]) else "invalid"
     if kind == "count":
         return count_true(logic["expr"])
+    if kind == "turn":
+        return turn(logic["start"], logic["ops"])
+    if kind == "num":
+        return number(logic["expr"])
     if kind == "class":
         return classify(logic["expr"])
     if kind == "choose":

@@ -20,6 +20,11 @@ OPS = {
     ast.Pow: operator.pow,
 }
 ALL = lessons.load_all()
+LEAF_INFO = [lf for s in json.loads((seed.SEED_DIR / "syllabus.json").read_text()) for lf in s["leaves"]]
+# a leaf that has no lesson yet (the last one in syllabus order); tests of the "no lesson" paths use it so that
+# they keep working as coverage grows. If every leaf is covered those tests are skipped.
+_UNCOVERED = [lf for lf in LEAF_INFO if lf["key"] not in lessons.leaf_keys_with_lessons()]
+NO_LESSON = _UNCOVERED[-1] if _UNCOVERED else None
 
 
 def calc(expr: str) -> Fraction:
@@ -147,7 +152,8 @@ def test_examples_state_numbers_the_steps_use():
 def test_lookup_by_any_covered_leaf():
     a = lessons.for_leaf("B1/Percentages/Discounts")
     assert a is lessons.for_leaf("B3/Financial problems/Discounts") and a["id"] == "b1-percent-trade"
-    assert lessons.for_leaf("C1/Synonym relationships") is None
+    if NO_LESSON:
+        assert lessons.for_leaf(NO_LESSON["key"]) is None
 
 
 def test_api_lesson_for_covered_and_uncovered_and_unknown(client, engine):
@@ -161,8 +167,9 @@ def test_api_lesson_for_covered_and_uncovered_and_unknown(client, engine):
         "B1/Percentages/Simple interest",
         "B3/Financial problems/Simple interest",
     }
-    none = client.get("/api/lesson", params={"key": "C1/Synonym relationships"}).json()
-    assert none["lesson"] is None and none["leaf"]["name"] == "Synonym relationships"
+    if NO_LESSON:
+        none = client.get("/api/lesson", params={"key": NO_LESSON["key"]}).json()
+        assert none["lesson"] is None and none["leaf"]["name"] == NO_LESSON["name"]
     assert client.get("/api/lesson", params={"key": "Z9/none"}).status_code == 404
 
 
@@ -173,7 +180,9 @@ def test_subjects_marks_which_leaves_have_lessons(client, engine):
     flags = {
         lf["key"]: lf["lesson"] for s in client.get("/api/subjects").json() for t in s["topics"] for lf in t["leaves"]
     }
-    assert flags["B1/Percentages/Discounts"] is True and flags["C1/Synonym relationships"] is False
+    assert flags["B1/Percentages/Discounts"] is True
+    if NO_LESSON:
+        assert flags[NO_LESSON["key"]] is False
     assert sum(flags.values()) == len(lessons.leaf_keys_with_lessons())
 
 
@@ -198,8 +207,9 @@ def test_search_finds_by_name_alias_formula_and_keyword(db, query, first_key):
 
 
 def test_search_lists_concepts_without_lessons_after_lessons(db):
-    hits = lessons.search(db, "synonym relationships")
-    assert any(h["leaf_key"] == "C1/Synonym relationships" and not h["has_lesson"] for h in hits)
+    if NO_LESSON:
+        hits = lessons.search(db, NO_LESSON["name"].lower(), limit=50)
+        assert any(h["leaf_key"] == NO_LESSON["key"] and not h["has_lesson"] for h in hits)
     mixed = lessons.search(db, "discounts")
     flags = [h["has_lesson"] for h in mixed]
     assert flags == sorted(flags, reverse=True), "lessons must come before bare concepts"

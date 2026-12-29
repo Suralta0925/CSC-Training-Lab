@@ -1,0 +1,787 @@
+[
+ {
+  "id": "c1-meaning-relations",
+  "title": "Analogies of meaning: synonyms, antonyms and degree",
+  "leaves": [
+   "C1/Synonym relationships",
+   "C1/Antonym relationships",
+   "C1/Degree and intensity relationships"
+  ],
+  "aliases": [
+   "word analogy",
+   "a is to b as c is to d",
+   "same meaning pair",
+   "opposite pair",
+   "stronger word"
+  ],
+  "keywords": [
+   "analogy",
+   "synonym",
+   "antonym",
+   "degree",
+   "intensity",
+   "relationship",
+   "pair"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A1/Synonyms",
+   "A1/Antonyms"
+  ],
+  "overview": "A word analogy has the form A : B :: C : D, read 'A is to B as C is to D'. The first pair shows a relationship; you must find the word that gives the second pair the same relationship.",
+  "definition": "In synonym analogies both words mean nearly the same (big : large). In antonym analogies they are opposites (hot : cold). In degree analogies the second word is a stronger or weaker form of the first (warm : hot). The word order must stay the same in both pairs.",
+  "when": "Use it for analogy items that ask you to complete a pair.",
+  "principles": [
+   "Say the relationship in a sentence: 'A means the same as B' or 'B is a stronger form of A'.",
+   "Use the same sentence for the second pair.",
+   "Keep the order: if the first pair goes mild to strong, the second pair must too.",
+   "Keep the part of speech: verbs pair with verbs, adjectives with adjectives.",
+   "Eliminate choices that are related to C but do not fit the sentence."
+  ],
+  "formulas": [],
+  "steps": [
+   "Make a sentence for the first pair.",
+   "Try each choice in the same sentence.",
+   "Pick the one that fits, in the same order."
+  ],
+  "examples": [
+   {
+    "problem": "HAPPY : JOYFUL :: SAD : ?",
+    "options": [
+     "gloomy",
+     "angry",
+     "tired",
+     "silent"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'angry' is a different feeling, not a synonym of sad.",
+     "'tired' is a physical state, not a synonym of sad.",
+     "'silent' is about sound, not about sadness."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: HAPPY means the same as JOYFUL.",
+     "Apply the same relationship to SAD: gloomy."
+    ],
+    "answer": "gloomy is correct."
+   },
+   {
+    "problem": "ASCEND : DESCEND :: ENTER : ?",
+    "options": [
+     "exit",
+     "wait",
+     "approach",
+     "remain"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'wait' is not the opposite of entering.",
+     "'approach' means come near, not the opposite of entering.",
+     "'remain' means stay, which is not the opposite of entering."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: ASCEND is the opposite of DESCEND.",
+     "Apply the same relationship to ENTER: exit."
+    ],
+    "answer": "exit is correct."
+   },
+   {
+    "problem": "WARM : HOT :: COOL : ?",
+    "options": [
+     "mild",
+     "cold",
+     "wet",
+     "dry"
+    ],
+    "correct": 1,
+    "why_not": [
+     "'mild' is a weaker or moderate word, not a stronger form of cool.",
+     null,
+     "'wet' has nothing to do with temperature.",
+     "'dry' has nothing to do with temperature."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: HOT is a stronger form of WARM.",
+     "Apply the same relationship to COOL: cold."
+    ],
+    "answer": "cold is correct."
+   },
+   {
+    "problem": "ANGRY : FURIOUS :: TIRED : ?",
+    "options": [
+     "exhausted",
+     "rested",
+     "lazy",
+     "busy"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'rested' is the opposite of tired.",
+     "'lazy' describes unwillingness to work, not a stronger form of tired.",
+     "'busy' has no degree link with tired."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: FURIOUS is a stronger form of ANGRY.",
+     "Apply the same relationship to TIRED: exhausted."
+    ],
+    "answer": "exhausted is correct."
+   }
+  ],
+  "alternatives": [
+   "Say 'A and B are ___' out loud, with a blank for the relationship, then apply it."
+  ],
+  "mistakes": [
+   "Choosing a word related to C but not in the same relationship.",
+   "Reversing the order (strong to mild instead of mild to strong).",
+   "Ignoring the part of speech."
+  ],
+  "exercises": [
+   {
+    "problem": "SILENT : QUIET :: RAPID : ?",
+    "options": [
+     "fast",
+     "slow",
+     "late",
+     "heavy"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'slow' is the opposite of rapid.",
+     "'late' describes time, not speed.",
+     "'heavy' describes weight."
+    ],
+    "answer": "fast is correct.",
+    "hint": "Same meaning."
+   },
+   {
+    "problem": "ANCIENT : MODERN :: EMPTY : ?",
+    "options": [
+     "full",
+     "hollow",
+     "clear",
+     "small"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'hollow' is close in meaning to empty.",
+     "'clear' is not the opposite of empty.",
+     "'small' is not the opposite of empty."
+    ],
+    "answer": "full is correct.",
+    "hint": "Opposites."
+   },
+   {
+    "problem": "DRIZZLE : DOWNPOUR :: BREEZE : ?",
+    "options": [
+     "gale",
+     "wind",
+     "cloud",
+     "sunshine"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'wind' is the general name, not a stronger form of breeze.",
+     "'cloud' is not a stronger form of breeze.",
+     "'sunshine' is not a stronger form of breeze."
+    ],
+    "answer": "gale is correct.",
+    "hint": "Mild to strong."
+   }
+  ]
+ },
+ {
+  "id": "c1-part-whole-category",
+  "title": "Analogies of part, whole and category",
+  "leaves": [
+   "C1/Part-to-whole relationships",
+   "C1/Whole-to-part relationships",
+   "C1/Category-to-example relationships"
+  ],
+  "aliases": [
+   "part of",
+   "made up of",
+   "kind of",
+   "example of",
+   "member of a group"
+  ],
+  "keywords": [
+   "part",
+   "whole",
+   "category",
+   "example",
+   "member",
+   "component",
+   "type"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C1/Synonym relationships"
+  ],
+  "overview": "In these analogies one word is a part of the other, or one word is a type (example) of the other. The relationship can run part to whole, whole to part, or category to example.",
+  "definition": "Part to whole: a page is part of a book. Whole to part: a book has chapters. Category to example: a fruit includes a mango. The direction in the first pair must be kept in the second.",
+  "when": "Use it for analogy items that connect an object with its parts or a group with its members.",
+  "principles": [
+   "Ask: is B a part of A, or is A a part of B?",
+   "Is B an example of A, or is A an example of B?",
+   "Keep the direction in the second pair.",
+   "A part is something the whole needs or contains; a category example is a kind of the category.",
+   "Be careful with items that are only associated, such as a wheel and a road."
+  ],
+  "formulas": [],
+  "steps": [
+   "Decide whether the pair is part and whole, or category and example.",
+   "Choose the direction.",
+   "Match it in the second pair."
+  ],
+  "examples": [
+   {
+    "problem": "PAGE : BOOK :: WHEEL : ?",
+    "options": [
+     "car",
+     "road",
+     "tire",
+     "driver"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'road' is where a car goes, not a whole that the wheel belongs to.",
+     "'tire' is a part of a wheel, so the direction is reversed.",
+     "'driver' is not a whole that has a wheel as a part."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: PAGE is a part of a BOOK.",
+     "Apply the same relationship to WHEEL: car."
+    ],
+    "answer": "car is correct."
+   },
+   {
+    "problem": "BOOK : CHAPTER :: HOUSE : ?",
+    "options": [
+     "room",
+     "street",
+     "owner",
+     "city"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'street' is outside the house, not a part of it.",
+     "'owner' is a person, not a part of the house.",
+     "'city' is a larger whole, not a part."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: A BOOK has CHAPTERS as parts.",
+     "Apply the same relationship to HOUSE: room."
+    ],
+    "answer": "room is correct."
+   },
+   {
+    "problem": "FRUIT : MANGO :: VEHICLE : ?",
+    "options": [
+     "jeepney",
+     "road",
+     "driver",
+     "fuel"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'road' is not a kind of vehicle.",
+     "'driver' is not a kind of vehicle.",
+     "'fuel' is not a kind of vehicle."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: A MANGO is a kind of FRUIT.",
+     "Apply the same relationship to VEHICLE: jeepney."
+    ],
+    "answer": "jeepney is correct."
+   },
+   {
+    "problem": "BIRD : EAGLE :: TREE : ?",
+    "options": [
+     "narra",
+     "forest",
+     "leaf",
+     "shade"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'forest' is a group of trees, not a kind of tree.",
+     "'leaf' is a part of a tree, not a kind of tree.",
+     "'shade' is a result of a tree, not a kind of tree."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: An EAGLE is a kind of BIRD.",
+     "Apply the same relationship to TREE: narra."
+    ],
+    "answer": "narra is correct."
+   }
+  ],
+  "alternatives": [
+   "Test the sentence 'A ___ has a B' for whole-to-part and 'a B is a kind of A' for category."
+  ],
+  "mistakes": [
+   "Reversing part and whole.",
+   "Choosing an associated word that is not a part.",
+   "Mixing a group with a member."
+  ],
+  "exercises": [
+   {
+    "problem": "LEAF : TREE :: BRICK : ?",
+    "options": [
+     "wall",
+     "cement",
+     "builder",
+     "red"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'cement' is a material used with bricks, not the whole.",
+     "'builder' is a person.",
+     "'red' is a colour."
+    ],
+    "answer": "wall is correct.",
+    "hint": "Part to whole."
+   },
+   {
+    "problem": "SCHOOL : CLASSROOM :: HOSPITAL : ?",
+    "options": [
+     "ward",
+     "doctor",
+     "medicine",
+     "road"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'doctor' is a person, not a part of the building.",
+     "'medicine' is a supply, not a part of the building.",
+     "'road' is outside the hospital."
+    ],
+    "answer": "ward is correct.",
+    "hint": "Whole to part."
+   },
+   {
+    "problem": "COLOR : RED :: SPORT : ?",
+    "options": [
+     "basketball",
+     "team",
+     "field",
+     "ball"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'team' is a group, not a kind of sport.",
+     "'field' is a place, not a kind of sport.",
+     "'ball' is equipment, not a kind of sport."
+    ],
+    "answer": "basketball is correct.",
+    "hint": "Category to example."
+   }
+  ]
+ },
+ {
+  "id": "c1-function-cause-characteristic",
+  "title": "Analogies of function, cause and effect, and characteristic",
+  "leaves": [
+   "C1/Object-to-function relationships",
+   "C1/Cause-and-effect relationships",
+   "C1/Object-to-characteristic relationships"
+  ],
+  "aliases": [
+   "used for",
+   "leads to",
+   "defining quality",
+   "what does it do"
+  ],
+  "keywords": [
+   "function",
+   "used for",
+   "cause",
+   "effect",
+   "characteristic",
+   "quality",
+   "purpose",
+   "result"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C1/Part-to-whole relationships"
+  ],
+  "overview": "Some analogies pair an object with what it does, a cause with its effect, or an object with its main quality.",
+  "definition": "Object to function: a pen is used to write. Cause to effect: exercise leads to fitness. Object to characteristic: ice is cold. The second pair must have the same relationship in the same direction.",
+  "when": "Use it for analogy items about purpose, results and defining qualities.",
+  "principles": [
+   "For function, ask: what is the object used for? The answer is usually a verb.",
+   "For cause and effect, ask: does the first word lead to the second?",
+   "For characteristic, choose the quality that defines the object, not an incidental one.",
+   "Keep the same part of speech in the answer.",
+   "Reject choices that only share a topic with C."
+  ],
+  "formulas": [],
+  "steps": [
+   "State the relationship of the first pair.",
+   "Check the direction.",
+   "Pick the choice that has the same relationship."
+  ],
+  "examples": [
+   {
+    "problem": "BROOM : SWEEP :: SCISSORS : ?",
+    "options": [
+     "cut",
+     "paper",
+     "sharp",
+     "tailor"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'paper' is something that is cut, not the function.",
+     "'sharp' is a quality, not the function.",
+     "'tailor' is a user, not the function."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: A BROOM is used to SWEEP.",
+     "Apply the same relationship to SCISSORS: cut."
+    ],
+    "answer": "cut is correct."
+   },
+   {
+    "problem": "EXERCISE : STRENGTH :: STUDY : ?",
+    "options": [
+     "knowledge",
+     "books",
+     "school",
+     "exam"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'books' are a tool, not a result.",
+     "'school' is a place, not a result.",
+     "'exam' is a test that follows, not the main result."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: EXERCISE leads to STRENGTH.",
+     "Apply the same relationship to STUDY: knowledge."
+    ],
+    "answer": "knowledge is correct."
+   },
+   {
+    "problem": "ICE : COLD :: FIRE : ?",
+    "options": [
+     "hot",
+     "wet",
+     "soft",
+     "heavy"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'wet' is not a quality of fire.",
+     "'soft' is not a quality of fire.",
+     "'heavy' is not a quality of fire."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: ICE is COLD.",
+     "Apply the same relationship to FIRE: hot."
+    ],
+    "answer": "hot is correct."
+   },
+   {
+    "problem": "SMOKING : ILLNESS :: NEGLECT : ?",
+    "options": [
+     "decay",
+     "clean",
+     "growth",
+     "health"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'clean' is the opposite of the result of neglect.",
+     "'growth' is not the result of neglect.",
+     "'health' is the opposite of the result of neglect."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: SMOKING can cause ILLNESS.",
+     "Apply the same relationship to NEGLECT: decay."
+    ],
+    "answer": "decay is correct."
+   }
+  ],
+  "alternatives": [
+   "Make a sentence: 'A is used to B' or 'A causes B' or 'A is B', and test it with C and each choice."
+  ],
+  "mistakes": [
+   "Choosing the user instead of the function.",
+   "Reversing cause and effect.",
+   "Choosing an incidental quality."
+  ],
+  "exercises": [
+   {
+    "problem": "PEN : WRITE :: KNIFE : ?",
+    "options": [
+     "cut",
+     "cook",
+     "knife",
+     "kitchen"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'cook' is a broader activity, not the direct use of a knife.",
+     "'knife' repeats the word C.",
+     "'kitchen' is a place, not the function."
+    ],
+    "answer": "cut is correct.",
+    "hint": "Function."
+   },
+   {
+    "problem": "RAIN : FLOOD :: DROUGHT : ?",
+    "options": [
+     "famine",
+     "river",
+     "umbrella",
+     "cloud"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'river' is a place, not an effect of drought.",
+     "'umbrella' is an object, not an effect.",
+     "'cloud' is not an effect of drought."
+    ],
+    "answer": "famine is correct.",
+    "hint": "Cause and effect."
+   },
+   {
+    "problem": "SUGAR : SWEET :: LEMON : ?",
+    "options": [
+     "sour",
+     "juice",
+     "tree",
+     "seed"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'juice' is a product, not a quality.",
+     "'tree' is a source, not a quality.",
+     "'seed' is a part, not a quality."
+    ],
+    "answer": "sour is correct.",
+    "hint": "Defining quality."
+   }
+  ]
+ },
+ {
+  "id": "c1-user-place-sequence",
+  "title": "Analogies of tool and user, worker and workplace, and sequence",
+  "leaves": [
+   "C1/Tool-to-user relationships",
+   "C1/Worker-to-workplace relationships",
+   "C1/Sequence and order relationships"
+  ],
+  "aliases": [
+   "who uses it",
+   "where they work",
+   "comes after",
+   "next in order"
+  ],
+  "keywords": [
+   "tool",
+   "user",
+   "worker",
+   "workplace",
+   "sequence",
+   "order",
+   "next",
+   "follows"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C1/Object-to-function relationships"
+  ],
+  "overview": "These analogies connect a tool with the person who uses it, a worker with the place where they work, or one item with the one that follows it in a fixed order.",
+  "definition": "Tool to user: a brush is used by a painter. Worker to workplace: a teacher works in a school. Sequence: Monday is followed by Tuesday. Keep the direction and the type of link.",
+  "when": "Use it for items about occupations, tools and ordered series.",
+  "principles": [
+   "For tool and user, ask: who uses the tool as the main part of the job?",
+   "For worker and workplace, ask: where does this worker usually work?",
+   "For sequence, find the rule (next day, next number, next stage) and apply it.",
+   "Check that the second pair has the same direction (worker first, place second).",
+   "Avoid choices that fit C only loosely."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the relationship.",
+   "Name the same relationship for C.",
+   "Check order and direction."
+  ],
+  "examples": [
+   {
+    "problem": "BRUSH : PAINTER :: PLOW : ?",
+    "options": [
+     "farmer",
+     "field",
+     "ox",
+     "seed"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'field' is a place, not the user of a plow.",
+     "'ox' pulls the plow but is not the user.",
+     "'seed' is not a user."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: A BRUSH is used by a PAINTER.",
+     "Apply the same relationship to PLOW: farmer."
+    ],
+    "answer": "farmer is correct."
+   },
+   {
+    "problem": "TEACHER : SCHOOL :: JUDGE : ?",
+    "options": [
+     "court",
+     "law",
+     "lawyer",
+     "crime"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'law' is a rule, not a workplace.",
+     "'lawyer' is a person, not a place.",
+     "'crime' is not a workplace."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: A TEACHER works in a SCHOOL.",
+     "Apply the same relationship to JUDGE: court."
+    ],
+    "answer": "court is correct."
+   },
+   {
+    "problem": "BREAKFAST : LUNCH :: LUNCH : ?",
+    "options": [
+     "dinner",
+     "snack",
+     "noon",
+     "cook"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'snack' is not the next main meal in the order.",
+     "'noon' is a time, not the next meal.",
+     "'cook' is a person or action, not a meal."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: LUNCH follows BREAKFAST.",
+     "Apply the same relationship to LUNCH: dinner."
+    ],
+    "answer": "dinner is correct."
+   },
+   {
+    "problem": "FIRST : SECOND :: NINTH : ?",
+    "options": [
+     "tenth",
+     "eighth",
+     "one",
+     "last"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'eighth' comes before ninth.",
+     "'one' is a cardinal number, not the next ordinal.",
+     "'last' is not defined by the order."
+    ],
+    "steps": [
+     "Find the relationship in the first pair: SECOND follows FIRST.",
+     "Apply the same relationship to NINTH: tenth."
+    ],
+    "answer": "tenth is correct."
+   }
+  ],
+  "alternatives": [
+   "Put the pair into a sentence with a clear direction: 'A is used by B', 'A works in B', or 'B comes after A'."
+  ],
+  "mistakes": [
+   "Picking a place when a person is needed.",
+   "Reversing the sequence direction.",
+   "Choosing the loosely related option."
+  ],
+  "exercises": [
+   {
+    "problem": "SCALPEL : SURGEON :: BRUSH : ?",
+    "options": [
+     "painter",
+     "paint",
+     "canvas",
+     "color"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'paint' is a material, not a user.",
+     "'canvas' is a surface, not a user.",
+     "'color' is not a user."
+    ],
+    "answer": "painter is correct.",
+    "hint": "Tool to user."
+   },
+   {
+    "problem": "FARMER : FARM :: DOCTOR : ?",
+    "options": [
+     "hospital",
+     "medicine",
+     "patient",
+     "nurse"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'medicine' is a thing, not a workplace.",
+     "'patient' is a person, not a workplace.",
+     "'nurse' is a person, not a workplace."
+    ],
+    "answer": "hospital is correct.",
+    "hint": "Worker to workplace."
+   },
+   {
+    "problem": "MONDAY : TUESDAY :: JANUARY : ?",
+    "options": [
+     "February",
+     "March",
+     "winter",
+     "month"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'March' is two months after January.",
+     "'winter' is a season, not the next month.",
+     "'month' is a category, not the next item."
+    ],
+    "answer": "February is correct.",
+    "hint": "Sequence."
+   }
+  ]
+ }
+]

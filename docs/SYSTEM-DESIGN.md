@@ -8,7 +8,7 @@ Date: 2026-12-28. Code: `main` after the tech-debt work (see [TECH-DEBT.md](TECH
 - Practice by subject, topic and category (473 categories in 4 subjects), mixed practice, mistake review, timed mock (150 items, 190 minutes).
 - Immediate feedback that explains every option; reflection on mistakes; spaced review of missed questions; mastery per category.
 - Progress, analytics, attempts history; backup, restore, export, reset.
-- Concept help (`?` panel and search) for every category (166 of 473 written so far).
+- Concept help (`?` panel and search) for every category (178 of 473 written so far).
 - Later: etymology, detailed sentence-correction feedback, gamification, learning path, other examinations as content packs.
 
 **Non-functional**
@@ -138,7 +138,7 @@ A second examination is a content pack: manifest, namespaced subject codes and l
 ## 7. Open risks, in order
 1. Stored question correctness is unverified by a person (D3).
 2. No rehearsal on a real user database (D2): none exists yet. Rehearse before the first schema change after real use begins.
-3. Lesson coverage is 166 of 473 categories; the help button says so honestly elsewhere.
+3. Lesson coverage is 178 of 473 categories; the help button says so honestly elsewhere.
 4. Question identity by hash (A2) will hurt once content is edited often; add a stable id before Phase 3 edits many stored questions.
 5. Browser, screen-reader, macOS and Windows checks have not been run.
 

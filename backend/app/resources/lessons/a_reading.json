@@ -1,0 +1,1409 @@
+[
+ {
+  "id": "a-main-idea-title",
+  "title": "Main idea and best title",
+  "leaves": [
+   "A6/Main idea identification",
+   "A6/Identifying the best title"
+  ],
+  "aliases": [
+   "central idea",
+   "what is the passage about",
+   "best heading",
+   "best title",
+   "gist"
+  ],
+  "keywords": [
+   "main idea",
+   "central idea",
+   "title",
+   "topic",
+   "passage",
+   "paragraph",
+   "general",
+   "specific"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A5/Topic sentences",
+   "A6/Supporting details"
+  ],
+  "overview": "The main idea is the one point the whole passage is making. A good title names the topic and hints at that point.",
+  "definition": "The topic is what the passage is about (one or two words). The main idea is what the author says about the topic, in a full sentence. The best title is neither too broad (covers more than the passage) nor too narrow (covers only one detail).",
+  "when": "Use it when a question asks for the main idea, central thought, best summary or best title.",
+  "principles": [
+   "Look at the first and last sentences: they often state the main idea.",
+   "The main idea must cover all or most of the details.",
+   "Wrong choices are often too narrow (one detail) or too broad (more than the passage says) or off-topic.",
+   "A good title is short, specific and matches the main idea.",
+   "Ask: if I had to tell a friend the point in one sentence, what would it be?"
+  ],
+  "formulas": [],
+  "steps": [
+   "Read the whole passage.",
+   "State the topic, then what the author says about it.",
+   "Test each choice: does it cover all the details without adding anything new?",
+   "Choose the one that fits best."
+  ],
+  "examples": [
+   {
+    "problem": "Passage: Many Filipino families keep a small garden at home. Herbs such as lemongrass and basil grow in old cans, and vegetables such as eggplant and tomato grow in plastic crates. The gardens save money on groceries, give families fresh food, and give children a place to learn about plants. What is the main idea?",
+    "options": [
+     "Gardens need old cans.",
+     "Small home gardens benefit Filipino families in several ways.",
+     "Children should learn about plants only at school.",
+     "Groceries are expensive."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is only one detail about containers.",
+     null,
+     "It contradicts the passage, which says gardens teach children.",
+     "It is not stated and does not cover the passage."
+    ],
+    "steps": [
+     "Topic: home gardens. The passage lists benefits.",
+     "Choose the sentence that covers money, food and learning."
+    ],
+    "answer": "Small home gardens benefit Filipino families in several ways. is correct."
+   },
+   {
+    "problem": "Passage: Many Filipino families keep a small garden at home. Herbs such as lemongrass and basil grow in old cans, and vegetables such as eggplant and tomato grow in plastic crates. The gardens save money on groceries, give families fresh food, and give children a place to learn about plants. Which is the best title?",
+    "options": [
+     "Plants",
+     "Eggplant and Tomato",
+     "Growing Food at Home",
+     "The History of Herbs"
+    ],
+    "correct": 2,
+    "why_not": [
+     "It is too broad.",
+     "It is too narrow, covering only two vegetables.",
+     null,
+     "The passage does not discuss history."
+    ],
+    "steps": [
+     "A good title covers the whole passage.",
+     "Growing Food at Home."
+    ],
+    "answer": "Growing Food at Home is correct."
+   },
+   {
+    "problem": "Passage: The jeepney is more than a vehicle. It carries workers to offices, children to schools, and goods to markets. Its bright colours and decorations also show the creativity of its drivers. What is the main idea?",
+    "options": [
+     "Jeepneys are brightly coloured.",
+     "The jeepney is both useful transport and a sign of creativity.",
+     "Children ride the jeepney to school.",
+     "Drivers decorate their own cars."
+    ],
+    "correct": 1,
+    "why_not": [
+     "It is one detail.",
+     null,
+     "It is one detail.",
+     "It is too narrow and changes the idea."
+    ],
+    "steps": [
+     "The passage names two roles: transport and creativity.",
+     "Choose the statement that covers both."
+    ],
+    "answer": "The jeepney is both useful transport and a sign of creativity. is correct."
+   }
+  ],
+  "alternatives": [
+   "Cover the choices, write your own main idea, then match it to a choice."
+  ],
+  "mistakes": [
+   "Choosing a detail as the main idea.",
+   "Choosing a title that is too broad.",
+   "Picking a choice that sounds true but is not in the passage."
+  ],
+  "exercises": [
+   {
+    "problem": "Passage: Sleep helps the brain store what we learn. It also repairs the body and lifts mood. People who sleep well usually do better at school and at work. What is the main idea?",
+    "options": [
+     "Sleep is important for learning, health and performance.",
+     "Students should wake up early.",
+     "The brain is a large organ.",
+     "Sleep is best at night only."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The passage does not discuss waking early.",
+     "The passage does not discuss the size of the brain.",
+     "The passage does not limit sleep to night."
+    ],
+    "answer": "Sleep is important for learning, health and performance. is correct.",
+    "hint": "Which choice covers all the details?"
+   },
+   {
+    "problem": "Passage: Rice is planted in flooded fields, grows for about four months, and is harvested by hand or by machine. After the harvest the grain is dried and milled. Which title fits best?",
+    "options": [
+     "Rice Farming",
+     "The Cost of Rice",
+     "Machines in Farms",
+     "Flooded Fields Only"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The passage does not discuss cost.",
+     "Machines are only one detail.",
+     "Flooded fields are only one detail."
+    ],
+    "answer": "Rice Farming is correct.",
+    "hint": "The passage describes how rice is grown."
+   },
+   {
+    "problem": "Passage: Jose Rizal wrote novels, poems and essays, worked as an eye doctor, and studied several languages. Which is the main idea?",
+    "options": [
+     "Rizal was a man of many talents.",
+     "Rizal wrote only novels.",
+     "Rizal studied only medicine.",
+     "Rizal disliked languages."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The passage lists more than novels.",
+     "The passage lists more than medicine.",
+     "The passage says he studied languages."
+    ],
+    "answer": "Rizal was a man of many talents. is correct.",
+    "hint": "Cover all the details."
+   }
+  ]
+ },
+ {
+  "id": "a-details-explicit-implied",
+  "title": "Supporting, explicit and implied information",
+  "leaves": [
+   "A6/Supporting details",
+   "A6/Explicit information",
+   "A6/Implied information"
+  ],
+  "aliases": [
+   "according to the passage",
+   "stated directly",
+   "not directly stated",
+   "read between the lines",
+   "specific facts"
+  ],
+  "keywords": [
+   "detail",
+   "explicit",
+   "implied",
+   "stated",
+   "according to the passage",
+   "suggests",
+   "directly"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A6/Making inferences"
+  ],
+  "overview": "Explicit information is stated directly in the passage. Implied information is not stated but is clearly suggested by what is stated. Supporting details are the facts, examples and reasons that develop the main idea.",
+  "definition": "A question that says 'according to the passage', 'the author states' or 'which detail' asks for explicit information: find the exact words. A question that says 'the passage suggests' or 'implies' asks for implied information: choose what must be true from the evidence.",
+  "when": "Use it to answer detail and 'according to the passage' questions and to separate them from inference questions.",
+  "principles": [
+   "Go back to the passage; do not answer from memory.",
+   "Match key words in the question to key words in the passage.",
+   "Wrong choices often change one detail (number, name, order) or are true in life but not in the passage.",
+   "For implied questions, choose the answer the passage supports without adding new facts.",
+   "Do not use outside knowledge to decide what the passage states."
+  ],
+  "formulas": [],
+  "steps": [
+   "Decide whether the question is explicit or implied.",
+   "Find the sentence in the passage.",
+   "Check the choice against it word by word."
+  ],
+  "examples": [
+   {
+    "problem": "Passage: The library opens at 8 a.m. on weekdays and at 10 a.m. on Saturdays. It is closed on Sundays. According to the passage, when does the library open on Saturday?",
+    "options": [
+     "8 a.m.",
+     "9 a.m.",
+     "10 a.m.",
+     "It is closed."
+    ],
+    "correct": 2,
+    "why_not": [
+     "8 a.m. is the weekday time.",
+     "The passage never gives 9 a.m.",
+     null,
+     "The library is closed on Sundays, not Saturdays."
+    ],
+    "steps": [
+     "The passage states it directly.",
+     "10 a.m."
+    ],
+    "answer": "10 a.m. is correct."
+   },
+   {
+    "problem": "Passage: Mara packed an umbrella, a raincoat and rubber boots before leaving. What does the passage suggest?",
+    "options": [
+     "Mara expected rain.",
+     "Mara was going to the beach.",
+     "Mara forgot her bag.",
+     "Mara dislikes the sun."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Nothing suggests a beach.",
+     "She packed carefully, so she did not forget.",
+     "Nothing suggests that she dislikes the sun."
+    ],
+    "steps": [
+     "Umbrella, raincoat and boots are rain gear.",
+     "The passage implies she expected rain."
+    ],
+    "answer": "Mara expected rain. is correct."
+   },
+   {
+    "problem": "Passage: The festival lasted three days. On the second day, a parade of more than two hundred dancers marched through the town. Which detail supports the idea that the festival was large?",
+    "options": [
+     "It lasted three days.",
+     "It happened in a town.",
+     "More than two hundred dancers joined the parade.",
+     "It had a second day."
+    ],
+    "correct": 2,
+    "why_not": [
+     "Three days alone does not show how large it was.",
+     "A town can host a small festival.",
+     null,
+     "A second day only gives the order of days."
+    ],
+    "steps": [
+     "The detail must show the size.",
+     "More than two hundred dancers."
+    ],
+    "answer": "More than two hundred dancers joined the parade. is correct."
+   }
+  ],
+  "alternatives": [
+   "Underline the key words of the question, then find the same words in the passage."
+  ],
+  "mistakes": [
+   "Choosing an answer that is true in real life but not in the passage.",
+   "Missing a changed number or name.",
+   "Treating an implied answer as if it needed to be stated."
+  ],
+  "exercises": [
+   {
+    "problem": "Passage: Ben waited at the bus stop for an hour. Every few minutes he checked his watch and sighed. What does the passage imply?",
+    "options": [
+     "Ben was impatient.",
+     "Ben enjoyed waiting.",
+     "Ben was late for the bus.",
+     "Ben forgot the time."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Sighing and checking the watch suggest the opposite.",
+     "The passage says he was waiting, not that he was late.",
+     "He kept checking the watch, so he did not forget."
+    ],
+    "answer": "Ben was impatient. is correct.",
+    "hint": "Look at his actions."
+   },
+   {
+    "problem": "Passage: The museum has three floors. The first floor shows old tools, the second shows paintings, and the third shows photographs. Where can visitors see paintings?",
+    "options": [
+     "On the first floor",
+     "On the second floor",
+     "On the third floor",
+     "In the lobby"
+    ],
+    "correct": 1,
+    "why_not": [
+     "Old tools are on the first floor.",
+     null,
+     "Photographs are on the third floor.",
+     "The lobby is not mentioned."
+    ],
+    "answer": "On the second floor is correct.",
+    "hint": "Match the exact detail."
+   },
+   {
+    "problem": "Passage: The mayor said the road repairs would finish in June, but heavy rain slowed the work. Which is stated in the passage?",
+    "options": [
+     "The repairs finished early.",
+     "The mayor said the repairs would finish in June.",
+     "The mayor cancelled the repairs.",
+     "The rain stopped in May."
+    ],
+    "correct": 1,
+    "why_not": [
+     "The passage says the rain slowed the work, not that it finished early.",
+     null,
+     "Nothing says the repairs were cancelled.",
+     "The passage does not mention when the rain stopped."
+    ],
+    "answer": "The mayor said the repairs would finish in June. is correct.",
+    "hint": "Stated directly."
+   }
+  ]
+ },
+ {
+  "id": "a-inference-conclusion",
+  "title": "Making inferences and drawing conclusions",
+  "leaves": [
+   "A6/Making inferences",
+   "A6/Drawing conclusions"
+  ],
+  "aliases": [
+   "read between the lines",
+   "what can be concluded",
+   "probably",
+   "most likely",
+   "evidence"
+  ],
+  "keywords": [
+   "inference",
+   "conclusion",
+   "evidence",
+   "suggest",
+   "imply",
+   "probably",
+   "most likely",
+   "clue"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A6/Explicit information"
+  ],
+  "overview": "An inference is a reasonable guess based on clues in the text and what you already know. A conclusion is a judgment you reach after considering all the evidence.",
+  "definition": "To infer, combine clues in the passage with common knowledge and choose what is most likely true. A valid inference or conclusion is supported by the text; an invalid one goes beyond it or contradicts it.",
+  "when": "Use it when a question says infer, imply, suggest, conclude, most likely or probably.",
+  "principles": [
+   "List the clues in the passage.",
+   "Choose the answer that the clues support best, not the answer that merely could be true.",
+   "Avoid extreme words (always, never, all, only) unless the passage supports them.",
+   "A conclusion should account for all the evidence, not just one clue.",
+   "Do not bring in facts that the passage does not support."
+  ],
+  "formulas": [],
+  "steps": [
+   "Underline the clues.",
+   "Ask what they point to.",
+   "Eliminate choices that go beyond or against the text.",
+   "Choose the most likely."
+  ],
+  "examples": [
+   {
+    "problem": "Passage: The shop's shelves were empty, the lights were off, and a sign on the door read 'Thank you for 20 years'. What can be concluded?",
+    "options": [
+     "The shop has closed for good.",
+     "The shop is open late.",
+     "The shop is being renovated.",
+     "The shop sells only snacks."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Empty shelves, lights off and a thank-you sign show the opposite.",
+     "'Thank you for 20 years' suggests an ending, not a renovation.",
+     "Nothing in the passage says what the shop sold."
+    ],
+    "steps": [
+     "Clues: empty shelves, lights off, thank-you sign.",
+     "The shop has closed."
+    ],
+    "answer": "The shop has closed for good. is correct."
+   },
+   {
+    "problem": "Passage: Lena studied every night for a month and reviewed her notes before the exam. After the results came out, she smiled and called her mother. What is the most likely reason she smiled?",
+    "options": [
+     "She did well on the exam.",
+     "She forgot the exam.",
+     "She failed and wanted to rest.",
+     "She lost her notes."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The passage shows she studied and reviewed.",
+     "Her smile does not suggest failure.",
+     "The passage says she reviewed her notes."
+    ],
+    "steps": [
+     "Her preparation and smile point to success.",
+     "She did well."
+    ],
+    "answer": "She did well on the exam. is correct."
+   },
+   {
+    "problem": "Passage: Ana always walks to work and never takes a taxi. Which inference is best supported?",
+    "options": [
+     "Ana may live close to her workplace or prefer walking.",
+     "Ana owns three cars.",
+     "Ana is afraid of taxis.",
+     "Ana is late every day."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The passage says nothing about cars.",
+     "Nothing says she fears taxis.",
+     "Nothing says she is late."
+    ],
+    "steps": [
+     "Choose the cautious inference supported by the text.",
+     "She may live close or prefer walking."
+    ],
+    "answer": "Ana may live close to her workplace or prefer walking. is correct."
+   }
+  ],
+  "alternatives": [
+   "Ask yourself: if the passage were true, which answer would also have to be true or very probably true?"
+  ],
+  "mistakes": [
+   "Choosing an answer that is possible but unsupported.",
+   "Choosing an extreme answer (always, never).",
+   "Using only one clue and ignoring the rest."
+  ],
+  "exercises": [
+   {
+    "problem": "Passage: The crowd cheered as the runner crossed the line, then he lay on the track gasping and grinning. What can be inferred?",
+    "options": [
+     "He had just finished a hard race.",
+     "He lost the race.",
+     "He was asleep.",
+     "He did not like running."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The crowd cheered and he was grinning.",
+     "He was gasping and grinning, not sleeping.",
+     "He was grinning."
+    ],
+    "answer": "He had just finished a hard race. is correct.",
+    "hint": "Clues: cheers, gasping, grinning."
+   },
+   {
+    "problem": "Passage: Rico took off his coat, wiped his forehead and opened the window. What is the likely situation?",
+    "options": [
+     "The room was hot.",
+     "It was snowing.",
+     "Rico was cold.",
+     "The room was empty."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Opening a window and taking off a coat do not fit snow.",
+     "Wiping the forehead suggests heat.",
+     "Rico is in the room."
+    ],
+    "answer": "The room was hot. is correct.",
+    "hint": "Which clue points to warmth?"
+   },
+   {
+    "problem": "Passage: Every lamp in the village went dark at the same time, and the water pumps stopped. What is the most reasonable conclusion?",
+    "options": [
+     "There was a power outage.",
+     "The villagers moved away.",
+     "The pumps were fixed.",
+     "It was daytime."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Nothing suggests people moved.",
+     "The pumps stopped, not fixed.",
+     "Dark lamps do not show daytime."
+    ],
+    "answer": "There was a power outage. is correct.",
+    "hint": "Both lamps and pumps need power."
+   }
+  ]
+ },
+ {
+  "id": "a-purpose-tone",
+  "title": "Author's purpose, tone and attitude",
+  "leaves": [
+   "A6/Author's purpose",
+   "A6/Author's tone and attitude"
+  ],
+  "aliases": [
+   "to inform persuade entertain",
+   "why did the author write",
+   "mood of the writer",
+   "attitude toward the subject"
+  ],
+  "keywords": [
+   "purpose",
+   "inform",
+   "persuade",
+   "entertain",
+   "tone",
+   "attitude",
+   "critical",
+   "sarcastic",
+   "optimistic"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A6/Fact versus opinion"
+  ],
+  "overview": "The author's purpose is why the author wrote the text. The tone is the author's attitude toward the subject, shown by word choice.",
+  "definition": "Common purposes: to inform (explain facts), to persuade (convince the reader to think or act), to entertain (amuse or tell a story), to describe, to explain how. Tone words include objective, formal, informal, humorous, serious, optimistic, pessimistic, critical, sarcastic, sympathetic, urgent.",
+  "when": "Use it for questions that ask why the passage was written or what the author feels.",
+  "principles": [
+   "Persuasive writing uses opinion words (should, must, best, worst) and appeals to the reader.",
+   "Informative writing uses facts, definitions and neutral words.",
+   "Entertaining writing uses story, humour or vivid description.",
+   "Tone is shown by word choice: 'disastrous' and 'brilliant' are strong; 'adequate' is mild.",
+   "Objective tone avoids feelings; critical tone points out faults; sarcastic tone says the opposite of what is meant."
+  ],
+  "formulas": [],
+  "steps": [
+   "Ask whether the text mostly gives facts, argues a view or tells a story.",
+   "Notice the strongest words.",
+   "Choose the purpose or tone that matches them."
+  ],
+  "examples": [
+   {
+    "problem": "Passage: Every citizen should vote in the coming election. Voting is the surest way to shape the future of our town. Do not stay home. What is the author's purpose?",
+    "options": [
+     "to inform",
+     "to persuade",
+     "to entertain",
+     "to describe"
+    ],
+    "correct": 1,
+    "why_not": [
+     "It does not mainly give neutral facts.",
+     null,
+     "It is not a story or a joke.",
+     "It does not describe a scene."
+    ],
+    "steps": [
+     "'Should', 'surest' and 'Do not stay home' appeal to the reader.",
+     "To persuade."
+    ],
+    "answer": "to persuade is correct."
+   },
+   {
+    "problem": "Passage: The mayor's plan is a masterpiece of poor judgment: it costs a fortune and helps nobody. What is the author's tone?",
+    "options": [
+     "neutral",
+     "admiring",
+     "sarcastic and critical",
+     "joyful"
+    ],
+    "correct": 2,
+    "why_not": [
+     "The words are strongly negative, not neutral.",
+     "The author does not praise the plan; 'masterpiece' is used ironically.",
+     null,
+     "The author is not joyful."
+    ],
+    "steps": [
+     "'Masterpiece of poor judgment' says the opposite of praise.",
+     "Sarcastic and critical."
+    ],
+    "answer": "sarcastic and critical is correct."
+   },
+   {
+    "problem": "Passage: The heart pumps blood through the body. It has four chambers and beats about seventy times a minute at rest. What is the author's purpose?",
+    "options": [
+     "to persuade",
+     "to entertain",
+     "to inform",
+     "to express anger"
+    ],
+    "correct": 2,
+    "why_not": [
+     "The passage does not argue a view.",
+     "It is not humorous or a story.",
+     null,
+     "The tone is neutral, not angry."
+    ],
+    "steps": [
+     "The passage gives facts.",
+     "To inform."
+    ],
+    "answer": "to inform is correct."
+   }
+  ],
+  "alternatives": [
+   "Find the three strongest words in the passage and ask what feeling they carry."
+  ],
+  "mistakes": [
+   "Confusing persuade with inform.",
+   "Taking sarcasm literally.",
+   "Choosing a tone that is stronger than the words."
+  ],
+  "exercises": [
+   {
+    "problem": "Passage: Last Saturday our cat chased a balloon down the street, tripped on her own tail and landed in a puddle. Her face said it all! What is the author's purpose?",
+    "options": [
+     "to entertain",
+     "to persuade",
+     "to give instructions",
+     "to warn"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It does not argue a view.",
+     "It does not give steps.",
+     "It does not warn about anything."
+    ],
+    "answer": "to entertain is correct.",
+    "hint": "It is a funny story."
+   },
+   {
+    "problem": "Passage: The report was clear, well organized and based on careful research. Which word describes the author's attitude?",
+    "options": [
+     "approving",
+     "bored",
+     "angry",
+     "fearful"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The words are positive, not bored.",
+     "The words are praise, not anger.",
+     "Nothing suggests fear."
+    ],
+    "answer": "approving is correct.",
+    "hint": "Look at the praise words."
+   },
+   {
+    "problem": "Passage: To make a paper boat, first fold a sheet in half, then fold the corners to the middle. What is the author's purpose?",
+    "options": [
+     "to explain how to do something",
+     "to persuade",
+     "to entertain",
+     "to criticize"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "There is no opinion to argue.",
+     "There is no humour or story.",
+     "There is no criticism."
+    ],
+    "answer": "to explain how to do something is correct.",
+    "hint": "The passage gives steps."
+   }
+  ]
+ },
+ {
+  "id": "a-fact-opinion-arguments",
+  "title": "Fact versus opinion; evaluating arguments",
+  "leaves": [
+   "A6/Fact versus opinion",
+   "A6/Evaluating arguments"
+  ],
+  "aliases": [
+   "can be proved",
+   "what someone believes",
+   "claim and evidence",
+   "strong argument",
+   "weak argument",
+   "bias"
+  ],
+  "keywords": [
+   "fact",
+   "opinion",
+   "claim",
+   "evidence",
+   "argument",
+   "valid",
+   "bias",
+   "generalization",
+   "reason"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A6/Author's tone and attitude"
+  ],
+  "overview": "A fact can be checked and shown true or false. An opinion is a belief or judgment. An argument offers reasons (evidence) for a claim, and it is only as good as its evidence.",
+  "definition": "Facts: dates, numbers, events and measurements that can be verified. Opinions: words such as best, worst, should, believe, think, probably, beautiful. A strong argument gives relevant, sufficient and accurate evidence; a weak argument relies on opinion, a few examples or an emotional appeal.",
+  "when": "Use it to sort statements and to decide which evidence supports or weakens a claim.",
+  "principles": [
+   "Ask: can this be checked? If yes, it is a fact (even if it is false).",
+   "Opinion signal words: best, worst, should, ought, wonderful, terrible, better.",
+   "A fact can be used to support an opinion.",
+   "A claim needs relevant evidence; irrelevant facts do not support it.",
+   "A generalization from one or two examples is weak ('Everyone hates it because my neighbour does').",
+   "Bias shows when only one side is presented, or when the author gains from the claim."
+  ],
+  "formulas": [],
+  "steps": [
+   "Decide whether each statement can be proved.",
+   "For arguments, find the claim and the reasons.",
+   "Check that the reasons are relevant and enough."
+  ],
+  "examples": [
+   {
+    "problem": "Which statement is a fact?",
+    "options": [
+     "Mango is the most delicious fruit.",
+     "The Philippines has more than seven thousand islands.",
+     "Everyone should eat mango.",
+     "Mango season is the best time of year."
+    ],
+    "correct": 1,
+    "why_not": [
+     "'Most delicious' is a personal judgment.",
+     null,
+     "'Should' expresses an opinion.",
+     "'Best' is a personal judgment."
+    ],
+    "steps": [
+     "A fact can be checked.",
+     "The number of islands can be checked."
+    ],
+    "answer": "The Philippines has more than seven thousand islands. is correct."
+   },
+   {
+    "problem": "Which statement is an opinion?",
+    "options": [
+     "The school was founded in 1950.",
+     "The school has 600 students.",
+     "The school has the friendliest teachers.",
+     "The school is on Rizal Street."
+    ],
+    "correct": 2,
+    "why_not": [
+     "The year can be checked.",
+     "The number can be checked.",
+     null,
+     "The street can be checked."
+    ],
+    "steps": [
+     "'Friendliest' is a judgment.",
+     "It cannot be proved."
+    ],
+    "answer": "The school has the friendliest teachers. is correct."
+   },
+   {
+    "problem": "Claim: Cycling to work is good for health. Which evidence best supports it?",
+    "options": [
+     "Doctors report that regular cycling lowers the risk of heart disease.",
+     "Cycling is popular in some countries.",
+     "My cousin owns a red bicycle.",
+     "Some bicycles are expensive."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Popularity does not show health benefits.",
+     "The colour of a bicycle is irrelevant.",
+     "Cost is irrelevant to health."
+    ],
+    "steps": [
+     "Evidence must be relevant to the claim.",
+     "Medical findings on heart disease."
+    ],
+    "answer": "Doctors report that regular cycling lowers the risk of heart disease. is correct."
+   }
+  ],
+  "alternatives": [
+   "Test: add 'in my opinion' to the statement; if it still means the same thing and nothing can be checked, it is an opinion."
+  ],
+  "mistakes": [
+   "Calling a false statement an opinion (it is still a fact if it can be checked).",
+   "Accepting irrelevant details as evidence.",
+   "Accepting a claim based on one example."
+  ],
+  "exercises": [
+   {
+    "problem": "Which is a fact?",
+    "options": [
+     "Water boils at 100 degrees Celsius at sea level.",
+     "Winter is the most pleasant season.",
+     "Dogs are better pets than cats.",
+     "Math is too hard."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'Most pleasant' is a personal judgment.",
+     "'Better' is a personal judgment.",
+     "'Too hard' is a personal judgment."
+    ],
+    "answer": "Water boils at 100 degrees Celsius at sea level. is correct.",
+    "hint": "Which one can be tested?"
+   },
+   {
+    "problem": "Which weakens the claim 'The new bus route saves time'?",
+    "options": [
+     "Travel time on the new route is longer than on the old one.",
+     "The route has twelve stops.",
+     "The buses are painted blue.",
+     "The route starts at the plaza."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The number of stops does not show whether it saves time.",
+     "The colour is irrelevant.",
+     "The starting point is irrelevant."
+    ],
+    "answer": "Travel time on the new route is longer than on the old one. is correct.",
+    "hint": "Evidence about travel time."
+   },
+   {
+    "problem": "Which is the weakest argument for 'Online classes are better'?",
+    "options": [
+     "My friend likes them, so they must be better for everyone.",
+     "A study compared exam scores of both groups.",
+     "Students can review recordings.",
+     "Travel time is saved."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "It relies on research.",
+     "It gives a specific reason.",
+     "It gives a specific reason."
+    ],
+    "answer": "My friend likes them, so they must be better for everyone. is correct.",
+    "hint": "It relies on one example."
+   }
+  ]
+ },
+ {
+  "id": "a-reading-cause-effect",
+  "title": "Cause and effect in reading passages",
+  "leaves": [
+   "A6/Cause and effect"
+  ],
+  "aliases": [
+   "why did it happen",
+   "what was the result",
+   "because",
+   "led to",
+   "due to"
+  ],
+  "keywords": [
+   "cause",
+   "effect",
+   "because",
+   "result",
+   "led to",
+   "due to",
+   "consequence",
+   "reason"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A5/Cause-and-effect organization"
+  ],
+  "overview": "In a reading passage, the cause is why something happened, and the effect is what happened as a result. Questions ask you to match each event with its reason or its outcome.",
+  "definition": "Signal words for causes: because, since, due to, owing to, caused by. For effects: so, therefore, as a result, consequently, led to. Sometimes there are no signals, and the reader must infer the link from order and logic.",
+  "when": "Use it when a question asks 'why', 'what caused', or 'what was the result'.",
+  "principles": [
+   "Find the event named in the question, then look before it for causes and after it for effects.",
+   "A cause happens before its effect.",
+   "One cause can have several effects, and one effect can have several causes.",
+   "Do not assume that because two events happen together, one caused the other.",
+   "In chains, an effect can become the cause of the next event."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the event.",
+   "Look for signal words.",
+   "Check that the cause happened first and makes sense."
+  ],
+  "examples": [
+   {
+    "problem": "Passage: Heavy rain fell for three days, so the river overflowed and many houses were flooded. What caused the flooding?",
+    "options": [
+     "The river overflowed after three days of heavy rain.",
+     "The houses were old.",
+     "The villagers were away.",
+     "The river was narrow."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Nothing says the age of the houses caused it.",
+     "Nothing says the villagers were away.",
+     "Nothing says the river was narrow."
+    ],
+    "steps": [
+     "'So' links the rain to the overflow.",
+     "Heavy rain caused the river to overflow."
+    ],
+    "answer": "The river overflowed after three days of heavy rain. is correct."
+   },
+   {
+    "problem": "Passage: Because Nora missed the last bus, she walked home and arrived after midnight. What was the effect of missing the bus?",
+    "options": [
+     "She walked home and arrived after midnight.",
+     "She bought a new bag.",
+     "She called a taxi.",
+     "She went to bed early."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The passage does not mention a bag.",
+     "The passage says she walked.",
+     "She arrived after midnight, so not early."
+    ],
+    "steps": [
+     "After 'because' comes the cause, and what follows is the effect.",
+     "She walked home late."
+    ],
+    "answer": "She walked home and arrived after midnight. is correct."
+   },
+   {
+    "problem": "Passage: The factory closed. Many workers lost their jobs, and shops nearby had fewer customers. What was one effect of the factory closing?",
+    "options": [
+     "Shops nearby had fewer customers.",
+     "The workers opened a factory.",
+     "The shops moved.",
+     "The road was repaired."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Nothing says the workers opened a factory.",
+     "Nothing says the shops moved.",
+     "Nothing says the road was repaired."
+    ],
+    "steps": [
+     "Effects follow the closing.",
+     "Fewer customers for the shops."
+    ],
+    "answer": "Shops nearby had fewer customers. is correct."
+   }
+  ],
+  "alternatives": [
+   "Say it as 'Because of ___, ___ happened.' If it sounds wrong, the link is probably not causal."
+  ],
+  "mistakes": [
+   "Reversing cause and effect.",
+   "Treating two unrelated events as cause and effect.",
+   "Choosing a choice that is true but not caused by the event."
+  ],
+  "exercises": [
+   {
+    "problem": "Passage: The bridge was closed because it was cracked. Drivers now take a longer road. Why was the bridge closed?",
+    "options": [
+     "It was cracked.",
+     "Drivers were late.",
+     "The road was long.",
+     "It rained."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Late drivers are a result, not the reason for the closing.",
+     "The longer road is a result.",
+     "Rain is not mentioned."
+    ],
+    "answer": "It was cracked. is correct.",
+    "hint": "Look after 'because'."
+   },
+   {
+    "problem": "Passage: A drought dried the fields, and farmers harvested less rice. As a result, the price of rice went up. What was an effect of the drought?",
+    "options": [
+     "The price of rice went up.",
+     "Farmers planted more.",
+     "Rain filled the rivers.",
+     "Rice was cheaper."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The passage says they harvested less.",
+     "The passage says the fields dried.",
+     "The passage says the price rose."
+    ],
+    "answer": "The price of rice went up. is correct.",
+    "hint": "Follow the chain."
+   },
+   {
+    "problem": "Passage: Mario practised the guitar every day. Within a year he played in a school concert. What is the best explanation for his progress?",
+    "options": [
+     "Daily practice",
+     "Luck only",
+     "A new school",
+     "A large audience"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Nothing in the passage points to luck.",
+     "A new school is not mentioned.",
+     "The audience was not the cause."
+    ],
+    "answer": "Daily practice is correct.",
+    "hint": "Find the reason."
+   }
+  ]
+ },
+ {
+  "id": "a-contextual-vocabulary-reading",
+  "title": "Meaning from context in sentences and passages",
+  "leaves": [
+   "A6/Contextual vocabulary",
+   "A2/Contextual vocabulary"
+  ],
+  "aliases": [
+   "word in context",
+   "meaning of the underlined word",
+   "context clues",
+   "what does the word mean here"
+  ],
+  "keywords": [
+   "context",
+   "meaning",
+   "clue",
+   "synonym",
+   "antonym",
+   "example",
+   "definition",
+   "underlined"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A1/Context clues/Definition clues"
+  ],
+  "overview": "A word often has several meanings, and the sentence around it tells which one is meant. Context clues are hints in the nearby words.",
+  "definition": "Types of clues: a definition or restatement ('a nocturnal animal, one that is active at night'), a synonym, an antonym or contrast ('unlike his frugal brother, he spends freely'), an example, or a general inference from the situation.",
+  "when": "Use it when a question asks for the meaning of a word in a sentence, or asks which word best completes a sentence.",
+  "principles": [
+   "Read the whole sentence and the sentences around it.",
+   "Replace the word with each choice: the sentence must keep its meaning.",
+   "Contrast words (but, unlike, however) point to an opposite meaning.",
+   "Commas, dashes or 'that is' often introduce a definition.",
+   "A word can have several meanings; choose the one that fits this sentence."
+  ],
+  "formulas": [],
+  "steps": [
+   "Find the clue words.",
+   "Predict a meaning before looking at the choices.",
+   "Test each choice in the sentence."
+  ],
+  "examples": [
+   {
+    "problem": "Sentence: Unlike her thrifty sister, Ana is lavish with her money. What does 'lavish' mean?",
+    "options": [
+     "generous and unrestrained",
+     "careful",
+     "silent",
+     "tired"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'Unlike' signals an opposite of thrifty, which is careful.",
+     "Nothing in the sentence refers to silence.",
+     "Nothing in the sentence refers to tiredness."
+    ],
+    "steps": [
+     "'Unlike her thrifty sister' signals the opposite of thrifty.",
+     "Generous and unrestrained."
+    ],
+    "answer": "generous and unrestrained is correct."
+   },
+   {
+    "problem": "Sentence: The scientist was meticulous; she checked every measurement twice. What does 'meticulous' mean?",
+    "options": [
+     "very careful about details",
+     "careless",
+     "famous",
+     "impatient"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Checking twice shows the opposite of careless.",
+     "Nothing in the sentence says she was famous.",
+     "Checking twice does not suggest impatience."
+    ],
+    "steps": [
+     "The clue is the semicolon explanation.",
+     "Very careful about details."
+    ],
+    "answer": "very careful about details is correct."
+   },
+   {
+    "problem": "Sentence: The room was so humid that the walls felt damp and clothes would not dry. What does 'humid' mean?",
+    "options": [
+     "full of moisture",
+     "bright",
+     "noisy",
+     "empty"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Nothing in the sentence refers to light.",
+     "Nothing in the sentence refers to sound.",
+     "Nothing in the sentence refers to emptiness."
+    ],
+    "steps": [
+     "Damp walls and wet clothes are the clue.",
+     "Full of moisture."
+    ],
+    "answer": "full of moisture is correct."
+   }
+  ],
+  "alternatives": [
+   "Cover the word, read the sentence, and say 'blank' for it; guess a word that fits, then match to a choice."
+  ],
+  "mistakes": [
+   "Using the most common meaning of a word when the sentence needs another.",
+   "Ignoring contrast words.",
+   "Choosing a word that sounds similar."
+  ],
+  "exercises": [
+   {
+    "problem": "Sentence: The speaker's candid answer surprised the audience because he admitted his own mistakes. 'Candid' means ___.",
+    "options": [
+     "honest",
+     "rude",
+     "fearful",
+     "confused"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Admitting mistakes is not rude.",
+     "Nothing suggests fear.",
+     "Nothing suggests confusion."
+    ],
+    "answer": "honest is correct.",
+    "hint": "Admitting mistakes."
+   },
+   {
+    "problem": "Sentence: After the long hike, the weary travellers rested under a tree. 'Weary' means ___.",
+    "options": [
+     "tired",
+     "excited",
+     "hungry",
+     "lost"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Resting after a long hike does not suggest excitement.",
+     "Nothing says they were hungry.",
+     "Nothing says they were lost."
+    ],
+    "answer": "tired is correct.",
+    "hint": "Why would they rest?"
+   },
+   {
+    "problem": "Sentence: The old house was barren; not a single plant grew in its yard. 'Barren' means ___.",
+    "options": [
+     "empty of growth",
+     "busy",
+     "beautiful",
+     "new"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "'Not a single plant' does not describe a busy place.",
+     "The sentence does not describe beauty.",
+     "'Old' shows it is not new."
+    ],
+    "answer": "empty of growth is correct.",
+    "hint": "Not a single plant."
+   }
+  ]
+ },
+ {
+  "id": "a-reading-strategies",
+  "title": "Reading comprehension in English and in Filipino",
+  "leaves": [
+   "A6/English reading comprehension",
+   "A6/Filipino reading comprehension"
+  ],
+  "aliases": [
+   "how to read a passage",
+   "pag-unawa sa binasa",
+   "pangunahing ideya",
+   "pagbasa",
+   "reading strategy"
+  ],
+  "keywords": [
+   "reading",
+   "comprehension",
+   "passage",
+   "Filipino",
+   "pag-unawa",
+   "talata",
+   "pangunahing ideya",
+   "layunin",
+   "tono"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "A6/Main idea identification"
+  ],
+  "overview": "The same reading skills apply to English and Filipino passages: find the main idea, locate details, infer, and judge the author's purpose and tone. Read the question first, then the passage, then check the choices against the text.",
+  "definition": "Reading strategy: preview the questions; read the passage once for the gist; reread the parts that the questions point to; eliminate choices that are not in the text or go beyond it. In Filipino: pangunahing ideya (main idea), mga detalye (details), layunin ng may-akda (author's purpose), tono (tone), sanhi at bunga (cause and effect), opinyon at katotohanan (opinion and fact).",
+  "when": "Use it for any full passage in English or Filipino.",
+  "principles": [
+   "Read the questions first so you know what to look for.",
+   "Read for the main idea on the first pass, details on the second.",
+   "Always base answers on the passage, not on opinion.",
+   "In Filipino, find signal words: dahil, sapagkat (because); kaya, samakatuwid (therefore); ngunit, subalit (but); halimbawa (for example).",
+   "Check each choice for a changed word, an extreme word or an unsupported claim.",
+   "Manage time: do not spend more than about a minute per question."
+  ],
+  "formulas": [],
+  "steps": [
+   "Preview the questions.",
+   "Read the passage.",
+   "Answer from the text.",
+   "Check the flagged choices."
+  ],
+  "examples": [
+   {
+    "problem": "Talata: Maraming Pilipino ang nagtatanim ng gulay sa bakuran. Nakatitipid sila sa pagkain at nakakakuha ng sariwang pagkain para sa pamilya. Ano ang pangunahing ideya?",
+    "options": [
+     "Ang pagtatanim ng gulay sa bakuran ay may pakinabang sa pamilya.",
+     "Mahal ang gulay sa palengke.",
+     "Ang mga bata lamang ang nagtatanim.",
+     "Walang bakuran ang maraming Pilipino."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Hindi sinabi ng talata na mahal ang gulay sa palengke.",
+     "Hindi sinabi ng talata na mga bata lamang ang nagtatanim.",
+     "Sinasabi ng talata na may bakuran ang mga nagtatanim."
+    ],
+    "steps": [
+     "Ano ang sinasabi tungkol sa pagtatanim ng gulay?",
+     "May pakinabang sa pamilya."
+    ],
+    "answer": "Ang pagtatanim ng gulay sa bakuran ay may pakinabang sa pamilya. is correct."
+   },
+   {
+    "problem": "Talata: Dahil sa malakas na ulan, bumaha sa maraming lugar kaya nagsara ang mga paaralan. Ano ang sanhi ng pagbaha?",
+    "options": [
+     "Ang malakas na ulan",
+     "Ang pagsasara ng paaralan",
+     "Ang pagbabakasyon",
+     "Ang init ng araw"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Ang pagsasara ay bunga ng baha, hindi sanhi.",
+     "Hindi nabanggit ang bakasyon.",
+     "Hindi nabanggit ang init ng araw."
+    ],
+    "steps": [
+     "Ang 'dahil sa' ay nagpapakita ng sanhi.",
+     "Ang malakas na ulan."
+    ],
+    "answer": "Ang malakas na ulan is correct."
+   },
+   {
+    "problem": "Passage: Sunlight helps plants make food, so plants kept in dark rooms grow weak. What does the passage imply?",
+    "options": [
+     "Plants need light to grow well.",
+     "Plants prefer dark rooms.",
+     "Plants do not need food.",
+     "Plants grow only at night."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The passage says they grow weak in the dark.",
+     "The passage says plants make food using sunlight.",
+     "Nothing says plants grow only at night."
+    ],
+    "steps": [
+     "The passage links light to growth.",
+     "Plants need light to grow well."
+    ],
+    "answer": "Plants need light to grow well. is correct."
+   }
+  ],
+  "alternatives": [
+   "For Filipino passages, translate the question's key word into English in your head (sanhi = cause, bunga = effect, layunin = purpose) so you know which skill it tests."
+  ],
+  "mistakes": [
+   "Answering from outside knowledge.",
+   "Picking a choice with an extreme word.",
+   "Skipping the signal words that show cause or contrast."
+  ],
+  "exercises": [
+   {
+    "problem": "Talata: Ang pagbabasa araw-araw ay nagpapalawak ng talasalitaan at nagpapatalas ng isip. Ano ang layunin ng may-akda?",
+    "options": [
+     "Magpaliwanag ng pakinabang ng pagbabasa",
+     "Magbiro",
+     "Manakot",
+     "Magbenta ng aklat"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Walang biro sa talata.",
+     "Walang pananakot sa talata.",
+     "Walang pagbebenta ng aklat na nabanggit."
+    ],
+    "answer": "Magpaliwanag ng pakinabang ng pagbabasa is correct.",
+    "hint": "Ano ang sinasabi tungkol sa pagbabasa?"
+   },
+   {
+    "problem": "Talata: Si Ana ay maagang gumising, naghanda ng almusal, at pumasok nang masaya. Ano ang tono ng talata?",
+    "options": [
+     "Masigla",
+     "Galit",
+     "Malungkot",
+     "Nababagot"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Walang salitang nagpapakita ng galit.",
+     "Walang salitang nagpapakita ng lungkot.",
+     "Walang salitang nagpapakita ng pagkabagot."
+    ],
+    "answer": "Masigla is correct.",
+    "hint": "Maagang gumising at masaya."
+   },
+   {
+    "problem": "Passage: The report listed three causes of pollution and four ways to reduce it. Which is the best summary?",
+    "options": [
+     "The report explains causes of pollution and ways to reduce it.",
+     "The report blames only factories.",
+     "The report says pollution cannot be reduced.",
+     "The report is about three factories."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The passage does not name factories.",
+     "The passage lists ways to reduce it.",
+     "The three refers to causes, not factories."
+    ],
+    "answer": "The report explains causes of pollution and ways to reduce it. is correct.",
+    "hint": "Match the whole passage."
+   }
+  ]
+ }
+]

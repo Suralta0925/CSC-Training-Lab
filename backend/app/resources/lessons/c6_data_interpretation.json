@@ -1,0 +1,1266 @@
+[
+ {
+  "id": "c6-reading-tables",
+  "title": "Reading tables: finding, comparing and ranking values",
+  "leaves": [
+   "C6/Tables/Reading tabular information",
+   "C6/Tables/Comparing values",
+   "C6/Tables/Highest and lowest values"
+  ],
+  "aliases": [
+   "read a table",
+   "find the value in a row and column",
+   "which is greater",
+   "largest and smallest",
+   "rank"
+  ],
+  "keywords": [
+   "table",
+   "row",
+   "column",
+   "cell",
+   "highest",
+   "lowest",
+   "compare",
+   "greater than",
+   "rank"
+  ],
+  "status": "authored",
+  "prerequisites": [],
+  "related": [
+   "C6/Tables/Calculating differences"
+  ],
+  "overview": "A table organizes data in rows and columns. Most data-interpretation questions start with reading the right cell, then comparing or ranking the values. (The numbers in the examples are invented for practice.)",
+  "definition": "A cell is where a row and a column meet. To read a value, find the row label and the column label, then follow them to the cell. Comparing means deciding which value is greater, smaller or equal. The highest and lowest values are the maximum and minimum of a column or row.",
+  "when": "Use it whenever a question gives a table and asks for a value, a comparison, or the highest or lowest entry.",
+  "principles": [
+   "Read the title, the column headings and the units first (thousands, percent, pesos).",
+   "Match the row label with the column label before reading the number.",
+   "For the highest or lowest value, scan the whole column; do not stop at the first candidate.",
+   "When combining values, check whether the question asks 'more than', 'at least' or 'at most'.",
+   "Watch units: 450 thousand is 450,000."
+  ],
+  "formulas": [],
+  "steps": [
+   "Read the title and units.",
+   "Locate the correct row and column.",
+   "Compare or rank the values.",
+   "Check that your answer matches the question's wording."
+  ],
+  "examples": [
+   {
+    "problem": "Region | Population (thousands): North 450, South 380, East 520, West 290. Which region has the highest population?",
+    "options": [
+     "North",
+     "South",
+     "East",
+     "West"
+    ],
+    "correct": 2,
+    "why_not": [
+     "North has 450, which is less than 520.",
+     "South has 380, which is less than 520.",
+     null,
+     "West has 290, which is less than 520."
+    ],
+    "steps": [
+     "Compare 450, 380, 520 and 290.",
+     "East has the largest, 520."
+    ],
+    "answer": "East is correct."
+   },
+   {
+    "problem": "Region | Population (thousands): North 450, South 380, East 520, West 290. Which region has the lowest population?",
+    "options": [
+     "North",
+     "South",
+     "East",
+     "West"
+    ],
+    "correct": 3,
+    "why_not": [
+     "North has 450, which is more than 290.",
+     "South has 380, which is more than 290.",
+     "East has 520, which is more than 290.",
+     null
+    ],
+    "steps": [
+     "Look for the smallest number.",
+     "West has 290."
+    ],
+    "answer": "West is correct."
+   },
+   {
+    "problem": "Region | Population (thousands): North 450, South 380, East 520, West 290. Which pair of regions together has a population greater than 900 thousand?",
+    "options": [
+     "North and East",
+     "South and East",
+     "East and West",
+     "North and South"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "South and East: 380 + 520 = 900, which is not greater than 900.",
+     "East and West: 520 + 290 = 810, which is less than 900.",
+     "North and South: 450 + 380 = 830, which is less than 900."
+    ],
+    "steps": [
+     "Add each pair: 450 + 520 = 970; 380 + 520 = 900; 520 + 290 = 810; 450 + 380 = 830.",
+     "Only North and East exceed 900."
+    ],
+    "answer": "North and East is correct."
+   },
+   {
+    "problem": "Monthly sales (₱ thousand): Jan 120, Feb 150, Mar 135, Apr 180, May 165, Jun 210. In which month were sales exactly ₱165 thousand?",
+    "options": [
+     "March",
+     "April",
+     "May",
+     "June"
+    ],
+    "correct": 2,
+    "why_not": [
+     "March sales were 135.",
+     "April sales were 180.",
+     null,
+     "June sales were 210."
+    ],
+    "steps": [
+     "Find 165 in the list.",
+     "It is May."
+    ],
+    "answer": "May is correct."
+   }
+  ],
+  "alternatives": [
+   "Underline the row label and the column label in the question, then trace them to the cell with a finger or a ruler."
+  ],
+  "mistakes": [
+   "Reading the wrong row or column.",
+   "Ignoring the units (thousands vs ones).",
+   "Choosing 'greater than' when the sum equals the limit exactly."
+  ],
+  "exercises": [
+   {
+    "problem": "Monthly sales (₱ thousand): Jan 120, Feb 150, Mar 135, Apr 180, May 165, Jun 210. In which month were sales the lowest?",
+    "options": [
+     "January",
+     "February",
+     "March",
+     "May"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "February sales were 150, more than 120.",
+     "March sales were 135, more than 120.",
+     "May sales were 165, more than 120."
+    ],
+    "answer": "January is correct.",
+    "hint": "Find the smallest number."
+   },
+   {
+    "problem": "Monthly sales (₱ thousand): Jan 120, Feb 150, Mar 135, Apr 180, May 165, Jun 210. Which month had higher sales than April?",
+    "options": [
+     "February",
+     "March",
+     "June",
+     "January"
+    ],
+    "correct": 2,
+    "why_not": [
+     "February sales were 150, less than 180.",
+     "March sales were 135, less than 180.",
+     null,
+     "January sales were 120, less than 180."
+    ],
+    "answer": "June is correct.",
+    "hint": "April was 180."
+   },
+   {
+    "problem": "Region | Population (thousands): North 450, South 380, East 520, West 290. The population of the West is what part of the East's, in words?",
+    "options": [
+     "less than the East's",
+     "more than the East's",
+     "equal to the East's",
+     "twice the East's"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "290 is smaller than 520, not larger.",
+     "290 is not equal to 520.",
+     "290 is not twice 520; it is about half."
+    ],
+    "answer": "less than the East's is correct.",
+    "hint": "Compare 290 and 520."
+   }
+  ]
+ },
+ {
+  "id": "c6-table-calculations",
+  "title": "Table calculations: differences and percentages",
+  "leaves": [
+   "C6/Tables/Calculating differences",
+   "C6/Tables/Calculating percentages"
+  ],
+  "aliases": [
+   "how much more",
+   "how much less",
+   "percent of total",
+   "percent increase",
+   "percent decrease"
+  ],
+  "keywords": [
+   "difference",
+   "percent",
+   "percentage of total",
+   "increase",
+   "decrease",
+   "total",
+   "change"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Percentages/Percentage, base, and rate"
+  ],
+  "related": [
+   "C6/Applied interpretation/Growth and decline"
+  ],
+  "overview": "Many table questions ask you to calculate with the values: the difference between two entries, a share of a total, or a percent change. (The numbers in the examples are invented for practice.)",
+  "definition": "Difference = larger value − smaller value. Percent of total = part ÷ total × 100. Percent change = (new − old) ÷ old × 100: an increase if positive, a decrease if negative.",
+  "when": "Use it for 'how much more', 'what percent of the total' and 'by what percent did it increase or decrease'.",
+  "principles": [
+   "For 'how much more or less', subtract.",
+   "For a share, divide the part by the total of the whole table or column, not by another part.",
+   "For a percent change, divide by the old (starting) value.",
+   "Add the values before computing a share if the total is not given.",
+   "Check that the percentages of all parts add up to 100."
+  ],
+  "formulas": [
+   {
+    "name": "Difference",
+    "expr": "larger − smaller",
+    "note": ""
+   },
+   {
+    "name": "Percent of total",
+    "expr": "part ÷ total × 100",
+    "note": ""
+   },
+   {
+    "name": "Percent change",
+    "expr": "(new − old) ÷ old × 100",
+    "note": "Divide by the starting value."
+   }
+  ],
+  "steps": [
+   "Identify the values and the operation.",
+   "Write the formula.",
+   "Compute and add the unit or the percent sign.",
+   "Check that the result is sensible."
+  ],
+  "examples": [
+   {
+    "problem": "Monthly sales (₱ thousand): Jan 120, Feb 150, Mar 135, Apr 180, May 165, Jun 210. How much more were sales in June than in March?",
+    "steps": [
+     "Difference = 210 − 135.",
+     "210 − 135 = 75."
+    ],
+    "answer": "₱75 thousand",
+    "check": "210-135",
+    "expect": "75"
+   },
+   {
+    "problem": "Monthly expenses (₱): Rent 12000, Food 18000, Transport 6000, Savings 4000. What percent of the total is spent on Food?",
+    "steps": [
+     "Total = 12000 + 18000 + 6000 + 4000 = 40000.",
+     "Food share = 18000 ÷ 40000 × 100 = 45."
+    ],
+    "answer": "45%",
+    "check": "18000/40000*100",
+    "expect": "45"
+   },
+   {
+    "problem": "Monthly sales (₱ thousand): Jan 120, Feb 150, Mar 135, Apr 180, May 165, Jun 210. By what percent did sales increase from January to February?",
+    "steps": [
+     "Change = 150 − 120 = 30.",
+     "Percent increase = 30 ÷ 120 × 100 = 25."
+    ],
+    "answer": "25% increase",
+    "check": "(150-120)/120*100",
+    "expect": "25"
+   },
+   {
+    "problem": "Enrollment fell from 200 students to 170. By what percent did it decrease?",
+    "steps": [
+     "Change = 200 − 170 = 30.",
+     "Percent decrease = 30 ÷ 200 × 100 = 15."
+    ],
+    "answer": "15% decrease",
+    "check": "(200-170)/200*100",
+    "expect": "15"
+   }
+  ],
+  "alternatives": [
+   "Shortcut for percent of total: if the total is 100 or 1000, the percent is quick; otherwise simplify the fraction first (18000 ÷ 40000 = 9/20 = 45%)."
+  ],
+  "mistakes": [
+   "Dividing by the new value instead of the old one.",
+   "Using a part instead of the total as the denominator.",
+   "Mixing up a percent and a percentage point change."
+  ],
+  "exercises": [
+   {
+    "problem": "In the expenses table (Rent 12000, Food 18000, Transport 6000, Savings 4000), what percent is Savings?",
+    "answer": "10%",
+    "hint": "4000 ÷ 40000.",
+    "check": "4000/40000*100",
+    "expect": "10"
+   },
+   {
+    "problem": "Sales rose from ₱120 thousand in January to ₱210 thousand in June. By how many thousand pesos?",
+    "answer": "₱90 thousand",
+    "hint": "210 − 120.",
+    "check": "210-120",
+    "expect": "90"
+   },
+   {
+    "problem": "A price rose from ₱80 to ₱100. What is the percent increase?",
+    "answer": "25%",
+    "hint": "Divide by the old price.",
+    "check": "(100-80)/80*100",
+    "expect": "25"
+   }
+  ]
+ },
+ {
+  "id": "c6-bar-line-graphs",
+  "title": "Bar graphs and line graphs",
+  "leaves": [
+   "C6/Graphs/Bar graphs",
+   "C6/Graphs/Line graphs"
+  ],
+  "aliases": [
+   "bars",
+   "height of the bar",
+   "points on a line",
+   "slope",
+   "rise and fall"
+  ],
+  "keywords": [
+   "bar graph",
+   "line graph",
+   "axis",
+   "scale",
+   "height",
+   "peak",
+   "rise",
+   "fall",
+   "change"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "C6/Tables/Reading tabular information"
+  ],
+  "related": [
+   "C6/Statistical interpretation/Trends and patterns"
+  ],
+  "overview": "A bar graph compares amounts across categories by the heights (or lengths) of bars. A line graph shows how a value changes over time by joining points. (The numbers in the examples are invented for practice.)",
+  "definition": "Read the title, the axis labels, the scale (what one gridline is worth) and the units. In a bar graph, the value is the bar's height read on the scale. In a line graph, each point is a value at a time; a rising line is an increase and a falling line a decrease, and a steeper line is a faster change.",
+  "when": "Use it for questions that give a described graph and ask for a value, a total, an average or a change.",
+  "principles": [
+   "Check the scale: the gridlines may count by 5, 10 or 100.",
+   "Read the value at the top of the bar or at the point, not the nearest label.",
+   "A bar graph compares categories; a line graph shows change over time.",
+   "Total = sum of the values; average = total ÷ number of values.",
+   "Change between two points = later value − earlier value.",
+   "The average rate of change = change ÷ time interval."
+  ],
+  "formulas": [],
+  "steps": [
+   "Read the title, axes and scale.",
+   "Write down the needed values from the graph.",
+   "Compute the total, difference, average or rate."
+  ],
+  "examples": [
+   {
+    "problem": "A bar graph shows books borrowed: Mon 40, Tue 55, Wed 35, Thu 60, Fri 50. How many books were borrowed in all?",
+    "steps": [
+     "Total = 40 + 55 + 35 + 60 + 50.",
+     "= 240."
+    ],
+    "answer": "240 books",
+    "check": "40+55+35+60+50",
+    "expect": "240"
+   },
+   {
+    "problem": "Using the same bar graph (Mon 40, Tue 55, Wed 35, Thu 60, Fri 50), what is the average number of books borrowed per day?",
+    "steps": [
+     "Total = 240 and there are 5 days.",
+     "240 ÷ 5 = 48."
+    ],
+    "answer": "48 books per day",
+    "check": "(40+55+35+60+50)/5",
+    "expect": "48"
+   },
+   {
+    "problem": "A line graph shows the temperature (°C): 6 a.m. 24, 9 a.m. 27, 12 noon 33, 3 p.m. 35, 6 p.m. 30. By how many degrees did it fall from 3 p.m. to 6 p.m.?",
+    "steps": [
+     "Fall = 35 − 30.",
+     "35 − 30 = 5."
+    ],
+    "answer": "5 °C",
+    "check": "35-30",
+    "expect": "5"
+   },
+   {
+    "problem": "For the same line graph, what was the average rise per hour from 6 a.m. to 12 noon?",
+    "steps": [
+     "Rise = 33 − 24 = 9 over 6 hours.",
+     "9 ÷ 6 = 1.5."
+    ],
+    "answer": "1.5 °C per hour",
+    "check": "(33-24)/6",
+    "expect": "1.5"
+   }
+  ],
+  "alternatives": [
+   "For a quick comparison, draw a horizontal line across the bars at the value in question."
+  ],
+  "mistakes": [
+   "Misreading the scale.",
+   "Using the wrong day or point.",
+   "Dividing the change by the number of points instead of the number of intervals."
+  ],
+  "exercises": [
+   {
+    "problem": "A bar graph shows Mon 40, Tue 55, Wed 35, Thu 60, Fri 50 books. How many more were borrowed on Thursday than on Wednesday?",
+    "answer": "25 books",
+    "hint": "60 − 35.",
+    "check": "60-35",
+    "expect": "25"
+   },
+   {
+    "problem": "Temperature readings: 6 a.m. 24, 9 a.m. 27. By how many degrees did it rise?",
+    "answer": "3 °C",
+    "hint": "27 − 24.",
+    "check": "27-24",
+    "expect": "3"
+   },
+   {
+    "problem": "Bars show 12, 18, 15 and 15 (units sold). What is the average?",
+    "answer": "15 units",
+    "hint": "Sum 60 ÷ 4.",
+    "check": "(12+18+15+15)/4",
+    "expect": "15"
+   }
+  ]
+ },
+ {
+  "id": "c6-pie-histogram-pictograph",
+  "title": "Pie charts, histograms and pictographs",
+  "leaves": [
+   "C6/Graphs/Pie charts",
+   "C6/Graphs/Histograms",
+   "C6/Graphs/Pictographs"
+  ],
+  "aliases": [
+   "circle graph",
+   "sector",
+   "angle",
+   "class interval",
+   "frequency",
+   "symbol key"
+  ],
+  "keywords": [
+   "pie chart",
+   "sector",
+   "angle",
+   "360",
+   "histogram",
+   "class interval",
+   "frequency",
+   "pictograph",
+   "symbol",
+   "key"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "C6/Tables/Calculating percentages"
+  ],
+  "related": [
+   "C6/Statistical interpretation/Percentage distribution"
+  ],
+  "overview": "A pie chart shows parts of a whole as sectors of a circle. A histogram shows how many values fall into each class interval. A pictograph uses symbols, each standing for a fixed amount, so you must read the key. (The numbers in the examples are invented for practice.)",
+  "definition": "In a pie chart a full circle is 360° and represents the total, so a sector's share = its angle ÷ 360, and its angle = share × 360. In a histogram the height of each bar is the frequency of that class interval, and the bars touch because the intervals are continuous. In a pictograph, value = number of symbols × value of one symbol; a half symbol is half the value.",
+  "when": "Use it for questions that ask for an angle, a share, a frequency or a value read from these charts.",
+  "principles": [
+   "Pie chart: angle = percent × 360 ÷ 100; share = angle ÷ 360.",
+   "If the total is known, a sector's amount = share × total.",
+   "Histogram: the tallest bar is the modal class; the sum of the bars is the total frequency.",
+   "Pictograph: read the key first; count whole and half symbols.",
+   "The parts of a pie chart add up to 100% or 360°."
+  ],
+  "formulas": [
+   {
+    "name": "Sector angle",
+    "expr": "percent ÷ 100 × 360",
+    "note": ""
+   },
+   {
+    "name": "Amount in a sector",
+    "expr": "angle ÷ 360 × total",
+    "note": ""
+   },
+   {
+    "name": "Pictograph value",
+    "expr": "symbols × value of one symbol",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Identify the chart type.",
+   "Read the key or the total.",
+   "Use the right formula.",
+   "Check that the parts add up."
+  ],
+  "examples": [
+   {
+    "problem": "In a pie chart of 100 employees, Admin is 40%. What is the angle of the Admin sector?",
+    "steps": [
+     "Angle = 40 ÷ 100 × 360.",
+     "= 144."
+    ],
+    "answer": "144°",
+    "check": "40/100*360",
+    "expect": "144"
+   },
+   {
+    "problem": "A pie chart sector of 90° stands for what number of people if the total is 800?",
+    "steps": [
+     "Share = 90 ÷ 360 = 1/4.",
+     "Amount = 800 ÷ 4 = 200."
+    ],
+    "answer": "200 people",
+    "check": "90/360*800",
+    "expect": "200"
+   },
+   {
+    "problem": "In a pictograph, one book symbol stands for 25 books. A row has 4 and a half symbols. How many books is that?",
+    "steps": [
+     "Number of symbols = 4.5.",
+     "4.5 × 25 = 112.5."
+    ],
+    "answer": "112.5 books",
+    "check": "4.5*25",
+    "expect": "112.5"
+   },
+   {
+    "problem": "A histogram has frequencies 3, 7, 12 and 8 for the score intervals 0–9, 10–19, 20–29 and 30–39. What percent of the students scored 20–29?",
+    "steps": [
+     "Total = 3 + 7 + 12 + 8 = 30.",
+     "Share = 12 ÷ 30 × 100 = 40."
+    ],
+    "answer": "40%",
+    "check": "12/30*100",
+    "expect": "40"
+   }
+  ],
+  "alternatives": [
+   "Check: the angles of all the sectors must add to 360°."
+  ],
+  "mistakes": [
+   "Using 100 instead of 360 for the circle.",
+   "Ignoring the pictograph key.",
+   "Treating the histogram's tallest bar as the total."
+  ],
+  "exercises": [
+   {
+    "problem": "A pie chart shows 25% for Transport. What is its sector angle?",
+    "answer": "90°",
+    "hint": "25 ÷ 100 × 360.",
+    "check": "25/100*360",
+    "expect": "90"
+   },
+   {
+    "problem": "A pictograph key: 1 symbol = 50 pesos. How many pesos do 6 symbols show?",
+    "answer": "₱300",
+    "hint": "6 × 50.",
+    "check": "6*50",
+    "expect": "300"
+   },
+   {
+    "problem": "A sector of 72° in a pie chart for a total of 500 stands for how many?",
+    "answer": "100",
+    "hint": "72 ÷ 360 × 500.",
+    "check": "72/360*500",
+    "expect": "100"
+   }
+  ]
+ },
+ {
+  "id": "c6-mean-median-mode-range",
+  "title": "Mean, median, mode and range",
+  "leaves": [
+   "C6/Statistical interpretation/Mean",
+   "C6/Statistical interpretation/Median",
+   "C6/Statistical interpretation/Mode",
+   "C6/Statistical interpretation/Range"
+  ],
+  "aliases": [
+   "average",
+   "middle value",
+   "most frequent",
+   "spread",
+   "measures of center"
+  ],
+  "keywords": [
+   "mean",
+   "median",
+   "mode",
+   "range",
+   "average",
+   "middle",
+   "frequency",
+   "spread",
+   "data set"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "B1/Fundamental operations/Division"
+  ],
+  "related": [
+   "B3/Quantity problems/Average quantities"
+  ],
+  "overview": "Four numbers summarize a data set: the mean, the median and the mode describe the center; the range describes the spread. (The numbers in the examples are invented for practice.)",
+  "definition": "Mean = sum ÷ number of values. Median = the middle value after sorting (for an even count, the average of the two middle values). Mode = the value that occurs most often (there can be none, one or several). Range = largest − smallest.",
+  "when": "Use it for questions that ask for any of these measures from a list or a table.",
+  "principles": [
+   "Sort the data before finding the median.",
+   "Odd count: the median is the middle value; even count: add the two middle values and divide by 2.",
+   "The mean can be pulled up or down by an extreme value; the median is not.",
+   "A data set can have two modes (bimodal) or none.",
+   "Range = maximum − minimum.",
+   "For a frequency table, multiply each value by its frequency before adding."
+  ],
+  "formulas": [
+   {
+    "name": "Mean",
+    "expr": "sum ÷ n",
+    "note": ""
+   },
+   {
+    "name": "Median (even n)",
+    "expr": "(two middle values) ÷ 2",
+    "note": ""
+   },
+   {
+    "name": "Range",
+    "expr": "max − min",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "List and sort the data.",
+   "Choose the measure.",
+   "Compute it carefully.",
+   "Check that the answer lies in the right interval (for example, the mean lies between the smallest and the largest value)."
+  ],
+  "examples": [
+   {
+    "problem": "Find the mean of 5, 7, 7, 9 and 12.",
+    "steps": [
+     "Sum = 5 + 7 + 7 + 9 + 12 = 40.",
+     "Mean = 40 ÷ 5 = 8."
+    ],
+    "answer": "8",
+    "check": "(5+7+7+9+12)/5",
+    "expect": "8"
+   },
+   {
+    "problem": "Find the median of 5, 7, 7, 9 and 12.",
+    "steps": [
+     "The data are already sorted: 5, 7, 7, 9, 12.",
+     "There are 5 values, so the middle position is (5 + 1) ÷ 2 = 3, and the 3rd value is 7."
+    ],
+    "answer": "7",
+    "check": "7",
+    "expect": "7"
+   },
+   {
+    "problem": "Find the median of 3, 5, 8 and 10.",
+    "steps": [
+     "The data are sorted and there are 4 values.",
+     "Median = (5 + 8) ÷ 2 = 6.5."
+    ],
+    "answer": "6.5",
+    "check": "(5+8)/2",
+    "expect": "6.5"
+   },
+   {
+    "problem": "Find the range of 5, 7, 7, 9 and 12.",
+    "steps": [
+     "Range = largest − smallest.",
+     "12 − 5 = 7."
+    ],
+    "answer": "7",
+    "check": "12-5",
+    "expect": "7"
+   },
+   {
+    "problem": "Find the mode of 2, 4, 4, 5, 4, 7, 2.",
+    "options": [
+     "2",
+     "4",
+     "5",
+     "7"
+    ],
+    "correct": 1,
+    "why_not": [
+     "2 occurs twice, but 4 occurs three times.",
+     null,
+     "5 occurs only once.",
+     "7 occurs only once."
+    ],
+    "steps": [
+     "Count each value: 2 occurs 2 times, 4 occurs 3 times, 5 once, 7 once.",
+     "The mode is 4."
+    ],
+    "answer": "4 is correct."
+   }
+  ],
+  "alternatives": [
+   "Memory hook: median is the middle of the road; mode is the most popular; mean is the 'fair share' average."
+  ],
+  "mistakes": [
+   "Not sorting before finding the median.",
+   "Reporting the number of times as the mode instead of the value.",
+   "Forgetting to divide by 2 for an even count."
+  ],
+  "exercises": [
+   {
+    "problem": "Find the mean of 10, 14, 6 and 10.",
+    "answer": "10",
+    "hint": "Sum 40 ÷ 4.",
+    "check": "(10+14+6+10)/4",
+    "expect": "10"
+   },
+   {
+    "problem": "Find the median of 2, 9, 4, 7 and 12.",
+    "answer": "7",
+    "hint": "Sort: 2, 4, 7, 9, 12.",
+    "check": "7",
+    "expect": "7"
+   },
+   {
+    "problem": "Find the range of 18, 25, 11, 30 and 22.",
+    "answer": "19",
+    "hint": "30 − 11.",
+    "check": "30-11",
+    "expect": "19"
+   },
+   {
+    "problem": "Find the mode of 6, 8, 8, 9, 6, 8.",
+    "options": [
+     "6",
+     "8",
+     "9",
+     "7"
+    ],
+    "correct": 1,
+    "why_not": [
+     "6 occurs only twice.",
+     null,
+     "9 occurs once.",
+     "7 does not occur."
+    ],
+    "answer": "8 is correct.",
+    "hint": "Count each value."
+   }
+  ]
+ },
+ {
+  "id": "c6-distribution-trends",
+  "title": "Percentage distribution, trends and comparing datasets",
+  "leaves": [
+   "C6/Statistical interpretation/Percentage distribution",
+   "C6/Statistical interpretation/Trends and patterns",
+   "C6/Statistical interpretation/Comparing datasets"
+  ],
+  "aliases": [
+   "share of the total",
+   "going up or down",
+   "which group is more consistent",
+   "compare two sets of data"
+  ],
+  "keywords": [
+   "distribution",
+   "percent",
+   "share",
+   "trend",
+   "increasing",
+   "decreasing",
+   "pattern",
+   "compare",
+   "spread",
+   "consistent"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "C6/Statistical interpretation/Mean"
+  ],
+  "related": [
+   "C6/Applied interpretation/Growth and decline"
+  ],
+  "overview": "These skills summarize data: how a total splits into shares, which way the values are moving, and how two data sets differ. (The numbers in the examples are invented for practice.)",
+  "definition": "A percentage distribution shows each category as a percent of the total; the percentages add to 100. A trend is the general direction over time (increasing, decreasing, steady, or fluctuating). To compare datasets, compare their centers (mean or median) and their spread (range).",
+  "when": "Use it for questions about shares, direction of change, and which of two groups is higher or more consistent.",
+  "principles": [
+   "Percentage = part ÷ total × 100.",
+   "A trend needs at least three points; two points show only a change.",
+   "Say 'increasing' only if the values rise overall, not for a single rise.",
+   "Same mean does not mean same data: compare the ranges.",
+   "The data set with the smaller range (or spread) is more consistent.",
+   "A seasonal pattern repeats at regular intervals."
+  ],
+  "formulas": [
+   {
+    "name": "Percentage of a category",
+    "expr": "part ÷ total × 100",
+    "note": ""
+   },
+   {
+    "name": "Range",
+    "expr": "max − min",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "Find the total.",
+   "Compute each share, or list the changes in order.",
+   "Describe the direction or compare the centers and spreads."
+  ],
+  "examples": [
+   {
+    "problem": "Votes: Ana 240, Ben 180, Carla 80. What percent of the votes did Ana get?",
+    "steps": [
+     "Total = 240 + 180 + 80 = 500.",
+     "Share = 240 ÷ 500 × 100 = 48."
+    ],
+    "answer": "48%",
+    "check": "240/500*100",
+    "expect": "48"
+   },
+   {
+    "problem": "Monthly sales (₱ thousand) are 120, 150, 135, 180, 165, 210. Which describes the trend?",
+    "options": [
+     "generally increasing",
+     "generally decreasing",
+     "steady",
+     "cannot be described"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The last value (210) is much higher than the first (120), so it is not decreasing.",
+     "The values change by large amounts, so it is not steady.",
+     "Six values are enough to describe a general direction."
+    ],
+    "steps": [
+     "Compare the start and the end, and look at the pattern in between.",
+     "The overall direction is upward, although some months dip."
+    ],
+    "answer": "generally increasing is correct."
+   },
+   {
+    "problem": "Class A scores: 70, 80, 90. Class B scores: 78, 80, 82. Both have a mean of 80. Which class is more consistent?",
+    "options": [
+     "Class A",
+     "Class B",
+     "Both are the same",
+     "It cannot be known"
+    ],
+    "correct": 1,
+    "why_not": [
+     "Class A has the larger range, 90 − 70 = 20.",
+     null,
+     "The ranges differ (20 and 4).",
+     "The ranges can be computed, so it can be known."
+    ],
+    "steps": [
+     "Compare the ranges: 20 for A and 4 for B.",
+     "The smaller range means more consistent: Class B."
+    ],
+    "answer": "Class B is correct."
+   },
+   {
+    "problem": "A school has 250 Grade 7 students out of 1,000 students in all. What percent are Grade 7?",
+    "steps": [
+     "Share = 250 ÷ 1000.",
+     "= 0.25, which is 25%."
+    ],
+    "answer": "25%",
+    "check": "250/1000*100",
+    "expect": "25"
+   }
+  ],
+  "alternatives": [
+   "To check a distribution, add the percentages: they must make 100."
+  ],
+  "mistakes": [
+   "Using the wrong total for the denominator.",
+   "Calling a trend from only two points.",
+   "Concluding that two groups with equal means are identical."
+  ],
+  "exercises": [
+   {
+    "problem": "Votes: Ana 240, Ben 180, Carla 80. What percent did Carla get?",
+    "answer": "16%",
+    "hint": "80 ÷ 500.",
+    "check": "80/500*100",
+    "expect": "16"
+   },
+   {
+    "problem": "Sales were 40, 38, 35, 31 and 28. What is the trend?",
+    "options": [
+     "decreasing",
+     "increasing",
+     "steady",
+     "seasonal"
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The values do not rise.",
+     "The values change by more than a small amount.",
+     "The values do not repeat a pattern."
+    ],
+    "answer": "decreasing is correct.",
+    "hint": "Look at the direction."
+   },
+   {
+    "problem": "Group X has a range of 5 and group Y has a range of 20 with the same mean. Which is more spread out?",
+    "options": [
+     "Group X",
+     "Group Y",
+     "Both the same",
+     "Cannot be determined"
+    ],
+    "correct": 1,
+    "why_not": [
+     "Group X has the smaller range.",
+     null,
+     "The ranges are different.",
+     "The ranges are given, so it can be determined."
+    ],
+    "answer": "Group Y is correct.",
+    "hint": "Larger range = more spread."
+   }
+  ]
+ },
+ {
+  "id": "c6-growth-yoy-ratios",
+  "title": "Growth and decline, year-to-year comparisons and ratios",
+  "leaves": [
+   "C6/Applied interpretation/Growth and decline",
+   "C6/Applied interpretation/Year-to-year comparisons",
+   "C6/Applied interpretation/Ratios from datasets"
+  ],
+  "aliases": [
+   "annual change",
+   "growth rate",
+   "percent change per year",
+   "ratio of boys to girls",
+   "per capita"
+  ],
+  "keywords": [
+   "growth",
+   "decline",
+   "year-to-year",
+   "annual",
+   "rate",
+   "ratio",
+   "increase",
+   "decrease",
+   "per"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "C6/Tables/Calculating percentages"
+  ],
+  "related": [
+   "B1/Ratio and proportion/Unit rates"
+  ],
+  "overview": "Applied questions ask how much a quantity grew or fell, which year changed most, and how two quantities compare as a ratio. (The numbers in the examples are invented for practice.)",
+  "definition": "Growth rate = (new − old) ÷ old × 100; a negative result is a decline. A year-to-year comparison finds the change between consecutive years. A ratio compares two quantities by division (a : b); a unit rate expresses it per one unit.",
+  "when": "Use it for questions about change over the years, the biggest rise or fall, and comparison of two quantities.",
+  "principles": [
+   "Percent change is based on the earlier year.",
+   "For the biggest change, compute every consecutive difference and compare them.",
+   "The average annual change = (last − first) ÷ number of years between them.",
+   "A ratio compares in a stated order: boys to girls is not girls to boys.",
+   "Simplify ratios by dividing both terms by their greatest common factor.",
+   "Per-person values = total ÷ population."
+  ],
+  "formulas": [
+   {
+    "name": "Growth rate",
+    "expr": "(new − old) ÷ old × 100",
+    "note": ""
+   },
+   {
+    "name": "Average annual change",
+    "expr": "(last − first) ÷ number of years",
+    "note": ""
+   }
+  ],
+  "steps": [
+   "List the values in order.",
+   "Compute each change or ratio.",
+   "Compare and answer in the unit asked."
+  ],
+  "examples": [
+   {
+    "problem": "Revenue grew from ₱400 thousand in 2022 to ₱460 thousand in 2023. What is the growth rate?",
+    "steps": [
+     "Change = 460 − 400 = 60.",
+     "Rate = 60 ÷ 400 × 100 = 15."
+    ],
+    "answer": "15% growth",
+    "check": "(460-400)/400*100",
+    "expect": "15"
+   },
+   {
+    "problem": "A town's population fell from 5,000 to 4,750. By what percent did it decline?",
+    "steps": [
+     "Change = 5000 − 4750 = 250.",
+     "Decline = 250 ÷ 5000 × 100 = 5."
+    ],
+    "answer": "5% decline",
+    "check": "(5000-4750)/5000*100",
+    "expect": "5"
+   },
+   {
+    "problem": "Sales (₱ thousand) were 100 in 2020, 125 in 2021, 160 in 2022 and 190 in 2023. What was the average increase per year?",
+    "steps": [
+     "Total increase = 190 − 100 = 90 over 3 years.",
+     "90 ÷ 3 = 30."
+    ],
+    "answer": "₱30 thousand per year",
+    "check": "(190-100)/3",
+    "expect": "30"
+   },
+   {
+    "problem": "Sales (₱ thousand): 2020 100, 2021 130, 2022 175, 2023 200. What was the largest one-year increase?",
+    "steps": [
+     "Increases: 130 − 100 = 30; 175 − 130 = 45; 200 − 175 = 25.",
+     "The largest is 45."
+    ],
+    "answer": "₱45 thousand (2021 to 2022)",
+    "check": "175-130",
+    "expect": "45"
+   },
+   {
+    "problem": "A school has 240 boys and 360 girls. Written as boys : girls in simplest form, what is the first number?",
+    "steps": [
+     "Divide both numbers by 120: 240 ÷ 120 = 2 and 360 ÷ 120 = 3.",
+     "The ratio is 2 : 3."
+    ],
+    "answer": "2 : 3, so the first number is 2",
+    "check": "240/120",
+    "expect": "2"
+   }
+  ],
+  "alternatives": [
+   "For a quick growth check, 15% growth means the new value is 1.15 times the old one: 400 × 1.15 = 460."
+  ],
+  "mistakes": [
+   "Dividing the change by the new value.",
+   "Choosing the year with the largest value instead of the largest increase.",
+   "Reversing the order of a ratio."
+  ],
+  "exercises": [
+   {
+    "problem": "A price rose from ₱50 to ₱56. What is the percent increase?",
+    "answer": "12%",
+    "hint": "6 ÷ 50.",
+    "check": "(56-50)/50*100",
+    "expect": "12"
+   },
+   {
+    "problem": "Enrollment was 800 in 2022 and 900 in 2023. What is the increase?",
+    "answer": "100",
+    "hint": "900 − 800.",
+    "check": "900-800",
+    "expect": "100"
+   },
+   {
+    "problem": "A class has 15 teachers and 450 students. Students per teacher?",
+    "answer": "30",
+    "hint": "450 ÷ 15.",
+    "check": "450/15",
+    "expect": "30"
+   }
+  ]
+ },
+ {
+  "id": "c6-misleading-multisource",
+  "title": "Misleading data and conclusions from several sources",
+  "leaves": [
+   "C6/Applied interpretation/Misleading interpretations",
+   "C6/Applied interpretation/Drawing conclusions from multiple data sources"
+  ],
+  "aliases": [
+   "truncated axis",
+   "correlation is not causation",
+   "cherry-picking",
+   "combine two tables",
+   "per capita comparison"
+  ],
+  "keywords": [
+   "misleading",
+   "scale",
+   "axis",
+   "sample",
+   "correlation",
+   "causation",
+   "source",
+   "combine",
+   "per capita",
+   "bias"
+  ],
+  "status": "authored",
+  "prerequisites": [
+   "C6/Graphs/Bar graphs"
+  ],
+  "related": [
+   "C6/Statistical interpretation/Comparing datasets"
+  ],
+  "overview": "Data can be shown or read in ways that lead to a wrong conclusion. Good readers check how a graph is drawn, where the data come from, and whether the conclusion goes beyond the evidence. (The numbers in the examples are invented for practice.)",
+  "definition": "Common problems: a vertical axis that does not start at zero exaggerates differences; unequal scales make graphs hard to compare; a very small or biased sample may not represent the group; two things that move together are not necessarily cause and effect (correlation is not causation); and selecting only a favourable period (cherry-picking) hides the whole picture. With several sources, combine them using the same units and compare like with like (for example per person).",
+  "when": "Use it to judge whether an interpretation is valid, or to combine two tables to answer a question.",
+  "principles": [
+   "Check the axis start, the scale and the units before comparing bars or lines.",
+   "Ask who collected the data and how many were surveyed.",
+   "A graph showing that two things rise together does not prove that one causes the other.",
+   "A conclusion must stay within what the data show.",
+   "To compare regions of different sizes, use rates (per person, per 1,000) not just totals.",
+   "When combining sources, check that the years, units and categories match."
+  ],
+  "formulas": [],
+  "steps": [
+   "Look at how the data are presented.",
+   "Ask what is missing or exaggerated.",
+   "Convert everything to comparable units before concluding."
+  ],
+  "examples": [
+   {
+    "problem": "A bar graph's vertical axis starts at 90 instead of 0, so a bar of 100 looks twice as tall as a bar of 95. What is the problem?",
+    "options": [
+     "The axis exaggerates a small difference.",
+     "The bars are too thin.",
+     "The graph has no title.",
+     "The data are too accurate."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "Bar width is not the issue here.",
+     "The missing title is not what makes the heights misleading.",
+     "Accuracy does not make a graph misleading."
+    ],
+    "steps": [
+     "Compare the real values: 100 and 95 differ by only about 5%.",
+     "A truncated axis exaggerates the difference."
+    ],
+    "answer": "The axis exaggerates a small difference. is correct."
+   },
+   {
+    "problem": "Ice cream sales and drowning incidents both rise in summer. What can be concluded?",
+    "options": [
+     "Ice cream causes drowning.",
+     "Both rise with hot weather, so the link is not proof of cause.",
+     "Drowning causes ice cream sales.",
+     "Neither is affected by the season."
+    ],
+    "correct": 1,
+    "why_not": [
+     "The data show a link, not a cause.",
+     null,
+     "The data show a link, not a cause.",
+     "Both rise in summer, so the season does matter."
+    ],
+    "steps": [
+     "A third factor, the season, can explain both.",
+     "Correlation is not causation."
+    ],
+    "answer": "Both rise with hot weather, so the link is not proof of cause. is correct."
+   },
+   {
+    "problem": "Region sales (₱ million): North 90, South 120. Population (thousand): North 300, South 600. Which region sells more per person, and how many pesos per person does the North sell?",
+    "steps": [
+     "North: ₱90 million = 90,000 thousand pesos, divided by 300 thousand people = 90,000 ÷ 300 = 300 pesos per person.",
+     "South: 120,000 ÷ 600 = 200 pesos per person, so the North sells more per person."
+    ],
+    "answer": "The North, with ₱300 per person (South: ₱200)",
+    "check": "90*1000/300",
+    "expect": "300"
+   }
+  ],
+  "alternatives": [
+   "Whenever two groups differ in size, ask: 'per what?'"
+  ],
+  "mistakes": [
+   "Accepting a graph with a truncated axis.",
+   "Concluding cause from a link.",
+   "Comparing totals when sizes differ."
+  ],
+  "exercises": [
+   {
+    "problem": "A survey of 5 people says '80% of everyone prefers brand X'. What is the main weakness?",
+    "options": [
+     "The sample is too small.",
+     "The percentage is too high.",
+     "The survey used numbers.",
+     "Brand X is popular."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "A high percentage is not by itself a weakness.",
+     "Using numbers is not a weakness.",
+     "Popularity is not a flaw in the survey."
+    ],
+    "answer": "The sample is too small. is correct.",
+    "hint": "How many people were asked?"
+   },
+   {
+    "problem": "Using the sources North ₱90 million and 300 thousand people, South ₱120 million and 600 thousand people, what are the South's sales per person in pesos?",
+    "answer": "₱200",
+    "hint": "120 million = 120,000 thousand; divide by 600 thousand.",
+    "check": "120*1000/600",
+    "expect": "200"
+   },
+   {
+    "problem": "A line graph shows only March to May, when sales rose. The full year shows a fall after May. What is wrong with presenting only March to May?",
+    "options": [
+     "It is cherry-picked.",
+     "It is too long.",
+     "It uses a line.",
+     "It is accurate and complete."
+    ],
+    "correct": 0,
+    "why_not": [
+     null,
+     "The issue is the selection, not the length.",
+     "The type of graph is not the problem.",
+     "It is not complete: it omits the fall."
+    ],
+    "answer": "It is cherry-picked. is correct.",
+    "hint": "Does it show the whole picture?"
+   }
+  ]
+ }
+]

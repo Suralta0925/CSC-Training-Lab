@@ -211,7 +211,10 @@ function Search({ go }: { go: (k: string) => void }) {
       <input
         id="lesson-search"
         type="search"
-        placeholder="Search concepts, formulas, keywords"
+        placeholder="Search concepts, formulas, keywords…"
+        autoComplete="off"
+        spellCheck={false}
+        name="lesson-search"
         value={q}
         onChange={(e) => setQ(e.target.value)}
       />

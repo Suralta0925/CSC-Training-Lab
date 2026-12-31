@@ -82,7 +82,10 @@ export function SubjectPage() {
         <input
           type="search"
           aria-label="Find a skill"
-          placeholder="Find a skill"
+          placeholder="Find a skill…"
+          autoComplete="off"
+          spellCheck={false}
+          name="skill-filter"
           value={q}
           onChange={(e) => setQ(e.target.value)}
         />

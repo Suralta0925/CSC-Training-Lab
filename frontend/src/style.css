@@ -1426,3 +1426,50 @@ main .howto {
   align-items: center;
   text-decoration: none;
 }
+
+/* Interaction polish (web-design-guidelines review) */
+a,
+button,
+summary,
+input,
+select {
+  touch-action: manipulation;
+}
+html {
+  -webkit-tap-highlight-color: color-mix(in srgb, var(--accent) 25%, transparent);
+}
+.panel,
+.panel-body {
+  overscroll-behavior: contain;
+}
+.searchbtn:hover {
+  background: var(--railsoft);
+  border-color: var(--onrail);
+}
+.mode:hover,
+.opt:not(:disabled):hover {
+  border-color: var(--accent);
+  background: var(--soft);
+}
+.btn:not(.ghost):hover {
+  filter: brightness(1.1);
+}
+.btn.ghost:hover {
+  background: var(--soft);
+  border-color: var(--accent);
+}
+.leafrow {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 64px;
+}
+.chip {
+  min-height: 40px;
+  padding-inline: 14px;
+}
+.expand {
+  min-height: 48px;
+}
+input:not([type='checkbox']):not([type='radio']),
+select {
+  min-height: 40px;
+}

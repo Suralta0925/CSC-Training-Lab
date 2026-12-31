@@ -55,7 +55,9 @@ function Nav() {
   const { pathname } = useLocation();
   return (
     <nav aria-label="Main">
-      <div className="brand">CSC Training Lab</div>
+      <div className="brand" translate="no">
+        CSC Training Lab
+      </div>
       <SearchButton />
       <ul className="links">
         {DESTINATIONS.map((d) => (
@@ -84,7 +86,9 @@ export function Shell({ children }: { children: ReactNode }) {
       </a>
       <div className={'shell' + (focus ? ' focus' : '')}>
         <header className="topbar">
-          <span className="brand">CSC Training Lab</span>
+          <span className="brand" translate="no">
+            CSC Training Lab
+          </span>
           <SearchButton compact />
         </header>
         <Nav />

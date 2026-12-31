@@ -55,19 +55,21 @@ export function Practice() {
       <p className="small">
         <Link to="/notebook">Your mistake notebook</Link> · <Link to="/history">Past sessions</Link>
       </p>
-      <div className="chips" role="group" aria-label="Practice mode">
-        {MODES.map(([m, label]) => (
+      <div className="modes" role="group" aria-label="Practice mode">
+        {MODES.map(([m, label, about]) => (
           <button
             key={m}
-            className={'chip' + (mode === m ? ' on' : '')}
+            className={'mode' + (mode === m ? ' on' : '')}
             aria-pressed={mode === m}
+            aria-label={label}
+            aria-describedby={`mode-${m}`}
             onClick={() => setMode(m)}
           >
-            {label}
+            <b aria-hidden="true">{label}</b>
+            <span id={`mode-${m}`}>{about}</span>
           </button>
         ))}
       </div>
-      <p className="muted">{MODES.find((m) => m[0] === mode)![2]}</p>
       <div className="card picker">
         {(mode === 'subject' || mode === 'topic') && (
           <label>
@@ -99,45 +101,60 @@ export function Practice() {
             </select>
           </label>
         )}
-        {mode !== 'mock' && (
-          <label>
-            Number of questions
-            <input
-              type="number"
-              min={1}
-              max={200}
-              value={countText}
-              onChange={(e) => setCountText(e.target.value)}
-              onBlur={() => setCountText(String(count))}
-            />
-          </label>
-        )}
-        {mode !== 'mock' && mode !== 'mistakes' && (
-          <label>
-            Difficulty
-            <select value={difficulty} onChange={(e) => setDifficulty(e.target.value)}>
-              <option value="">Any</option>
-              <option value="1">Easy</option>
-              <option value="2">Medium</option>
-              <option value="3">Hard</option>
-            </select>
-          </label>
+        {mode === 'mock' && (
+          <p className="muted">
+            A full-length rehearsal with a timer. If you are just starting, a short practice first is a gentler way in.
+          </p>
         )}
         {mode !== 'mock' && (
-          <label>
-            Timer in minutes (optional; answers are then shown after you submit)
-            <input
-              type="number"
-              min={1}
-              max={600}
-              value={minutes}
-              placeholder="No timer"
-              onChange={(e) => setMinutes(e.target.value)}
-            />
-          </label>
+          <details className="adjust">
+            <summary>
+              {count} question{count === 1 ? '' : 's'} ·{' '}
+              {mode === 'mistakes' ? '' : ['any difficulty', 'easy', 'medium', 'hard'][Number(difficulty) || 0] + ' · '}
+              {minutes ? `${minutes} min timer` : 'no timer'} (change)
+            </summary>
+            {
+              <label>
+                Number of questions
+                <input
+                  type="number"
+                  min={1}
+                  max={200}
+                  value={countText}
+                  onChange={(e) => setCountText(e.target.value)}
+                  onBlur={() => setCountText(String(count))}
+                />
+              </label>
+            }
+            {mode !== 'mistakes' && (
+              <label>
+                Difficulty
+                <select value={difficulty} onChange={(e) => setDifficulty(e.target.value)}>
+                  <option value="">Any</option>
+                  <option value="1">Easy</option>
+                  <option value="2">Medium</option>
+                  <option value="3">Hard</option>
+                </select>
+              </label>
+            )}
+            {
+              <label>
+                Timer in minutes (optional)
+                <input
+                  type="number"
+                  min={1}
+                  max={600}
+                  value={minutes}
+                  placeholder="No timer"
+                  onChange={(e) => setMinutes(e.target.value)}
+                />
+              </label>
+            }
+            {minutes && <p className="small muted">With a timer, answers are shown after you submit.</p>}
+          </details>
         )}
         {err && <ErrorBox msg={err} />}
-        <button className="btn" disabled={busy} onClick={() => void go()}>
+        <button className="btn big" disabled={busy} onClick={() => void go()}>
           {busy ? 'Preparing…' : 'Start'}
         </button>
       </div>

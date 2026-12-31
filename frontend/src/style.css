@@ -1162,3 +1162,74 @@ main > div > section,
 main > div > .howto {
   margin-top: 28px;
 }
+
+/* Practice: mode choices and the adjust drawer */
+.modes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+.mode {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-height: 64px;
+  padding: 10px 14px;
+  text-align: left;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.mode span {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.mode.on {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+  background: var(--soft);
+}
+.adjust summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  color: var(--accent);
+}
+.adjust[open] summary {
+  margin-bottom: 8px;
+}
+.adjust label {
+  display: block;
+  margin-top: 10px;
+}
+.adjust label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.adjust input,
+.adjust select {
+  width: 100%;
+  min-height: 44px;
+}
+.picker .btn.big {
+  width: 100%;
+  justify-content: center;
+}
+@media (max-width: 760px) {
+  .modes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .mode {
+    min-height: 52px;
+  }
+  .mode:not(.on) span {
+    display: none;
+  }
+  .mode.on {
+    grid-column: 1 / -1;
+  }
+}

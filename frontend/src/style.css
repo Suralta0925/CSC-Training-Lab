@@ -1305,3 +1305,30 @@ main > div > .howto {
     gap: 8px;
   }
 }
+
+.summary {
+  font-size: 1.1rem;
+  max-width: 62ch;
+}
+.milestones {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px 24px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+.milestones li {
+  display: flex;
+  gap: 10px;
+  min-height: 32px;
+  align-items: center;
+  color: var(--muted);
+}
+.milestones li.done {
+  color: var(--fg);
+  font-weight: 600;
+}
+.milestones li.done > span:first-child {
+  color: var(--good);
+}

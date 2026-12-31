@@ -3,6 +3,19 @@ import { Link } from 'react-router-dom';
 import { Badge, ErrorBox, Loading, pct } from '../../components/ui';
 import { useAsync } from '../../hooks/useAsync';
 import { api } from '../../services/api';
+import type { LeafStat } from '../../types/api';
+
+function SkillLink({ l }: { l: LeafStat }) {
+  return (
+    <Link className="item" to={`/category?key=${encodeURIComponent(l.key)}`}>
+      <span>
+        {l.name}
+        <small>{l.topic}</small>
+      </span>
+      <Badge code={l.status.code} label={l.status.label} />
+    </Link>
+  );
+}
 
 export function Progress() {
   const a = useAsync(() => api.analytics(), []);
@@ -11,6 +24,21 @@ export function Progress() {
   if (!a.data) return <ErrorBox msg={a.error ?? 'No data'} retry={a.reload} />;
   const d = a.data;
   const rows = all ? d.leaves : d.leaves.slice(0, 15);
+  const judged = d.leaves.filter((l) => l.attempts >= 3);
+  const strong = judged
+    .filter((l) => l.status.code === 'master' || (l.recent ?? 0) >= 0.8)
+    .slice(-3)
+    .reverse();
+  const weak = judged.filter((l) => l.status.code !== 'master').slice(0, 3);
+  const mastered = d.leaves.filter((l) => l.status.code === 'master').length;
+  const milestones = [
+    { label: 'Answer your first question', done: d.attempts >= 1 },
+    { label: 'Answer 10 questions', done: d.attempts >= 10 },
+    { label: 'Answer 50 questions', done: d.attempts >= 50 },
+    { label: 'Try 5 different skills', done: d.leaves.length >= 5 },
+    { label: 'Study on 3 different days', done: d.by_day.length >= 3 },
+    { label: 'Master your first skill', done: mastered >= 1 },
+  ];
   const maxCause = Math.max(1, ...d.error_causes.map((c) => c.count));
   return (
     <div>
@@ -18,32 +46,88 @@ export function Progress() {
       <p className="small">
         <Link to="/history">Past sessions</Link> · <Link to="/notebook">Mistake notebook</Link>
       </p>
+      {d.attempts === 0 ? (
+        <section className="next">
+          <h2>Nothing to show yet</h2>
+          <p>Answer a few questions and this page will tell you what you are good at and what to work on next.</p>
+          <Link className="btn big" to="/practice">
+            Start practice
+          </Link>
+        </section>
+      ) : (
+        <p className="summary">
+          You have answered <b>{d.attempts}</b> question{d.attempts === 1 ? '' : 's'} and got <b>{pct(d.accuracy)}</b>{' '}
+          right so far.
+          {strong[0] && (
+            <>
+              {' '}
+              You are doing best in <b>{strong[0].name}</b>.
+            </>
+          )}
+          {weak[0] && (
+            <>
+              {' '}
+              <b>{weak[0].name}</b> would help most to practice next.
+            </>
+          )}
+        </p>
+      )}
       <div className="stats">
         <div>
           <b>{d.attempts}</b>
-          <span>Answered</span>
-        </div>
-        <div>
-          <b>{d.correct}</b>
-          <span>Correct</span>
-        </div>
-        <div>
-          <b>{d.attempts - d.correct}</b>
-          <span>Incorrect</span>
+          <span>Questions answered</span>
         </div>
         <div>
           <b>{pct(d.accuracy)}</b>
-          <span>Accuracy</span>
+          <span>Correct so far</span>
         </div>
         <div>
           <b>{pct(d.first_attempt_accuracy)}</b>
-          <span>First-attempt accuracy</span>
+          <span>Right on the first try</span>
         </div>
         <div>
-          <b>{d.streak}</b>
-          <span>Day study streak</span>
+          <b>{d.due_for_review}</b>
+          <span>Mistakes to revisit</span>
         </div>
+        {d.streak >= 2 && (
+          <div>
+            <b>{d.streak}</b>
+            <span>Days in a row</span>
+          </div>
+        )}
       </div>
+      {(strong.length > 0 || weak.length > 0) && (
+        <div className="two">
+          <div className="card">
+            <h2>Strengths</h2>
+            {strong.length === 0 ? (
+              <p className="muted">Strong skills show up after a few more answers.</p>
+            ) : (
+              strong.map((l) => <SkillLink key={l.key} l={l} />)
+            )}
+          </div>
+          <div className="card">
+            <h2>Worth practicing next</h2>
+            {weak.length === 0 ? (
+              <p className="muted">Nothing stands out. Keep practicing across topics.</p>
+            ) : (
+              weak.map((l) => <SkillLink key={l.key} l={l} />)
+            )}
+          </div>
+        </div>
+      )}
+      <section className="card" aria-labelledby="ms-h">
+        <h2 id="ms-h">Milestones</h2>
+        <ul className="milestones">
+          {milestones.map((m) => (
+            <li key={m.label} className={m.done ? 'done' : ''}>
+              <span aria-hidden="true">{m.done ? '✓' : '○'}</span>
+              {m.label}
+              <span className="sr-only">{m.done ? ' (reached)' : ' (not yet)'}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
       <div className="card">
         <h2>Accuracy by study day</h2>
         {d.by_day.length === 0 ? (
@@ -67,7 +151,7 @@ export function Progress() {
             <span>
               {s.name}
               <small>
-                {s.categories_tried} of {s.categories_total} categories tried · {s.attempts} answered
+                {s.categories_tried} of {s.categories_total} skills tried · {s.attempts} answered
               </small>
             </span>
             <b>{pct(s.accuracy)}</b>
@@ -90,7 +174,7 @@ export function Progress() {
         </div>
       )}
       <div className="card">
-        <h2>Categories, weakest first</h2>
+        <h2>All skills, weakest first</h2>
         <p className="muted small">
           “Not enough practice” means too few answers to judge. Mastered needs at least 6 answers over 2 or more days,
           85% or better on the last 10, and a correct answer on a harder question.
@@ -102,7 +186,7 @@ export function Progress() {
             <table>
               <thead>
                 <tr>
-                  <th>Category</th>
+                  <th>Skill</th>
                   <th>Status</th>
                   <th className="num">Tries</th>
                   <th className="num">Right</th>
@@ -143,7 +227,7 @@ export function Progress() {
       <div className="card">
         <h2>About the question bank</h2>
         <p className="small">
-          {d.bank.questions.toLocaleString()} stored practice questions across {d.bank.categories} categories, plus
+          {d.bank.questions.toLocaleString()} stored practice questions across {d.bank.categories} skills, plus
           questions generated fresh on this computer. All are original practice items, not actual CSC questions. Use the
           exam format as published by the Civil Service Commission.
         </p>

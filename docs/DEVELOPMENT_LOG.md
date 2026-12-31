@@ -27,3 +27,4 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 
 ## 2027-01-01
 - UX B6 done: Learn area with skill states and Lesson/Practice actions; lesson panel suggestions; fixed stats regression from B3. Next: B7 Progress (plain labels, strengths and weaknesses, milestones, past sessions with discard of stale ones), then Phase C visual identity.
+- UX B7 done (partly): Progress rewritten in plain language with strengths, next skills and milestones; Attempts renamed Past sessions; no discard action by design. Next: Phase C visual identity.

@@ -24,11 +24,11 @@ describe('Progress page', () => {
   it('shows totals, streak, daily accuracy, subjects and error causes', async () => {
     vi.mocked(api.analytics).mockResolvedValue(analytics());
     show();
-    expect(await screen.findByText('Day study streak')).toBeInTheDocument();
-    expect(screen.getByText('Day study streak').previousElementSibling).toHaveTextContent('3');
+    expect(await screen.findByText('Days in a row')).toBeInTheDocument();
+    expect(screen.getByText('Days in a row').previousElementSibling).toHaveTextContent('3');
     expect(screen.getAllByText('60%').length).toBeGreaterThan(0);
     expect(screen.getByTitle('2026-12-23: 4 of 6 correct')).toBeInTheDocument();
-    expect(screen.getByText(/1 of 81 categories tried/)).toBeInTheDocument();
+    expect(screen.getByText(/1 of 81 skills tried/)).toBeInTheDocument();
     expect(screen.getByText('Careless mistake')).toBeInTheDocument();
     expect(screen.getByText(/3,420 stored practice questions across 473/)).toBeInTheDocument();
   });
@@ -58,6 +58,9 @@ describe('Progress page', () => {
     show();
     expect(await screen.findByText(/Answer some questions to see your daily accuracy/)).toBeInTheDocument();
     expect(screen.getByText('Nothing practiced yet.')).toBeInTheDocument();
+    expect(screen.getByText('Nothing to show yet')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Start practice' })).toHaveAttribute('href', '/practice');
+    expect(screen.queryByText('Days in a row')).not.toBeInTheDocument();
     expect(screen.queryByText('Why mistakes happen')).not.toBeInTheDocument();
   });
   it('offers a retry when the server cannot be reached', async () => {
@@ -66,6 +69,31 @@ describe('Progress page', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent('Cannot reach the local server.');
     vi.mocked(api.analytics).mockResolvedValue(analytics());
     await userEvent.click(screen.getByRole('button', { name: 'Try again' }));
-    expect(await screen.findByText('Day study streak')).toBeInTheDocument();
+    expect(await screen.findByText('Days in a row')).toBeInTheDocument();
+  });
+
+  it('describes progress in plain words and marks milestones without making up data', async () => {
+    const solid = leafStat({
+      key: 'B1/Solid',
+      name: 'Solid skill',
+      attempts: 8,
+      recent: 0.9,
+      status: { code: 'master', label: 'Mastered' },
+    });
+    const weakish = leafStat({
+      key: 'B1/Weak',
+      name: 'Weak skill',
+      attempts: 5,
+      recent: 0.2,
+      status: { code: 'dev', label: 'Developing' },
+    });
+    vi.mocked(api.analytics).mockResolvedValue(analytics({ attempts: 12, leaves: [weakish, solid] }));
+    show();
+    expect(await screen.findByText(/You have answered/)).toHaveTextContent('You are doing best in Solid skill');
+    expect(screen.getByText(/would help most to practice next/)).toHaveTextContent('Weak skill');
+    const ms = screen.getByRole('region', { name: 'Milestones' });
+    expect(within(ms).getByText(/Answer 10 questions/)).toHaveTextContent('(reached)');
+    expect(within(ms).getByText(/Answer 50 questions/)).toHaveTextContent('(not yet)');
+    expect(within(ms).getByText(/Master your first skill/)).toHaveTextContent('(reached)');
   });
 });

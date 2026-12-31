@@ -3,7 +3,7 @@ import { ErrorBox, fmtDate, Loading, pct } from '../../components/ui';
 import { useAsync } from '../../hooks/useAsync';
 import { api, ApiError } from '../../services/api';
 import type { SessionCreate } from '../../types/api';
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 
 export function Dashboard() {
   const progress = useAsync(() => api.progress(), []);
@@ -27,63 +27,173 @@ export function Dashboard() {
   const a = an.data,
     weakest = (a?.leaves ?? []).filter((l) => l.attempts >= 3 && l.status.code !== 'master').slice(0, 5);
   const due = a?.due_for_review ?? 0;
+  const weakFirst = weakest[0];
+  const lastStudied = recent[0] ? new Date(recent[0].started_at).getTime() : null;
+  const awayDays = lastStudied === null ? 0 : Math.floor((Date.now() - lastStudied) / 86_400_000);
+  const newcomer = p.attempts === 0;
+  const mixed = () => void start({ mode: 'mixed', count: 10, label: 'Mixed practice' });
+
+  // One next step, chosen in this order: unfinished work, mistakes waiting, first practice, weakest skill, plain practice.
+  let next: { title: string; why: string; action: ReactNode };
+  if (a?.unfinished) {
+    next = {
+      title: `Continue: ${a.unfinished.label}`,
+      why: 'Pick up where you stopped. Your answers so far are saved.',
+      action: (
+        <Link className="btn big" to={`/session/${a.unfinished.id}`}>
+          Continue
+        </Link>
+      ),
+    };
+  } else if (due > 0) {
+    next = {
+      title: `Revisit ${due} mistake${due > 1 ? 's' : ''}`,
+      why: 'Questions you missed before come back here. Getting them right is the fastest way to improve.',
+      action: (
+        <button
+          className="btn big"
+          onClick={() => void start({ mode: 'mistakes', count: Math.min(due, 10), label: 'Mistake review' })}
+        >
+          Revisit mistakes
+        </button>
+      ),
+    };
+  } else if (newcomer) {
+    next = {
+      title: 'Start with 10 mixed questions',
+      why: 'No need to choose anything. Every question explains the answer, and you can open a short lesson any time.',
+      action: (
+        <button className="btn big" onClick={mixed}>
+          Start practice
+        </button>
+      ),
+    };
+  } else if (weakFirst) {
+    next = {
+      title: `Strengthen: ${weakFirst.name}`,
+      why: `${weakFirst.topic}. This is where a little practice helps most right now.`,
+      action: (
+        <Link className="btn big" to={`/category?key=${encodeURIComponent(weakFirst.key)}`}>
+          Open this skill
+        </Link>
+      ),
+    };
+  } else {
+    next = {
+      title: 'Keep going with mixed practice',
+      why: 'Ten questions across all subjects.',
+      action: (
+        <button className="btn big" onClick={mixed}>
+          Start practice
+        </button>
+      ),
+    };
+  }
+
   return (
     <div>
-      <div className="hero">
+      <header className="hero">
         <div>
-          <h1>CSC Training Lab</h1>
-          <p className="muted">Career Service Examination, Professional Level</p>
-          <p className="small muted">
-            Repeated practice, learning from mistakes, and deliberate reflection lead to improvement.
+          <h1>{newcomer ? 'Welcome to CSC Training Lab' : awayDays >= 3 ? 'Welcome back' : 'Today'}</h1>
+          <p className="muted">
+            {newcomer
+              ? 'A free, offline reviewer for the Career Service Examination, Professional Level.'
+              : awayDays >= 3
+                ? 'No need to catch up. Do one short session and you are back on track.'
+                : 'Career Service Examination, Professional Level'}
           </p>
         </div>
         <div className="count">
           <b>{Math.max(p.days_left, 0)}</b>
           <span>days to {new Date(p.exam_date).toLocaleDateString([], { dateStyle: 'long' })}</span>
         </div>
-      </div>
+      </header>
       {err && <ErrorBox msg={err} />}
-      <div className="stats">
-        <div>
-          <b>{p.attempts}</b>
-          <span>Questions answered</span>
-        </div>
-        <div>
-          <b>{pct(p.accuracy)}</b>
-          <span>Overall accuracy</span>
-        </div>
-        <div>
-          <b>{a?.streak ?? 0}</b>
-          <span>Day study streak</span>
-        </div>
-        <div>
-          <b>{due}</b>
-          <span>Mistakes due for review</span>
-        </div>
-        <div>
-          <b>{Object.keys(p.leaves).length}</b>
-          <span>Topics started</span>
-        </div>
-        <div>
-          <b>{mastered}</b>
-          <span>Topics mastered</span>
-        </div>
-      </div>
-      {a?.unfinished && (
-        <div className="card row between">
-          <div>
-            <h2>Continue learning</h2>
-            <p className="muted">Unfinished: {a.unfinished.label}</p>
-          </div>
-          <Link className="btn" to={`/session/${a.unfinished.id}`}>
-            Resume
-          </Link>
-        </div>
-      )}
-      <div className="card">
-        <h2>Start studying</h2>
+      <section className="next" aria-labelledby="next-h">
+        <p className="eyebrow">Your next step</p>
+        <h2 id="next-h">{next.title}</h2>
+        <p>{next.why}</p>
         <div className="row">
-          <button className="btn" onClick={() => void start({ mode: 'mixed', count: 10, label: 'Mixed practice' })}>
+          {next.action}
+          {newcomer && (
+            <Link className="btn ghost" to="/subjects">
+              Browse lessons first
+            </Link>
+          )}
+        </div>
+      </section>
+      {newcomer ? (
+        <ol className="howto">
+          <li>
+            <b>Practice</b> a few questions. Wrong answers are normal; each one is explained.
+          </li>
+          <li>
+            <b>Learn</b> the idea behind a mistake with a short lesson (the ? buttons and Search lessons).
+          </li>
+          <li>
+            <b>Revisit</b> your mistakes later. They are saved for you.
+          </li>
+        </ol>
+      ) : (
+        <dl className="stats">
+          <div>
+            <dt>Questions answered</dt>
+            <dd>{p.attempts}</dd>
+          </div>
+          <div>
+            <dt>Correct so far</dt>
+            <dd>{pct(p.accuracy)}</dd>
+          </div>
+          <div>
+            <dt>Mistakes to revisit</dt>
+            <dd>{due}</dd>
+          </div>
+          <div>
+            <dt>Skills tried</dt>
+            <dd>{Object.keys(p.leaves).length}</dd>
+          </div>
+          <div>
+            <dt>Skills mastered</dt>
+            <dd>{mastered}</dd>
+          </div>
+          {(a?.streak ?? 0) >= 2 && (
+            <div>
+              <dt>Days in a row</dt>
+              <dd>{a?.streak}</dd>
+            </div>
+          )}
+        </dl>
+      )}
+      <section aria-labelledby="subj-h">
+        <h2 id="subj-h">Subjects</h2>
+        <ul className="subjlist">
+          {(a?.by_subject ?? []).map((x) => (
+            <li key={x.code}>
+              <Link to={`/subjects/${x.code}`}>
+                <span className="name">{x.name}</span>
+                <span className="small muted">
+                  {x.categories_tried} of {x.categories_total} skills tried
+                  {x.attempts > 0 ? ` · ${pct(x.accuracy)} correct` : ''}
+                </span>
+                <span
+                  className="bar"
+                  role="progressbar"
+                  aria-label={`${x.name} skills tried`}
+                  aria-valuenow={x.categories_tried}
+                  aria-valuemin={0}
+                  aria-valuemax={x.categories_total}
+                >
+                  <span style={{ width: `${(x.categories_tried / Math.max(1, x.categories_total)) * 100}%` }} />
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section aria-labelledby="more-h">
+        <h2 id="more-h">Other ways to practice</h2>
+        <div className="row">
+          <button className="btn ghost" onClick={mixed}>
             Mixed practice (10)
           </button>
           <button
@@ -92,38 +202,14 @@ export function Dashboard() {
           >
             Review mistakes
           </button>
-          <button className="btn ghost" onClick={() => void start({ mode: 'mock', label: 'Mock examination' })}>
-            Mock exam (150 items, 3h 10m)
-          </button>
           <Link className="btn ghost" to="/subjects">
             Choose a topic
           </Link>
+          <button className="btn ghost" onClick={() => void start({ mode: 'mock', label: 'Mock examination' })}>
+            Mock exam (150 items, 3h 10m)
+          </button>
         </div>
-      </div>
-      <div className="cards">
-        {(a?.by_subject ?? []).map((x) => (
-          <Link key={x.code} to={`/subjects/${x.code}`} className="card subject">
-            <h3>{x.name}</h3>
-            <div className="row between small">
-              <span>{x.attempts} answered</span>
-              <b>{pct(x.accuracy)}</b>
-            </div>
-            <div
-              className="bar"
-              role="progressbar"
-              aria-label={`${x.name} categories tried`}
-              aria-valuenow={x.categories_tried}
-              aria-valuemin={0}
-              aria-valuemax={x.categories_total}
-            >
-              <span style={{ width: `${(x.categories_tried / Math.max(1, x.categories_total)) * 100}%` }} />
-            </div>
-            <span className="muted small">
-              {x.categories_tried} of {x.categories_total} categories tried
-            </span>
-          </Link>
-        ))}
-      </div>
+      </section>
       <div className="two">
         <div className="card">
           <h2>Weakest categories</h2>
@@ -159,7 +245,7 @@ export function Dashboard() {
         </div>
       </div>
       <div className="card">
-        <h2>Recent attempts</h2>
+        <h2>Recent sessions</h2>
         {recent.length === 0 ? (
           <p className="muted">Nothing yet. Start with a short mixed practice.</p>
         ) : (
@@ -172,6 +258,11 @@ export function Dashboard() {
               <span>{s.submitted_at ? `${s.score}/${s.total}` : 'In progress'}</span>
             </Link>
           ))
+        )}
+        {recent.length > 0 && (
+          <p className="small">
+            <Link to="/history">All past sessions</Link>
+          </p>
         )}
       </div>
     </div>

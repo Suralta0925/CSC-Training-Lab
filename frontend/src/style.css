@@ -320,13 +320,19 @@ main > div > * + *,
   border: 0;
   text-align: left;
 }
-.stats b {
-  display: block;
+.stats > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 2px;
+}
+.stats dd {
+  margin: 0;
   font: 600 1.4rem var(--serif);
   font-variant-numeric: tabular-nums;
 }
-.stats span {
-  font-size: 0.78rem;
+.stats dt {
+  font-size: 0.8rem;
   color: var(--muted);
 }
 .row {
@@ -1079,4 +1085,80 @@ a.item:hover > span:first-child {
 }
 .lesson dl.formulas {
   grid-template-columns: minmax(0, 1fr);
+}
+
+/* Home: next step, how it works, subjects */
+.next {
+  border-left: 6px solid var(--accent);
+  background: var(--soft);
+  border-radius: 0 10px 10px 0;
+  padding: 18px 20px;
+}
+.next > * + * {
+  margin-top: 8px;
+}
+.next h2 {
+  font: 600 1.5rem/1.25 var(--serif);
+  margin: 0;
+}
+.eyebrow {
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0;
+}
+.btn.big {
+  min-height: 52px;
+  padding: 0 28px;
+  font-size: 1.05rem;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+.howto {
+  margin: 0;
+  padding-left: 1.3rem;
+  display: grid;
+  gap: 8px;
+}
+.subjlist {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.subjlist li {
+  border-bottom: 1px solid var(--line);
+}
+.subjlist a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 4px 16px;
+  align-items: center;
+  min-height: 64px;
+  padding: 10px 4px;
+  text-decoration: none;
+  color: inherit;
+}
+.subjlist a:hover {
+  background: var(--soft);
+}
+.subjlist .name {
+  font: 600 1.05rem var(--serif);
+}
+.subjlist .bar {
+  grid-column: 1 / -1;
+}
+@media (max-width: 760px) {
+  .subjlist a {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+a.btn {
+  text-decoration: none;
+}
+main > div > section,
+main > div > .howto {
+  margin-top: 28px;
 }

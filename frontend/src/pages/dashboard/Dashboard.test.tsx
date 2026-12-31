@@ -45,9 +45,9 @@ describe('Dashboard', () => {
     show();
     expect(await screen.findByText('76')).toBeInTheDocument();
     expect(screen.getByText(/days to March 14, 2027/)).toBeInTheDocument();
-    expect(screen.getByText('Topics started').previousElementSibling).toHaveTextContent('2');
-    expect(screen.getByText('Topics mastered').previousElementSibling).toHaveTextContent('1');
-    expect(screen.getByText('Mistakes due for review').previousElementSibling).toHaveTextContent('2');
+    expect(screen.getByText('Skills tried').nextElementSibling).toHaveTextContent('2');
+    expect(screen.getByText('Skills mastered').nextElementSibling).toHaveTextContent('1');
+    expect(screen.getByText('Mistakes to revisit').nextElementSibling).toHaveTextContent('2');
   });
   it('never shows a negative countdown after the exam date', async () => {
     vi.mocked(api.progress).mockResolvedValue(progress({ days_left: -3 }));
@@ -71,8 +71,8 @@ describe('Dashboard', () => {
   it('offers to resume an unfinished session', async () => {
     vi.mocked(api.analytics).mockResolvedValue(analytics({ unfinished: { id: 12, label: 'Topic quiz' } }));
     show();
-    expect(await screen.findByText(/Unfinished: Topic quiz/)).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Resume' })).toHaveAttribute('href', '/session/12');
+    expect(await screen.findByText('Continue: Topic quiz')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Continue' })).toHaveAttribute('href', '/session/12');
   });
   it('starts a mixed practice, a mistake review and a mock exam', async () => {
     vi.mocked(api.createSession).mockResolvedValue(session({ id: 3 }));
@@ -95,7 +95,38 @@ describe('Dashboard', () => {
   it('keeps the page usable when analytics fails', async () => {
     vi.mocked(api.analytics).mockRejectedValue(new ApiError('boom', 500));
     show();
-    expect(await screen.findByText('CSC Training Lab')).toBeInTheDocument();
-    expect(screen.getByText('Day study streak').previousElementSibling).toHaveTextContent('0');
+    expect(await screen.findByText('Your next step')).toBeInTheDocument();
+    expect(screen.queryByText('Days in a row')).not.toBeInTheDocument();
+  });
+});
+
+describe('Dashboard next step', () => {
+  it('welcomes a new student with one start action, three steps and no zero statistics', async () => {
+    vi.mocked(api.progress).mockResolvedValue(progress({ attempts: 0, correct: 0, accuracy: null, leaves: {} }));
+    vi.mocked(api.analytics).mockResolvedValue(analytics({ unfinished: null, due_for_review: 0, leaves: [] }));
+    vi.mocked(api.history).mockResolvedValue([]);
+    show();
+    expect(await screen.findByText('Welcome to CSC Training Lab')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Start practice' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Browse lessons first' })).toHaveAttribute('href', '/subjects');
+    expect(screen.queryByText('Questions answered')).not.toBeInTheDocument();
+    expect(screen.getByText(/Wrong answers are normal/)).toBeInTheDocument();
+  });
+  it('puts mistakes to revisit first when nothing is unfinished', async () => {
+    vi.mocked(api.analytics).mockResolvedValue(analytics({ unfinished: null, due_for_review: 3 }));
+    vi.mocked(api.createSession).mockResolvedValue(session({ id: 4 }));
+    show();
+    expect(await screen.findByText('Revisit 3 mistakes')).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Revisit mistakes' }));
+    expect(api.createSession).toHaveBeenLastCalledWith({ mode: 'mistakes', count: 3, label: 'Mistake review' });
+  });
+  it('welcomes a student back after a few days without blame', async () => {
+    const old = new Date(Date.now() - 10 * 86_400_000).toISOString();
+    vi.mocked(api.history).mockResolvedValue([summary({ started_at: old })]);
+    vi.mocked(api.analytics).mockResolvedValue(analytics({ unfinished: null, due_for_review: 0, streak: 0 }));
+    show();
+    expect(await screen.findByText('Welcome back')).toBeInTheDocument();
+    expect(screen.getByText(/No need to catch up/)).toBeInTheDocument();
+    expect(screen.queryByText(/streak/i)).not.toBeInTheDocument();
   });
 });

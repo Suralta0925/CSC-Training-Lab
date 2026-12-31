@@ -37,13 +37,13 @@ describe('History page', () => {
   it('says so when there are no attempts', async () => {
     vi.mocked(api.history).mockResolvedValue([]);
     show();
-    expect(await screen.findByText('No attempts yet.')).toBeInTheDocument();
+    expect(await screen.findByText('No sessions yet. Your practice sessions will be listed here.')).toBeInTheDocument();
   });
   it('shows the error and retries', async () => {
     vi.mocked(api.history).mockRejectedValueOnce(new ApiError('Server is down', 500)).mockResolvedValue([]);
     show();
     expect(await screen.findByText('Server is down')).toBeInTheDocument();
     await userEvent.click(await screen.findByRole('button', { name: /try again|retry/i }));
-    expect(await screen.findByText('No attempts yet.')).toBeInTheDocument();
+    expect(await screen.findByText('No sessions yet. Your practice sessions will be listed here.')).toBeInTheDocument();
   });
 });

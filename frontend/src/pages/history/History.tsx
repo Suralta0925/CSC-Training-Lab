@@ -9,9 +9,9 @@ export function History() {
   if (!h.data) return <ErrorBox msg={h.error ?? 'No data'} retry={h.reload} />;
   return (
     <div>
-      <h1>Attempts</h1>
+      <h1>Past sessions</h1>
       {h.data.length === 0 ? (
-        <p className="muted">No attempts yet.</p>
+        <p className="muted">No sessions yet. Your practice sessions will be listed here.</p>
       ) : (
         <div className="card scroll">
           <table>

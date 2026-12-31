@@ -1254,3 +1254,54 @@ main > div > .howto {
   align-items: center;
   color: var(--accent);
 }
+
+.stats b {
+  display: block;
+  font: 600 1.4rem var(--serif);
+  font-variant-numeric: tabular-nums;
+}
+.stats span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.helpbtn {
+  position: relative;
+}
+.helpbtn::after {
+  content: '';
+  position: absolute;
+  inset: -9px;
+}
+.suggest {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 14px;
+}
+.suggest li + li {
+  border-top: 1px solid var(--line);
+}
+.suggest button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 48px;
+  justify-content: center;
+  background: none;
+  border: 0;
+  text-align: left;
+  color: var(--accent);
+}
+.suggest small {
+  color: var(--muted);
+}
+.subjlist .wide {
+  grid-column: 1 / -1;
+}
+@media (max-width: 760px) {
+  .leafrow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

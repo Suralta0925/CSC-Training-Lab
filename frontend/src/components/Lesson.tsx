@@ -194,7 +194,8 @@ function Search({ go }: { go: (k: string) => void }) {
           }
         })
         .catch(() => {
-          if (live) setErr('Search failed.');
+          if (live)
+            setErr('Search is not working right now. Check that CSC Training Lab is still running, then try again.');
         });
     }, 200);
     return () => {
@@ -243,6 +244,38 @@ function Search({ go }: { go: (k: string) => void }) {
   );
 }
 
+/** What to open when nothing is typed: skills the student is working on, then a few ways in. */
+function Suggestions({ go }: { go: (k: string) => void }) {
+  const a = useAsync(() => api.analytics(), []);
+  const weak = (a.data?.leaves ?? []).filter((l) => l.attempts >= 3 && l.status.code !== 'master').slice(0, 4);
+  const recent = (a.data?.recent_leaves ?? []).slice(0, 4);
+  const list = (title: string, items: { key: string; name: string; topic: string }[]) =>
+    items.length > 0 && (
+      <section>
+        <h3 className="eyebrow">{title}</h3>
+        <ul className="suggest">
+          {items.map((l) => (
+            <li key={l.key}>
+              <button type="button" onClick={() => go(l.key)}>
+                {l.name}
+                <small>{l.topic}</small>
+              </button>
+            </li>
+          ))}
+        </ul>
+      </section>
+    );
+  return (
+    <div>
+      <p className="muted">
+        Type a word such as “percent”, “synonym” or “syllogism”, or open the ? beside any skill. Start with these:
+      </p>
+      {list('Skills that need work', weak)}
+      {list('Recently practiced', recent)}
+    </div>
+  );
+}
+
 function LessonPanel({ initialKey, onClose }: { initialKey: string | null; onClose: () => void }) {
   const [key, setKey] = useState<string | null>(initialKey);
   const data = useAsync(() => (key ? api.lesson(key) : Promise.resolve(null)), [key]);
@@ -278,9 +311,7 @@ function LessonPanel({ initialKey, onClose }: { initialKey: string | null; onClo
           <Search go={setKey} />
           {key && data.loading && <Loading />}
           {key && data.error && <ErrorBox msg={data.error} retry={data.reload} />}
-          {!key && (
-            <p className="muted">Search for any concept, or press the ? button beside a category to open its lesson.</p>
-          )}
+          {!key && <Suggestions go={setKey} />}
           {d && !d.lesson && (
             <div className="notice" role="status">
               <p>

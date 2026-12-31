@@ -45,7 +45,7 @@ export function CategoryPage() {
   return (
     <div>
       <p className="crumbs">
-        <Link to="/subjects">Subjects</Link> › <Link to={`/subjects/${s.code}`}>{s.name}</Link> › {t.name}
+        <Link to="/subjects">Learn</Link> › <Link to={`/subjects/${s.code}`}>{s.name}</Link> › {t.name}
       </p>
       <div className="row">
         <h1>{l.name}</h1>

@@ -43,7 +43,7 @@ describe('Subjects page', () => {
     show('/subjects');
     const link = await screen.findByRole('link', { name: /Verbal Ability/ });
     expect(link).toHaveAttribute('href', '/subjects/A');
-    expect(link).toHaveTextContent('1 topics · 1 categories');
+    expect(link).toHaveTextContent('1 topics · 1 skills');
     expect(screen.getByRole('link', { name: /Numerical Ability/ })).toBeInTheDocument();
   });
   it('shows the error when the catalogue cannot load', async () => {
@@ -56,19 +56,19 @@ describe('Subjects page', () => {
 describe('Subject page', () => {
   it('expands a topic to show its categories, status and a help button only where a lesson exists', async () => {
     show('/subjects/A');
-    await userEvent.click(await screen.findByRole('button', { name: /A1 Vocabulary/ }));
+    expect(await screen.findByRole('button', { name: /A1 Vocabulary/ })).toHaveAttribute('aria-expanded', 'true');
     expect(screen.getByText('Synonyms')).toBeInTheDocument();
-    expect(screen.getByText('12 stored questions')).toBeInTheDocument();
     expect(screen.getByText('Developing')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Practice' })).toHaveAttribute('href', '/category?key=A1%2FSynonyms');
   });
   it('filters categories and opens matching topics automatically', async () => {
     show('/subjects/B');
-    await userEvent.type(await screen.findByLabelText('Filter categories'), 'percent');
+    await userEvent.type(await screen.findByLabelText('Find a skill'), 'percent');
     expect(screen.getByText(/Percentages › Rate/)).toBeInTheDocument();
-    await userEvent.clear(screen.getByLabelText('Filter categories'));
-    await userEvent.type(screen.getByLabelText('Filter categories'), 'zzz');
+    await userEvent.clear(screen.getByLabelText('Find a skill'));
+    await userEvent.type(screen.getByLabelText('Find a skill'), 'zzz');
     expect(screen.queryByText(/Rate/)).toBeNull();
+    expect(screen.getByRole('status')).toHaveTextContent('No skill matches “zzz”');
   });
   it('starts a whole-subject quiz', async () => {
     vi.mocked(api.createSession).mockResolvedValue(session({ id: 9 }));

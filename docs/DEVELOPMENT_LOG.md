@@ -29,3 +29,4 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 - UX B6 done: Learn area with skill states and Lesson/Practice actions; lesson panel suggestions; fixed stats regression from B3. Next: B7 Progress (plain labels, strengths and weaknesses, milestones, past sessions with discard of stale ones), then Phase C visual identity.
 - UX B7 done (partly): Progress rewritten in plain language with strengths, next skills and milestones; Attempts renamed Past sessions; no discard action by design. Next: Phase C visual identity.
 - UX Phase C1: visual identity (palette, display font, rail, next-step panel, topic trail). Fixed Settings horizontal scroll on phones. Added docs/DESIGN.md. Remaining in C: milestone/mastery marks, session-end moment, remaining pages polish, dark contrast measurement, Phase D browser pass.
+- UX Phase D first pass: scripted browser verification (43 checks pass), guideline review fixes, friendlier server-down message.

@@ -27,7 +27,7 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
   try {
     res = await fetch(path, { headers: { 'Content-Type': 'application/json' }, ...init });
   } catch {
-    throw new ApiError('Cannot reach the local server. Is the app running (scripts/run.sh)?', 0);
+    throw new ApiError('Cannot reach the app on this computer. Start CSC Training Lab again, then press Try again.', 0);
   }
   if (!res.ok) {
     let msg = `Request failed (${res.status})`;

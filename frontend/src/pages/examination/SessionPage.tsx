@@ -17,6 +17,7 @@ export function SessionPage() {
   const cats = useAsync(() => api.errorCategories(), []);
   const [cur, setCur] = useState(0);
   const [confirm, setConfirm] = useState(false);
+  const [fresh, setFresh] = useState<number | null>(null); // question just answered, so its explanation scrolls into view
   const { session, shown } = s;
   const q = session?.questions[cur];
   useEffect(() => {
@@ -46,7 +47,14 @@ export function SessionPage() {
         <p className="small muted">{q.leaf.replaceAll('/', ' › ')}</p>
         <Stimulus passage={q.passage} extra={q.extra} stem={q.stem} />
         <p className="stem">{q.stem}</p>
-        <Options q={q} disabled={s.busy} onPick={(i) => void s.answer(q.position, i)} />
+        <Options
+          q={q}
+          disabled={s.busy}
+          onPick={(i) => {
+            setFresh(q.position);
+            void s.answer(q.position, i);
+          }}
+        />
         <div className="row">
           <button className="btn ghost" disabled={cur === 0} onClick={() => setCur(cur - 1)}>
             Previous
@@ -67,6 +75,7 @@ export function SessionPage() {
         key={q.position + ':' + (q.revealed ? 1 : 0)}
         q={q}
         categories={cats.data ?? []}
+        autoScroll={fresh === q.position}
         onReflect={(c, t) => void s.reflect(q.position, c, t)}
       />
       <div className="card">

@@ -7,9 +7,13 @@ import { analytics, session, summary } from '../../test/fixtures';
 
 vi.mock('../../services/api', async () => {
   const actual = await vi.importActual<typeof import('../../services/api')>('../../services/api');
-  return { ...actual, api: { progress: vi.fn(), history: vi.fn(), analytics: vi.fn(), createSession: vi.fn() } };
+  return {
+    ...actual,
+    api: { progress: vi.fn(), history: vi.fn(), analytics: vi.fn(), subjects: vi.fn(), createSession: vi.fn() },
+  };
 });
 import { api } from '../../services/api';
+import { subjectsFixture } from '../../test/fixtures';
 import { Dashboard } from './Dashboard';
 
 const progress = (over = {}) => ({
@@ -35,6 +39,7 @@ const show = () =>
   );
 beforeEach(() => {
   vi.resetAllMocks();
+  vi.mocked(api.subjects).mockResolvedValue(subjectsFixture());
   vi.mocked(api.progress).mockResolvedValue(progress());
   vi.mocked(api.history).mockResolvedValue([summary()]);
   vi.mocked(api.analytics).mockResolvedValue(analytics());

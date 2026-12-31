@@ -9,6 +9,7 @@ export function Dashboard() {
   const progress = useAsync(() => api.progress(), []);
   const history = useAsync(() => api.history(), []);
   const an = useAsync(() => api.analytics(), []);
+  const subjects = useAsync(() => api.subjects(), []);
   const nav = useNavigate();
   const [err, setErr] = useState<string | null>(null);
   const start = async (body: SessionCreate) => {
@@ -27,6 +28,16 @@ export function Dashboard() {
   const a = an.data,
     weakest = (a?.leaves ?? []).filter((l) => l.attempts >= 3 && l.status.code !== 'master').slice(0, 5);
   const due = a?.due_for_review ?? 0;
+  const topicsOf = new Map(
+    (subjects.data ?? []).map((s) => [
+      s.code,
+      s.topics.map((t) => ({
+        name: t.name,
+        total: t.leaves.length,
+        tried: t.leaves.filter((l) => p.leaves[l.key]).length,
+      })),
+    ]),
+  );
   const weakFirst = weakest[0];
   const lastStudied = recent[0] ? new Date(recent[0].started_at).getTime() : null;
   const awayDays = lastStudied === null ? 0 : Math.floor((Date.now() - lastStudied) / 86_400_000);
@@ -110,7 +121,7 @@ export function Dashboard() {
       </header>
       {err && <ErrorBox msg={err} />}
       <section className="next" aria-labelledby="next-h">
-        <p className="eyebrow">Your next step</p>
+        <p className="sr-only">Your next step</p>
         <h2 id="next-h">{next.title}</h2>
         <p>{next.why}</p>
         <div className="row">
@@ -175,15 +186,12 @@ export function Dashboard() {
                   {x.categories_tried} of {x.categories_total} skills tried
                   {x.attempts > 0 ? ` · ${pct(x.accuracy)} correct` : ''}
                 </span>
-                <span
-                  className="bar"
-                  role="progressbar"
-                  aria-label={`${x.name} skills tried`}
-                  aria-valuenow={x.categories_tried}
-                  aria-valuemin={0}
-                  aria-valuemax={x.categories_total}
-                >
-                  <span style={{ width: `${(x.categories_tried / Math.max(1, x.categories_total)) * 100}%` }} />
+                <span className="trail" aria-hidden="true">
+                  {(topicsOf.get(x.code) ?? []).map((t) => (
+                    <span key={t.name} className="seg" title={`${t.name}: ${t.tried} of ${t.total} skills tried`}>
+                      <span style={{ width: `${(t.tried / Math.max(1, t.total)) * 100}%` }} />
+                    </span>
+                  ))}
                 </span>
               </Link>
             </li>

@@ -12,6 +12,9 @@ importers:
 
   .:
     dependencies:
+      '@fontsource/bricolage-grotesque':
+        specifier: ^6.0.3
+        version: 6.0.3
       '@fontsource/inter':
         specifier: ^5.3.2
         version: 5.3.2
@@ -385,6 +388,9 @@ packages:
     peerDependenciesMeta:
       '@noble/hashes':
         optional: true
+
+  '@fontsource/bricolage-grotesque@6.0.3':
+    resolution: {integrity: sha512-pd6IfIV7ExtQM+mgJzZRIR1WVBPLraNyxhuzbCoQ4JIHo4FO9q4aVRaEQKzM/pU3aIUWm9vfmr/p4QpUNpq8Hw==}
 
   '@fontsource/inter@5.3.2':
     resolution: {integrity: sha512-I+pXQo1WKffhFiryhbijhnUhoTYAy5WXaAXrRWe7VzMFEKUyQEnSrbNB3IogsYpw1rD0RUNm5SzrV5CCuBMQ7w==}
@@ -1921,6 +1927,8 @@ snapshots:
       levn: 0.4.1
 
   '@exodus/bytes@1.16.0': {}
+
+  '@fontsource/bricolage-grotesque@6.0.3': {}
 
   '@fontsource/inter@5.3.2': {}
 

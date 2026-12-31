@@ -120,6 +120,40 @@ button:disabled {
   grid-template-columns: 220px minmax(0, 1fr);
   min-height: 100vh;
 }
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 50;
+  background: var(--accent);
+  color: var(--onaccent);
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+.skip:focus {
+  top: 8px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.ico {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.topbar {
+  display: none;
+}
 nav {
   background: var(--card);
   border-right: 1px solid var(--line);
@@ -136,28 +170,65 @@ nav {
   padding: 0 10px;
 }
 .links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
   display: flex;
   flex-direction: column;
   gap: 2px;
 }
-.links button {
-  background: none;
-  border: 0;
-  text-align: left;
-  padding: 9px 10px;
+.links a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 0 10px;
   border-radius: 6px;
-  white-space: nowrap;
+  text-decoration: none;
+  color: inherit;
 }
-.links button.on {
+.links a:hover {
+  background: var(--soft);
+}
+.links a.on {
   background: var(--soft);
   color: var(--accent);
   font-weight: 600;
 }
+.searchbtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--muted);
+  text-align: left;
+}
+.searchbtn span {
+  flex: 1;
+}
+.searchbtn kbd {
+  font: 0.75rem var(--sans);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 1px 6px;
+}
+.searchbtn.compact {
+  min-width: 44px;
+  justify-content: center;
+  padding: 0;
+  border-color: transparent;
+  background: none;
+  color: var(--fg);
+}
+.searchbtn.compact span {
+  flex: none;
+}
 .savestate {
   margin-top: auto;
-  background: none;
-  border: 0;
-  text-align: left;
   font-size: 0.75rem;
   padding: 0 10px;
   color: var(--muted);
@@ -719,28 +790,59 @@ hr {
   .shell {
     display: block;
   }
-  nav {
-    position: static;
-    height: auto;
-    border-right: 0;
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 52px;
+    padding: 0 max(8px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px));
+    background: var(--card);
     border-bottom: 1px solid var(--line);
-    padding: 10px max(16px, env(safe-area-inset-right, 0px)) 8px max(16px, env(safe-area-inset-left, 0px));
-    gap: 6px;
   }
-  .brand {
+  .topbar .brand {
     padding: 0;
+  }
+  nav {
+    position: fixed;
+    inset: auto 0 0 0;
+    height: auto;
+    z-index: 20;
+    flex-direction: row;
+    padding: 0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+    border-right: 0;
+    border-top: 1px solid var(--line);
+    gap: 0;
+  }
+  nav .brand,
+  nav .searchbtn,
+  nav .savestate {
+    display: none;
   }
   .links {
     flex-direction: row;
-    flex-wrap: wrap;
+    width: 100%;
   }
-  .links button {
-    padding: 6px 9px;
-    font-size: 0.85rem;
+  .links li {
+    flex: 1;
+    min-width: 0;
   }
-  .savestate {
-    margin: 0;
-    padding: 0;
+  .links a {
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    min-height: 58px;
+    padding: 4px 2px;
+    font-size: 0.75rem;
+    border-radius: 0;
+  }
+  main {
+    padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  }
+  .shell.focus nav {
+    display: none;
+  }
+  .shell.focus main {
+    padding-bottom: 60px;
   }
   .cards,
   .two {

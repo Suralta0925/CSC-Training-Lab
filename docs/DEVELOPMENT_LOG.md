@@ -20,3 +20,4 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 
 ## 2026-12-31
 - Owner re-prioritised: complete frontend redesign, UX first, before the other pending features (lessons for D, etymology, grammar feedback stay queued). Phase A done: app run and captured at 1280, 820 and 390 px; findings, journeys and plan in [UX-AUDIT.md](UX-AUDIT.md). 0 P0, 7 P1, 16 P2, 3 P3. Nothing in the UI changed yet. The `impeccable` launcher was not executable here, so its checklist was followed by hand.
+- UX B1 and B2 done: readable session names; new five-destination shell with phone bottom bar, skip link and `/` search shortcut. Frontend 80 tests pass; backend 787. Known: Settings still scrolls sideways on phones, small controls on Practice, Progress and Past sessions (next steps).

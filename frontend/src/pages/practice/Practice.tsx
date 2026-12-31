@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { ErrorBox, Loading } from '../../components/ui';
 import { useAsync } from '../../hooks/useAsync';
 import { api, ApiError } from '../../services/api';
@@ -52,6 +52,9 @@ export function Practice() {
   return (
     <div>
       <h1>Practice</h1>
+      <p className="small">
+        <Link to="/notebook">Your mistake notebook</Link> · <Link to="/history">Past sessions</Link>
+      </p>
       <div className="chips" role="group" aria-label="Practice mode">
         {MODES.map(([m, label]) => (
           <button

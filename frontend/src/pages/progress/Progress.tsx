@@ -15,6 +15,9 @@ export function Progress() {
   return (
     <div>
       <h1>Progress</h1>
+      <p className="small">
+        <Link to="/history">Past sessions</Link> · <Link to="/notebook">Mistake notebook</Link>
+      </p>
       <div className="stats">
         <div>
           <b>{d.attempts}</b>

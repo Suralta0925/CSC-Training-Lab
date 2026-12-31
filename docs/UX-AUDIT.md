@@ -104,7 +104,7 @@ Tone rules: encouraging, specific, never scolding ("3 skills to revisit", not "Y
 | Step | Change | Verify |
 |---|---|---|
 | B1 | **Done 2026-12-31:** sessions are named after the category, topic or subject practised (server default; student labels win). Old rows already saved as "Topic" keep that name; the discard action for stale sessions comes with the Past sessions page in B7 | `test_session_labels_name_what_is_practised`, full suite 787 passed |
-| B2 | New shell: five destinations, rail on desktop, bottom bar on phones, skip link, header search, no inline styles | Vitest, keyboard walk, screenshots at 3 widths |
+| B2 | **Done 2026-12-31:** five destinations (Home, Learn, Practice, Progress, Settings), rail on desktop, bottom bar and slim top bar on phones (bottom bar hidden during a session), skip link, always-visible "Search lessons" with `/` shortcut, no inline styles, 44 px minimum targets in the nav. Notebook and Past sessions are reached from Practice and Progress and highlight their parent. | 6 new Shell tests, 80 frontend tests pass, lint and tsc clean, screenshots at 3 widths, keyboard tab order checked |
 | B3 | Home: one next action, resume, plain-language stats, welcome-back copy | Vitest, empty and populated screenshots |
 | B4 | Practice: one-tap start with Adjust drawer | tests, mobile screenshot |
 | B5 | Session: verdict and Why scrolled into view, lesson link, reflection folded, answer-format check, bottom action bar | tests incl. exam mode unchanged |

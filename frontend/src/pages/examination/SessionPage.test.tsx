@@ -55,10 +55,22 @@ describe('practice session', () => {
     open();
     await userEvent.click(await screen.findByRole('button', { name: /beta/ }));
     expect(mocked.answer).toHaveBeenCalledWith(7, 0, 1, expect.anything());
-    expect(await screen.findByText('Incorrect')).toBeInTheDocument();
+    expect(await screen.findByText(/Not quite/)).toBeInTheDocument();
     expect(screen.getByText('why a')).toBeInTheDocument();
     expect(screen.getByText('why d')).toBeInTheDocument();
     for (const b of screen.getAllByRole('button', { name: /alpha|beta|gamma|delta/ })) expect(b).toBeDisabled();
+  });
+
+  it('after a wrong answer states the correct answer first, offers the lesson, and folds the note', async () => {
+    load(session());
+    mocked.answer.mockResolvedValue(session({}, [answered(0, 1, 0), question(1), question(2)]));
+    open();
+    await userEvent.click(await screen.findByRole('button', { name: /beta/ }));
+    expect(await screen.findByText(/The answer is/)).toHaveTextContent('The answer is A');
+    expect(screen.getByRole('button', { name: 'Open the lesson for this skill' })).toBeInTheDocument();
+    const note = screen.getByText('Add a note about this mistake (optional)').closest('details');
+    expect(note).not.toHaveAttribute('open');
+    expect(screen.getByText('Why the other options do not fit')).toBeInTheDocument();
   });
 
   it('shows the reflection form for a wrong answer and saves it', async () => {

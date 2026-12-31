@@ -1233,3 +1233,24 @@ main > div > .howto {
     grid-column: 1 / -1;
   }
 }
+
+.opt:disabled {
+  opacity: 1;
+}
+.answerline {
+  font-size: 1.05rem;
+}
+.reflect summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  color: var(--accent);
+}
+.feedback details > summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  color: var(--accent);
+}

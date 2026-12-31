@@ -23,3 +23,4 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 - UX B1 and B2 done: readable session names; new five-destination shell with phone bottom bar, skip link and `/` search shortcut. Frontend 80 tests pass; backend 787. Known: Settings still scrolls sideways on phones, small controls on Practice, Progress and Past sessions (next steps).
 - UX B3 done: new Home with a single next step, newcomer view, welcome-back copy, plain-language stats. Frontend 83 tests.
 - UX B4 done: Practice setup with mode choices, settings summary and Adjust drawer.
+- UX B5 done (partly): gentler verdict, answer first, other options folded, lesson link, optional reflection. Open: bottom action bar, answer formatting such as "260/7%".

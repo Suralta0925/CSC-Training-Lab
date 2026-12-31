@@ -2,6 +2,10 @@
 
 Reconstructed from `git log` and the documents in `docs/`. Dates are commit dates. Types: **feature**, **fix**, **data**, **architecture**, **docs**.
 
+## 2026-12-31
+- **feature** Android Termux support in the setup and start scripts (README "Android (Termux)", D18). `scripts/status.sh` added; `run.sh` takes `backend`, `frontend` or `all`; `stop.sh` checks that a PID is really the app before stopping it. The Vite dev proxy follows `CSC_PORT`. Not yet run on a device.
+- **fix** `setup.sh` migrated the database with `alembic upgrade head`, which skipped the backup taken before a migration. It now uses the same code as app start-up.
+
 ## 2026-12-29
 - **content** Four Analytical lessons for C3 abstract reasoning (`resources/lessons/c3_abstract_reasoning.json`): shape, number and symbol sequences with missing figures; rotations, reflections and symmetry; figure classification, analogies and odd-one-out; spatial relationships and multi-step visual transformations. All 12 C3 leaves are written, so Analytical is complete; 254 of 473 categories now have a lesson. The test checker gained `turn` (direction after turns and flips, order matters) and `num` (arithmetic recomputed exactly) kinds. Figures are text approximations.
 - **content** Six Analytical lessons for C4 identifying assumptions and C5 drawing conclusions (`resources/lessons/c4_c5_reasoning.json`): explicit and implicit statements and hidden premises, necessary and sufficient assumptions, evidence versus assumptions and evaluating arguments, deductive and inductive reasoning, deductions, syllogisms and conditional reasoning, and supported or unestablished conclusions. All 17 C4 and C5 leaves are written; 242 of 473 categories now have a lesson. Conditional-reasoning items are recomputed with the truth-table checker. Option-based items now get default worked steps when none are given.

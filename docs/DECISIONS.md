@@ -95,3 +95,11 @@ where there is evidence of one. Status: **implemented**, **proposed**, **unresol
 - Coverage floors: backend 95% (measured 98%), frontend 85% statements (measured 88.6%). Raise them when coverage rises; never lower one to pass.
 - T8 (merge the two generator registries) is deferred on purpose.
 **Consequences.** The learning path (Phase 4) can read prerequisites from one table. A change that adds a route, a migration or a broken doc link now fails a test. The design for Phases 2 to 6 is in [SYSTEM-DESIGN.md](SYSTEM-DESIGN.md).
+
+## D18. Android Termux support (2026-12-31)
+**Decisions.**
+- Platform differences are environment markers in `constraints.txt` and `requirements-dev.txt`, plus one `is_termux` check in `scripts/lib.sh`. Desktop pins are unchanged.
+- `pydantic_core` comes from the Termux User Repository wheel builds, a third-party source, so the two wheel URLs carry fixed SHA-256 values in `setup.sh`. They must be updated together with the pins.
+- Python 3.13 on Android uses pydantic 2.12.5 (`pydantic_core` 2.41.5) to avoid a long Rust build. Drop this once 3.13 is no longer supported there.
+- pnpm on Termux is the pinned version installed into `.tools/`, because pnpm's self-switch needs a native binary that Android does not have.
+**Consequences.** A dependency bump has to check for Android wheels. Android is not covered by CI.

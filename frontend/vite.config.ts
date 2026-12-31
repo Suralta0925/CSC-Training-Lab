@@ -4,7 +4,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
   plugins: [react()],
-  server: { port: 5173, proxy: { '/api': 'http://127.0.0.1:8000' } },
+  server: { port: 5173, proxy: { '/api': `http://127.0.0.1:${process.env.CSC_PORT || 8000}` } },
   build: { outDir: 'dist', sourcemap: false },
   test: {
     environment: 'jsdom',

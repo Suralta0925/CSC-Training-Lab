@@ -4,7 +4,14 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 vi.mock('../services/api', async () => {
   const actual = await vi.importActual<typeof import('../services/api')>('../services/api');
-  return { ...actual, api: { lesson: vi.fn(), lessonSearch: vi.fn() } };
+  return {
+    ...actual,
+    api: {
+      lesson: vi.fn(),
+      lessonSearch: vi.fn(),
+      analytics: vi.fn().mockResolvedValue({ leaves: [], recent_leaves: [] }),
+    },
+  };
 });
 import { api, ApiError } from '../services/api';
 import { HelpButton, LessonProvider, useLesson } from './Lesson';
@@ -47,6 +54,7 @@ const mount = () =>
   );
 beforeEach(() => {
   vi.resetAllMocks();
+  vi.mocked(api.analytics).mockResolvedValue({ leaves: [], recent_leaves: [] } as never);
 });
 
 describe('Concept help panel', () => {
@@ -114,5 +122,26 @@ describe('Concept help panel', () => {
     expect(await screen.findByText(/Nothing found for “zzz”/)).toBeInTheDocument();
     await userEvent.keyboard('{Escape}');
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+  });
+
+  it('suggests skills to open when nothing is typed', async () => {
+    vi.mocked(api.analytics).mockResolvedValue({
+      leaves: [
+        {
+          key: 'B1/Fractions/Adding',
+          name: 'Adding fractions',
+          topic: 'Fractions',
+          attempts: 5,
+          status: { code: 'learning' },
+        },
+      ],
+      recent_leaves: [{ key: 'A1/Synonyms', name: 'Synonyms', topic: 'Vocabulary' }],
+    } as never);
+    vi.mocked(api.lesson).mockResolvedValue(lesson);
+    mount();
+    await userEvent.click(screen.getByRole('button', { name: 'Learn and search' }));
+    expect(await screen.findByText('Skills that need work')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Adding fractions/ })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Synonyms/ })).toBeInTheDocument();
   });
 });

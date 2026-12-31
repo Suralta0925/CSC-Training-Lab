@@ -1,29 +1,41 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { HelpButton } from '../../components/Lesson';
+import { useLesson } from '../../components/Lesson';
 import { Badge, ErrorBox, Loading } from '../../components/ui';
 import { useAsync } from '../../hooks/useAsync';
 import { api, ApiError } from '../../services/api';
 
 export function Subjects() {
   const subs = useAsync(() => api.subjects(), []);
+  const progress = useAsync(() => api.progress(), []);
   if (subs.loading) return <Loading />;
   if (!subs.data) return <ErrorBox msg={subs.error ?? 'No data'} retry={subs.reload} />;
+  const tried = progress.data?.leaves ?? {};
   return (
     <div>
-      <h1>Subjects</h1>
-      <p className="muted">Every topic is open. Pick any one, in any order.</p>
-      <div className="cards">
-        {subs.data.map((s) => (
-          <Link key={s.code} to={`/subjects/${s.code}`} className="card subject">
-            <h3>{s.name}</h3>
-            <p className="small muted">{s.description}</p>
-            <p className="small">
-              {s.topics.length} topics · {s.topics.reduce((n, t) => n + t.leaves.length, 0)} categories
-            </p>
-          </Link>
-        ))}
-      </div>
+      <h1>Learn</h1>
+      <p className="muted">
+        Pick any subject, in any order. Each skill has a short lesson and practice questions that explain every answer.
+      </p>
+      <ul className="subjlist">
+        {subs.data.map((s) => {
+          const keys = s.topics.flatMap((t) => t.leaves.map((l) => l.key));
+          const done = keys.filter((k) => tried[k]).length;
+          const lessons = s.topics.reduce((n, t) => n + t.leaves.filter((l) => l.lesson).length, 0);
+          return (
+            <li key={s.code}>
+              <Link to={`/subjects/${s.code}`}>
+                <span className="name">{s.name}</span>
+                <span className="small muted">
+                  {s.topics.length} topics · {keys.length} skills · {lessons} with a lesson
+                  {done > 0 ? ` · ${done} tried` : ''}
+                </span>
+                <span className="small muted wide">{s.description}</span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
     </div>
   );
 }
@@ -34,6 +46,7 @@ export function SubjectPage() {
   const subs = useAsync(() => api.subjects(), []);
   const progress = useAsync(() => api.progress(), []);
   const nav = useNavigate();
+  const lesson = useLesson();
   const [open, setOpen] = useState<string | null>(null);
   const [q, setQ] = useState('');
   const [err, setErr] = useState<string | null>(null);
@@ -52,7 +65,7 @@ export function SubjectPage() {
   return (
     <div>
       <p className="crumbs">
-        <Link to="/subjects">Subjects</Link> › {subject.name}
+        <Link to="/subjects">Learn</Link> › {subject.name}
       </p>
       <h1>{subject.name}</h1>
       <p className="muted">{subject.description}</p>
@@ -68,21 +81,29 @@ export function SubjectPage() {
         </button>
         <input
           type="search"
-          aria-label="Filter categories"
-          placeholder="Filter categories"
+          aria-label="Find a skill"
+          placeholder="Find a skill"
           value={q}
           onChange={(e) => setQ(e.target.value)}
         />
       </div>
+      {q &&
+        !subject.topics.some((t) =>
+          t.leaves.some((l) => (l.name + ' ' + (l.group ?? '')).toLowerCase().includes(q.toLowerCase())),
+        ) && (
+          <p role="status" className="muted">
+            No skill matches “{q}”. Try a shorter word, or use Search lessons for formulas and keywords.
+          </p>
+        )}
       {subject.topics.map((t) => {
         const leaves = t.leaves.filter(
           (l) => !q || (l.name + ' ' + (l.group ?? '')).toLowerCase().includes(q.toLowerCase()),
         );
         if (!leaves.length) return null;
-        const isOpen = open === t.code || !!q;
+        const isOpen = (open ?? subject.topics[0]?.code) === t.code || !!q;
         return (
           <div className="card" key={t.code}>
-            <button className="expand" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : t.code)}>
+            <button className="expand" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? '' : t.code)}>
               <h2>
                 {t.code} {t.name}
               </h2>
@@ -94,7 +115,7 @@ export function SubjectPage() {
                   className="btn ghost small-btn"
                   onClick={() => void start({ mode: 'topic', topic_code: t.code, count: 10, label: t.name })}
                 >
-                  Practice this whole topic (10)
+                  Practice this whole topic (10 questions)
                 </button>
                 {leaves.map((l) => {
                   const st = status[l.key];
@@ -103,12 +124,21 @@ export function SubjectPage() {
                       <span>
                         {l.group ? l.group + ' › ' : ''}
                         {l.name}
-                        {l.generated && <span className="tag-ml">generated</span>}
-                        <small>{l.curated} stored questions</small>
                       </span>
                       <span className="row">
-                        <HelpButton leafKey={l.key} name={l.name} />
-                        {st && <Badge code={st.code} label={st.label} />}
+                        {st ? <Badge code={st.code} label={st.label} /> : <span className="small muted">New</span>}
+                        {l.lesson ? (
+                          <button
+                            type="button"
+                            className="btn ghost small-btn"
+                            aria-label={`Learn about ${l.name}`}
+                            onClick={() => lesson.open(l.key)}
+                          >
+                            Lesson
+                          </button>
+                        ) : (
+                          <span className="small muted">Lesson soon</span>
+                        )}
                         <Link className="btn ghost small-btn" to={`/category?key=${encodeURIComponent(l.key)}`}>
                           Practice
                         </Link>

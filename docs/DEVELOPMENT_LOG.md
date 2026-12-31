@@ -24,3 +24,6 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 - UX B3 done: new Home with a single next step, newcomer view, welcome-back copy, plain-language stats. Frontend 83 tests.
 - UX B4 done: Practice setup with mode choices, settings summary and Adjust drawer.
 - UX B5 done (partly): gentler verdict, answer first, other options folded, lesson link, optional reflection. Open: bottom action bar, answer formatting such as "260/7%".
+
+## 2027-01-01
+- UX B6 done: Learn area with skill states and Lesson/Practice actions; lesson panel suggestions; fixed stats regression from B3. Next: B7 Progress (plain labels, strengths and weaknesses, milestones, past sessions with discard of stale ones), then Phase C visual identity.

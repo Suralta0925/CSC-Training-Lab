@@ -3,10 +3,11 @@
 import random
 from datetime import datetime, timedelta
 
+from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.generators.base import QuestionDraft
-from app.models import ExamSession, SessionQuestion, UserAnswer
+from app.models import ExamSession, SessionQuestion, Subject, UserAnswer
 from app.repositories import exam as repo
 from app.repositories import examinations
 from app.schemas.exam import SessionCreate
@@ -86,6 +87,28 @@ def _select(db: Session, req: SessionCreate, rng: random.Random):
     return picked
 
 
+_MODE_LABELS = {"mixed": "Mixed practice", "mistakes": "Mistake review", "mock": "Mock examination"}
+
+
+def default_label(db: Session, req: SessionCreate, picked: list) -> str:
+    """A readable name for a session: the student's own label, else the category, topic or subject practised."""
+    if req.label and req.label.strip():
+        return req.label.strip()[:200]
+    cats = {c.id: c for c, _ in picked}.values()
+    if req.mode == "topic":
+        names = {c.name for c in cats}
+        topics = {c.topic_name for c in cats}
+        if len(names) == 1:
+            return names.pop()
+        if len(topics) == 1:
+            return topics.pop()
+    if req.mode == "subject":
+        subject = db.scalar(select(Subject).where(Subject.code == req.subject_code))
+        if subject:
+            return subject.name
+    return _MODE_LABELS.get(req.mode, req.mode.title())
+
+
 def create(db: Session, req: SessionCreate, now: datetime | None = None) -> ExamSession:
     now = now or datetime.now()
     seed = req.seed if req.seed is not None else random.SystemRandom().getrandbits(31)
@@ -94,7 +117,7 @@ def create(db: Session, req: SessionCreate, now: datetime | None = None) -> Exam
     minutes = mock_structure(db)["minutes"] if req.mode == "mock" else req.minutes
     sess = ExamSession(
         mode=req.mode,
-        label=req.label or req.mode.title(),
+        label=default_label(db, req, picked),
         seed=seed,
         started_at=now,
         deadline_at=now + timedelta(minutes=minutes) if minutes else None,

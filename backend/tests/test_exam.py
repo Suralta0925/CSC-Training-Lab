@@ -180,3 +180,12 @@ def test_mock_exam_has_150_items_with_the_practice_distribution(client):
         for q in r["questions"]
     }  # stem alone is not enough: two tables can share a stem
     assert len(keys) == 150  # no duplicates inside the mock
+
+
+def test_session_labels_name_what_is_practised(client):
+    assert make(client)["label"] == "Idiomatic expressions"
+    assert make(client, label="  My own name ")["label"] == "My own name"
+    assert make(client, mode="subject", leaf_keys=[], subject_code="D", count=5)["label"] == "General Information"
+    assert make(client, mode="mixed", leaf_keys=[])["label"] == "Mixed practice"
+    topic = make(client, leaf_keys=[], topic_code="A1", count=5)
+    assert topic["label"] and topic["label"] != "Topic"

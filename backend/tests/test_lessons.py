@@ -131,7 +131,9 @@ def test_every_worked_example_and_exercise_is_recomputed(lesson):
             assert len(opts) >= 3 and len(set(opts)) == len(opts), f"{item['problem']}: options must be distinct"
             assert 0 <= ok < len(opts) and item["answer"].startswith(opts[ok]), f"{item['problem']}: answer != option"
             assert len(why) == len(opts) and why[ok] is None, f"{item['problem']}: why_not misaligned"
-            assert all(w and len(w) > 12 for i, w in enumerate(why) if i != ok), f"{item['problem']}: explain each wrong option"
+            assert all(w and len(w) > 12 for i, w in enumerate(why) if i != ok), (
+                f"{item['problem']}: explain each wrong option"
+            )
             if "logic" in item:
                 got = logic_check.verdict(item["logic"])
                 if item["logic"]["kind"] == "choose":
@@ -142,7 +144,9 @@ def test_every_worked_example_and_exercise_is_recomputed(lesson):
                     first = re.findall(r"-?\d+(?:\.\d+)?", opts[ok])[:1]
                     assert first and Fraction(first[0]) == got, f"{item['problem']}: computed {got}, said {opts[ok]!r}"
                 else:
-                    assert opts[ok].lower().rstrip(".") == got, f"{item['problem']}: computed {got!r}, said {opts[ok]!r}"
+                    assert opts[ok].lower().rstrip(".") == got, (
+                        f"{item['problem']}: computed {got!r}, said {opts[ok]!r}"
+                    )
         if "round" in item:
             n += 1
             value, places, expect = item["round"]

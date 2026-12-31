@@ -103,7 +103,7 @@ Tone rules: encouraging, specific, never scolding ("3 skills to revisit", not "Y
 
 | Step | Change | Verify |
 |---|---|---|
-| B1 | Fix `Topic` label on unfinished sessions; discard action | unit test, screenshot |
+| B1 | **Done 2026-12-31:** sessions are named after the category, topic or subject practised (server default; student labels win). Old rows already saved as "Topic" keep that name; the discard action for stale sessions comes with the Past sessions page in B7 | `test_session_labels_name_what_is_practised`, full suite 787 passed |
 | B2 | New shell: five destinations, rail on desktop, bottom bar on phones, skip link, header search, no inline styles | Vitest, keyboard walk, screenshots at 3 widths |
 | B3 | Home: one next action, resume, plain-language stats, welcome-back copy | Vitest, empty and populated screenshots |
 | B4 | Practice: one-tap start with Adjust drawer | tests, mobile screenshot |

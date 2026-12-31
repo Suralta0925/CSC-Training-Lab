@@ -5,6 +5,9 @@ Source: owner brief of 2026-12-27. Status lives in [PROJECT_STATUS.md](PROJECT_S
 ## Scope
 In scope now: Civil Service Examination (Professional). **Future scope, not to be built now:** CSC Subprofessional, DOST JLSS, Science content, college entrance and scholarship examinations. No Science or DOST content, no visible second examination.
 
+## Re-prioritisation of 2026-12-31
+The owner moved the full frontend redesign (UX first) ahead of the remaining features. Order now: UX audit (done), UX and navigation restructuring, visual redesign, responsive and accessibility pass, browser testing, then the rest of the table below. Details and steps: [UX-AUDIT.md](UX-AUDIT.md). DOST JLSS and Science content remain out of scope.
+
 ## Order and dependencies
 | # | Phase | Depends on | Size |
 |---|---|---|---|

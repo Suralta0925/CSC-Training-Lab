@@ -14,7 +14,7 @@ no network calls while running.
 ## Requirements
 
 Python 3.11 or newer, Node.js 18 or newer with pnpm (setup enables it through Corepack if it is missing), and internet for the one-time setup only.
-Developed on Kali Linux; any Linux or macOS shell with these tools works.
+Developed on Kali Linux; any Linux or macOS shell with these tools works. For Android see [Android (Termux)](#android-termux).
 
 ## Setup (from a clean clone)
 
@@ -32,11 +32,72 @@ WordNet, but the machine-generated vocabulary questions are then skipped and Set
 ## Run and stop
 
 ```bash
-scripts/run.sh      # http://127.0.0.1:8000  (set CSC_PORT to change the port)
+scripts/run.sh            # the app (API and built UI): http://127.0.0.1:8000
+scripts/run.sh backend    # the same server, without building the UI first
+scripts/run.sh frontend   # Vite dev server: http://127.0.0.1:5173 (needs the backend for /api)
+scripts/run.sh all        # backend and dev server
+scripts/status.sh         # what is running
+scripts/stop.sh           # stop both, or: scripts/stop.sh backend|frontend
+```
+
+To use the app you only need `scripts/run.sh`; the dev server is for working on the UI. Running a start
+command twice does not create a second copy. `CSC_PORT` and `CSC_WEB_PORT` change the ports, and
+`CSC_START_TIMEOUT` (seconds, default 180) the start-up wait. Logs are in `data/app.log` and `data/web.log`.
+
+## Android (Termux)
+
+Meant for Android on ARM64 (`aarch64`) with Termux from F-Droid or GitHub. See "Limits" for what has not been tried on a device.
+
+### Install and run
+
+```bash
+pkg update
+pkg install git python python-pip python-ensurepip-wheels nodejs-lts npm clang ruff
+cd ~
+git clone https://github.com/Suralta0925/CSC-Training-Lab.git
+cd CSC-Training-Lab
+scripts/setup.sh
+scripts/run.sh            # then open http://127.0.0.1:8000 in the phone's browser
 scripts/stop.sh
 ```
 
-Open the address in a browser. Logs are in `data/app.log`.
+If you already have the `nodejs` package, keep it and leave `nodejs-lts` out. Keep the project under `$HOME`;
+shared storage (`/sdcard`, `~/storage`) does not work. If a script cannot be executed, run it as `bash scripts/setup.sh`.
+
+### What setup does differently
+
+| | Desktop | Termux |
+|---|---|---|
+| `pydantic_core` | wheel from PyPI | prebuilt wheel from the [Termux User Repository](https://github.com/termux-user-repository/pypi), checked by SHA-256 |
+| `pydantic` | 2.14.4 | 2.12.5 on Python 3.13 (no 2.50.5 core wheel for it), 2.14.4 on 3.14 |
+| `regex`, `msgpack` | wheels | compiled with `clang` (a few minutes) |
+| Ruff | pip | `pkg install ruff` (its version follows Termux, not `constraints.txt`) |
+| mypy | pip | not installed (see below) |
+| pnpm | your pnpm or Corepack | the version in `frontend/package.json`, installed into `.tools/` |
+
+Nothing is installed or upgraded in Termux's global Python. Setup does not run `pkg` for you.
+
+mypy is only needed for type checking, and CI runs it. To get it on the phone:
+`pkg install rust binutils`, then `.venv/bin/pip install mypy==2.5.0 -c backend/constraints.txt`. This compiles for a long time.
+
+### Limits
+
+- Checked on desktop Linux only, including the Android dependency resolution. A full run on a phone is still to be done.
+- Android may kill background processes (battery optimisation, and the "phantom process" limit on Android 12+).
+  Run `termux-wake-lock` while using the app, set Termux's battery use to unrestricted, and check `scripts/status.sh`.
+- Prebuilt `pydantic_core` covers Python 3.13 and 3.14 on `aarch64`. Anything else compiles it: `pkg install rust binutils`.
+- The developer scripts in `scripts/rehearsal/` contain fixed `/tmp` paths and do not run on Termux as they are.
+
+### Troubleshooting
+
+- **`.venv is broken or was made with another Python version`**: Termux upgraded Python (for example 3.13 to 3.14).
+  `rm -rf .venv && scripts/setup.sh`. Your data in `data/` is not affected.
+- **pip starts building `pydantic_core` or `ruff` from source**: you ran pip yourself on an old checkout, or without
+  `-c backend/constraints.txt`. Stop it with Ctrl-C and use `scripts/setup.sh`.
+- **The `pydantic_core` download fails**: check that github.com is reachable, then run setup again.
+- **`regex` or `msgpack` fails to compile**: `pkg install clang python`, then run setup again.
+- **`port ... is already in use`**: run `scripts/stop.sh`, or choose another port with `CSC_PORT=8001 scripts/run.sh`.
+- **The app stops by itself**: see the background-process limit above; start it again with `scripts/run.sh`.
 
 ## Back up and restore
 

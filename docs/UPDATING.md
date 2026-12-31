@@ -10,6 +10,8 @@ scripts/setup.sh      # reinstalls dependencies, rebuilds the frontend, applies 
 scripts/run.sh
 ```
 
+On Android see the Termux section of the [README](../README.md#android-termux), in particular after a Python upgrade.
+
 What the app guarantees on update:
 - **Migrations only add or alter.** Alembic migrations give new columns defaults, so existing rows survive.
   A backup is written to `data/backups/` before any migration that touches existing data.

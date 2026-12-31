@@ -26,7 +26,7 @@ describe('api client', () => {
     const e = await api.health().catch((x) => x);
     expect(e).toBeInstanceOf(ApiError);
     expect(e.status).toBe(0);
-    expect(e.message).toMatch(/Cannot reach the local server/);
+    expect(e.message).toMatch(/Cannot reach the app on this computer.*press Try again/);
   });
   it('falls back to a generic message when the error body is not JSON', async () => {
     vi.stubGlobal(

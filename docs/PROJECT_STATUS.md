@@ -3,6 +3,7 @@
 Main checkpoint for the learning-experience overhaul started 2026-12-27. Older status (generator coverage, content counts): [STATUS.md](STATUS.md). Roadmap: [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md). History: [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md).
 
 ## Current state
+- 2026-12-31: **active priority is the frontend redesign, UX first** (owner request). Phase A (audit, journeys, plan) is done: [UX-AUDIT.md](UX-AUDIT.md). Next: B1 fix the "Topic" label on unfinished sessions, then B2 new navigation shell. Lesson writing (D, 219 leaves), etymology and grammar feedback are paused, not dropped.
 - 2026-12-28: tech-debt remediation done except the owner's sample review of stored questions (the owner confirmed there is no real data to rehearse on). See [TECH-DEBT.md](TECH-DEBT.md); the design and the plan for Phases 2 to 6 are in [SYSTEM-DESIGN.md](SYSTEM-DESIGN.md).
 - Active phase: **Phase 1 (concept help panel): mechanism done, content in progress.** Phases 0 and 0.1 done.
 - Completed phases: none of the overhaul yet. The earlier migration work is complete up to C (Analytical) generators; see STATUS.md.
@@ -32,6 +33,8 @@ All open items in [TODO.md](TODO.md) (T3 D-content, T3b, T4, T5, T8-T10, L1-L4) 
 - Missing content (not invented): lessons for the other 219 leaves, all General Information (D). Facts must be checked against official sources before they are written.
 
 ## Next exact action
+UX track first: step B1 of [UX-AUDIT.md](UX-AUDIT.md) section 7. The lesson-writing note below resumes after the redesign.
+
 Write the next Numerical lesson batch (B1 ratio and proportion, then other arithmetic, fundamental operations, number systems), following `resources/lessons/b1_percentages.json` (every example needs `check` and `expect` so the test recomputes it). Then B1 ratio and other arithmetic, B2, B3. Interleave Phase 3 (sentence-correction feedback) when lesson writing needs a pause.
 
 ## Files created or modified (Phase 1 first slice)

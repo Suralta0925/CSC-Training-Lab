@@ -3,6 +3,7 @@
 from fractions import Fraction
 
 from .helpers import fam, fmt, mk, peso
+from .helpers import pct as show_pct
 
 A = "B3/Age problems"
 
@@ -276,7 +277,7 @@ def finance(r, d, k):
                 (pct * 2, "Doubled."),
             ],
             "Percent profit = profit ÷ cost × 100.",
-            show=lambda x: f"{fmt(x)}%",
+            show=show_pct,
         )
     if leaf == "Simple interest":
         yrs = r.randint(1, 4)
@@ -408,7 +409,7 @@ def quantity(r, d, k):
                 (Fraction(a * pa + b * pb, 100), "This is the amount of solute, not the percent."),
             ],
             "Total solute ÷ total volume.",
-            show=lambda x: f"{fmt(x)}%",
+            show=show_pct,
         )
     a, b = r.randint(1, 4), r.randint(2, 6)
     unit = r.randint(3, 15)

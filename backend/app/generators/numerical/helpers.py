@@ -39,6 +39,16 @@ def fmt(x) -> str:
     return str(x)
 
 
+def pct(x) -> str:
+    """A percent for display: whole numbers stay whole, anything else is a rounded decimal, never a fraction like 260/7."""
+    if isinstance(x, Fraction) and x.denominator != 1:
+        x = float(x)
+    if isinstance(x, float):
+        s = f"{x:.2f}".rstrip("0").rstrip(".")
+        return "0%" if s in ("-0", "") else f"{s}%"
+    return f"{fmt(x)}%"
+
+
 def peso(x) -> str:
     return "₱" + fmt(x)
 

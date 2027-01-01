@@ -7,7 +7,7 @@ from typing import Any
 
 from app.generators.base import GenerationError
 
-from .helpers import big, fam, fmt, mk, num, peso
+from .helpers import big, fam, fmt, mk, num, pct, peso
 
 F = "B1/Fundamental operations"
 
@@ -724,7 +724,7 @@ def pct_of(r, d, k):
             (part * 100 // (base + 100) + 1, "Used the wrong base."),
         ],
         "Rate = part ÷ base × 100.",
-        show=lambda v: f"{fmt(v)}%",
+        show=pct,
     )
 
 
@@ -789,7 +789,7 @@ def pct_change_from_to(r, d, k):
                 (new - old, "Raw change, not a percentage."),
             ],
             "Change ÷ original × 100.",
-            show=lambda v: f"{fmt(v)}%",
+            show=pct,
         )
     return mk(
         k,
@@ -802,7 +802,7 @@ def pct_change_from_to(r, d, k):
             (abs(new - old), "Raw change, not a percentage."),
         ],
         "Change ÷ original × 100.",
-        show=lambda v: f"{fmt(v)}%",
+        show=pct,
     )
 
 
@@ -902,7 +902,7 @@ def markup_markdown(r, d, k):
             (cost - sale, "Raw peso difference, not a percent."),
         ],
         "Markdown % = (marked price − new price) ÷ marked price × 100.",
-        show=lambda v: f"{fmt(v)}%",
+        show=pct,
     )
 
 

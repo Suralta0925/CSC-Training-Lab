@@ -55,21 +55,6 @@ export function SessionPage() {
             void s.answer(q.position, i);
           }}
         />
-        <div className="row">
-          <button className="btn ghost" disabled={cur === 0} onClick={() => setCur(cur - 1)}>
-            Previous
-          </button>
-          <button className="btn ghost" disabled={cur === session.total - 1} onClick={() => setCur(cur + 1)}>
-            Next
-          </button>
-          <button
-            className={'btn ghost' + (q.marked ? ' on' : '')}
-            aria-pressed={q.marked}
-            onClick={() => void s.mark(q.position, !q.marked)}
-          >
-            {q.marked ? 'Marked for review' : 'Mark for review'}
-          </button>
-        </div>
       </div>
       <Feedback
         key={q.position + ':' + (q.revealed ? 1 : 0)}
@@ -78,6 +63,21 @@ export function SessionPage() {
         autoScroll={fresh === q.position}
         onReflect={(c, t) => void s.reflect(q.position, c, t)}
       />
+      <div className="qbar" role="group" aria-label="Question navigation">
+        <button className="btn ghost" disabled={cur === 0} onClick={() => setCur(cur - 1)}>
+          Previous
+        </button>
+        <button className="btn" disabled={cur === session.total - 1} onClick={() => setCur(cur + 1)}>
+          Next
+        </button>
+        <button
+          className={'btn ghost' + (q.marked ? ' on' : '')}
+          aria-pressed={q.marked}
+          onClick={() => void s.mark(q.position, !q.marked)}
+        >
+          {q.marked ? 'Marked for review' : 'Mark for review'}
+        </button>
+      </div>
       <div className="card">
         <QuestionNav qs={session.questions} cur={cur} go={setCur} exam={exam} />
         {!confirm ? (

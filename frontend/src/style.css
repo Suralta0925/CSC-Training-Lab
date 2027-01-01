@@ -1473,3 +1473,16 @@ input:not([type='checkbox']):not([type='radio']),
 select {
   min-height: 40px;
 }
+
+.qbar {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 0 calc(10px + env(safe-area-inset-bottom, 0px));
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+}

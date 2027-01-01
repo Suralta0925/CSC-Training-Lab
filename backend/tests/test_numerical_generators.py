@@ -339,3 +339,15 @@ def test_square_cube_patterns_recomputed():
                         ):
                             ok = True
                 assert ok, (q.stem, ans)
+
+
+def test_percent_options_never_show_a_fraction():
+    """A percent option reads like '37.14%', never like '260/7%'."""
+    checked = 0
+    for leaf in B_LEAVES:
+        for q in run(leaf, d=2, n=60):
+            for opt in q.options:
+                if str(opt).endswith("%"):
+                    checked += 1
+                    assert "/" not in str(opt), (leaf, opt)
+    assert checked > 0

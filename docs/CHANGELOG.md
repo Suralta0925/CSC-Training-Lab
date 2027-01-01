@@ -2,6 +2,10 @@
 
 Reconstructed from `git log` and the documents in `docs/`. Dates are commit dates. Types: **feature**, **fix**, **data**, **architecture**, **docs**.
 
+## 2027-01-01
+- **fix** Percent answer options in Numerical generators (percentage change, profit and loss, discounts) no longer print fractions such as "260/7%"; they show rounded decimals. New test checks every B leaf.
+- **feature** The session page keeps Previous / Next / Mark for review in a sticky bar at the bottom.
+
 ## 2026-12-31
 - **feature** Android Termux support in the setup and start scripts (README "Android (Termux)", D18). `scripts/status.sh` added; `run.sh` takes `backend`, `frontend` or `all`; `stop.sh` checks that a PID is really the app before stopping it. The Vite dev proxy follows `CSC_PORT`. Not yet run on a device.
 - **fix** `setup.sh` migrated the database with `alembic upgrade head`, which skipped the backup taken before a migration. It now uses the same code as app start-up.

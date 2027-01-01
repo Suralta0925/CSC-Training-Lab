@@ -444,3 +444,17 @@ def test_a2_and_a3_feedback_carries_the_corrected_sentence_without_changing_iden
         del q.extra["corrected"]
         assert q.content_hash() == plain
     assert with_it >= 10
+
+
+def test_a3_sentence_items_show_the_correct_sentence_except_the_wrong_article_item():
+    missing = []
+    for k in keys():
+        if not k.startswith("A3/"):
+            continue
+        for seed in range(6):
+            q = gen(k, 1 + seed % 3, seed)
+            if "corrected" not in q.extra:
+                missing.append(k)
+                break
+            assert q.extra["corrected"] in q.options[q.answer] or q.options[q.answer] in q.extra["corrected"]
+    assert missing == ["A3/Incorrect article usage"]

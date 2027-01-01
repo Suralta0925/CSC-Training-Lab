@@ -4,6 +4,8 @@ import { Content } from './Stimulus';
 const L = 'ABCDEFGHIJ';
 
 export function Options({ q, onPick, disabled }: { q: QuestionView; onPick: (i: number) => void; disabled?: boolean }) {
+  // aria-disabled, not disabled: a disabled button drops keyboard focus, so a keyboard user would be sent back to the top of the page after answering.
+  const locked = disabled || q.locked;
   return (
     <div className="options" role="group" aria-label="Answer options">
       {q.options.map((o, i) => {
@@ -16,8 +18,11 @@ export function Options({ q, onPick, disabled }: { q: QuestionView; onPick: (i: 
             key={i}
             className={cls.join(' ')}
             aria-pressed={q.chosen === i}
-            disabled={disabled || q.locked}
-            onClick={() => onPick(i)}
+            aria-disabled={locked || undefined}
+            tabIndex={locked ? -1 : undefined}
+            onClick={() => {
+              if (!locked) onPick(i);
+            }}
           >
             <b>{L[i]}</b>
             <Content v={o} />

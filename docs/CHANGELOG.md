@@ -3,6 +3,8 @@
 Reconstructed from `git log` and the documents in `docs/`. Dates are commit dates. Types: **feature**, **fix**, **data**, **architecture**, **docs**.
 
 ## 2027-01-01
+- **fix** Keyboard focus stays on your chosen answer after you answer; Tab reaches Next straight away.
+- **feature** The exam timer warns in words ("under 5 min") and is announced once, not only coloured red.
 - **feature** Results page opens with a plain verdict and one next step instead of a table of numbers; the numbers follow. "All attempts" reads "Past sessions".
 - **fix** "Incorrect" and "Still incorrect" no longer break mid-word on phones; Practice mode cards sit in one row on wide screens.
 - **fix** Percent answer options in Numerical generators (percentage change, profit and loss, discounts) no longer print fractions such as "260/7%"; they show rounded decimals. New test checks every B leaf.

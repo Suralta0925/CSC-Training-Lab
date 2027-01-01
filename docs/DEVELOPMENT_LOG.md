@@ -42,3 +42,5 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 - D4 lessons: 14 lessons, 54 leaves. 167 lessons, 473 of 473 leaves. RA 9003, RA 10121 and RA 9729 facts checked on lawphil.net (summaries); RA 8749, 9275, 6969, 9147, 11038, PD 1586, PAGASA wind signals and rainfall warning thresholds are from my own knowledge and unverified. Owner review still needed.
 
 - Phase 3 (part): corrected-sentence line in A2/A3 feedback (`extra.corrected`, excluded from `content_hash` via `FEEDBACK_ONLY`). Tests: backend 895 passed, frontend 94 passed. Remaining for Phase 3: the same line for the other A2/A3 builders, a rule name, and a second example.
+
+- Phase 3 (part 2): `GrammarGenerator` adds the corrected sentence to every A3 item whose right option is a whole sentence. Backend 896 passed. Remaining for Phase 3: A2 articles/transitions, a rule name, a second example.

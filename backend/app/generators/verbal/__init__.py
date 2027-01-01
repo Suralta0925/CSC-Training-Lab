@@ -2,12 +2,26 @@ from app.generators import registry
 from app.generators.numerical.helpers import FAMILIES, FamilyGenerator
 from app.services import wordnet_status
 
+# A3 stems whose right option is a whole correct sentence (the "WRONG article" item asks for the mistake instead).
+SENTENCE_STEMS = ("Which sentence", "Which choice correctly joins", "Which of the following is a complete sentence")
+
+
+class GrammarGenerator(FamilyGenerator):
+    """Adds the corrected sentence to feedback where the right option already is one."""
+
+    def generate(self, leaf_key, difficulty, rng):
+        q = super().generate(leaf_key, difficulty, rng)
+        wants = leaf_key.startswith("A3/") and "corrected" not in q.extra
+        if wants and q.stem.startswith(SENTENCE_STEMS) and "WRONG" not in q.stem:
+            q.extra["corrected"] = q.options[q.answer]
+        return q
+
 
 def register_grammar() -> None:
     """Rule-based grammar generators need no corpus, so they are always on."""
     from . import grammar, grammar2  # noqa: F401  (registers the families)
 
-    gen = FamilyGenerator()
+    gen = GrammarGenerator()
     gen.leaf_keys = sorted(k for k in FAMILIES if k.startswith(("A2/", "A3/", "A4/", "A5/", "A6/")))
     registry.register(gen)
 

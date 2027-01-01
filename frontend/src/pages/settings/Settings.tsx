@@ -26,14 +26,20 @@ export function Settings({ theme, setTheme }: { theme: string; setTheme: (t: str
       <div className="card">
         <h2>Appearance</h2>
         <div className="chips">
-          {['system', 'light', 'dark'].map((t) => (
+          {(
+            [
+              ['system', 'Match my device'],
+              ['light', 'Light'],
+              ['dark', 'Dark'],
+            ] as const
+          ).map(([t, label]) => (
             <button
               key={t}
               className={'chip' + (theme === t ? ' on' : '')}
               aria-pressed={theme === t}
               onClick={() => setTheme(t)}
             >
-              {t}
+              {label}
             </button>
           ))}
         </div>

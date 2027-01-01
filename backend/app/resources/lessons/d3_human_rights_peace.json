@@ -1,0 +1,2259 @@
+[
+  {
+    "id": "d3-human-rights-kinds",
+    "title": "What human rights are, and their kinds",
+    "leaves": [
+      "D3/Fundamental human rights/Definition of human rights",
+      "D3/Fundamental human rights/Universal human rights",
+      "D3/Fundamental human rights/Civil rights",
+      "D3/Fundamental human rights/Political rights",
+      "D3/Fundamental human rights/Economic rights",
+      "D3/Fundamental human rights/Social rights",
+      "D3/Fundamental human rights/Cultural rights",
+      "D3/Fundamental human rights/Collective rights"
+    ],
+    "aliases": [
+      "human rights",
+      "kinds of human rights",
+      "generations of rights",
+      "inalienable",
+      "indivisible",
+      "solidarity rights"
+    ],
+    "keywords": [
+      "human rights",
+      "universal",
+      "inalienable",
+      "indivisible",
+      "interdependent",
+      "civil",
+      "political",
+      "economic",
+      "social",
+      "cultural",
+      "collective",
+      "solidarity",
+      "self-determination"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/International frameworks/Universal Declaration of Human Rights (UDHR)"
+    ],
+    "overview": "Human rights are the basic rights that every person has simply because he or she is human. Exam items ask you to recognize the kind of right in a situation and the features that all human rights share.",
+    "definition": "Human rights are rights inherent to all human beings, whatever their nationality, sex, ethnic origin, religion or language. They are universal (they apply to everyone), inalienable (they cannot be taken away except by due process), indivisible and interdependent (no right is more important than another, and enjoying one depends on the others). The main kinds are: civil rights (life, liberty, fair trial, privacy), political rights (voting, running for office, assembly), economic rights (work, fair pay, property), social rights (health, education, housing, social security), cultural rights (taking part in cultural life, using one's language) and collective rights (self-determination, development, a healthy environment, peace), which belong to groups or peoples.",
+    "when": "Use it for items that describe a right and ask to classify it, or ask for the features of human rights.",
+    "principles": [
+      "Universal: everyone has them.",
+      "Inalienable: they cannot be surrendered or taken away at will.",
+      "Indivisible and interdependent: you cannot rank them; denying one harms the others.",
+      "Civil and political rights protect freedom and participation; economic, social and cultural rights protect well-being; collective rights belong to groups.",
+      "Human rights are held against the State, which has the duty to respect, protect and fulfil them."
+    ],
+    "formulas": [],
+    "steps": [
+      "Read what the right lets a person do.",
+      "Match it to the kind: freedom from abuse (civil), taking part in government (political), work and property (economic), health and schooling (social), culture and language (cultural), group rights (collective).",
+      "Check that the feature asked (universal, inalienable, indivisible) matches its meaning."
+    ],
+    "examples": [
+      {
+        "problem": "The right to vote in an election is a",
+        "options": [
+          "political right",
+          "civil right",
+          "social right",
+          "cultural right"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Civil rights protect life, liberty and a fair trial.",
+          "Social rights concern health, education and housing.",
+          "Cultural rights concern culture and language."
+        ],
+        "answer": "political right is correct.",
+        "steps": [
+          "Voting is taking part in government.",
+          "That is a political right."
+        ]
+      },
+      {
+        "problem": "Which statement describes human rights as inalienable?",
+        "options": [
+          "They cannot be taken away at will",
+          "They apply only to citizens",
+          "They are granted by the government",
+          "They can be sold"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That describes a limit, not inalienability.",
+          "Human rights belong to people by their humanity.",
+          "Inalienable rights cannot be sold or given up."
+        ],
+        "answer": "They cannot be taken away at will is correct.",
+        "steps": [
+          "Inalienable means cannot be taken or given away.",
+          "So they cannot be taken away at will."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Treating some rights as more important than others; they are indivisible.",
+      "Thinking human rights are granted by the State and can be withdrawn at its pleasure.",
+      "Putting the right to education under civil rights; it is a social right (and a cultural one)."
+    ],
+    "exercises": [
+      {
+        "problem": "The right to form and join a trade union is a",
+        "options": [
+          "civil and political freedom that also protects workers' economic interests",
+          "collective right of peoples only",
+          "cultural right",
+          "right that belongs to the State"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Unions are formed by individuals, though they act collectively.",
+          "It is not a right about culture.",
+          "Human rights belong to people, not the State."
+        ],
+        "answer": "civil and political freedom that also protects workers' economic interests is correct.",
+        "hint": "Association."
+      },
+      {
+        "problem": "The right to a healthy environment is usually classed as",
+        "options": [
+          "a collective right",
+          "a civil right",
+          "a political right",
+          "an economic right"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Civil rights concern personal liberty.",
+          "Political rights concern participation.",
+          "Economic rights concern work and property."
+        ],
+        "answer": "a collective right is correct.",
+        "hint": "Belongs to whole communities."
+      },
+      {
+        "problem": "Which right is a social right?",
+        "options": [
+          "The right to education",
+          "The right to vote",
+          "The right to a fair trial",
+          "The right to self-determination"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is a political right.",
+          "That is a civil right.",
+          "That is a collective right."
+        ],
+        "answer": "The right to education is correct.",
+        "hint": "A service provided by society."
+      }
+    ]
+  },
+  {
+    "id": "d3-udhr-covenants",
+    "title": "The International Bill of Human Rights: UDHR, ICCPR and ICESCR",
+    "leaves": [
+      "D3/International frameworks/Universal Declaration of Human Rights (UDHR)",
+      "D3/International frameworks/International Covenant on Civil and Political Rights (ICCPR)",
+      "D3/International frameworks/International Covenant on Economic, Social and Cultural Rights (ICESCR)"
+    ],
+    "aliases": [
+      "udhr",
+      "iccpr",
+      "icescr",
+      "international bill of human rights",
+      "human rights day",
+      "december 10 1948"
+    ],
+    "keywords": [
+      "udhr",
+      "iccpr",
+      "icescr",
+      "covenant",
+      "general assembly",
+      "1948",
+      "1966",
+      "1976",
+      "thirty articles",
+      "human rights day",
+      "international bill of human rights"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/Fundamental human rights/Civil rights"
+    ],
+    "overview": "The Universal Declaration of Human Rights and the two 1966 Covenants together are called the International Bill of Human Rights.",
+    "definition": "The Universal Declaration of Human Rights (UDHR) was proclaimed by the United Nations General Assembly on 10 December 1948 in Paris (resolution 217 A). It has thirty articles. Article 1: 'All human beings are born free and equal in dignity and rights.' Article 3: the right to life, liberty and security of person. Article 5: no torture or cruel, inhuman or degrading treatment. Article 7: equality before the law. The UDHR is a declaration, not a treaty. The International Covenant on Civil and Political Rights (ICCPR) and the International Covenant on Economic, Social and Cultural Rights (ICESCR) were adopted in 1966 and entered into force in 1976. They turn the UDHR into binding treaty obligations for the states that ratify them. The Philippines has ratified both. Human Rights Day is observed on 10 December.",
+    "when": "Use it for items on dates, number of articles and what each document covers.",
+    "principles": [
+      "UDHR: 10 December 1948; 30 articles; a declaration.",
+      "ICCPR: civil and political rights such as life, fair trial, expression, assembly, participation.",
+      "ICESCR: economic, social and cultural rights such as work, health, education and an adequate standard of living.",
+      "Together with the UDHR they form the International Bill of Human Rights.",
+      "States that ratify a covenant must report to its UN committee."
+    ],
+    "formulas": [],
+    "steps": [
+      "Decide which document is meant.",
+      "Recall its date or content.",
+      "Match the content (civil/political versus economic/social/cultural)."
+    ],
+    "examples": [
+      {
+        "problem": "How many articles does the UDHR have?",
+        "options": [
+          "Thirty",
+          "Twenty",
+          "Fifty",
+          "Ten"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Declaration has more than twenty articles.",
+          "Fifty is not the number.",
+          "Ten is too few."
+        ],
+        "answer": "Thirty is correct.",
+        "steps": [
+          "The UDHR was proclaimed in 1948.",
+          "It contains thirty articles."
+        ]
+      },
+      {
+        "problem": "Which covenant protects the right to education and health?",
+        "options": [
+          "ICESCR",
+          "ICCPR",
+          "CEDAW",
+          "CRPD"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That covenant protects civil and political rights.",
+          "That is a convention on women.",
+          "That is a convention on persons with disabilities."
+        ],
+        "answer": "ICESCR is correct.",
+        "steps": [
+          "Education and health are social rights.",
+          "They are in the ICESCR."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking the UDHR is a binding treaty; it is a declaration, although many of its ideas are now part of law.",
+      "Confusing 1948 (UDHR) with 1966 (covenants).",
+      "Putting the right to vote in the ICESCR instead of the ICCPR."
+    ],
+    "exercises": [
+      {
+        "problem": "On what date was the UDHR proclaimed?",
+        "options": [
+          "10 December 1948",
+          "10 December 1966",
+          "24 October 1945",
+          "10 December 1976"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is a year of the covenants, not of the Declaration.",
+          "That is the date the UN Charter came into force.",
+          "That is later than the covenants' adoption."
+        ],
+        "answer": "10 December 1948 is correct.",
+        "hint": "Human Rights Day."
+      },
+      {
+        "problem": "Which document covers the right to a fair trial?",
+        "options": [
+          "ICCPR",
+          "ICESCR",
+          "CRC",
+          "CEDAW"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That covers economic, social and cultural rights.",
+          "That covers the rights of children.",
+          "That covers discrimination against women."
+        ],
+        "answer": "ICCPR is correct.",
+        "hint": "A civil right."
+      },
+      {
+        "problem": "Which organ of the United Nations proclaimed the UDHR?",
+        "options": [
+          "The General Assembly",
+          "The Security Council",
+          "The International Court of Justice",
+          "The Secretariat"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Council deals with peace and security.",
+          "The Court decides disputes between states.",
+          "The Secretariat administers the UN."
+        ],
+        "answer": "The General Assembly is correct.",
+        "hint": "All members vote."
+      }
+    ]
+  },
+  {
+    "id": "d3-rights-treaties",
+    "title": "Treaties for children, women and persons with disabilities",
+    "leaves": [
+      "D3/International frameworks/Convention on the Rights of the Child (CRC)",
+      "D3/International frameworks/Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW)",
+      "D3/International frameworks/Convention on the Rights of Persons with Disabilities (CRPD)"
+    ],
+    "aliases": [
+      "crc",
+      "cedaw",
+      "crpd",
+      "rights of the child",
+      "best interests of the child",
+      "discrimination against women",
+      "persons with disabilities convention"
+    ],
+    "keywords": [
+      "crc",
+      "cedaw",
+      "crpd",
+      "child",
+      "eighteen",
+      "best interests",
+      "non-discrimination",
+      "women",
+      "persons with disabilities",
+      "accessibility",
+      "ratified"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/Human rights in the Philippines/Rights of children",
+      "D3/Human rights in the Philippines/Rights of women",
+      "D3/Human rights in the Philippines/Rights of persons with disabilities"
+    ],
+    "overview": "Three UN treaties turn the general human rights into specific protections for groups that often face discrimination or harm.",
+    "definition": "The Convention on the Rights of the Child (CRC) was adopted in 1989. A child is every human being below the age of eighteen years. Its guiding principles are non-discrimination, the best interests of the child, the right to life, survival and development, and respect for the views of the child. The Philippines ratified it in 1990. The Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW) was adopted in 1979 and entered into force in 1981. It requires states to end discrimination against women in politics, work, education, health and family life. The Philippines ratified it in 1981. The Convention on the Rights of Persons with Disabilities (CRPD) was adopted in 2006 and entered into force in 2008. Its principles include respect for dignity, non-discrimination, full participation and inclusion, and accessibility. The Philippines ratified it in 2008.",
+    "when": "Use it for items on the age of a child, the main principles and the purpose of each convention.",
+    "principles": [
+      "CRC: child = below 18; the best interests of the child come first.",
+      "CEDAW: the 'bill of rights for women'; equality in law and in practice.",
+      "CRPD: persons with disabilities are rights-holders, not objects of charity; accessibility and inclusion.",
+      "A state that ratifies a treaty agrees to put its rules into national law and to report to the treaty body."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify the group protected (children, women, persons with disabilities).",
+      "Recall the convention and its principle.",
+      "Choose the option that matches."
+    ],
+    "examples": [
+      {
+        "problem": "Under the CRC, a child is a person below what age?",
+        "options": [
+          "Eighteen years",
+          "Fifteen years",
+          "Twenty-one years",
+          "Twelve years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Fifteen is not the age in the CRC.",
+          "Twenty-one is not the age in the CRC.",
+          "Twelve is not the age in the CRC."
+        ],
+        "answer": "Eighteen years is correct.",
+        "steps": [
+          "Article 1 of the CRC defines a child.",
+          "It is every human being below eighteen."
+        ]
+      },
+      {
+        "problem": "Which treaty aims to end discrimination against women?",
+        "options": [
+          "CEDAW",
+          "CRC",
+          "CRPD",
+          "ICCPR"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is about children.",
+          "That is about persons with disabilities.",
+          "That is about civil and political rights in general."
+        ],
+        "answer": "CEDAW is correct.",
+        "steps": [
+          "The title names women.",
+          "It is CEDAW."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up the three acronyms.",
+      "Thinking a convention binds a country that has not ratified it.",
+      "Believing the CRPD treats disability as a medical problem; it treats it as a human rights issue."
+    ],
+    "exercises": [
+      {
+        "problem": "Which principle puts the child's welfare first in decisions affecting the child?",
+        "options": [
+          "Best interests of the child",
+          "Non-discrimination",
+          "Participation",
+          "Sovereignty"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That says every child has the same rights.",
+          "That says the child's views should be heard.",
+          "That is a principle among states."
+        ],
+        "answer": "Best interests of the child is correct.",
+        "hint": "Top priority."
+      },
+      {
+        "problem": "Which convention has accessibility as one of its principles?",
+        "options": [
+          "CRPD",
+          "CRC",
+          "CEDAW",
+          "ICESCR"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "It concerns children.",
+          "It concerns women.",
+          "It concerns economic, social and cultural rights."
+        ],
+        "answer": "CRPD is correct.",
+        "hint": "Ramps and information in accessible formats."
+      },
+      {
+        "problem": "In which year did the Philippines ratify the CRC?",
+        "options": [
+          "1990",
+          "1966",
+          "2008",
+          "1948"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the year the covenants were adopted.",
+          "That is the year the Philippines ratified the CRPD.",
+          "That is the year of the UDHR."
+        ],
+        "answer": "1990 is correct.",
+        "hint": "The year after its adoption."
+      }
+    ]
+  },
+  {
+    "id": "d3-chr-constitution",
+    "title": "The Commission on Human Rights and constitutional protection",
+    "leaves": [
+      "D3/Human rights in the Philippines/Commission on Human Rights (CHR)",
+      "D3/Human rights in the Philippines/Constitutional protection of human rights"
+    ],
+    "aliases": [
+      "chr",
+      "commission on human rights",
+      "article xiii section 18",
+      "human rights constitution",
+      "state policy dignity"
+    ],
+    "keywords": [
+      "chr",
+      "commission on human rights",
+      "investigate",
+      "civil and political rights",
+      "chairman",
+      "four members",
+      "independent",
+      "dignity of every human person",
+      "bill of rights",
+      "article xiii"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Constitutional Commissions/Independence of constitutional commissions"
+    ],
+    "overview": "The 1987 Constitution protects human rights in several places, and it created the Commission on Human Rights to watch over them.",
+    "definition": "Art. II, Sec. 11: The State values the dignity of every human person and guarantees full respect for human rights. Art. III is the Bill of Rights. Art. XIII, Sec. 17 creates the Commission on Human Rights (CHR), an independent office composed of a Chairman and four Members. Art. XIII, Sec. 18 gives it powers, including to investigate, on its own or on complaint, all forms of human rights violations involving civil and political rights; to provide appropriate legal measures for the protection of human rights of all persons within the Philippines, as well as Filipinos residing abroad; to visit jails, prisons or detention facilities; to monitor the government's compliance with international treaty obligations; and to recommend to Congress effective measures to promote human rights. The CHR investigates and recommends; it does not try and decide cases like a court.",
+    "when": "Use it for items on who the CHR is, what it may do, and where the Constitution protects human rights.",
+    "principles": [
+      "Human rights are protected by Art. II (policy), Art. III (Bill of Rights), Art. XIII (social justice and the CHR) and others.",
+      "The CHR has five members: a Chairman and four Members.",
+      "The CHR investigates civil and political rights violations, educates the public, visits jails and monitors treaty compliance.",
+      "The CHR is independent; it is not part of the Executive departments.",
+      "It can recommend prosecution, but it is not a court."
+    ],
+    "formulas": [],
+    "steps": [
+      "Decide whether the question is about the Constitution's protections or the CHR's powers.",
+      "Recall the article (II, III or XIII).",
+      "Check the wording: investigate, monitor, recommend (not decide)."
+    ],
+    "examples": [
+      {
+        "problem": "Which article of the Constitution creates the CHR?",
+        "options": [
+          "Article XIII",
+          "Article III",
+          "Article IX",
+          "Article XI"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Article III is the Bill of Rights.",
+          "Article IX creates the CSC, COMELEC and COA.",
+          "Article XI is about accountability of public officers."
+        ],
+        "answer": "Article XIII is correct.",
+        "steps": [
+          "The CHR deals with human rights.",
+          "It is created by Article XIII, Section 17."
+        ]
+      },
+      {
+        "problem": "Which of these may the CHR do?",
+        "options": [
+          "Visit jails and detention facilities",
+          "Try and decide criminal cases",
+          "Pass laws on human rights",
+          "Appoint judges"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the job of the courts.",
+          "Congress passes laws; the CHR recommends.",
+          "Judges are appointed by the President."
+        ],
+        "answer": "Visit jails and detention facilities is correct.",
+        "steps": [
+          "Sec. 18 lists its powers.",
+          "It includes visiting jails and prisons."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking the CHR is a court that can punish violators.",
+      "Saying the CHR has 7 members as the COMELEC has; it has five.",
+      "Placing the CHR in Article IX with the other commissions."
+    ],
+    "exercises": [
+      {
+        "problem": "How many members does the CHR have, including the Chairman?",
+        "options": [
+          "Five",
+          "Three",
+          "Seven",
+          "Fifteen"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Three is the size of the CSC and COA.",
+          "Seven is the size of the COMELEC.",
+          "Fifteen is the size of the Supreme Court."
+        ],
+        "answer": "Five is correct.",
+        "hint": "Chairman and four Members."
+      },
+      {
+        "problem": "Which section states that the State values the dignity of every human person?",
+        "options": [
+          "Article II, Section 11",
+          "Article III, Section 1",
+          "Article XI, Section 1",
+          "Article XIII, Section 18"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is on due process and equal protection.",
+          "That is on public trust.",
+          "That lists powers of the CHR."
+        ],
+        "answer": "Article II, Section 11 is correct.",
+        "hint": "A state policy."
+      },
+      {
+        "problem": "The CHR's investigative power covers violations of",
+        "options": [
+          "civil and political rights",
+          "only economic rights",
+          "only cultural rights",
+          "only tax laws"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Sec. 18 names civil and political rights.",
+          "Sec. 18 names civil and political rights.",
+          "The CHR does not handle tax matters."
+        ],
+        "answer": "civil and political rights is correct.",
+        "hint": "Article XIII, Section 18(1)."
+      }
+    ]
+  },
+  {
+    "id": "d3-children-women",
+    "title": "Protection of children and women in Philippine law",
+    "leaves": [
+      "D3/Human rights in the Philippines/Rights of children",
+      "D3/Human rights in the Philippines/Rights of women"
+    ],
+    "aliases": [
+      "ra 7610",
+      "ra 9262",
+      "ra 9710",
+      "ra 9344",
+      "ra 11313",
+      "ra 7877",
+      "magna carta of women",
+      "juvenile justice",
+      "vawc"
+    ],
+    "keywords": [
+      "ra 7610",
+      "ra 9344",
+      "ra 10627",
+      "ra 9262",
+      "vawc",
+      "ra 9710",
+      "magna carta of women",
+      "ra 11313",
+      "safe spaces",
+      "ra 7877",
+      "ra 8353",
+      "fifteen"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/International frameworks/Convention on the Rights of the Child (CRC)",
+      "D3/International frameworks/Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW)"
+    ],
+    "overview": "The Philippines has many laws to protect children and women. Each law has a name and number that exam items ask about.",
+    "definition": "Children: RA 7610 (1992) is the Special Protection of Children Against Abuse, Exploitation and Discrimination Act. RA 9344 (2006) is the Juvenile Justice and Welfare Act; as amended by RA 10630 (2013) the minimum age of criminal responsibility is fifteen. RA 10627 (2013) is the Anti-Bullying Act. Art. XV, Sec. 3 of the Constitution says the State defends the right of children to assistance, including proper care and nutrition, and special protection from all forms of neglect, abuse, cruelty, exploitation and other conditions prejudicial to their development. Women: Art. II, Sec. 14 recognizes the role of women in nation-building and the fundamental equality of women and men before the law. RA 9710 (2009) is the Magna Carta of Women. RA 9262 (2004) is the Anti-Violence Against Women and Their Children Act. RA 7877 (1995) is the Anti-Sexual Harassment Act. RA 11313 (2019) is the Safe Spaces Act. RA 8353 (1997) is the Anti-Rape Law. The Philippine Commission on Women (PCW) oversees the Magna Carta of Women.",
+    "when": "Use it for items that match a law to its subject.",
+    "principles": [
+      "RA 7610: child abuse, exploitation and discrimination.",
+      "RA 9344: children in conflict with the law; below 15, exempt from criminal liability and given an intervention program.",
+      "RA 10627: bullying in schools.",
+      "RA 9262: violence against women and their children by a partner or former partner.",
+      "RA 9710: the Magna Carta of Women, a comprehensive women's human rights law.",
+      "RA 11313: gender-based sexual harassment in streets, public spaces, online, workplaces and schools."
+    ],
+    "formulas": [],
+    "steps": [
+      "Find the group and the harm (child abuse, bullying, partner violence, street harassment).",
+      "Match the law.",
+      "Check the age or period if asked."
+    ],
+    "examples": [
+      {
+        "problem": "Which law is known as the Anti-VAWC Act?",
+        "options": [
+          "RA 9262",
+          "RA 7610",
+          "RA 9710",
+          "RA 9344"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That law protects children from abuse and exploitation.",
+          "That is the Magna Carta of Women.",
+          "That is the Juvenile Justice and Welfare Act."
+        ],
+        "answer": "RA 9262 is correct.",
+        "steps": [
+          "VAWC stands for violence against women and their children.",
+          "That is RA 9262."
+        ]
+      },
+      {
+        "problem": "A 13-year-old is caught stealing. Under the juvenile justice law, he is",
+        "options": [
+          "exempt from criminal liability and given an intervention program",
+          "sentenced to prison",
+          "tried as an adult",
+          "fined and released"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Children below fifteen are exempt from criminal liability.",
+          "He is below the age of criminal responsibility.",
+          "The law provides an intervention program instead."
+        ],
+        "answer": "exempt from criminal liability and given an intervention program is correct.",
+        "steps": [
+          "The minimum age of criminal responsibility is fifteen.",
+          "A 13-year-old is below it."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up RA 7610 (child abuse) and RA 9344 (juvenile justice).",
+      "Thinking RA 9262 protects only wives; it also covers former partners and dating relationships, and the woman's children.",
+      "Confusing the Safe Spaces Act (RA 11313) with the older Anti-Sexual Harassment Act (RA 7877)."
+    ],
+    "exercises": [
+      {
+        "problem": "Which law is the Magna Carta of Women?",
+        "options": [
+          "RA 9710",
+          "RA 9262",
+          "RA 7610",
+          "RA 11313"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the Anti-VAWC law.",
+          "That protects children.",
+          "That is the Safe Spaces Act."
+        ],
+        "answer": "RA 9710 is correct.",
+        "hint": "Passed in 2009."
+      },
+      {
+        "problem": "Which law punishes bullying in schools?",
+        "options": [
+          "RA 10627",
+          "RA 9344",
+          "RA 9775",
+          "RA 9003"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the juvenile justice law.",
+          "That is the anti-child pornography law.",
+          "That is the solid waste law."
+        ],
+        "answer": "RA 10627 is correct.",
+        "hint": "Anti-Bullying Act of 2013."
+      },
+      {
+        "problem": "What is the minimum age of criminal responsibility in the Philippines?",
+        "options": [
+          "Fifteen years",
+          "Nine years",
+          "Twelve years",
+          "Eighteen years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Nine was an earlier age that was changed.",
+          "Twelve is the age of discernment in some cases, not the minimum.",
+          "Eighteen is the age of majority."
+        ],
+        "answer": "Fifteen years is correct.",
+        "hint": "Below it, a child is exempt."
+      }
+    ]
+  },
+  {
+    "id": "d3-sectors",
+    "title": "Rights of indigenous peoples, persons with disabilities, workers and other sectors",
+    "leaves": [
+      "D3/Human rights in the Philippines/Rights of indigenous peoples",
+      "D3/Human rights in the Philippines/Rights of persons with disabilities",
+      "D3/Human rights in the Philippines/Rights of workers",
+      "D3/Human rights in the Philippines/Rights of vulnerable sectors"
+    ],
+    "aliases": [
+      "ipra",
+      "ra 8371",
+      "ncip",
+      "ra 7277",
+      "magna carta for disabled persons",
+      "labor code",
+      "ra 9994",
+      "senior citizens",
+      "solo parents",
+      "20 percent discount"
+    ],
+    "keywords": [
+      "ipra",
+      "ra 8371",
+      "ncip",
+      "ancestral domain",
+      "fpic",
+      "ra 7277",
+      "pwd",
+      "20 percent discount",
+      "labor",
+      "self-organization",
+      "security of tenure",
+      "living wage",
+      "senior citizens",
+      "ra 9994",
+      "solo parents"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/Human rights in the Philippines/Constitutional protection of human rights"
+    ],
+    "overview": "Laws give special protection to sectors that are more likely to be left behind: indigenous peoples, persons with disabilities, workers, older persons, solo parents and the poor.",
+    "definition": "Indigenous peoples: the Indigenous Peoples' Rights Act (IPRA, RA 8371, 1997) recognizes the rights of Indigenous Cultural Communities and Indigenous Peoples to their ancestral domains, self-governance, social justice and human rights, and cultural integrity. It created the National Commission on Indigenous Peoples (NCIP). Projects in ancestral domains need the free and prior informed consent (FPIC) of the community. Persons with disabilities: RA 7277 (1992) is the Magna Carta for Disabled Persons, amended by RA 9442 (2007), which gives a 20 per cent discount on certain goods and services; later law also grants exemption from value-added tax. Workers: Art. XIII, Sec. 3 gives full protection to labor, local and overseas, organized and unorganized, and guarantees the rights to self-organization, collective bargaining and peaceful concerted activities, including the right to strike, security of tenure, humane conditions of work and a living wage. Vulnerable sectors: the Expanded Senior Citizens Act (RA 9994, 2010) gives senior citizens a 20 per cent discount and VAT exemption; the Solo Parents' Welfare Act (RA 8972, 2000, later expanded) gives benefits to solo parents.",
+    "when": "Use it for items that match a sector to its law or its benefit.",
+    "principles": [
+      "IPRA: four bundles of rights (ancestral domain, self-governance, social justice and human rights, cultural integrity).",
+      "FPIC means that the community agrees freely, before the project, with full information.",
+      "Magna Carta for Disabled Persons: 20 per cent discount; accessibility is also required by Batas Pambansa 344.",
+      "Workers: security of tenure, living wage, the right to organize and bargain, safe conditions.",
+      "Senior citizens: 20 per cent discount and VAT exemption under RA 9994."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify the sector in the question.",
+      "Recall its law and its key benefit or principle.",
+      "Check numbers such as 20 per cent."
+    ],
+    "examples": [
+      {
+        "problem": "What does FPIC stand for in the IPRA?",
+        "options": [
+          "Free and prior informed consent",
+          "Fair and public indigenous council",
+          "Federal plan for indigenous communities",
+          "Full payment for ancestral claims"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is not a term in the law.",
+          "That is not a term in the law.",
+          "That is not a term in the law."
+        ],
+        "answer": "Free and prior informed consent is correct.",
+        "steps": [
+          "It concerns projects in ancestral domains.",
+          "The community must give free and prior informed consent."
+        ]
+      },
+      {
+        "problem": "Which agency was created by the IPRA?",
+        "options": [
+          "National Commission on Indigenous Peoples",
+          "Commission on Human Rights",
+          "Department of Labor and Employment",
+          "National Commission on Muslim Filipinos"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The CHR was created by the Constitution.",
+          "The DOLE deals with labor and employment.",
+          "That agency was created by a different law."
+        ],
+        "answer": "National Commission on Indigenous Peoples is correct.",
+        "steps": [
+          "The law is about indigenous peoples.",
+          "It created the NCIP."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Saying that the 20 per cent discount is given to workers; it is for senior citizens and persons with disabilities.",
+      "Thinking FPIC means only being informed; it also means free consent before the project.",
+      "Confusing the IPRA (RA 8371) with the Magna Carta for Disabled Persons (RA 7277)."
+    ],
+    "exercises": [
+      {
+        "problem": "Which law is the Indigenous Peoples' Rights Act?",
+        "options": [
+          "RA 8371",
+          "RA 7277",
+          "RA 9994",
+          "RA 8972"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the Magna Carta for Disabled Persons.",
+          "That is the Expanded Senior Citizens Act.",
+          "That is the Solo Parents' Welfare Act."
+        ],
+        "answer": "RA 8371 is correct.",
+        "hint": "Enacted in 1997."
+      },
+      {
+        "problem": "Which right is guaranteed to workers by Article XIII, Section 3?",
+        "options": [
+          "Security of tenure",
+          "Lifetime employment for all",
+          "Exemption from taxes",
+          "A government post"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Constitution does not guarantee lifetime employment for all.",
+          "Article XIII, Section 3 does not state this.",
+          "Article XIII, Section 3 does not state this."
+        ],
+        "answer": "Security of tenure is correct.",
+        "hint": "Protection from dismissal without just cause."
+      },
+      {
+        "problem": "Which group is covered by the Expanded Senior Citizens Act (RA 9994)?",
+        "options": [
+          "Older persons",
+          "Children",
+          "Workers in general",
+          "Indigenous peoples"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Children are covered by RA 7610.",
+          "Workers are covered by the Labor Code.",
+          "They are covered by the IPRA."
+        ],
+        "answer": "Older persons is correct.",
+        "hint": "Those 60 years and above."
+      }
+    ]
+  },
+  {
+    "id": "d3-peace-concepts",
+    "title": "What peace means: positive and negative peace",
+    "leaves": [
+      "D3/Peace and conflict concepts/Definition of peace",
+      "D3/Peace and conflict concepts/Positive and negative peace"
+    ],
+    "aliases": [
+      "galtung",
+      "negative peace",
+      "positive peace",
+      "structural violence",
+      "meaning of peace"
+    ],
+    "keywords": [
+      "peace",
+      "negative peace",
+      "positive peace",
+      "violence",
+      "justice",
+      "structural violence",
+      "galtung",
+      "absence of war"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/Peace and conflict concepts/Peacebuilding"
+    ],
+    "overview": "Peace is more than the absence of war. Exam items ask you to tell apart negative peace and positive peace.",
+    "definition": "Negative peace is the absence of direct violence, such as war, fighting or attacks. Positive peace is the presence of justice, equality, cooperation and social institutions that keep violence from returning; it addresses structural violence such as poverty, discrimination and unequal access to services. The terms come from the peace researcher Johan Galtung. In the Philippine Constitution, Article II, Sec. 2 renounces war as an instrument of national policy, and Sec. 5 states that the maintenance of peace and order, the protection of life, liberty and property, and the promotion of the general welfare are essential for the enjoyment by all the people of the blessings of democracy.",
+    "when": "Use it for items that classify a situation as negative or positive peace.",
+    "principles": [
+      "Negative peace = no fighting, but the causes of conflict may still be there.",
+      "Positive peace = justice, fair access to resources and working institutions.",
+      "Structural violence is harm built into unfair social arrangements (such as poverty or exclusion).",
+      "Lasting peace needs positive peace."
+    ],
+    "formulas": [],
+    "steps": [
+      "Ask: is the situation only about no fighting, or about fairness and well-being too?",
+      "If only no fighting: negative peace. If justice and equality are present: positive peace."
+    ],
+    "examples": [
+      {
+        "problem": "A ceasefire stops the fighting but the causes of the conflict remain. This is",
+        "options": [
+          "negative peace",
+          "positive peace",
+          "transitional justice",
+          "mediation"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Positive peace includes justice and equality, which are missing.",
+          "That is about dealing with past abuses.",
+          "That is a method of resolving a dispute."
+        ],
+        "answer": "negative peace is correct.",
+        "steps": [
+          "The fighting has stopped.",
+          "Nothing else has changed, so it is negative peace."
+        ]
+      },
+      {
+        "problem": "A community with fair access to schools, jobs and courts, and with no fighting, shows",
+        "options": [
+          "positive peace",
+          "negative peace",
+          "armed conflict",
+          "insurgency"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is only the absence of fighting.",
+          "There is no fighting.",
+          "There is no rebellion."
+        ],
+        "answer": "positive peace is correct.",
+        "steps": [
+          "Justice and equality are present.",
+          "That is positive peace."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking peace only means silence of guns.",
+      "Calling poverty 'direct violence'; it is structural violence.",
+      "Reversing the terms: negative peace is the weaker kind."
+    ],
+    "exercises": [
+      {
+        "problem": "Structural violence refers to",
+        "options": [
+          "harm built into unjust social arrangements",
+          "fighting between soldiers",
+          "a mediation session",
+          "a peace treaty"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is direct violence.",
+          "That is a method of resolving conflict.",
+          "A treaty is an agreement."
+        ],
+        "answer": "harm built into unjust social arrangements is correct.",
+        "hint": "Poverty or exclusion."
+      },
+      {
+        "problem": "Who is the scholar who popularized the terms positive and negative peace?",
+        "options": [
+          "Johan Galtung",
+          "Karl Marx",
+          "Jean-Jacques Rousseau",
+          "Mahatma Gandhi"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Marx wrote on class and economy, not these peace terms.",
+          "Rousseau wrote on the social contract.",
+          "Gandhi led non-violent action but did not coin these terms."
+        ],
+        "answer": "Johan Galtung is correct.",
+        "hint": "A Norwegian peace researcher."
+      },
+      {
+        "problem": "Which state policy renounces war?",
+        "options": [
+          "Article II, Section 2",
+          "Article II, Section 1",
+          "Article III, Section 1",
+          "Article VII, Section 18"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That says the State is democratic and republican.",
+          "That is on due process.",
+          "That is on the Commander-in-Chief."
+        ],
+        "answer": "Article II, Section 2 is correct.",
+        "hint": "The renunciation of war."
+      }
+    ]
+  },
+  {
+    "id": "d3-resolving-conflict",
+    "title": "Preventing and resolving conflict",
+    "leaves": [
+      "D3/Peace and conflict concepts/Conflict resolution",
+      "D3/Peace and conflict concepts/Conflict prevention",
+      "D3/Peace and conflict concepts/Mediation",
+      "D3/Peace and conflict concepts/Negotiation",
+      "D3/Peace and conflict concepts/Reconciliation",
+      "D3/Peace and conflict concepts/Peacebuilding",
+      "D3/Peace and conflict concepts/Dialogue and diplomacy"
+    ],
+    "aliases": [
+      "mediation",
+      "negotiation",
+      "arbitration",
+      "conciliation",
+      "katarungang pambarangay",
+      "peacebuilding",
+      "diplomacy",
+      "article 33 un charter"
+    ],
+    "keywords": [
+      "conflict resolution",
+      "prevention",
+      "early warning",
+      "mediation",
+      "negotiation",
+      "arbitration",
+      "reconciliation",
+      "peacebuilding",
+      "dialogue",
+      "diplomacy",
+      "lupon",
+      "katarungang pambarangay",
+      "fifteen days"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/Peace and conflict concepts/Positive and negative peace"
+    ],
+    "overview": "Peace work has a set of methods. Each has a different role for the people in conflict and for any third party.",
+    "definition": "Negotiation: the parties talk directly and decide for themselves. Mediation: a neutral third party helps the parties reach their own agreement, but does not decide for them. Conciliation: a third party helps rebuild communication and suggests terms. Arbitration: a neutral third party hears both sides and gives a decision that binds them. Conflict prevention: acting early, for example through early warning and by addressing causes, so that disputes do not turn violent. Reconciliation: rebuilding relationships after violence, through truth-telling, apology, forgiveness and reparation. Peacebuilding: long-term work to address the root causes of conflict and prevent its return, such as justice, development and strong institutions. Dialogue and diplomacy: peaceful communication between groups or states; Article 33 of the UN Charter lists negotiation, enquiry, mediation, conciliation, arbitration, judicial settlement and resort to regional agencies as peaceful means. In the barangay, the Katarungang Pambarangay gives the Punong Barangay fifteen days to mediate a dispute before the Pangkat ng Tagapagkasundo takes over.",
+    "when": "Use it for items that match a situation to the method and for terms of the barangay justice system.",
+    "principles": [
+      "Negotiation: no third party. Mediation: a neutral helper; the parties decide. Arbitration: the third party decides.",
+      "Prevention comes before violence; resolution during a dispute; reconciliation and peacebuilding after.",
+      "The Katarungang Pambarangay tries to settle disputes between residents of the same city or municipality before they go to court.",
+      "Dialogue means listening and exchanging views; diplomacy is its use between states."
+    ],
+    "formulas": [],
+    "steps": [
+      "Ask: is there a third party? Does the third party decide?",
+      "Ask: is it before, during or after the conflict?",
+      "Match to the method."
+    ],
+    "examples": [
+      {
+        "problem": "A neutral person helps two neighbors reach their own agreement but makes no ruling. This is",
+        "options": [
+          "mediation",
+          "arbitration",
+          "litigation",
+          "negotiation"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "An arbitrator gives a binding decision.",
+          "That is a court case.",
+          "In negotiation there is no third party."
+        ],
+        "answer": "mediation is correct.",
+        "steps": [
+          "A neutral third party is present.",
+          "The parties decide, so it is mediation."
+        ]
+      },
+      {
+        "problem": "Which is done before violence breaks out?",
+        "options": [
+          "Conflict prevention",
+          "Reconciliation",
+          "Transitional justice",
+          "Peacebuilding after war"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That takes place after violence.",
+          "That deals with past abuses.",
+          "That is post-conflict work."
+        ],
+        "answer": "Conflict prevention is correct.",
+        "steps": [
+          "The question asks for 'before'.",
+          "Conflict prevention acts early."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Confusing mediation (parties decide) with arbitration (third party decides).",
+      "Saying negotiation needs a neutral third party.",
+      "Thinking reconciliation is the same as peace talks; it is rebuilding relationships."
+    ],
+    "exercises": [
+      {
+        "problem": "In which method does a neutral third party make a binding decision?",
+        "options": [
+          "Arbitration",
+          "Mediation",
+          "Negotiation",
+          "Dialogue"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The mediator helps but does not decide.",
+          "There is no third party.",
+          "Dialogue is an exchange of views."
+        ],
+        "answer": "Arbitration is correct.",
+        "hint": "Like a private judge."
+      },
+      {
+        "problem": "Who first tries to mediate in a barangay dispute?",
+        "options": [
+          "The Punong Barangay",
+          "The Mayor",
+          "The Regional Trial Court",
+          "The Governor"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Mayor does not start the barangay process.",
+          "Courts are the last resort.",
+          "The Governor does not handle barangay disputes."
+        ],
+        "answer": "The Punong Barangay is correct.",
+        "hint": "Head of the barangay."
+      },
+      {
+        "problem": "Long-term work on the root causes of conflict is called",
+        "options": [
+          "peacebuilding",
+          "negotiation",
+          "arbitration",
+          "ceasefire"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Negotiation is a direct talk between parties.",
+          "Arbitration gives a binding ruling.",
+          "A ceasefire only stops fighting."
+        ],
+        "answer": "peacebuilding is correct.",
+        "hint": "Building lasting peace."
+      }
+    ]
+  },
+  {
+    "id": "d3-armed-conflict-security",
+    "title": "Armed conflict, insurgency, terrorism and displacement",
+    "leaves": [
+      "D3/Peace and security issues/Armed conflict",
+      "D3/Peace and security issues/Insurgency",
+      "D3/Peace and security issues/Terrorism",
+      "D3/Peace and security issues/Internal displacement"
+    ],
+    "aliases": [
+      "armed conflict",
+      "insurgency",
+      "terrorism",
+      "anti-terrorism act",
+      "ra 11479",
+      "idp",
+      "guiding principles on internal displacement",
+      "geneva conventions"
+    ],
+    "keywords": [
+      "armed conflict",
+      "international",
+      "non-international",
+      "geneva conventions",
+      "insurgency",
+      "rebellion",
+      "terrorism",
+      "ra 11479",
+      "anti-terrorism council",
+      "internally displaced",
+      "guiding principles",
+      "evacuees"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/Violations and protections/Protection of civilians"
+    ],
+    "overview": "Several security problems affect peace and human rights. The exam asks for definitions and for the Philippine law on terrorism.",
+    "definition": "An armed conflict is a situation of organized fighting. It may be international (between states) or non-international (between a state and armed groups, or between groups). International humanitarian law (the Geneva Conventions of 1949 and their protocols) sets the rules of war for both. An insurgency is an organized, armed rebellion against a government by a group that wants to change or overthrow it. Terrorism is the use of violence or threats against civilians to spread fear and force a government or group to act; the Philippines defines and punishes it through the Anti-Terrorism Act of 2020 (RA 11479, signed on July 3, 2020), which repealed the Human Security Act of 2007 (RA 9372) and created the Anti-Terrorism Council. Internally displaced persons (IDPs) are people forced to flee their homes because of armed conflict, violence, human rights violations or disasters, who remain inside their own country. The UN Guiding Principles on Internal Displacement (1998) set their rights.",
+    "when": "Use it for items that define these terms or name the law.",
+    "principles": [
+      "Armed conflict: international or non-international; IHL applies to both.",
+      "Insurgency: an armed challenge to a government by a rebel group.",
+      "Terrorism: violence against civilians to create fear for political ends; RA 11479 (2020).",
+      "IDPs stay within their country; refugees cross a border.",
+      "All persons, including IDPs and civilians, are entitled to protection, aid and return in safety."
+    ],
+    "formulas": [],
+    "steps": [
+      "Decide what is described: fighting, rebellion, attacks on civilians or people who fled.",
+      "Use the key test: the state versus rebel, civilians and fear, inside or across borders.",
+      "Match the term."
+    ],
+    "examples": [
+      {
+        "problem": "People who flee their homes because of fighting but stay in their own country are",
+        "options": [
+          "internally displaced persons",
+          "refugees",
+          "migrants",
+          "insurgents"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Refugees cross an international border.",
+          "Migrants move by choice, usually for work.",
+          "Insurgents are armed rebels."
+        ],
+        "answer": "internally displaced persons is correct.",
+        "steps": [
+          "They did not cross a border.",
+          "They are internally displaced persons."
+        ]
+      },
+      {
+        "problem": "Which law defines and punishes terrorism in the Philippines today?",
+        "options": [
+          "RA 11479",
+          "RA 9372",
+          "RA 9851",
+          "RA 7610"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That law was repealed by RA 11479.",
+          "That law is on crimes against international humanitarian law.",
+          "That law protects children from abuse."
+        ],
+        "answer": "RA 11479 is correct.",
+        "steps": [
+          "The latest law is the Anti-Terrorism Act of 2020.",
+          "It is RA 11479."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Calling IDPs 'refugees'; refugees are outside their country.",
+      "Thinking IHL applies only to wars between states.",
+      "Believing the Human Security Act (RA 9372) is still the law; it was repealed."
+    ],
+    "exercises": [
+      {
+        "problem": "An organized armed rebellion against the government is",
+        "options": [
+          "an insurgency",
+          "a plebiscite",
+          "a mediation",
+          "a coup d'etat only"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is a vote.",
+          "That is a peaceful method.",
+          "A coup is a sudden seizure of power, not long-term organized rebellion."
+        ],
+        "answer": "an insurgency is correct.",
+        "hint": "Think of rebels."
+      },
+      {
+        "problem": "The body created by the Anti-Terrorism Act of 2020 is the",
+        "options": [
+          "Anti-Terrorism Council",
+          "Commission on Human Rights",
+          "Commission on Audit",
+          "Judicial and Bar Council"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The CHR was created by the Constitution.",
+          "The COA audits funds.",
+          "The JBC nominates judges."
+        ],
+        "answer": "Anti-Terrorism Council is correct.",
+        "hint": "Name of the law."
+      },
+      {
+        "problem": "The UN Guiding Principles of 1998 concern",
+        "options": [
+          "internal displacement",
+          "terrorism financing",
+          "child labor",
+          "climate change"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Not the subject.",
+          "Not the subject.",
+          "Not the subject."
+        ],
+        "answer": "internal displacement is correct.",
+        "hint": "People who flee but stay."
+      }
+    ]
+  },
+  {
+    "id": "d3-inequality-discrimination-ip",
+    "title": "Inequality, religious and cultural discrimination, and indigenous peoples",
+    "leaves": [
+      "D3/Peace and security issues/Social inequality",
+      "D3/Peace and security issues/Religious and cultural discrimination",
+      "D3/Peace and security issues/Indigenous peoples' rights"
+    ],
+    "aliases": [
+      "social inequality",
+      "poverty",
+      "religious discrimination",
+      "cultural discrimination",
+      "ncmf",
+      "ancestral domain conflict",
+      "4ps",
+      "root causes of conflict"
+    ],
+    "keywords": [
+      "inequality",
+      "poverty",
+      "root causes",
+      "discrimination",
+      "religion",
+      "culture",
+      "ncmf",
+      "ancestral domain",
+      "fpic",
+      "ipra",
+      "4ps",
+      "pantawid pamilya"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/Peace and conflict concepts/Peacebuilding",
+      "D3/Human rights in the Philippines/Rights of indigenous peoples"
+    ],
+    "overview": "Unequal treatment, poverty and threats to culture and land are root causes of conflict. Addressing them is part of lasting peace.",
+    "definition": "Social inequality is the unequal distribution of wealth, services and opportunities among groups. Art. XIII, Sec. 1 of the Constitution orders Congress to give the highest priority to measures that protect the right of all the people to human dignity, reduce social, economic and political inequalities, and remove cultural inequities by equitably diffusing wealth and political power for the common good. The Pantawid Pamilyang Pilipino Program (4Ps), made into law by RA 11310 (2019), gives conditional cash grants to poor households. Religious and cultural discrimination is unfair treatment because of religion, ethnicity or culture. The Constitution guarantees freedom of religion (Art. III, Sec. 5) and the separation of Church and State (Art. II, Sec. 6). The National Commission on Muslim Filipinos (NCMF, RA 9997 of 2010) serves Muslim Filipinos. Indigenous peoples often face disputes over ancestral domains, especially where mining, logging, plantations or dams are proposed; IPRA requires free and prior informed consent.",
+    "when": "Use it for items on root causes of conflict and the protections against discrimination.",
+    "principles": [
+      "Inequality and exclusion are root causes of conflict; fairness lowers the risk of violence.",
+      "Religious freedom and non-discrimination are both guaranteed by the Constitution.",
+      "The NCMF serves Muslim Filipinos; the NCIP serves indigenous peoples.",
+      "In ancestral domains, projects need FPIC.",
+      "4Ps gives cash grants to poor families on condition that children attend school and have health check-ups."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify the problem (inequality, religious or cultural discrimination, land conflict).",
+      "Recall the right or agency that answers it.",
+      "Choose the option that names it."
+    ],
+    "examples": [
+      {
+        "problem": "Which program provides conditional cash grants to poor households?",
+        "options": [
+          "Pantawid Pamilyang Pilipino Program",
+          "Katarungang Pambarangay",
+          "Comprehensive Agreement on the Bangsamoro",
+          "Expanded Senior Citizens Act"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the barangay justice system.",
+          "That is a peace agreement.",
+          "That law gives benefits to older persons."
+        ],
+        "answer": "Pantawid Pamilyang Pilipino Program is correct.",
+        "steps": [
+          "The grants are conditional on schooling and health visits.",
+          "That is 4Ps."
+        ]
+      },
+      {
+        "problem": "A company wants to mine inside an ancestral domain. What must it obtain first?",
+        "options": [
+          "The free and prior informed consent of the community",
+          "A permit from the barangay only",
+          "The approval of the nearest city",
+          "Nothing, if it pays taxes"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "IPRA requires the community's consent.",
+          "A city approval does not replace FPIC.",
+          "Payment of taxes does not replace consent."
+        ],
+        "answer": "The free and prior informed consent of the community is correct.",
+        "steps": [
+          "IPRA protects ancestral domains.",
+          "It requires FPIC."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Believing only poverty causes conflict; cultural and religious exclusion also do.",
+      "Mixing up the NCMF (Muslim Filipinos) with the NCIP (indigenous peoples).",
+      "Treating FPIC as a one-time notice instead of genuine consent."
+    ],
+    "exercises": [
+      {
+        "problem": "Article XIII, Section 1 orders Congress to",
+        "options": [
+          "reduce social, economic and political inequalities",
+          "abolish all taxes",
+          "set the price of all goods",
+          "create a state religion"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Article XIII, Section 1 does not say this.",
+          "Article XIII, Section 1 does not say this.",
+          "The Constitution separates Church and State."
+        ],
+        "answer": "reduce social, economic and political inequalities is correct.",
+        "hint": "Social justice."
+      },
+      {
+        "problem": "Which agency serves Muslim Filipinos?",
+        "options": [
+          "National Commission on Muslim Filipinos",
+          "National Commission on Indigenous Peoples",
+          "Commission on Human Rights",
+          "Philippine Commission on Women"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That serves indigenous peoples.",
+          "That watches over human rights for all.",
+          "That advances women's rights."
+        ],
+        "answer": "National Commission on Muslim Filipinos is correct.",
+        "hint": "NCMF."
+      },
+      {
+        "problem": "Discrimination because of religion violates",
+        "options": [
+          "freedom of religion and equal protection",
+          "only tax laws",
+          "only election laws",
+          "nothing in the Constitution"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Not the subject.",
+          "Not the subject.",
+          "Art. III guarantees both."
+        ],
+        "answer": "freedom of religion and equal protection is correct.",
+        "hint": "Article III."
+      }
+    ]
+  },
+  {
+    "id": "d3-bangsamoro-transitional",
+    "title": "The Bangsamoro peace process, transitional justice and community peacebuilding",
+    "leaves": [
+      "D3/Peace and security issues/Bangsamoro peace process",
+      "D3/Peace and security issues/Transitional justice",
+      "D3/Peace and security issues/Community-based peacebuilding"
+    ],
+    "aliases": [
+      "bangsamoro",
+      "barmm",
+      "moro islamic liberation front",
+      "milf",
+      "mnlf",
+      "cab",
+      "ra 11054",
+      "bangsamoro organic law",
+      "transitional justice",
+      "ra 10368",
+      "zones of peace",
+      "unscr 1325"
+    ],
+    "keywords": [
+      "bangsamoro",
+      "barmm",
+      "milf",
+      "mnlf",
+      "cab",
+      "comprehensive agreement",
+      "ra 11054",
+      "bangsamoro organic law",
+      "plebiscite",
+      "bangsamoro transition authority",
+      "transitional justice",
+      "truth",
+      "reparation",
+      "ra 10368",
+      "zones of peace",
+      "women peace and security",
+      "1325"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/Peace and conflict concepts/Reconciliation"
+    ],
+    "overview": "The Bangsamoro peace process is the best-known Philippine peace process. Transitional justice and community peacebuilding are the tools that help make peace last.",
+    "definition": "The Bangsamoro peace process led to a settlement between the Government and the Moro Islamic Liberation Front (MILF). Earlier steps include the 1976 Tripoli Agreement and the 1996 Final Peace Agreement with the Moro National Liberation Front (MNLF), and the creation of the Autonomous Region in Muslim Mindanao (ARMM) in 1989. The Framework Agreement on the Bangsamoro was signed in October 2012, and the Comprehensive Agreement on the Bangsamoro (CAB) on March 27, 2014. Congress then passed the Bangsamoro Organic Law (RA 11054), which President Duterte signed on July 26, 2018. It was ratified in plebiscites in January and February 2019, created the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) in place of the ARMM, and set up the Bangsamoro Transition Authority to lead the region during the transition. Transitional justice is the set of ways a society deals with past abuses: truth-telling, justice, reparation for victims, and reforms to prevent repetition. RA 10368 (2013) recognizes and gives reparation to victims of human rights violations during martial law. Community-based peacebuilding includes local peace zones, barangay mediation, and the role of women, youth and elders; the Philippines adopted a National Action Plan on Women, Peace and Security under UN Security Council Resolution 1325.",
+    "when": "Use it for items on the names and order of the peace agreements and on transitional justice.",
+    "principles": [
+      "Order: 1976 Tripoli Agreement; 1989 ARMM; 1996 MNLF Final Peace Agreement; 2012 Framework Agreement; 2014 CAB; 2018 BOL (RA 11054); 2019 plebiscites; BARMM.",
+      "The CAB is between the Government and the MILF.",
+      "Transitional justice has four parts: truth, justice, reparation and guarantees of non-repetition.",
+      "RA 10368 gives recognition and reparation to victims of martial law abuses.",
+      "Local peace work: peace zones, barangay mediation, inclusion of women and youth (UNSCR 1325)."
+    ],
+    "formulas": [],
+    "steps": [
+      "Place the item on the timeline.",
+      "Match the party (MNLF or MILF) to the agreement.",
+      "For transitional justice, choose the answer about the past and victims."
+    ],
+    "examples": [
+      {
+        "problem": "Which law created the Bangsamoro Autonomous Region in Muslim Mindanao?",
+        "options": [
+          "RA 11054, the Bangsamoro Organic Law",
+          "RA 9054",
+          "RA 6734",
+          "RA 9372"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That law expanded the ARMM earlier.",
+          "That law created the ARMM.",
+          "That is the Human Security Act."
+        ],
+        "answer": "RA 11054, the Bangsamoro Organic Law is correct.",
+        "steps": [
+          "BARMM replaced the ARMM.",
+          "The law is the Bangsamoro Organic Law, RA 11054."
+        ]
+      },
+      {
+        "problem": "The Comprehensive Agreement on the Bangsamoro was signed between the Government and the",
+        "options": [
+          "Moro Islamic Liberation Front",
+          "Moro National Liberation Front",
+          "New People's Army",
+          "Abu Sayyaf Group"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The MNLF signed the 1996 Final Peace Agreement.",
+          "That is a communist rebel group.",
+          "That group did not sign the CAB."
+        ],
+        "answer": "Moro Islamic Liberation Front is correct.",
+        "steps": [
+          "The CAB was signed in 2014.",
+          "The other party was the MILF."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Confusing the MNLF (1996 agreement) with the MILF (2014 CAB).",
+      "Thinking transitional justice only means criminal trials; it also includes truth, reparation and reform.",
+      "Putting the BOL before the CAB; the CAB (2014) came before the BOL (2018)."
+    ],
+    "exercises": [
+      {
+        "problem": "Which agreement was signed in 1996?",
+        "options": [
+          "The Final Peace Agreement with the MNLF",
+          "The Comprehensive Agreement on the Bangsamoro",
+          "The Tripoli Agreement",
+          "The Framework Agreement on the Bangsamoro"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That was signed in 2014.",
+          "That was signed in 1976.",
+          "That was signed in 2012."
+        ],
+        "answer": "The Final Peace Agreement with the MNLF is correct.",
+        "hint": "Between Tripoli and the CAB."
+      },
+      {
+        "problem": "Which is part of transitional justice?",
+        "options": [
+          "Reparation for victims of past abuses",
+          "Construction of a new capital",
+          "Tax reform",
+          "Election of a new president"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is not part of transitional justice.",
+          "That is not part of transitional justice.",
+          "That is not part of transitional justice."
+        ],
+        "answer": "Reparation for victims of past abuses is correct.",
+        "hint": "Dealing with the past."
+      },
+      {
+        "problem": "UN Security Council Resolution 1325 is about",
+        "options": [
+          "women, peace and security",
+          "climate change",
+          "nuclear weapons",
+          "international trade"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Not the subject.",
+          "Not the subject.",
+          "Not the subject."
+        ],
+        "answer": "women, peace and security is correct.",
+        "hint": "Women in peace processes."
+      }
+    ]
+  },
+  {
+    "id": "d3-serious-violations",
+    "title": "Torture, enforced disappearance, extrajudicial killing and protection of civilians",
+    "leaves": [
+      "D3/Violations and protections/Torture",
+      "D3/Violations and protections/Enforced disappearance",
+      "D3/Violations and protections/Extrajudicial killing",
+      "D3/Violations and protections/Protection of civilians"
+    ],
+    "aliases": [
+      "anti-torture act",
+      "ra 9745",
+      "ra 10353",
+      "writ of amparo",
+      "extrajudicial killing",
+      "geneva conventions",
+      "distinction",
+      "proportionality",
+      "ra 9851",
+      "carhrihl"
+    ],
+    "keywords": [
+      "torture",
+      "ra 9745",
+      "non-derogable",
+      "enforced disappearance",
+      "ra 10353",
+      "extrajudicial",
+      "writ of amparo",
+      "geneva conventions",
+      "distinction",
+      "proportionality",
+      "civilians",
+      "ra 9851",
+      "ra 11188"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/Human rights in the Philippines/Constitutional protection of human rights"
+    ],
+    "overview": "Some violations are so serious that the law forbids them in every circumstance. The Philippines has laws and remedies against torture, enforced disappearance and killings outside the law, and against attacks on civilians.",
+    "definition": "Torture (RA 9745, the Anti-Torture Act of 2009): an act by which severe pain or suffering, physical or mental, is intentionally inflicted on a person to obtain information or a confession, to punish, to intimidate or coerce, or for any reason based on discrimination, by or with the consent of a person in authority. No circumstance, such as war or a public emergency, can justify torture, and a statement obtained by torture is inadmissible in evidence. Enforced or involuntary disappearance (RA 10353, 2012): the arrest, detention or abduction of a person by, or with the authorization or support of, the State, followed by a refusal to acknowledge it or to reveal the person's fate or whereabouts, which places the person outside the protection of the law. Extrajudicial killing: a killing without due process, carried out by state agents or with their consent. The Supreme Court created the writ of amparo in 2007 to protect the right to life, liberty and security against extralegal killings and enforced disappearances. Protection of civilians: International humanitarian law, found in the four Geneva Conventions of 1949, requires the parties to a conflict to distinguish between civilians and fighters, to use force proportionately, to take precautions, and to treat detainees humanely. RA 9851 (2009) punishes crimes against international humanitarian law, genocide and other crimes against humanity; RA 11188 (2019) protects children in situations of armed conflict.",
+    "when": "Use it for items that define each violation and match it to its law or remedy.",
+    "principles": [
+      "Torture is forbidden at all times; there are no exceptions.",
+      "In an enforced disappearance, the State refuses to say where the person is.",
+      "The writ of amparo is a court remedy for threatened or actual extralegal killings and disappearances.",
+      "IHL principles: distinction, proportionality, precaution and humane treatment.",
+      "Attacks on civilians and civilian objects are prohibited."
+    ],
+    "formulas": [],
+    "steps": [
+      "Read what was done to the person and who did it.",
+      "Match it to torture, disappearance, killing outside the law or attack on civilians.",
+      "Recall the law or remedy."
+    ],
+    "examples": [
+      {
+        "problem": "A man is arrested by soldiers who later deny holding him and refuse to say where he is. This is",
+        "options": [
+          "enforced disappearance",
+          "torture",
+          "trafficking",
+          "a lawful arrest"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Torture is the infliction of severe pain; here the issue is the refusal to disclose.",
+          "Trafficking concerns exploitation of persons.",
+          "A lawful arrest is acknowledged and the person is brought before a court."
+        ],
+        "answer": "enforced disappearance is correct.",
+        "steps": [
+          "The State refuses to acknowledge the detention.",
+          "That is an enforced disappearance under RA 10353."
+        ]
+      },
+      {
+        "problem": "Which court remedy protects a person threatened by an extralegal killing?",
+        "options": [
+          "Writ of amparo",
+          "Writ of certiorari",
+          "Writ of execution",
+          "Writ of possession"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That reviews grave abuse of discretion.",
+          "That enforces a final judgment.",
+          "That gives possession of property."
+        ],
+        "answer": "Writ of amparo is correct.",
+        "steps": [
+          "It was created in 2007.",
+          "It protects the right to life, liberty and security."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Believing torture may be allowed in a state of emergency; it may never be.",
+      "Mixing up the laws: RA 9745 is the Anti-Torture Act and RA 10353 is the anti-disappearance law.",
+      "Thinking IHL protects only soldiers; it protects civilians and persons out of combat."
+    ],
+    "exercises": [
+      {
+        "problem": "Which law is the Anti-Torture Act of 2009?",
+        "options": [
+          "RA 9745",
+          "RA 10353",
+          "RA 9851",
+          "RA 9262"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the anti-disappearance law.",
+          "That punishes crimes against IHL and humanity.",
+          "That is the Anti-VAWC Act."
+        ],
+        "answer": "RA 9745 is correct.",
+        "hint": "Passed in 2009."
+      },
+      {
+        "problem": "Which principle of IHL requires attacks to be directed only at fighters and military targets?",
+        "options": [
+          "Distinction",
+          "Proportionality",
+          "Sovereignty",
+          "Reciprocity"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That requires that harm to civilians not be excessive compared to the military advantage.",
+          "That is a principle among states.",
+          "Humane treatment does not depend on the other side's behavior."
+        ],
+        "answer": "Distinction is correct.",
+        "hint": "Telling civilians from fighters."
+      },
+      {
+        "problem": "A statement obtained by torture is",
+        "options": [
+          "inadmissible in evidence",
+          "admissible if true",
+          "admissible with the judge's permission",
+          "admissible against third parties"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Anti-Torture Act forbids it even if true.",
+          "The Anti-Torture Act does not allow this.",
+          "The Anti-Torture Act does not allow this."
+        ],
+        "answer": "inadmissible in evidence is correct.",
+        "hint": "Excluded from trial."
+      }
+    ]
+  },
+  {
+    "id": "d3-trafficking-abuse-gbv",
+    "title": "Human trafficking, child abuse and gender-based violence",
+    "leaves": [
+      "D3/Violations and protections/Human trafficking",
+      "D3/Violations and protections/Child abuse",
+      "D3/Violations and protections/Gender-based violence"
+    ],
+    "aliases": [
+      "ra 9208",
+      "ra 10364",
+      "ra 11862",
+      "iacat",
+      "ra 7610",
+      "ra 9775",
+      "ra 11930",
+      "osaec",
+      "ra 9262",
+      "barangay protection order",
+      "vawc",
+      "safe spaces"
+    ],
+    "keywords": [
+      "trafficking",
+      "ra 9208",
+      "ra 10364",
+      "iacat",
+      "exploitation",
+      "coercion",
+      "child abuse",
+      "ra 7610",
+      "osaec",
+      "ra 11930",
+      "gender-based violence",
+      "ra 9262",
+      "barangay protection order",
+      "fifteen days",
+      "ra 11313"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/Human rights in the Philippines/Rights of women",
+      "D3/Human rights in the Philippines/Rights of children"
+    ],
+    "overview": "Trafficking, child abuse and gender-based violence are serious violations with their own laws and remedies.",
+    "definition": "Human trafficking (RA 9208, the Anti-Trafficking in Persons Act of 2003, expanded by RA 10364 in 2012 and amended again by RA 11862 in 2022): the recruitment, transportation, transfer, harboring or receipt of persons, by threat, force, coercion, abduction, fraud, deception, abuse of power or of a position of vulnerability, for the purpose of exploitation such as prostitution, forced labor, slavery or the removal of organs. For a child, trafficking exists even without those means. The Inter-Agency Council Against Trafficking (IACAT) leads the response. Child abuse (RA 7610): includes physical and psychological abuse, neglect, cruelty, sexual abuse and emotional maltreatment of a child below eighteen; RA 11930 (2022) punishes online sexual abuse or exploitation of children (OSAEC). Gender-based violence: RA 9262 punishes physical, sexual, psychological and economic abuse of a woman or her child by a husband, former husband or a partner or former partner. Protection orders include a Barangay Protection Order (BPO), valid for fifteen days, and temporary and permanent protection orders from the court. The Safe Spaces Act (RA 11313) punishes gender-based sexual harassment in streets, public spaces, online, workplaces and schools.",
+    "when": "Use it for items that define these violations and name the law or the protection order.",
+    "principles": [
+      "Trafficking has three parts: the act, the means, and the purpose of exploitation; for children, the means is not needed.",
+      "A trafficking victim's consent is irrelevant when force, fraud or coercion is used.",
+      "RA 7610 protects children from abuse, exploitation and discrimination.",
+      "The BPO is issued by the Punong Barangay and lasts 15 days.",
+      "RA 9262 covers violence in intimate relationships, including former partners."
+    ],
+    "formulas": [],
+    "steps": [
+      "Find the harm (exploitation, child abuse, partner violence, harassment).",
+      "Match the law.",
+      "For VAWC, recall the protection orders."
+    ],
+    "examples": [
+      {
+        "problem": "How long is a Barangay Protection Order valid?",
+        "options": [
+          "Fifteen days",
+          "Seven days",
+          "Thirty days",
+          "One year"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Seven days is not the period.",
+          "Thirty days is not the period.",
+          "One year is not the period."
+        ],
+        "answer": "Fifteen days is correct.",
+        "steps": [
+          "RA 9262 sets the period.",
+          "A BPO lasts fifteen days."
+        ]
+      },
+      {
+        "problem": "A girl aged 16 is recruited to work abroad and is forced into prostitution. What is the offense?",
+        "options": [
+          "Trafficking in persons",
+          "Illegal recruitment only",
+          "A civil dispute",
+          "Child labor only"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Illegal recruitment is a separate offense and does not cover the exploitation.",
+          "It is a crime.",
+          "The forced sexual exploitation makes it trafficking."
+        ],
+        "answer": "Trafficking in persons is correct.",
+        "steps": [
+          "She was recruited and then exploited.",
+          "That is trafficking in persons."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking a victim's 'consent' means no trafficking took place.",
+      "Assuming RA 9262 protects only married women.",
+      "Mixing up the agency that leads the fight against trafficking (IACAT) with the CHR."
+    ],
+    "exercises": [
+      {
+        "problem": "Which agency leads the government response against trafficking?",
+        "options": [
+          "Inter-Agency Council Against Trafficking",
+          "Commission on Audit",
+          "Civil Service Commission",
+          "Commission on Elections"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The COA audits funds.",
+          "The CSC governs the civil service.",
+          "The COMELEC manages elections."
+        ],
+        "answer": "Inter-Agency Council Against Trafficking is correct.",
+        "hint": "IACAT."
+      },
+      {
+        "problem": "Which law punishes online sexual abuse or exploitation of children?",
+        "options": [
+          "RA 11930",
+          "RA 9262",
+          "RA 9003",
+          "RA 6713"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is about violence against women and their children.",
+          "That is the solid waste law.",
+          "That is the code of conduct for public officials."
+        ],
+        "answer": "RA 11930 is correct.",
+        "hint": "A 2022 law on OSAEC."
+      },
+      {
+        "problem": "Which law punishes gender-based sexual harassment in public spaces and online?",
+        "options": [
+          "RA 11313",
+          "RA 7610",
+          "RA 9745",
+          "RA 3019"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That protects children.",
+          "That is the Anti-Torture Act.",
+          "That is the Anti-Graft Act."
+        ],
+        "answer": "RA 11313 is correct.",
+        "hint": "Safe Spaces Act."
+      }
+    ]
+  },
+  {
+    "id": "d3-discrimination-justice",
+    "title": "Discrimination and access to justice",
+    "leaves": [
+      "D3/Violations and protections/Discrimination",
+      "D3/Violations and protections/Access to justice"
+    ],
+    "aliases": [
+      "discrimination",
+      "equal protection",
+      "icerd",
+      "ra 10911",
+      "access to justice",
+      "public attorney's office",
+      "pao",
+      "free legal assistance",
+      "katarungang pambarangay"
+    ],
+    "keywords": [
+      "discrimination",
+      "equal protection",
+      "icerd",
+      "age discrimination",
+      "ra 10911",
+      "access to justice",
+      "free access to courts",
+      "pao",
+      "legal aid",
+      "katarungang pambarangay",
+      "small claims"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D3/Fundamental human rights/Civil rights"
+    ],
+    "overview": "Discrimination denies people equal treatment. Access to justice means that everyone, including the poor, can use the courts and other bodies to protect their rights.",
+    "definition": "Discrimination is any distinction, exclusion or preference based on race, sex, religion, ethnicity, disability, age or other status that harms the equal enjoyment of rights. The UDHR (Articles 1, 2 and 7) and the Constitution (Art. III, Sec. 1, equal protection) prohibit it. The International Convention on the Elimination of All Forms of Racial Discrimination (ICERD) was adopted in 1965. In Philippine law, RA 10911 (2016) prohibits age discrimination in employment, and other laws protect women, persons with disabilities and indigenous peoples. Access to justice: Art. III, Sec. 11 states that free access to the courts and quasi-judicial bodies and adequate legal assistance shall not be denied to any person by reason of poverty. The Public Attorney's Office (PAO) provides free legal assistance to indigent persons. The Katarungang Pambarangay settles disputes in the barangay before they reach court, and small claims procedures offer a simple way to recover small money claims without a lawyer.",
+    "when": "Use it for items on what discrimination is and on the institutions that provide justice to the poor.",
+    "principles": [
+      "Equal protection forbids unreasonable discrimination.",
+      "Laws against discrimination cover women (Magna Carta of Women), persons with disabilities (RA 7277), workers by age (RA 10911) and others.",
+      "The Constitution guarantees free access to courts and legal assistance regardless of poverty.",
+      "The PAO represents poor litigants; the barangay justice system gives a quick and cheap first step."
+    ],
+    "formulas": [],
+    "steps": [
+      "Ask: is a person treated worse because of a personal characteristic?",
+      "For justice, ask: who can help a person who cannot pay a lawyer?",
+      "Match to the law or institution."
+    ],
+    "examples": [
+      {
+        "problem": "A company refuses to hire applicants above 35 for a job that does not need youth. Which law is violated?",
+        "options": [
+          "RA 10911, the Anti-Age Discrimination in Employment Act",
+          "RA 9262",
+          "RA 9003",
+          "RA 7610"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That law concerns violence against women and children.",
+          "That law is on solid waste.",
+          "That law is on child abuse."
+        ],
+        "answer": "RA 10911, the Anti-Age Discrimination in Employment Act is correct.",
+        "steps": [
+          "The refusal is based on age.",
+          "RA 10911 prohibits it."
+        ]
+      },
+      {
+        "problem": "Which office provides free legal help to poor persons?",
+        "options": [
+          "Public Attorney's Office",
+          "Commission on Audit",
+          "Bureau of Internal Revenue",
+          "Land Transportation Office"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The COA audits funds.",
+          "The BIR collects taxes.",
+          "The LTO registers vehicles and drivers."
+        ],
+        "answer": "Public Attorney's Office is correct.",
+        "steps": [
+          "The Constitution guarantees legal assistance regardless of poverty.",
+          "The PAO provides it."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking any difference in treatment is discrimination; reasonable classification is allowed.",
+      "Believing access to courts depends on ability to pay; the Constitution forbids denial by reason of poverty.",
+      "Forgetting the barangay as the first step for many local disputes."
+    ],
+    "exercises": [
+      {
+        "problem": "Which section of Article III guarantees free access to courts?",
+        "options": [
+          "Section 11",
+          "Section 1",
+          "Section 7",
+          "Section 21"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is on due process and equal protection.",
+          "That is on the right to information.",
+          "That is on double jeopardy."
+        ],
+        "answer": "Section 11 is correct.",
+        "hint": "Poverty is no bar."
+      },
+      {
+        "problem": "Discrimination means",
+        "options": [
+          "unfair difference in treatment based on a personal characteristic",
+          "any law that classifies people",
+          "a strict application of the law",
+          "a court decision"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Reasonable classification is allowed.",
+          "That is not discrimination.",
+          "A court decision is not discrimination by itself."
+        ],
+        "answer": "unfair difference in treatment based on a personal characteristic is correct.",
+        "hint": "Unfair treatment."
+      },
+      {
+        "problem": "The ICERD concerns",
+        "options": [
+          "racial discrimination",
+          "child labor",
+          "torture",
+          "trade"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Not the subject.",
+          "That is the Convention against Torture.",
+          "Not the subject."
+        ],
+        "answer": "racial discrimination is correct.",
+        "hint": "Race."
+      }
+    ]
+  }
+]

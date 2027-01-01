@@ -40,6 +40,17 @@ beforeEach(() => {
 });
 
 describe('practice session', () => {
+  it('keeps keyboard focus on the chosen option after answering', async () => {
+    load(session());
+    mocked.answer.mockResolvedValue(session({}, [answered(0, 1, 0), question(1), question(2)]));
+    open();
+    const beta = await screen.findByRole('button', { name: /beta/ });
+    beta.focus();
+    await userEvent.keyboard('{Enter}');
+    await screen.findByText(/Not quite/);
+    expect(screen.getByRole('button', { name: /beta/ })).toHaveFocus();
+  });
+
   it('shows the first question, its options and progress', async () => {
     load(session());
     open();
@@ -58,7 +69,8 @@ describe('practice session', () => {
     expect(await screen.findByText(/Not quite/)).toBeInTheDocument();
     expect(screen.getByText('why a')).toBeInTheDocument();
     expect(screen.getByText('why d')).toBeInTheDocument();
-    for (const b of screen.getAllByRole('button', { name: /alpha|beta|gamma|delta/ })) expect(b).toBeDisabled();
+    for (const b of screen.getAllByRole('button', { name: /alpha|beta|gamma|delta/ }))
+      expect(b).toHaveAttribute('aria-disabled', 'true');
   });
 
   it('after a wrong answer states the correct answer first, offers the lesson, and folds the note', async () => {

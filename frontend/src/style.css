@@ -1275,7 +1275,7 @@ main .howto {
   }
 }
 
-.opt:disabled {
+.opt[aria-disabled='true'] {
   opacity: 1;
 }
 .answerline {
@@ -1447,7 +1447,7 @@ html {
   border-color: var(--onrail);
 }
 .mode:hover,
-.opt:not(:disabled):hover {
+.opt:not([aria-disabled='true']):hover {
   border-color: var(--accent);
   background: var(--soft);
 }
@@ -1498,4 +1498,9 @@ select {
 
 .modes + .card {
   margin-top: 14px;
+}
+
+.timer-note {
+  margin-left: 8px;
+  font: 600 0.8rem var(--sans);
 }

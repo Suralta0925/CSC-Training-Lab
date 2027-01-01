@@ -1,0 +1,1275 @@
+[
+  {
+    "id": "d1-fundamental-principles",
+    "title": "Fundamental principles of the 1987 Constitution",
+    "leaves": [
+      "D1/Fundamental principles/Nature of the Philippine State",
+      "D1/Fundamental principles/Sovereignty of the people",
+      "D1/Fundamental principles/Republican and democratic principles",
+      "D1/Fundamental principles/Civilian supremacy over the military",
+      "D1/Fundamental principles/Separation of Church and State",
+      "D1/Fundamental principles/National territory",
+      "D1/Fundamental principles/Public accountability"
+    ],
+    "aliases": [
+      "article ii",
+      "declaration of principles",
+      "state policies",
+      "article i national territory",
+      "1987 constitution basics"
+    ],
+    "keywords": [
+      "state",
+      "sovereignty",
+      "republican",
+      "democratic",
+      "civilian supremacy",
+      "church and state",
+      "national territory",
+      "archipelago",
+      "public office is a public trust",
+      "article ii"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Constitutional Commissions/Civil Service Commission (CSC)",
+      "D2/Related public service concepts/Public trust"
+    ],
+    "overview": "Articles I and II of the 1987 Constitution describe the country and the basic principles of government. The main ideas are that the State is democratic and republican, that sovereignty belongs to the people, and that civilians rule the military.",
+    "definition": "Art. II, Sec. 1: The Philippines is a democratic and republican State. Sovereignty resides in the people and all government authority emanates from them. Sec. 3: civilian authority is, at all times, supreme over the military. Sec. 6: the separation of Church and State shall be inviolable. Art. I: the national territory comprises the Philippine archipelago, with all the islands and waters embraced therein, and all other territories over which the Philippines has sovereignty or jurisdiction. Art. XI, Sec. 1: public office is a public trust.",
+    "when": "Use it for items that ask which article or principle states a basic idea of the State.",
+    "principles": [
+      "Republican means officials are chosen by the people and serve them; democratic means power comes from the people.",
+      "Sovereignty resides in the people; all government authority emanates from them (Art. II, Sec. 1).",
+      "Civilian authority is supreme over the military at all times (Art. II, Sec. 3).",
+      "The separation of Church and State is inviolable (Art. II, Sec. 6).",
+      "The waters around, between and connecting the islands form part of the internal waters of the Philippines (Art. I).",
+      "Public officers are accountable to the people (Art. XI, Sec. 1)."
+    ],
+    "formulas": [],
+    "steps": [
+      "Find the key words in the question (people, military, Church, territory, trust).",
+      "Match them to the principle.",
+      "Confirm the article when it is asked."
+    ],
+    "examples": [
+      {
+        "problem": "Who holds sovereignty in the Philippines, according to Article II, Section 1?",
+        "options": [
+          "The people",
+          "The President",
+          "Congress",
+          "The Supreme Court"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The President is head of the Executive, not the holder of sovereignty.",
+          "Congress makes laws but its authority comes from the people.",
+          "The Court interprets the law; sovereignty does not reside in it."
+        ],
+        "answer": "The people is correct.",
+        "steps": [
+          "Art. II, Sec. 1 says sovereignty resides in the people.",
+          "All government authority emanates from them."
+        ]
+      },
+      {
+        "problem": "Which principle says that the armed forces answer to elected civilian leaders?",
+        "options": [
+          "Civilian supremacy over the military",
+          "Separation of Church and State",
+          "Public accountability",
+          "Republicanism"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That principle keeps religion and government apart.",
+          "That principle says officials answer to the people.",
+          "Republicanism is rule through representatives, not the military relation."
+        ],
+        "answer": "Civilian supremacy over the military is correct.",
+        "steps": [
+          "The question is about civilians and the military.",
+          "Art. II, Sec. 3 states that civilian authority is supreme over the military."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up sovereignty (it resides in the people) with the authority of the three branches (it emanates from the people).",
+      "Placing 'public office is a public trust' in Article II; it is in Article XI.",
+      "Thinking the national territory is only the land; it also includes waters, airspace and the seabed."
+    ],
+    "exercises": [
+      {
+        "problem": "Which article contains the declaration of principles and state policies?",
+        "options": [
+          "Article II",
+          "Article I",
+          "Article III",
+          "Article VI"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Article I is the national territory.",
+          "Article III is the Bill of Rights.",
+          "Article VI is the Legislative Department."
+        ],
+        "answer": "Article II is correct.",
+        "hint": "The second article."
+      },
+      {
+        "problem": "Which phrase is found in Article XI, Section 1?",
+        "options": [
+          "Public office is a public trust.",
+          "The separation of Church and State shall be inviolable.",
+          "Civilian authority is, at all times, supreme over the military.",
+          "The Philippines is a democratic and republican State."
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That phrase is in Article II, Section 6.",
+          "That phrase is in Article II, Section 3.",
+          "That phrase is in Article II, Section 1."
+        ],
+        "answer": "Public office is a public trust.",
+        "hint": "Accountability article."
+      },
+      {
+        "problem": "The waters between the islands of the archipelago are part of the",
+        "options": [
+          "internal waters of the Philippines",
+          "high seas",
+          "territorial sea only",
+          "foreign waters"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Constitution does not treat them as high seas.",
+          "The territorial sea is a separate zone.",
+          "They belong to the Philippines."
+        ],
+        "answer": "internal waters of the Philippines is correct.",
+        "hint": "Article I."
+      }
+    ]
+  },
+  {
+    "id": "d1-congress-structure",
+    "title": "Congress: the Senate, the House and their members",
+    "leaves": [
+      "D1/Legislative Branch/Congress of the Philippines",
+      "D1/Legislative Branch/Senate",
+      "D1/Legislative Branch/House of Representatives",
+      "D1/Legislative Branch/Qualifications of senators and representatives"
+    ],
+    "aliases": [
+      "article vi",
+      "senate house of representatives",
+      "qualifications senators",
+      "party-list",
+      "bicameral"
+    ],
+    "keywords": [
+      "congress",
+      "bicameral",
+      "senate",
+      "house",
+      "twenty-four",
+      "250",
+      "party-list",
+      "twenty per centum",
+      "35",
+      "25",
+      "term limits",
+      "six years",
+      "three years"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Legislative Branch/Legislative powers"
+    ],
+    "overview": "Article VI vests legislative power in a Congress of two houses: the Senate and the House of Representatives. Exam items ask about sizes, terms and qualifications.",
+    "definition": "Congress is bicameral. The Senate has twenty-four (24) Senators elected at large; a Senator must be a natural-born citizen, at least 35 years old on election day, able to read and write, a registered voter, and a resident of the Philippines for at least two years before the election. A Senator serves six years and may not serve more than two consecutive terms. The House has not more than 250 members unless Congress fixes another number; party-list representatives are twenty per centum of the total. A Representative must be natural-born, at least 25, able to read and write, and (except party-list) a registered voter in the district, resident for at least one year. A Representative serves three years and may not serve more than three consecutive terms.",
+    "when": "Use it for items on numbers, ages, terms and residence of members of Congress.",
+    "principles": [
+      "Senate: 24 members, at large, 6-year term, 2 consecutive terms at most, minimum age 35, 2 years' residence.",
+      "House: up to 250 members unless fixed by law; party-list is 20 per cent of the House; 3-year term, 3 consecutive terms at most; minimum age 25, 1 year's residence.",
+      "Each city with at least 250,000 inhabitants, and each province, has at least one Representative.",
+      "The Senate elects its President and the House its Speaker by a majority vote of all its members; a majority of each House is a quorum.",
+      "Congress convenes its regular session on the fourth Monday of July."
+    ],
+    "formulas": [],
+    "steps": [
+      "Decide whether the question is about the Senate or the House.",
+      "Recall the number: members, age, term, limit, residence.",
+      "Check the unit: years of age versus years of term."
+    ],
+    "examples": [
+      {
+        "problem": "What is the minimum age of a Senator on the day of the election?",
+        "options": [
+          "35 years",
+          "25 years",
+          "40 years",
+          "30 years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the minimum age of a Representative.",
+          "That is the minimum age of the President or a Supreme Court Justice.",
+          "That is not an age set for Congress in the Constitution."
+        ],
+        "answer": "35 years is correct.",
+        "steps": [
+          "Senators need at least 35 years of age.",
+          "The 25-year minimum is for Representatives."
+        ]
+      },
+      {
+        "problem": "How many consecutive terms may a Representative serve?",
+        "options": [
+          "Three",
+          "Two",
+          "One",
+          "Four"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the limit for Senators.",
+          "The Constitution does not limit Representatives to one term.",
+          "Four consecutive terms would exceed the limit."
+        ],
+        "answer": "Three is correct.",
+        "steps": [
+          "A Representative has a three-year term.",
+          "The limit is three consecutive terms (Art. VI, Sec. 7)."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Swapping the Senate's and House's term limits (Senate: two terms of six years; House: three terms of three years).",
+      "Swapping the minimum ages (Senator 35, Representative 25).",
+      "Forgetting that party-list representatives make up twenty per centum of the House, not of Congress as a whole."
+    ],
+    "exercises": [
+      {
+        "problem": "How many Senators are there?",
+        "options": [
+          "Twenty-four",
+          "Twelve",
+          "Thirty-six",
+          "Two hundred fifty"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Twelve Senators are elected every three years, not the total.",
+          "The Constitution does not set thirty-six.",
+          "That is the maximum size of the House unless changed by law."
+        ],
+        "answer": "Twenty-four is correct.",
+        "hint": "Two dozen."
+      },
+      {
+        "problem": "Which share of the House is set aside for party-list representatives?",
+        "options": [
+          "Twenty per centum",
+          "Ten per centum",
+          "Fifty per centum",
+          "Five per centum"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Constitution sets twenty, not ten.",
+          "That would be half the House.",
+          "That is far below the constitutional share."
+        ],
+        "answer": "Twenty per centum is correct.",
+        "hint": "One fifth."
+      },
+      {
+        "problem": "How long must a Senator have resided in the Philippines before the election?",
+        "options": [
+          "At least two years",
+          "At least one year",
+          "At least ten years",
+          "At least five years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "One year is the residence for Representatives.",
+          "Ten years is the residence for the President.",
+          "Five years is not the period in the Constitution."
+        ],
+        "answer": "At least two years is correct.",
+        "hint": "A short period, but longer than for a Representative."
+      }
+    ]
+  },
+  {
+    "id": "d1-congress-powers",
+    "title": "Congress: lawmaking, impeachment and investigations",
+    "leaves": [
+      "D1/Legislative Branch/Legislative powers",
+      "D1/Legislative Branch/Lawmaking process",
+      "D1/Legislative Branch/Impeachment powers",
+      "D1/Legislative Branch/Congressional investigations"
+    ],
+    "aliases": [
+      "how a bill becomes a law",
+      "three readings",
+      "impeachment",
+      "inquiry in aid of legislation",
+      "override veto",
+      "article xi impeachment"
+    ],
+    "keywords": [
+      "bill",
+      "three readings",
+      "veto",
+      "override",
+      "impeachment",
+      "one-third",
+      "two-thirds",
+      "inquiry in aid of legislation",
+      "bills of revenue",
+      "house of representatives"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Executive Branch/Veto powers"
+    ],
+    "overview": "Congress makes laws, impeaches certain officials, and may hold inquiries in aid of legislation. Each power has fixed rules that the exam likes to test.",
+    "definition": "Legislative power is vested in Congress (Art. VI, Sec. 1), except for the people's reserved power of initiative and referendum. A bill passes three readings on separate days, and printed copies must be distributed to members three days before its passage. Appropriation, revenue and tariff bills, and bills increasing the public debt, originate exclusively in the House of Representatives. The President has thirty days to act on a bill. Impeachment (Art. XI): the House has the exclusive power to initiate; the Senate has the sole power to try and decide. Inquiries in aid of legislation must respect the rights of persons appearing in or affected by them.",
+    "when": "Use it for items on how a bill becomes law, who can be impeached, and the numbers needed to impeach, convict or override a veto.",
+    "principles": [
+      "Every bill covers one subject, stated in its title.",
+      "Three readings on separate days; three days' printed copies before the final vote, unless the President certifies the bill as urgent.",
+      "A vetoed bill becomes law if two-thirds of all Members of each House override the veto.",
+      "Impeachment: one-third of all House Members can impeach; two-thirds of all Senators are needed to convict.",
+      "Impeachable officers: the President, the Vice President, the Supreme Court Justices, the members of the Constitutional Commissions and the Ombudsman.",
+      "Only one impeachment proceeding can be initiated against the same official within one year.",
+      "Grounds: culpable violation of the Constitution, treason, bribery, graft and corruption, other high crimes, or betrayal of public trust."
+    ],
+    "formulas": [],
+    "steps": [
+      "Decide which power is in question: lawmaking, impeachment or inquiry.",
+      "Recall the rule (number of readings, house of origin, one-third or two-thirds).",
+      "Check who does what: House initiates, Senate tries."
+    ],
+    "examples": [
+      {
+        "problem": "How many Senators must vote to convict an impeached official?",
+        "options": [
+          "Two-thirds of all Senators",
+          "A majority of all Senators",
+          "One-third of all Senators",
+          "All Senators"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "A bare majority does not convict.",
+          "One-third of the House, not the Senate, is needed to impeach.",
+          "Unanimity is not required."
+        ],
+        "answer": "Two-thirds of all Senators is correct.",
+        "steps": [
+          "Conviction is decided by the Senate.",
+          "Art. XI, Sec. 3(6) requires the concurrence of two-thirds of all its Members."
+        ]
+      },
+      {
+        "problem": "Which house has the exclusive power to initiate impeachment cases?",
+        "options": [
+          "The House of Representatives",
+          "The Senate",
+          "The Supreme Court",
+          "The Office of the Ombudsman"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Senate tries and decides the case; it does not initiate it.",
+          "The Court is not part of the impeachment process.",
+          "The Ombudsman can be impeached, but does not initiate impeachment."
+        ],
+        "answer": "The House of Representatives is correct.",
+        "steps": [
+          "Initiation belongs to one house.",
+          "Art. XI, Sec. 3(1) gives the House exclusive power to initiate."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Reversing the roles: the House initiates and the Senate tries.",
+      "Remembering 'two-thirds' for both impeaching and convicting; the House needs one-third, the Senate two-thirds.",
+      "Forgetting that revenue, appropriation and tariff bills must start in the House."
+    ],
+    "exercises": [
+      {
+        "problem": "Which bills must originate exclusively in the House of Representatives?",
+        "options": [
+          "Appropriation, revenue and tariff bills",
+          "Bills on foreign policy",
+          "Bills on education",
+          "Bills on treaties"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Constitution does not limit these to the House.",
+          "Education bills may start in either house.",
+          "Treaties are concurred in by the Senate."
+        ],
+        "answer": "Appropriation, revenue and tariff bills is correct.",
+        "hint": "Money bills."
+      },
+      {
+        "problem": "How many readings must a bill undergo before passage, normally?",
+        "options": [
+          "Three, on separate days",
+          "One",
+          "Two, on the same day",
+          "Five"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "One reading would not satisfy the Constitution.",
+          "Readings must be on separate days.",
+          "Five readings are not required."
+        ],
+        "answer": "Three, on separate days is correct.",
+        "hint": "A small number, on separate days."
+      },
+      {
+        "problem": "Which of these officials can be removed by impeachment?",
+        "options": [
+          "The Ombudsman",
+          "A Mayor",
+          "A Regional Trial Court judge",
+          "A Congressman"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Local officials are removed by other means.",
+          "Lower court judges are not impeachable.",
+          "Members of Congress are disciplined by their own house."
+        ],
+        "answer": "The Ombudsman is correct.",
+        "hint": "A constitutional office."
+      }
+    ]
+  },
+  {
+    "id": "d1-executive-office",
+    "title": "The President, the Vice President and the executive departments",
+    "leaves": [
+      "D1/Executive Branch/President and Vice President",
+      "D1/Executive Branch/Qualifications and terms of office",
+      "D1/Executive Branch/Executive departments"
+    ],
+    "aliases": [
+      "article vii",
+      "qualifications of the president",
+      "term of the president",
+      "succession",
+      "cabinet"
+    ],
+    "keywords": [
+      "president",
+      "vice president",
+      "forty",
+      "six years",
+      "no re-election",
+      "ten years",
+      "succession",
+      "cabinet",
+      "executive departments",
+      "control"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Executive Branch/Powers of the President"
+    ],
+    "overview": "Article VII vests executive power in the President. It sets who may be President, how long the term lasts, and who takes over if the President cannot serve.",
+    "definition": "The President must be a natural-born citizen, a registered voter, able to read and write, at least forty (40) years old on election day, and a resident of the Philippines for at least ten years before the election. The term is six years and the President is not eligible for any re-election. The Vice President has the same qualifications and term, and may serve no more than two successive terms. If the President dies, becomes permanently disabled, is removed or resigns, the Vice President becomes President for the unexpired term. The President has control of all executive departments, bureaus and offices (Sec. 17).",
+    "when": "Use it for items on qualifications, term and succession.",
+    "principles": [
+      "President: 40 years old, 10 years' residence, 6-year term, no re-election.",
+      "Vice President: same qualifications; may serve two successive terms at most; may be appointed to the Cabinet without confirmation.",
+      "The term of office begins at noon on June 30 after the election.",
+      "The President controls all executive departments, bureaus and offices and ensures the faithful execution of laws.",
+      "The Cabinet is made up of the heads of the executive departments."
+    ],
+    "formulas": [],
+    "steps": [
+      "Read which office is meant (President or Vice President).",
+      "Recall the number: age, residence, years of term, limit.",
+      "Confirm in Art. VII."
+    ],
+    "examples": [
+      {
+        "problem": "How many years of residence in the Philippines are required of the President?",
+        "options": [
+          "At least ten years",
+          "At least five years",
+          "At least two years",
+          "At least fifteen years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Five years is not the residence period in the Constitution.",
+          "Two years is the residence for Senators.",
+          "Fifteen years is the practice needed for a Supreme Court Justice."
+        ],
+        "answer": "At least ten years is correct.",
+        "steps": [
+          "Art. VII, Sec. 2 sets residence before the election.",
+          "It is ten years."
+        ]
+      },
+      {
+        "problem": "Who finishes the term if the President dies in office?",
+        "options": [
+          "The Vice President",
+          "The Senate President",
+          "The Chief Justice",
+          "A new election is held"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Senate President is next only if both are unavailable.",
+          "The Chief Justice is not in the line of succession.",
+          "The Vice President serves the unexpired term."
+        ],
+        "answer": "The Vice President is correct.",
+        "steps": [
+          "Sec. 8 covers death or permanent disability.",
+          "The Vice President becomes President for the unexpired term."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Believing the President may seek re-election after resting one term; the Constitution bars any re-election.",
+      "Mixing up the President's 40-year minimum age with the 35-year minimum for Senators.",
+      "Thinking Cabinet appointments by the President never need consent; most need the Commission on Appointments (the Vice President does not)."
+    ],
+    "exercises": [
+      {
+        "problem": "How long is the President's term?",
+        "options": [
+          "Six years, with no re-election",
+          "Four years, renewable once",
+          "Six years, renewable once",
+          "Three years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is not the Philippine term.",
+          "The Constitution bars any re-election.",
+          "Three years is the term of a Representative."
+        ],
+        "answer": "Six years, with no re-election is correct.",
+        "hint": "The same as a Senator's term, but without a second one."
+      },
+      {
+        "problem": "What is the minimum age of the President on election day?",
+        "options": [
+          "Forty years",
+          "Thirty-five years",
+          "Thirty years",
+          "Twenty-five years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the minimum age of a Senator.",
+          "That is not an age in Article VII.",
+          "That is the minimum age of a Representative."
+        ],
+        "answer": "Forty years is correct.",
+        "hint": "Older than a Senator."
+      },
+      {
+        "problem": "Who has control of all executive departments, bureaus and offices?",
+        "options": [
+          "The President",
+          "Congress",
+          "The Commission on Appointments",
+          "The Supreme Court"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Congress makes laws; it does not control the departments.",
+          "That body confirms appointments only.",
+          "The Court is the judicial branch."
+        ],
+        "answer": "The President is correct.",
+        "hint": "Art. VII, Sec. 17."
+      }
+    ]
+  },
+  {
+    "id": "d1-presidential-powers",
+    "title": "Powers of the President",
+    "leaves": [
+      "D1/Executive Branch/Powers of the President",
+      "D1/Executive Branch/Appointment powers",
+      "D1/Executive Branch/Veto powers",
+      "D1/Executive Branch/Commander-in-Chief powers",
+      "D1/Executive Branch/Pardoning powers"
+    ],
+    "aliases": [
+      "president powers",
+      "commander-in-chief",
+      "martial law",
+      "habeas corpus",
+      "pardon",
+      "reprieve",
+      "amnesty",
+      "veto",
+      "commission on appointments"
+    ],
+    "keywords": [
+      "appointment",
+      "commission on appointments",
+      "veto",
+      "martial law",
+      "habeas corpus",
+      "sixty days",
+      "pardon",
+      "reprieve",
+      "commutation",
+      "amnesty",
+      "treaty",
+      "two-thirds"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Legislative Branch/Lawmaking process"
+    ],
+    "overview": "The President's main powers are control of the executive branch, appointment, veto, command of the armed forces, and the power to pardon. Each is limited by the Constitution.",
+    "definition": "Appointment (Art. VII, Sec. 16): the President appoints the heads of executive departments, ambassadors, other public ministers and consuls, and officers of the armed forces from colonel or naval captain up, with the consent of the Commission on Appointments. Veto (Art. VI, Sec. 27): the President has thirty days to sign or veto a bill; Congress can override with two-thirds of all Members of each House. Commander-in-Chief (Sec. 18): may call out the armed forces, suspend the privilege of the writ of habeas corpus or declare martial law for not more than sixty days, in cases of invasion or rebellion when public safety requires it. Pardon (Sec. 19): reprieves, commutations and pardons after conviction by final judgment, and amnesty with the concurrence of a majority of all Members of Congress.",
+    "when": "Use it for items on which power applies, how long martial law lasts, and who must concur.",
+    "principles": [
+      "The Commission on Appointments has the Senate President as ex officio chairman, twelve Senators and twelve Representatives.",
+      "The President may veto a bill as a whole; for appropriation, revenue or tariff bills, the President may veto particular items (item veto).",
+      "Martial law and the suspension of the privilege of the writ of habeas corpus last up to sixty days; within forty-eight hours the President must report to Congress.",
+      "Congress, voting jointly by a majority of all its Members, may revoke or extend the proclamation; the Supreme Court may review its factual basis.",
+      "No pardon after conviction for impeachment cases, and no pardon for election offenses without the COMELEC's recommendation.",
+      "Treaties need the concurrence of at least two-thirds of all Senators."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify the power in the question (appoint, veto, command, pardon).",
+      "Recall who else must act (Commission on Appointments, Congress, COMELEC).",
+      "Recall the number: 30 days, 60 days, 48 hours, two-thirds."
+    ],
+    "examples": [
+      {
+        "problem": "For how many days may martial law be declared at first?",
+        "options": [
+          "Not more than sixty days",
+          "Not more than thirty days",
+          "Not more than ninety days",
+          "Until Congress votes"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Thirty days is the veto period, not the martial law limit.",
+          "Ninety days is not the constitutional limit.",
+          "The proclamation has a fixed maximum period."
+        ],
+        "answer": "Not more than sixty days is correct.",
+        "steps": [
+          "Art. VII, Sec. 18 sets a maximum period.",
+          "The maximum is sixty days, unless extended by Congress."
+        ]
+      },
+      {
+        "problem": "Which body confirms the appointment of the heads of executive departments?",
+        "options": [
+          "The Commission on Appointments",
+          "The Supreme Court",
+          "The Civil Service Commission",
+          "The Senate as a whole"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Court does not confirm appointments.",
+          "The CSC handles the civil service, not confirmation.",
+          "The confirmation body is the Commission on Appointments."
+        ],
+        "answer": "The Commission on Appointments is correct.",
+        "steps": [
+          "Sec. 16 names the body.",
+          "The consent comes from the Commission on Appointments."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Confusing the 30-day veto period with the 60-day limit on martial law.",
+      "Thinking the President alone can grant amnesty; it needs the concurrence of a majority of all Members of Congress.",
+      "Believing the President may pardon before conviction; pardon needs a conviction by final judgment."
+    ],
+    "exercises": [
+      {
+        "problem": "Within how many days must the President act on a bill after receiving it?",
+        "options": [
+          "Thirty days",
+          "Fifteen days",
+          "Sixty days",
+          "Ninety days"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Fifteen days is not the constitutional period.",
+          "Sixty days is the limit for martial law.",
+          "Ninety days is not the constitutional period."
+        ],
+        "answer": "Thirty days is correct.",
+        "hint": "Art. VI, Sec. 27."
+      },
+      {
+        "problem": "Which of these is NOT a power of the President?",
+        "options": [
+          "Declaring a law unconstitutional",
+          "Granting reprieves and pardons after final conviction",
+          "Appointing ambassadors with consent of the Commission on Appointments",
+          "Vetoing a bill"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The President has this power under Sec. 19.",
+          "The President has this power under Sec. 16.",
+          "The President has this power under Art. VI, Sec. 27."
+        ],
+        "answer": "Declaring a law unconstitutional is correct.",
+        "hint": "Who interprets the Constitution?"
+      },
+      {
+        "problem": "How many votes does a treaty need in the Senate?",
+        "options": [
+          "Two-thirds of all Members",
+          "A simple majority",
+          "Three-fourths",
+          "Unanimity"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Majority is not enough.",
+          "Three-fourths is not the constitutional number.",
+          "Unanimity is not required."
+        ],
+        "answer": "Two-thirds of all Members is correct.",
+        "hint": "Art. VII, Sec. 21."
+      }
+    ]
+  },
+  {
+    "id": "d1-judiciary-structure",
+    "title": "The Supreme Court and the lower courts",
+    "leaves": [
+      "D1/Judicial Branch/Supreme Court",
+      "D1/Judicial Branch/Lower courts",
+      "D1/Judicial Branch/Qualifications of justices",
+      "D1/Judicial Branch/Independence of the judiciary"
+    ],
+    "aliases": [
+      "article viii",
+      "supreme court composition",
+      "fifteen justices",
+      "judicial and bar council",
+      "security of tenure",
+      "fiscal autonomy"
+    ],
+    "keywords": [
+      "supreme court",
+      "fifteen",
+      "chief justice",
+      "associate justices",
+      "en banc",
+      "division",
+      "lower courts",
+      "judicial and bar council",
+      "seventy",
+      "good behavior",
+      "fiscal autonomy",
+      "forty"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Judicial Branch/Judicial power"
+    ],
+    "overview": "Article VIII creates one Supreme Court and the lower courts that Congress establishes by law. It also protects judges from pressure.",
+    "definition": "The Supreme Court has a Chief Justice and fourteen Associate Justices (fifteen in all). It sits en banc or in divisions of three, five or seven members. A Justice must be a natural-born citizen, at least forty years old, a judge of a lower court or in law practice for fifteen years or more, and a person of proven competence, integrity, probity and independence. Judges of lower courts are appointed by the President from a list of at least three nominees prepared by the Judicial and Bar Council. Members of the Supreme Court and judges of lower courts hold office during good behavior until they reach seventy years or become incapacitated. The Judiciary enjoys fiscal autonomy, and its salaries may not be decreased during continuance in office.",
+    "when": "Use it for items on numbers and qualifications of Justices and on how the judiciary is protected.",
+    "principles": [
+      "One Supreme Court and lower courts established by law (such as the Court of Appeals, the Regional Trial Courts and the Metropolitan, Municipal and Municipal Circuit Trial Courts).",
+      "The Judicial and Bar Council (JBC) recommends appointees to the judiciary; the President appoints from its list.",
+      "Independence: security of tenure, fiscal autonomy, no decrease in salaries, and no assignment of judges to non-judicial work.",
+      "Retirement age of Justices and judges is seventy.",
+      "Cases: the Supreme Court decides within twenty-four months, lower collegiate courts within twelve months, and other lower courts within three months."
+    ],
+    "formulas": [],
+    "steps": [
+      "Decide whether the question is about structure, qualifications or independence.",
+      "Recall the number (15, 40, 15, 70, 24).",
+      "Check whether it refers to Justices or to lower court judges."
+    ],
+    "examples": [
+      {
+        "problem": "How many Justices sit on the Supreme Court?",
+        "options": [
+          "Fifteen",
+          "Nine",
+          "Eleven",
+          "Fourteen"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Nine is the size of the United States Supreme Court.",
+          "Eleven is not the number in the Constitution.",
+          "Fourteen are the Associate Justices; with the Chief Justice there are fifteen."
+        ],
+        "answer": "Fifteen is correct.",
+        "steps": [
+          "Art. VIII, Sec. 4(1) names a Chief Justice and Associate Justices.",
+          "The Chief Justice plus fourteen Associate Justices is fifteen."
+        ]
+      },
+      {
+        "problem": "Until what age may a Justice hold office?",
+        "options": [
+          "Seventy",
+          "Sixty-five",
+          "Sixty",
+          "Seventy-five"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Sixty-five is not the age in the Constitution.",
+          "Sixty is the age of retirement in some other services.",
+          "Seventy-five is above the constitutional limit."
+        ],
+        "answer": "Seventy is correct.",
+        "steps": [
+          "Sec. 11 gives tenure during good behavior.",
+          "Tenure lasts until age seventy or incapacity."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Believing the Supreme Court always sits as a single body; it may also sit in divisions.",
+      "Confusing the 15 years of law practice with the 40-year minimum age.",
+      "Thinking Justices are elected; they are appointed by the President from the JBC list."
+    ],
+    "exercises": [
+      {
+        "problem": "Which body recommends appointees to the judiciary?",
+        "options": [
+          "The Judicial and Bar Council",
+          "The Commission on Appointments",
+          "The Civil Service Commission",
+          "The Department of Justice"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That commission confirms appointments of other officials.",
+          "The CSC governs the civil service.",
+          "The Department of Justice is part of the Executive."
+        ],
+        "answer": "The Judicial and Bar Council is correct.",
+        "hint": "A constitutional council with 'Bar' in its name."
+      },
+      {
+        "problem": "Which of these protects judicial independence?",
+        "options": [
+          "Fiscal autonomy",
+          "Election by the people",
+          "Tenure set by the President",
+          "Reduction of salaries when needed"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Justices are appointed, not elected.",
+          "Tenure is set by the Constitution.",
+          "Salaries may not be decreased during continuance in office."
+        ],
+        "answer": "Fiscal autonomy is correct.",
+        "hint": "Control of its own budget."
+      },
+      {
+        "problem": "What is the minimum age of a Supreme Court Justice?",
+        "options": [
+          "Forty years",
+          "Thirty-five years",
+          "Thirty years",
+          "Forty-five years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the minimum age of a Senator or a Commissioner.",
+          "That is not the age in Article VIII.",
+          "That is above the constitutional minimum."
+        ],
+        "answer": "Forty years is correct.",
+        "hint": "The same as the President."
+      }
+    ]
+  },
+  {
+    "id": "d1-judicial-power",
+    "title": "Judicial power, judicial review and interpretation",
+    "leaves": [
+      "D1/Judicial Branch/Judicial power",
+      "D1/Judicial Branch/Judicial review",
+      "D1/Judicial Branch/Constitutional interpretation"
+    ],
+    "aliases": [
+      "judicial power",
+      "judicial review",
+      "grave abuse of discretion",
+      "certiorari",
+      "verba legis",
+      "interpreting the constitution",
+      "constitutional construction"
+    ],
+    "keywords": [
+      "judicial power",
+      "judicial review",
+      "grave abuse of discretion",
+      "unconstitutional",
+      "en banc",
+      "interpretation",
+      "verba legis",
+      "ratio legis",
+      "ut magis valeat"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Judicial Branch/Supreme Court"
+    ],
+    "overview": "Judicial power is the power of the courts to settle actual controversies over legally demandable rights and to decide whether any branch acted with grave abuse of discretion. Courts also interpret the Constitution.",
+    "definition": "Judicial power (Art. VIII, Sec. 1) includes the duty of the courts to settle actual controversies involving rights which are legally demandable and enforceable, and to determine whether there has been a grave abuse of discretion amounting to lack or excess of jurisdiction on the part of any branch or instrumentality of the Government. Judicial review is the power of the courts, led by the Supreme Court, to declare a law, treaty or act unconstitutional. The Supreme Court sitting en banc decides such cases with the concurrence of a majority of the Members who actually took part in the deliberations (Sec. 4(2)). Constitutional interpretation follows accepted rules: read the words in their ordinary meaning (verba legis); if unclear, look for the intent of the framers and the people who ratified it; read the Constitution as a whole.",
+    "when": "Use it for items on what judicial power covers and how courts read the Constitution.",
+    "principles": [
+      "The courts decide actual cases; they do not give advisory opinions.",
+      "Judicial review needs an actual case, a person with standing, timely raising of the question, and the question must be the very lis mota of the case.",
+      "Political questions, those that the Constitution leaves to other branches, are not for the courts, but the courts can check grave abuse of discretion.",
+      "Verba legis: where the words are clear, apply them as written.",
+      "Read the Constitution as a whole so that no provision is made useless (ut magis valeat quam pereat)."
+    ],
+    "formulas": [],
+    "steps": [
+      "Decide whether the question is about the scope of judicial power, judicial review or interpretation.",
+      "Recall the key phrase (actual controversy, grave abuse of discretion, verba legis).",
+      "Choose the matching option."
+    ],
+    "examples": [
+      {
+        "problem": "What does judicial review allow a court to do?",
+        "options": [
+          "Declare a law or act unconstitutional",
+          "Make new laws",
+          "Remove the President from office",
+          "Approve the national budget"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Making laws is the role of Congress.",
+          "Removal is decided through impeachment.",
+          "The budget is approved by Congress."
+        ],
+        "answer": "Declare a law or act unconstitutional is correct.",
+        "steps": [
+          "The power concerns the Constitution and acts of government.",
+          "Courts can strike down a law or act that violates it."
+        ]
+      },
+      {
+        "problem": "Which approach to interpretation applies a clear provision as written?",
+        "options": [
+          "Verba legis",
+          "Ratio legis",
+          "Ut magis valeat quam pereat",
+          "Stare decisis"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That looks to the reason behind the law.",
+          "That reads a provision so that it is not made useless.",
+          "That follows earlier court decisions."
+        ],
+        "answer": "Verba legis is correct.",
+        "steps": [
+          "The words are clear.",
+          "Then the plain meaning governs: verba legis."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking courts may rule on any question; they need an actual case or controversy.",
+      "Believing the Supreme Court decides constitutional cases by unanimity; a majority of the Members who took part suffices.",
+      "Forgetting that grave abuse of discretion by any branch is within judicial power."
+    ],
+    "exercises": [
+      {
+        "problem": "Judicial power includes deciding whether there was",
+        "options": [
+          "grave abuse of discretion amounting to lack or excess of jurisdiction",
+          "a mistake in the budget",
+          "a change in public opinion",
+          "a missed deadline for a bill"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Budget mistakes are not the test of judicial power.",
+          "Public opinion is not a legal test.",
+          "That is not the standard in Art. VIII, Sec. 1."
+        ],
+        "answer": "grave abuse of discretion amounting to lack or excess of jurisdiction is correct.",
+        "hint": "Article VIII, Section 1."
+      },
+      {
+        "problem": "A court decides only",
+        "options": [
+          "actual controversies",
+          "hypothetical questions",
+          "political debates",
+          "requests for advice"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Courts do not rule on hypothetical questions.",
+          "Political questions are left to other branches.",
+          "Courts do not give advisory opinions."
+        ],
+        "answer": "actual controversies is correct.",
+        "hint": "Real disputes."
+      },
+      {
+        "problem": "Which Latin phrase means reading the words of the Constitution in their ordinary sense?",
+        "options": [
+          "Verba legis",
+          "Lis mota",
+          "Habeas corpus",
+          "Ex post facto"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the central question in a case.",
+          "That is a writ to free a person unlawfully detained.",
+          "That describes a law applied to acts already done."
+        ],
+        "answer": "Verba legis is correct.",
+        "hint": "Words of the law."
+      }
+    ]
+  },
+  {
+    "id": "d1-constitutional-commissions",
+    "title": "Constitutional Commissions: CSC, COMELEC and COA",
+    "leaves": [
+      "D1/Constitutional Commissions/Civil Service Commission (CSC)",
+      "D1/Constitutional Commissions/Commission on Elections (COMELEC)",
+      "D1/Constitutional Commissions/Commission on Audit (COA)",
+      "D1/Constitutional Commissions/Powers and responsibilities",
+      "D1/Constitutional Commissions/Independence of constitutional commissions"
+    ],
+    "aliases": [
+      "article ix",
+      "civil service commission",
+      "comelec",
+      "coa",
+      "independent constitutional commissions",
+      "seven years"
+    ],
+    "keywords": [
+      "csc",
+      "comelec",
+      "coa",
+      "civil service commission",
+      "commission on elections",
+      "commission on audit",
+      "seven years",
+      "no reappointment",
+      "thirty-five",
+      "fiscal autonomy",
+      "independent",
+      "merit and fitness"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D2/Fundamental duties/Commitment to public interest"
+    ],
+    "overview": "Article IX creates three independent constitutional commissions: the Civil Service Commission, the Commission on Elections and the Commission on Audit. Their independence protects the civil service, elections and public funds.",
+    "definition": "Each commission is independent. The Civil Service Commission (CSC) is the central personnel agency of the Government; it has a Chairman and two Commissioners, natural-born citizens at least 35 years old with proven capacity for public administration. The COMELEC enforces laws on elections; it has a Chairman and six Commissioners, natural-born, at least 35, holders of a college degree, and a majority of them, including the Chairman, must be members of the Bar with at least ten years of practice. The COA examines and audits government funds; it has a Chairman and two Commissioners, at least 35 years old, certified public accountants with at least ten years of auditing experience, or members of the Bar with at least ten years of practice. Each is appointed by the President with the consent of the Commission on Appointments for a term of seven years without reappointment (the first appointees serve staggered terms of seven, five and three years).",
+    "when": "Use it for items on which commission does what, and on the protections that keep them independent.",
+    "principles": [
+      "CSC: the merit system, 'merit and fitness' (Art. IX-B); it has the central role in personnel administration.",
+      "COMELEC: enforces and administers all laws relating to elections, plebiscites, initiatives, referenda and recalls.",
+      "COA: examines, audits and settles all accounts pertaining to government revenue and expenditure.",
+      "Independence: fixed terms, no reappointment, salaries that cannot be decreased, fiscal autonomy, and the power to appoint their own officials.",
+      "The Chairman and Commissioners may be removed only by impeachment."
+    ],
+    "formulas": [],
+    "steps": [
+      "Find the commission by its function (personnel, elections or audit).",
+      "Recall the qualifications or term that is asked.",
+      "Choose the option that matches."
+    ],
+    "examples": [
+      {
+        "problem": "Which commission audits the use of government funds?",
+        "options": [
+          "Commission on Audit",
+          "Civil Service Commission",
+          "Commission on Elections",
+          "Commission on Human Rights"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The CSC manages personnel in government.",
+          "The COMELEC enforces election laws.",
+          "The CHR is created by the Constitution but is not an Article IX commission."
+        ],
+        "answer": "Commission on Audit is correct.",
+        "steps": [
+          "The function is auditing.",
+          "The COA audits government revenue and expenditure."
+        ]
+      },
+      {
+        "problem": "How long is the full term of a Constitutional Commission Chairman or Commissioner?",
+        "options": [
+          "Seven years, without reappointment",
+          "Six years, renewable once",
+          "Five years, renewable",
+          "Three years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That would allow a second term.",
+          "Reappointment is not allowed.",
+          "Three years is the term of a Representative."
+        ],
+        "answer": "Seven years, without reappointment is correct.",
+        "steps": [
+          "The term is fixed by the Constitution.",
+          "It is seven years with no reappointment."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up the three functions: CSC personnel, COMELEC elections, COA audit.",
+      "Forgetting that reappointment is not allowed.",
+      "Thinking members can be removed by the President; only by impeachment."
+    ],
+    "exercises": [
+      {
+        "problem": "Which commission is the central personnel agency of the Government?",
+        "options": [
+          "Civil Service Commission",
+          "Commission on Audit",
+          "Commission on Elections",
+          "Department of Budget and Management"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The COA audits government accounts.",
+          "The COMELEC handles elections.",
+          "The DBM prepares and manages the budget."
+        ],
+        "answer": "Civil Service Commission is correct.",
+        "hint": "The commission you are preparing to take an exam from."
+      },
+      {
+        "problem": "How many Commissioners sit with the Chairman of the COMELEC?",
+        "options": [
+          "Six",
+          "Two",
+          "Four",
+          "Eight"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Two Commissioners sit with the Chairman of the CSC and the COA.",
+          "Four is not the number in Article IX-C.",
+          "Eight is not the number in Article IX-C."
+        ],
+        "answer": "Six is correct.",
+        "hint": "More than the CSC and COA."
+      },
+      {
+        "problem": "Which protects the independence of the commissions?",
+        "options": [
+          "Fixed terms and no reappointment",
+          "Appointment for the President's term",
+          "Dismissal at the President's pleasure",
+          "Annual review of salaries by the President"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Their terms are fixed and not tied to the President's.",
+          "Removal is by impeachment.",
+          "Salaries may not be decreased during their term."
+        ],
+        "answer": "Fixed terms and no reappointment is correct.",
+        "hint": "A fixed term."
+      }
+    ]
+  }
+]

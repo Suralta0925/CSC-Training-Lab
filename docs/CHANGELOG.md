@@ -3,6 +3,7 @@
 Reconstructed from `git log` and the documents in `docs/`. Dates are commit dates. Types: **feature**, **fix**, **data**, **architecture**, **docs**.
 
 ## 2027-01-01
+- **content** Eight General Information lessons for 35 D1 leaves (`resources/lessons/d1a_government_branches.json`): fundamental principles, Congress (structure and powers), the President (office and powers), the courts (structure and judicial power), and the Constitutional Commissions. Checked against the 1987 Constitution text on lawphil.net. Lesson coverage is now 327 of 473 leaves.
 - **content** Six General Information lessons for all 38 D2 leaves (`resources/lessons/d2_code_of_conduct.json`): the eight norms of conduct, ethical values, prohibited acts (Sec. 7), the SALN (Sec. 8), divestment and penalties (Secs. 9 to 11), and public trust and good governance. Facts checked against the text of RA 6713 on lawphil.net; lesson coverage is now 292 of 473 leaves.
 - **fix** Keyboard focus stays on your chosen answer after you answer; Tab reaches Next straight away.
 - **feature** The exam timer warns in words ("under 5 min") and is announced once, not only coloured red.

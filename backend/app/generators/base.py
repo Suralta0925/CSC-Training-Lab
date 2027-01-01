@@ -6,6 +6,9 @@ import random
 from dataclasses import dataclass, field
 from typing import Protocol
 
+# Extra keys that only add to feedback; they never change a question's identity (history is keyed by the hash).
+FEEDBACK_ONLY = {"corrected"}
+
 
 @dataclass
 class QuestionDraft:
@@ -24,7 +27,7 @@ class QuestionDraft:
     fixed_order: bool = False  # True/False items keep their option order
 
     def content_hash(self) -> str:
-        extra = {k: v for k, v in self.extra.items() if v}
+        extra = {k: v for k, v in self.extra.items() if v and k not in FEEDBACK_ONLY}
         raw = json.dumps([self.stem, self.passage, sorted(self.options), extra], sort_keys=True, ensure_ascii=False)
         return hashlib.sha1(raw.encode()).hexdigest()
 

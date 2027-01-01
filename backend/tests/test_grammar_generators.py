@@ -425,3 +425,22 @@ def test_served_through_the_exam_service(client):
     assert s["total"] == 15 and all(q["answer"] is None for q in s["questions"])
     got = client.put(f"/api/sessions/{s['id']}/answers/0", json={"chosen": 0}).json()["questions"][0]
     assert got["is_correct"] == (got["chosen"] == got["answer"])
+
+
+def test_a2_and_a3_feedback_carries_the_corrected_sentence_without_changing_identity():
+    """Template-built A2/A3 items show the corrected sentence. Other builders (articles, modifiers, punctuation and so on) do not yet."""
+    with_it = 0
+    for k in keys():
+        if not k.startswith(("A2/", "A3/")):
+            continue
+        q = gen(k, 1, 5)
+        if "corrected" not in q.extra:
+            continue
+        with_it += 1
+        corrected = q.extra["corrected"]
+        assert corrected and "___" not in corrected
+        assert (ok(q) in corrected) if q.stem.startswith("Choose the word") else (corrected == ok(q))
+        plain = q.content_hash()
+        del q.extra["corrected"]
+        assert q.content_hash() == plain
+    assert with_it >= 10

@@ -77,6 +77,11 @@ export function Feedback({
           )}
         </dl>
       )}
+      {q.extra.corrected && (
+        <p className="corrected">
+          Corrected sentence: <b>{q.extra.corrected}</b>
+        </p>
+      )}
       {q.extra.steps && (
         <details>
           <summary>Worked steps</summary>

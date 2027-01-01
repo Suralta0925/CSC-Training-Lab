@@ -24,6 +24,7 @@ export interface QuestionExtra {
   table?: { head: string[]; rows: string[][] };
   chart?: { type: string; labels: string[]; values: number[] };
   steps?: string[];
+  corrected?: string;
 }
 export interface QuestionView {
   position: number;

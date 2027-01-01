@@ -23,7 +23,7 @@ def fill(template: str, word: str) -> str:
 
 def blank_q(leaf: str, d: int, it: Item, concept: str, tip: str):
     t, ok, wr, rule = it
-    return mk(
+    q = mk(
         leaf,
         d,
         f"Choose the word or phrase that correctly completes the sentence: “{t}”",
@@ -34,12 +34,14 @@ def blank_q(leaf: str, d: int, it: Item, concept: str, tip: str):
         tip=tip,
         show=str,
     )
+    q.extra["corrected"] = fill(t, ok)
+    return q
 
 
 def correct_sentence_q(r, leaf: str, d: int, make: Callable[[random.Random], Item], concept: str, tip: str):
     """A3 style: one item gives the right sentence and three wrong fillers, all in the same frame."""
     t, ok, wr, rule = make(r)
-    return mk(
+    q = mk(
         leaf,
         d,
         "Which sentence is grammatically correct?",
@@ -50,6 +52,8 @@ def correct_sentence_q(r, leaf: str, d: int, make: Callable[[random.Random], Ite
         tip=tip,
         show=str,
     )
+    q.extra["corrected"] = fill(t, ok)
+    return q
 
 
 def mid(s: str) -> str:

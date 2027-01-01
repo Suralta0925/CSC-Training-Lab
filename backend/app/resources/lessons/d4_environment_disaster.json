@@ -1,0 +1,2298 @@
+[
+  {
+    "id": "d4-ecosystems-biodiversity",
+    "title": "Ecosystems, biodiversity and ecological balance",
+    "leaves": [
+      "D4/Environmental fundamentals/Ecosystems",
+      "D4/Environmental fundamentals/Biodiversity",
+      "D4/Environmental fundamentals/Ecological balance"
+    ],
+    "aliases": [
+      "ecosystem",
+      "biodiversity",
+      "food chain",
+      "ecological balance",
+      "megadiverse",
+      "species diversity"
+    ],
+    "keywords": [
+      "ecosystem",
+      "biotic",
+      "abiotic",
+      "food chain",
+      "producer",
+      "consumer",
+      "decomposer",
+      "biodiversity",
+      "genetic diversity",
+      "species diversity",
+      "ecosystem diversity",
+      "megadiverse",
+      "ecological balance"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Environmental problems/Loss of biodiversity"
+    ],
+    "overview": "An ecosystem is a community of living things interacting with their non-living surroundings. Biodiversity is the variety of life, and ecological balance is the stable state in which the parts of an ecosystem support each other.",
+    "definition": "An ecosystem is made of biotic (living) and abiotic (non-living) components, such as plants, animals, microbes, water, soil, air and sunlight. Producers (plants) make food from sunlight, consumers eat other organisms, and decomposers (fungi and bacteria) break down dead matter and return nutrients to the soil. Biodiversity is the variety of life at three levels: genetic diversity (within a species), species diversity (the number of different species) and ecosystem diversity (the variety of habitats). The Philippines is one of the world's megadiverse countries, with many species found nowhere else (endemic). Ecological balance is the stable state in which populations of organisms and their environment are kept in proportion.",
+    "when": "Use it for items that define these terms or classify organisms and components.",
+    "principles": [
+      "Energy flows from the sun through producers to consumers and decomposers.",
+      "Nutrients are recycled by decomposers.",
+      "Removing one species (for example a predator) can upset the balance.",
+      "More biodiversity makes an ecosystem more resilient.",
+      "Endemic species live only in one place; their loss is permanent."
+    ],
+    "formulas": [],
+    "steps": [
+      "Decide whether the question is about parts, levels of diversity or balance.",
+      "Recall the definition.",
+      "Choose the option that matches."
+    ],
+    "examples": [
+      {
+        "problem": "Which organisms break down dead matter and return nutrients to the soil?",
+        "options": [
+          "Decomposers",
+          "Producers",
+          "Primary consumers",
+          "Predators"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Producers make food from sunlight.",
+          "Primary consumers eat plants.",
+          "Predators hunt other animals."
+        ],
+        "answer": "Decomposers is correct.",
+        "steps": [
+          "The question is about breaking down dead matter.",
+          "That is the work of decomposers such as fungi and bacteria."
+        ]
+      },
+      {
+        "problem": "Variety within a single species, for example different rice varieties, is",
+        "options": [
+          "genetic diversity",
+          "species diversity",
+          "ecosystem diversity",
+          "ecological balance"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the number of different species.",
+          "That is the variety of habitats.",
+          "That is the stable state of an ecosystem."
+        ],
+        "answer": "genetic diversity is correct.",
+        "steps": [
+          "The variety is inside one species.",
+          "That is genetic diversity."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking biodiversity means only the number of animals.",
+      "Confusing producers (make food) with decomposers (recycle nutrients).",
+      "Believing removing a single species never matters."
+    ],
+    "exercises": [
+      {
+        "problem": "Plants are called producers because they",
+        "options": [
+          "make food from sunlight",
+          "eat other plants",
+          "break down dead animals",
+          "hunt animals"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Producers do not eat other organisms.",
+          "That is the work of decomposers.",
+          "That is the work of predators."
+        ],
+        "answer": "make food from sunlight is correct.",
+        "hint": "Photosynthesis."
+      },
+      {
+        "problem": "Species found only in one place are called",
+        "options": [
+          "endemic",
+          "migratory",
+          "invasive",
+          "extinct"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Migratory species move between places.",
+          "Invasive species spread where they do not belong.",
+          "Extinct species no longer exist."
+        ],
+        "answer": "endemic is correct.",
+        "hint": "Only here."
+      },
+      {
+        "problem": "Ecological balance means",
+        "options": [
+          "organisms and their environment are kept in stable proportion",
+          "all animals are removed",
+          "only one species survives",
+          "the climate never changes"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That would destroy the ecosystem.",
+          "That would make it unstable.",
+          "Climate can change."
+        ],
+        "answer": "organisms and their environment are kept in stable proportion is correct.",
+        "hint": "A stable state."
+      }
+    ]
+  },
+  {
+    "id": "d4-resources-sustainability",
+    "title": "Natural resources and environmental sustainability",
+    "leaves": [
+      "D4/Environmental fundamentals/Natural resources",
+      "D4/Environmental fundamentals/Renewable and nonrenewable resources",
+      "D4/Environmental fundamentals/Environmental sustainability"
+    ],
+    "aliases": [
+      "renewable",
+      "nonrenewable",
+      "fossil fuels",
+      "natural resources",
+      "sustainability"
+    ],
+    "keywords": [
+      "natural resources",
+      "renewable",
+      "nonrenewable",
+      "fossil fuels",
+      "coal",
+      "oil",
+      "solar",
+      "wind",
+      "hydro",
+      "geothermal",
+      "biomass",
+      "sustainability",
+      "future generations"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Protection practices/Sustainable development",
+      "D4/Protection practices/Renewable energy"
+    ],
+    "overview": "Natural resources come from nature and support life and the economy. Some replace themselves within a human lifetime (renewable) and some do not (nonrenewable). Sustainability means using resources so they last.",
+    "definition": "Natural resources are materials and energy from nature, such as water, forests, soil, minerals, fish and sunlight. Renewable resources can be replaced naturally within a human lifetime if used wisely: sunlight, wind, flowing water, biomass and geothermal heat, and also forests and fish stocks when they are not overused. Nonrenewable resources exist in limited amounts and take millions of years to form: coal, oil, natural gas (fossil fuels) and metal ores. Environmental sustainability means meeting present needs without damaging the environment's ability to meet the needs of future generations.",
+    "when": "Use it for items that classify a resource or explain sustainability.",
+    "principles": [
+      "Renewable does not mean unlimited: overuse can exhaust forests and fish stocks.",
+      "Fossil fuels are nonrenewable and their burning releases carbon dioxide.",
+      "The Philippines has large geothermal resources.",
+      "Sustainable use: take no more than nature can replace, and reduce waste."
+    ],
+    "formulas": [],
+    "steps": [
+      "Ask: can it be replaced within a human lifetime?",
+      "If yes and not overused: renewable. If no: nonrenewable.",
+      "For sustainability, check for 'future generations'."
+    ],
+    "examples": [
+      {
+        "problem": "Which of these is a nonrenewable resource?",
+        "options": [
+          "Coal",
+          "Solar energy",
+          "Wind",
+          "Flowing water"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Sunlight is renewable.",
+          "Wind is renewable.",
+          "Flowing water is renewable."
+        ],
+        "answer": "Coal is correct.",
+        "steps": [
+          "Coal took millions of years to form.",
+          "It cannot be replaced in a human lifetime."
+        ]
+      },
+      {
+        "problem": "Using resources so that future generations can also meet their needs is",
+        "options": [
+          "sustainability",
+          "conservation only",
+          "urbanization",
+          "industrialization"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Conservation is one way to reach sustainability.",
+          "Urbanization is the growth of cities.",
+          "Industrialization is the growth of industry."
+        ],
+        "answer": "sustainability is correct.",
+        "steps": [
+          "The phrase 'future generations' is the key.",
+          "It defines sustainability."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Saying a renewable resource can never run out; overuse can deplete it.",
+      "Listing natural gas as renewable; it is a fossil fuel.",
+      "Confusing conservation (a practice) with sustainability (a goal)."
+    ],
+    "exercises": [
+      {
+        "problem": "Which is a renewable energy source?",
+        "options": [
+          "Geothermal heat",
+          "Oil",
+          "Natural gas",
+          "Coal"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Oil is a fossil fuel.",
+          "Natural gas is a fossil fuel.",
+          "Coal is a fossil fuel."
+        ],
+        "answer": "Geothermal heat is correct.",
+        "hint": "From the Earth's heat."
+      },
+      {
+        "problem": "Fossil fuels are",
+        "options": [
+          "nonrenewable",
+          "renewable",
+          "unlimited",
+          "clean"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "They take millions of years to form.",
+          "Their supply is limited.",
+          "Burning them releases greenhouse gases."
+        ],
+        "answer": "nonrenewable is correct.",
+        "hint": "Coal, oil, gas."
+      },
+      {
+        "problem": "Overfishing shows that",
+        "options": [
+          "renewable resources can be depleted by overuse",
+          "fish can never decrease",
+          "fish are nonrenewable",
+          "only minerals are limited"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Fish stocks can collapse.",
+          "Fish are renewable if not overused.",
+          "Living resources also have limits."
+        ],
+        "answer": "renewable resources can be depleted by overuse is correct.",
+        "hint": "Renewable is not unlimited."
+      }
+    ]
+  },
+  {
+    "id": "d4-climate-warming",
+    "title": "Climate systems, climate change and global warming",
+    "leaves": [
+      "D4/Environmental fundamentals/Climate systems",
+      "D4/Environmental problems/Climate change",
+      "D4/Environmental problems/Global warming"
+    ],
+    "aliases": [
+      "climate change",
+      "global warming",
+      "greenhouse gases",
+      "greenhouse effect",
+      "el nino",
+      "la nina",
+      "habagat amihan",
+      "paris agreement",
+      "pagasa climate types"
+    ],
+    "keywords": [
+      "climate",
+      "weather",
+      "greenhouse gases",
+      "carbon dioxide",
+      "methane",
+      "greenhouse effect",
+      "global warming",
+      "sea level rise",
+      "el nino",
+      "la nina",
+      "habagat",
+      "amihan",
+      "paris agreement",
+      "unfccc",
+      "kyoto"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Philippine environmental laws/RA 9729: Climate Change Act"
+    ],
+    "overview": "Weather is the condition of the atmosphere today; climate is its average over many years. Today the climate is changing because human activities add greenhouse gases to the atmosphere, which warms the planet.",
+    "definition": "The climate system includes the atmosphere, oceans (hydrosphere), ice (cryosphere), land (lithosphere) and living things (biosphere). The greenhouse effect is natural: gases such as carbon dioxide, methane and nitrous oxide trap heat. Global warming is the rise in the Earth's average surface temperature, mainly because human activities such as burning fossil fuels, deforestation and farming add greenhouse gases. Climate change is the broader long-term change in temperature and weather patterns that results, including sea level rise, melting ice, stronger typhoons, droughts and floods. In the Philippines the southwest monsoon (habagat) brings rain from about May to October and the northeast monsoon (amihan) brings cooler, drier air from about November to April. El Niño brings drier than normal conditions and La Niña brings wetter than normal conditions. International agreements include the UN Framework Convention on Climate Change (1992), the Kyoto Protocol (1997) and the Paris Agreement (2015), which aims to keep warming well below 2 degrees Celsius and to pursue efforts to limit it to 1.5 degrees.",
+    "when": "Use it for items on the causes and effects of climate change and on terms such as habagat, amihan, El Niño and La Niña.",
+    "principles": [
+      "Weather is short term; climate is long term.",
+      "Main greenhouse gases: carbon dioxide, methane, nitrous oxide and fluorinated gases.",
+      "Global warming is one part (rising temperature) of climate change (all the changes).",
+      "Mitigation reduces greenhouse gases; adaptation prepares for the effects.",
+      "El Niño: drier; La Niña: wetter."
+    ],
+    "formulas": [],
+    "steps": [
+      "Decide whether the question is about causes, effects or a term.",
+      "Recall the definition.",
+      "Check for the difference between weather and climate, or between mitigation and adaptation."
+    ],
+    "examples": [
+      {
+        "problem": "Which gas is the main greenhouse gas from burning fossil fuels?",
+        "options": [
+          "Carbon dioxide",
+          "Oxygen",
+          "Nitrogen",
+          "Helium"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Oxygen is not a greenhouse gas.",
+          "Nitrogen is not a significant greenhouse gas.",
+          "Helium is not a greenhouse gas."
+        ],
+        "answer": "Carbon dioxide is correct.",
+        "steps": [
+          "Burning fossil fuels releases carbon.",
+          "The main gas is carbon dioxide."
+        ]
+      },
+      {
+        "problem": "In the Philippines, the northeast monsoon that brings cooler, drier air is called",
+        "options": [
+          "amihan",
+          "habagat",
+          "bagyo",
+          "el niño"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the southwest monsoon that brings rain.",
+          "That means typhoon or storm.",
+          "That is a climate pattern, not a monsoon."
+        ],
+        "answer": "amihan is correct.",
+        "steps": [
+          "It blows from about November to April.",
+          "That is the amihan."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up weather (today) and climate (long-term average).",
+      "Believing the greenhouse effect itself is harmful; it is natural, and only the excess is the problem.",
+      "Confusing El Niño (drier) with La Niña (wetter)."
+    ],
+    "exercises": [
+      {
+        "problem": "Which agreement aims to keep global warming well below 2 degrees Celsius?",
+        "options": [
+          "The Paris Agreement",
+          "The Montreal Protocol",
+          "The Geneva Conventions",
+          "The Kyoto Protocol"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That protects the ozone layer.",
+          "Those are about the laws of war.",
+          "That set earlier emission targets for developed countries."
+        ],
+        "answer": "The Paris Agreement is correct.",
+        "hint": "Adopted in 2015."
+      },
+      {
+        "problem": "Reducing greenhouse gas emissions is called",
+        "options": [
+          "mitigation",
+          "adaptation",
+          "evacuation",
+          "relocation"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Adaptation is adjusting to the effects.",
+          "Evacuation is moving people from danger.",
+          "Relocation is moving to another place."
+        ],
+        "answer": "mitigation is correct.",
+        "hint": "Makes the problem smaller."
+      },
+      {
+        "problem": "La Niña usually brings",
+        "options": [
+          "wetter than normal conditions",
+          "drier than normal conditions",
+          "no change in rainfall",
+          "colder nights only"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is El Niño.",
+          "La Niña changes rainfall.",
+          "The main effect is on rainfall."
+        ],
+        "answer": "wetter than normal conditions is correct.",
+        "hint": "Think of the girl as rain."
+      }
+    ]
+  },
+  {
+    "id": "d4-pollution",
+    "title": "Air, water, soil and ocean pollution, and ozone depletion",
+    "leaves": [
+      "D4/Environmental problems/Air pollution",
+      "D4/Environmental problems/Water pollution",
+      "D4/Environmental problems/Soil contamination",
+      "D4/Environmental problems/Ocean pollution",
+      "D4/Environmental problems/Ozone layer depletion"
+    ],
+    "aliases": [
+      "air pollution",
+      "water pollution",
+      "soil contamination",
+      "marine pollution",
+      "ozone layer",
+      "cfc",
+      "montreal protocol",
+      "particulate matter",
+      "oil spill",
+      "plastic pollution"
+    ],
+    "keywords": [
+      "pollution",
+      "particulate matter",
+      "sulfur dioxide",
+      "nitrogen oxides",
+      "carbon monoxide",
+      "sewage",
+      "eutrophication",
+      "pesticides",
+      "heavy metals",
+      "microplastics",
+      "oil spill",
+      "ozone",
+      "cfc",
+      "montreal protocol"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Philippine environmental laws/RA 8749: Philippine Clean Air Act",
+      "D4/Philippine environmental laws/RA 9275: Philippine Clean Water Act"
+    ],
+    "overview": "Pollution is the addition of harmful substances to air, water or soil. Each type has familiar sources, effects and solutions.",
+    "definition": "Air pollution: harmful substances in the air, such as particulate matter (soot), sulfur dioxide, nitrogen oxides and carbon monoxide, mainly from vehicles, factories and burning of waste; it causes respiratory disease and acid rain. Water pollution: contamination of rivers, lakes and groundwater by sewage, garbage, chemicals and fertilizer; it causes disease and kills aquatic life. Soil contamination: harmful chemicals in the soil from pesticides, mining waste, heavy metals and dumped waste. Ocean pollution: plastic waste (including microplastics), oil spills and runoff that harm marine life. Ozone layer depletion: the thinning of the stratospheric ozone layer that shields life from ultraviolet radiation, caused by chemicals such as chlorofluorocarbons (CFCs). The Montreal Protocol (1987) phases out ozone-depleting substances.",
+    "when": "Use it for items that match a pollution type with its cause, effect or solution.",
+    "principles": [
+      "Vehicles and factories are major sources of air pollution.",
+      "Untreated sewage and solid waste are major sources of water pollution.",
+      "Fertilizer runoff causes algal blooms that use up oxygen (eutrophication).",
+      "Plastic does not biodegrade; it breaks into microplastics.",
+      "Ozone in the upper atmosphere protects us; ozone at ground level is a pollutant."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify the medium that is contaminated (air, water, soil, ocean, ozone layer).",
+      "Match the source and the effect.",
+      "Pick the option that fits."
+    ],
+    "examples": [
+      {
+        "problem": "Which substances damaged the ozone layer and were phased out by the Montreal Protocol?",
+        "options": [
+          "Chlorofluorocarbons",
+          "Carbon dioxide",
+          "Oxygen",
+          "Nitrogen"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is a greenhouse gas but not the main ozone-depleting chemical.",
+          "Oxygen makes up ozone and is not harmful.",
+          "Nitrogen does not deplete ozone."
+        ],
+        "answer": "Chlorofluorocarbons is correct.",
+        "steps": [
+          "The chemicals were used in refrigerators and spray cans.",
+          "They are CFCs."
+        ]
+      },
+      {
+        "problem": "Plastic bags that reach the sea mainly cause",
+        "options": [
+          "ocean pollution that harms marine life",
+          "ozone depletion",
+          "earthquakes",
+          "soil enrichment"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Plastic does not cause ozone depletion.",
+          "Plastic does not cause earthquakes.",
+          "Plastic does not enrich soil."
+        ],
+        "answer": "ocean pollution that harms marine life is correct.",
+        "steps": [
+          "The plastic ends up in the sea.",
+          "Animals eat or get tangled in it."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up global warming (greenhouse gases) and ozone depletion (CFCs).",
+      "Thinking ozone is always harmful; it is protective in the stratosphere.",
+      "Believing plastic decomposes quickly; it persists for a very long time."
+    ],
+    "exercises": [
+      {
+        "problem": "What does the ozone layer protect living things from?",
+        "options": [
+          "Ultraviolet radiation",
+          "Meteors",
+          "Noise",
+          "Floods"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Meteors are not blocked by ozone.",
+          "Ozone does not affect noise.",
+          "Ozone does not affect floods."
+        ],
+        "answer": "Ultraviolet radiation is correct.",
+        "hint": "Sunlight."
+      },
+      {
+        "problem": "Algal blooms in lakes are often caused by",
+        "options": [
+          "fertilizer runoff",
+          "too much oxygen",
+          "volcanic ash",
+          "a lack of nutrients"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Algal blooms use up oxygen.",
+          "Fertilizer runoff is the common cause, not ash.",
+          "A bloom needs extra nutrients."
+        ],
+        "answer": "fertilizer runoff is correct.",
+        "hint": "Nutrient overload."
+      },
+      {
+        "problem": "A major source of particulate matter in cities is",
+        "options": [
+          "vehicle exhaust and burning of waste",
+          "rainfall",
+          "wind",
+          "sunlight"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Rain cleans the air.",
+          "Wind disperses pollution.",
+          "Sunlight is not a pollutant."
+        ],
+        "answer": "vehicle exhaust and burning of waste is correct.",
+        "hint": "Soot."
+      }
+    ]
+  },
+  {
+    "id": "d4-forests-habitats",
+    "title": "Deforestation, illegal logging, habitat destruction and loss of biodiversity",
+    "leaves": [
+      "D4/Environmental problems/Deforestation",
+      "D4/Environmental problems/Illegal logging",
+      "D4/Environmental problems/Habitat destruction",
+      "D4/Environmental problems/Loss of biodiversity"
+    ],
+    "aliases": [
+      "deforestation",
+      "illegal logging",
+      "pd 705",
+      "revised forestry code",
+      "habitat loss",
+      "extinction",
+      "national greening program",
+      "eo 23"
+    ],
+    "keywords": [
+      "deforestation",
+      "illegal logging",
+      "pd 705",
+      "forestry code",
+      "habitat",
+      "extinction",
+      "endangered",
+      "invasive species",
+      "kaingin",
+      "national greening program",
+      "eo 23",
+      "logging ban"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Protection practices/Forest conservation"
+    ],
+    "overview": "Forests and other habitats are shrinking because of logging, farming, mining and settlements. The result is loss of species, soil erosion, flooding and landslides.",
+    "definition": "Deforestation is the permanent clearing of forests for farms, mining, roads and settlements. Illegal logging is the cutting or transport of timber without a permit; it is punished under the Revised Forestry Code (PD 705, 1975). EO 23 (2011) declared a moratorium on the cutting and harvesting of timber in natural and residual forests, and EO 26 (2011) started the National Greening Program. Habitat destruction is the damage or loss of the places where species live, such as forests, wetlands, mangroves and coral reefs. Loss of biodiversity is the decline or extinction of species, mainly because of habitat loss, overharvesting, pollution, invasive species and climate change. Endangered species, such as the Philippine eagle, are at high risk of extinction.",
+    "when": "Use it for items on causes and effects of forest loss and the laws against illegal logging.",
+    "principles": [
+      "Forests hold soil and absorb rain: their loss causes erosion, floods and landslides.",
+      "Mangroves protect coasts against waves and storm surge.",
+      "Habitat loss is the leading cause of species loss.",
+      "Reforestation and the National Greening Program restore cover.",
+      "Kaingin (slash-and-burn farming) and illegal logging are threats to forests."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify the activity and the habitat.",
+      "Recall the effect or the law.",
+      "Choose the option."
+    ],
+    "examples": [
+      {
+        "problem": "Which law is the Revised Forestry Code of the Philippines?",
+        "options": [
+          "PD 705",
+          "RA 9003",
+          "RA 9147",
+          "RA 8749"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the solid waste law.",
+          "That is the wildlife law.",
+          "That is the Clean Air Act."
+        ],
+        "answer": "PD 705 is correct.",
+        "steps": [
+          "The Code dates from 1975.",
+          "It is Presidential Decree 705."
+        ]
+      },
+      {
+        "problem": "Cutting down the forest on a mountain slope increases the risk of",
+        "options": [
+          "floods and landslides",
+          "drought only",
+          "higher soil fertility",
+          "more rainfall on the slope"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Deforestation increases runoff, which raises flood risk.",
+          "Bare slopes lose fertile soil.",
+          "Deforestation does not increase rainfall."
+        ],
+        "answer": "floods and landslides is correct.",
+        "steps": [
+          "Tree roots hold the soil and slow the water.",
+          "Without them, floods and landslides are more likely."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking reforestation with one species immediately restores a natural forest.",
+      "Mixing up EO 23 (logging moratorium) and EO 26 (National Greening Program).",
+      "Believing mangroves are wasteland; they protect coasts and nurture fish."
+    ],
+    "exercises": [
+      {
+        "problem": "The leading cause of species loss is",
+        "options": [
+          "habitat destruction",
+          "too much rainfall",
+          "tourism photos",
+          "lunar cycles"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Rainfall is a natural factor.",
+          "Taking photographs is not a main cause of species loss.",
+          "Lunar cycles are not a cause of species loss."
+        ],
+        "answer": "habitat destruction is correct.",
+        "hint": "Loss of homes."
+      },
+      {
+        "problem": "Illegal logging means",
+        "options": [
+          "cutting or transporting timber without a permit",
+          "planting trees without a permit",
+          "buying furniture",
+          "cutting fallen branches for a fence"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Planting is not illegal.",
+          "Buying furniture is not logging.",
+          "That is not the definition of illegal logging."
+        ],
+        "answer": "cutting or transporting timber without a permit is correct.",
+        "hint": "Without a permit."
+      },
+      {
+        "problem": "A mangrove forest helps a coastal community by",
+        "options": [
+          "reducing the force of waves and storm surge",
+          "attracting typhoons",
+          "increasing salt in the air",
+          "blocking fishing"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Mangroves do not attract typhoons.",
+          "That is not a benefit.",
+          "Mangroves support fisheries."
+        ],
+        "answer": "reducing the force of waves and storm surge is correct.",
+        "hint": "Natural barrier."
+      }
+    ]
+  },
+  {
+    "id": "d4-waste-types",
+    "title": "Waste segregation and kinds of waste",
+    "leaves": [
+      "D4/Waste management/Waste segregation",
+      "D4/Waste management/Biodegradable waste",
+      "D4/Waste management/Non-biodegradable waste",
+      "D4/Waste management/Recyclable materials",
+      "D4/Waste management/Hazardous waste"
+    ],
+    "aliases": [
+      "waste segregation",
+      "biodegradable",
+      "non-biodegradable",
+      "recyclable",
+      "hazardous waste",
+      "special waste",
+      "compostable",
+      "residual"
+    ],
+    "keywords": [
+      "segregation",
+      "biodegradable",
+      "non-biodegradable",
+      "compostable",
+      "recyclable",
+      "residual",
+      "special waste",
+      "hazardous",
+      "batteries",
+      "used oil",
+      "e-waste",
+      "plastic",
+      "glass",
+      "paper"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Philippine environmental laws/RA 9003: Ecological Solid Waste Management Act",
+      "D4/Philippine environmental laws/RA 6969: Toxic Substances and Hazardous and Nuclear Wastes Control Act"
+    ],
+    "overview": "Waste is sorted at its source into groups so that each kind can be composted, recycled or disposed of safely. RA 9003 requires segregation at source.",
+    "definition": "Under RA 9003, segregation shall primarily be conducted at the source. Each kind of waste goes into its own container: compostable, recyclable, non-recyclable (residual) and special waste. Biodegradable waste breaks down naturally by microorganisms: food scraps, leaves, paper, wood. Non-biodegradable waste does not break down quickly: most plastics, glass, metal cans, rubber, styrofoam. Recyclable materials can be processed into new products: clean paper and cardboard, glass bottles, metal cans, plastic bottles. Hazardous waste is harmful to people and the environment: used batteries, fluorescent lamps, used oil, paint, pesticides, chemicals and infectious medical waste. Household hazardous items are special waste under RA 9003 and are handled separately from ordinary garbage.",
+    "when": "Use it for items that classify an item into the right bin.",
+    "principles": [
+      "Separate at the source: where the waste is produced.",
+      "Dry and clean recyclables are worth more; wet food waste contaminates them.",
+      "Hazardous items must never go with ordinary garbage.",
+      "Some items are both non-biodegradable and recyclable (glass, metal, most plastics)."
+    ],
+    "formulas": [],
+    "steps": [
+      "Look at the item: will it rot? Can it be made into something new? Is it harmful?",
+      "Pick the category.",
+      "Remember that hazardous items need special handling."
+    ],
+    "examples": [
+      {
+        "problem": "A banana peel is",
+        "options": [
+          "biodegradable and compostable",
+          "non-biodegradable",
+          "hazardous waste",
+          "recyclable into new plastic"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "It decays quickly.",
+          "It is not harmful.",
+          "It is organic waste."
+        ],
+        "answer": "biodegradable and compostable is correct.",
+        "steps": [
+          "It is food waste from a plant.",
+          "It rots naturally, so it is biodegradable and compostable."
+        ]
+      },
+      {
+        "problem": "Used batteries should be treated as",
+        "options": [
+          "hazardous (special) waste",
+          "compostable waste",
+          "ordinary kitchen waste",
+          "a building material"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Batteries contain metals and chemicals.",
+          "They must not be mixed with kitchen waste.",
+          "They are not building material."
+        ],
+        "answer": "hazardous (special) waste is correct.",
+        "steps": [
+          "Batteries contain toxic metals.",
+          "They need separate, safe disposal."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Putting glass and metal in the biodegradable bin.",
+      "Thinking all plastic is recyclable; some types are not accepted.",
+      "Throwing batteries or used oil in the ordinary trash."
+    ],
+    "exercises": [
+      {
+        "problem": "Which is non-biodegradable?",
+        "options": [
+          "A styrofoam cup",
+          "A dry leaf",
+          "A fish bone",
+          "A paper bag"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "It decays naturally.",
+          "It decays naturally.",
+          "Paper decomposes."
+        ],
+        "answer": "A styrofoam cup is correct.",
+        "hint": "Does not rot."
+      },
+      {
+        "problem": "Segregation under RA 9003 is mainly done",
+        "options": [
+          "at the source",
+          "at the landfill",
+          "at the port",
+          "by the national government"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "RA 9003 says primarily at the source.",
+          "Not the rule.",
+          "Households and establishments do it first."
+        ],
+        "answer": "at the source is correct.",
+        "hint": "Where waste is produced."
+      },
+      {
+        "problem": "Which of these is a hazardous waste?",
+        "options": [
+          "A used fluorescent lamp",
+          "Coconut shells",
+          "A clean glass bottle",
+          "A cardboard box"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Coconut shells are organic.",
+          "Glass bottles are recyclable.",
+          "Cardboard is recyclable."
+        ],
+        "answer": "A used fluorescent lamp is correct.",
+        "hint": "Contains mercury."
+      }
+    ]
+  },
+  {
+    "id": "d4-waste-practices",
+    "title": "Composting, reducing, reusing, recycling and proper disposal",
+    "leaves": [
+      "D4/Waste management/Composting",
+      "D4/Waste management/Waste reduction",
+      "D4/Waste management/Reuse and recycling",
+      "D4/Waste management/Proper waste disposal"
+    ],
+    "aliases": [
+      "composting",
+      "3rs",
+      "reduce reuse recycle",
+      "sanitary landfill",
+      "open dump",
+      "materials recovery facility",
+      "mrf",
+      "vermicomposting"
+    ],
+    "keywords": [
+      "composting",
+      "reduce",
+      "reuse",
+      "recycle",
+      "3rs",
+      "materials recovery facility",
+      "mrf",
+      "sanitary landfill",
+      "open dump",
+      "incineration",
+      "leachate",
+      "25 percent diversion"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Philippine environmental laws/RA 9003: Ecological Solid Waste Management Act"
+    ],
+    "overview": "The best way to handle waste is not to create it. The waste hierarchy is reduce, reuse, recycle, and only then dispose safely.",
+    "definition": "Composting is the controlled decomposition of organic waste (food scraps, leaves) into compost, a soil conditioner; a mix of 'green' (wet, nitrogen-rich) and 'brown' (dry, carbon-rich) materials with air and moisture works best. Vermicomposting uses earthworms. Waste reduction (source reduction) means producing less waste, for example by buying only what is needed and avoiding single-use plastics. Reuse is using an item again for the same or another purpose, such as refilling bottles or using jars for storage. Recycling turns waste materials into new products. Under RA 9003, a Materials Recovery Facility (MRF) is established in every barangay or cluster of barangays to sort and store recyclables and compost organic waste. Proper disposal means that residual waste goes to a sanitary landfill. No new open dumps are allowed, and the law requires local governments to divert at least 25 per cent of solid waste from disposal within five years. The Clean Air Act also bans the burning (incineration) of municipal, biomedical and hazardous waste.",
+    "when": "Use it for items on the order of the 3Rs and on how waste must be handled under RA 9003.",
+    "principles": [
+      "Waste hierarchy: reduce first, then reuse, then recycle, and dispose last.",
+      "The MRF is a barangay-level facility for sorting and composting.",
+      "A sanitary landfill has liners and systems to collect leachate and gas; an open dump has none.",
+      "Burning garbage is prohibited by the Clean Air Act.",
+      "Compost is ready when it is dark, crumbly and smells like soil."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify the practice (reduce, reuse, recycle, compost or dispose).",
+      "Recall its place in the hierarchy.",
+      "Choose the best option."
+    ],
+    "examples": [
+      {
+        "problem": "Which of the 3Rs is the most effective?",
+        "options": [
+          "Reduce",
+          "Reuse",
+          "Recycle",
+          "Dispose"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Reuse is second.",
+          "Recycling is third.",
+          "Disposal is the last option."
+        ],
+        "answer": "Reduce is correct.",
+        "steps": [
+          "The best way is to avoid making waste.",
+          "That is reduce."
+        ]
+      },
+      {
+        "problem": "What must every barangay or cluster of barangays have under RA 9003?",
+        "options": [
+          "A Materials Recovery Facility",
+          "A sanitary landfill",
+          "An incinerator",
+          "An open dump"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Landfills are for cities and municipalities.",
+          "Incineration is banned.",
+          "No new open dumps are allowed."
+        ],
+        "answer": "A Materials Recovery Facility is correct.",
+        "steps": [
+          "Sec. 32 of RA 9003 sets it.",
+          "It is the MRF."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking recycling is better than reducing; reduce is first.",
+      "Believing a landfill and an open dump are the same.",
+      "Burning trash to reduce volume; the Clean Air Act prohibits it."
+    ],
+    "exercises": [
+      {
+        "problem": "Composting turns",
+        "options": [
+          "organic waste into soil conditioner",
+          "plastic into glass",
+          "metal into paper",
+          "batteries into fuel"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Composting works on organic waste.",
+          "Composting works on organic waste.",
+          "Composting works on organic waste."
+        ],
+        "answer": "organic waste into soil conditioner is correct.",
+        "hint": "Food scraps and leaves."
+      },
+      {
+        "problem": "Using a glass jar for storing rice after it held jam is",
+        "options": [
+          "reuse",
+          "recycling",
+          "composting",
+          "incineration"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Recycling processes the material into something new.",
+          "Composting is for organic waste.",
+          "Incineration is burning."
+        ],
+        "answer": "reuse is correct.",
+        "hint": "Same item, new use."
+      },
+      {
+        "problem": "Which disposal site has liners and leachate collection?",
+        "options": [
+          "Sanitary landfill",
+          "Open dump",
+          "Burning pit",
+          "A river bank"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "An open dump has none.",
+          "Not allowed and not protective.",
+          "Dumping in rivers is illegal."
+        ],
+        "answer": "Sanitary landfill is correct.",
+        "hint": "Designed site."
+      }
+    ]
+  },
+  {
+    "id": "d4-law-waste-air-water",
+    "title": "RA 9003, RA 8749 and RA 9275",
+    "leaves": [
+      "D4/Philippine environmental laws/RA 9003: Ecological Solid Waste Management Act",
+      "D4/Philippine environmental laws/RA 8749: Philippine Clean Air Act",
+      "D4/Philippine environmental laws/RA 9275: Philippine Clean Water Act"
+    ],
+    "aliases": [
+      "ra 9003",
+      "ra 8749",
+      "ra 9275",
+      "solid waste law",
+      "clean air act",
+      "clean water act",
+      "nswmc",
+      "water quality management area"
+    ],
+    "keywords": [
+      "ra 9003",
+      "nswmc",
+      "materials recovery facility",
+      "open dump",
+      "25 percent",
+      "ra 8749",
+      "incineration",
+      "emission",
+      "airshed",
+      "ra 9275",
+      "water quality management area",
+      "wastewater",
+      "polluter pays"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Waste management/Proper waste disposal",
+      "D4/Environmental problems/Air pollution",
+      "D4/Environmental problems/Water pollution"
+    ],
+    "overview": "Three laws deal with the wastes that fill our land, air and water. Each has a name, a number and a few key rules.",
+    "definition": "RA 9003, the Ecological Solid Waste Management Act of 2000: requires segregation at source, a Materials Recovery Facility in every barangay or cluster of barangays, sanitary landfills, and the closing of open dumps; local governments must divert at least 25 per cent of solid waste within five years; it creates the National Solid Waste Management Commission under the Office of the President, chaired by the Secretary of the DENR. RA 8749, the Philippine Clean Air Act of 1999: sets air quality standards and emission limits, phases out leaded gasoline, and bans incineration (the burning of municipal, biomedical and hazardous waste). RA 9275, the Philippine Clean Water Act of 2004: protects the country's water bodies from pollution from land-based sources; it uses water quality management areas, requires permits for wastewater discharge, and applies the 'polluter pays' principle. The DENR is the lead agency for both the Clean Air Act and the Clean Water Act.",
+    "when": "Use it for items that match a rule to the law.",
+    "principles": [
+      "RA 9003 = solid waste; RA 8749 = air; RA 9275 = water.",
+      "RA 9003: segregation at source, MRF in every barangay, 25 per cent diversion, no open dumps.",
+      "RA 8749: bans incineration; phases out leaded gasoline.",
+      "RA 9275: wastewater discharge permits; polluter pays.",
+      "The lead agency for all three is the DENR."
+    ],
+    "formulas": [],
+    "steps": [
+      "Find the subject of the rule: waste, air or water.",
+      "Match the law.",
+      "Recall the specific rule."
+    ],
+    "examples": [
+      {
+        "problem": "Which law bans the burning of municipal, biomedical and hazardous waste?",
+        "options": [
+          "RA 8749",
+          "RA 9003",
+          "RA 9275",
+          "RA 6969"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That law deals with solid waste management.",
+          "That law deals with water quality.",
+          "That law deals with toxic and hazardous substances."
+        ],
+        "answer": "RA 8749 is correct.",
+        "steps": [
+          "Burning releases pollutants into the air.",
+          "The Clean Air Act (RA 8749) bans incineration."
+        ]
+      },
+      {
+        "problem": "What share of solid waste must local governments divert from disposal under RA 9003?",
+        "options": [
+          "At least 25 per cent within five years",
+          "At least 10 per cent within one year",
+          "At least 50 per cent within two years",
+          "All of it immediately"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "These numbers are not in the law.",
+          "These numbers are not in the law.",
+          "Not required by the law."
+        ],
+        "answer": "At least 25 per cent within five years is correct.",
+        "steps": [
+          "Sec. 20 sets a diversion target.",
+          "It is at least 25 per cent within five years."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up RA 8749 (air) and RA 9275 (water).",
+      "Thinking RA 9003 allows new open dumps.",
+      "Assuming the LGU alone is responsible; households and businesses segregate at source."
+    ],
+    "exercises": [
+      {
+        "problem": "Which law is the Philippine Clean Water Act?",
+        "options": [
+          "RA 9275",
+          "RA 8749",
+          "RA 9003",
+          "RA 9147"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the Clean Air Act.",
+          "That is the solid waste law.",
+          "That is the wildlife law."
+        ],
+        "answer": "RA 9275 is correct.",
+        "hint": "2004."
+      },
+      {
+        "problem": "The National Solid Waste Management Commission is chaired by the",
+        "options": [
+          "DENR Secretary",
+          "Secretary of Health",
+          "DILG Secretary",
+          "Chief Justice"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Health Secretary is not the chair.",
+          "The DILG Secretary is not the chair.",
+          "The Chief Justice is in the judicial branch."
+        ],
+        "answer": "DENR Secretary is correct.",
+        "hint": "Environment department."
+      },
+      {
+        "problem": "Where must a Materials Recovery Facility be established?",
+        "options": [
+          "In every barangay or cluster of barangays",
+          "Only in the capital",
+          "Only in provinces",
+          "Only in ports"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "RA 9003 requires them at barangay level.",
+          "RA 9003 requires them at barangay level.",
+          "RA 9003 requires them at barangay level."
+        ],
+        "answer": "In every barangay or cluster of barangays is correct.",
+        "hint": "Closest to the source."
+      }
+    ]
+  },
+  {
+    "id": "d4-law-toxic-wildlife-protected",
+    "title": "RA 6969, RA 9147 and RA 11038",
+    "leaves": [
+      "D4/Philippine environmental laws/RA 6969: Toxic Substances and Hazardous and Nuclear Wastes Control Act",
+      "D4/Philippine environmental laws/RA 9147: Wildlife Resources Conservation and Protection Act",
+      "D4/Philippine environmental laws/RA 11038: Expanded National Integrated Protected Areas System Act"
+    ],
+    "aliases": [
+      "ra 6969",
+      "ra 9147",
+      "ra 11038",
+      "e-nipas",
+      "nipas",
+      "wildlife act",
+      "protected areas",
+      "chemical control order",
+      "pamb"
+    ],
+    "keywords": [
+      "ra 6969",
+      "toxic",
+      "hazardous",
+      "nuclear",
+      "chemical control order",
+      "ra 9147",
+      "wildlife",
+      "collection",
+      "trade",
+      "endangered",
+      "ra 11038",
+      "e-nipas",
+      "protected areas",
+      "pamb",
+      "nipas",
+      "ra 7586"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Environmental problems/Loss of biodiversity",
+      "D4/Environmental problems/Habitat destruction"
+    ],
+    "overview": "These three laws control dangerous chemicals, protect wild animals and plants, and protect the places where wildlife lives.",
+    "definition": "RA 6969 (1990), the Toxic Substances and Hazardous and Nuclear Wastes Control Act: regulates the importation, manufacture, use, transport and disposal of toxic chemicals and hazardous wastes; it prohibits the entry of hazardous and nuclear wastes into the country. The DENR issues Chemical Control Orders for chemicals that pose unreasonable risk. RA 9147 (2001), the Wildlife Resources Conservation and Protection Act: protects wildlife by regulating the collection, hunting, possession and trade of wild plants and animals; it punishes the killing and trading of threatened species. The DENR handles terrestrial wildlife, and the Department of Agriculture handles fisheries and aquatic resources. RA 11038 (2018), the Expanded National Integrated Protected Areas System Act (E-NIPAS), amends the NIPAS Act (RA 7586, 1992): it declares and expands protected areas and puts each under a Protected Area Management Board (PAMB), with an Integrated Protected Area Fund.",
+    "when": "Use it for items that match a law to its subject.",
+    "principles": [
+      "RA 6969 = toxic chemicals and hazardous wastes.",
+      "RA 9147 = wildlife: collecting, hunting and trade are regulated.",
+      "RA 11038 = protected areas (national parks, wildlife sanctuaries and similar).",
+      "A PAMB manages each protected area.",
+      "The Philippine eagle and the tamaraw are examples of protected threatened species."
+    ],
+    "formulas": [],
+    "steps": [
+      "Find the subject: chemicals, wildlife or protected areas.",
+      "Match the law.",
+      "Recall the key body or rule."
+    ],
+    "examples": [
+      {
+        "problem": "Which law regulates the collection and trade of wild animals and plants?",
+        "options": [
+          "RA 9147",
+          "RA 6969",
+          "RA 9003",
+          "RA 10121"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That law controls toxic chemicals.",
+          "That is the solid waste law.",
+          "That is the disaster risk reduction law."
+        ],
+        "answer": "RA 9147 is correct.",
+        "steps": [
+          "It concerns wildlife.",
+          "That is the Wildlife Act, RA 9147."
+        ]
+      },
+      {
+        "problem": "Which body manages a protected area under E-NIPAS?",
+        "options": [
+          "The Protected Area Management Board",
+          "The Commission on Audit",
+          "The National Solid Waste Management Commission",
+          "The Climate Change Commission"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The COA audits funds.",
+          "That body deals with solid waste.",
+          "That body deals with climate policy."
+        ],
+        "answer": "The Protected Area Management Board is correct.",
+        "steps": [
+          "Each protected area has a management body.",
+          "It is the PAMB."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Confusing RA 6969 (chemicals) with RA 9003 (solid waste).",
+      "Thinking the Wildlife Act protects only animals; it protects plants as well.",
+      "Forgetting that RA 11038 amended the NIPAS Act of 1992 (RA 7586)."
+    ],
+    "exercises": [
+      {
+        "problem": "Which law prohibits the entry of hazardous and nuclear wastes into the Philippines?",
+        "options": [
+          "RA 6969",
+          "RA 9147",
+          "RA 11038",
+          "RA 9729"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That law protects wildlife.",
+          "That law protects protected areas.",
+          "That is the Climate Change Act."
+        ],
+        "answer": "RA 6969 is correct.",
+        "hint": "1990."
+      },
+      {
+        "problem": "What does E-NIPAS stand for?",
+        "options": [
+          "Expanded National Integrated Protected Areas System",
+          "Environmental National Integrated Planning and Action System",
+          "Energy National Integrated Power Authority System",
+          "Enhanced Nature Inspection and Patrol Service"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is not the name.",
+          "That is not the name.",
+          "That is not the name."
+        ],
+        "answer": "Expanded National Integrated Protected Areas System is correct.",
+        "hint": "Protected areas."
+      },
+      {
+        "problem": "A Chemical Control Order is issued by the",
+        "options": [
+          "DENR",
+          "DOH",
+          "COMELEC",
+          "Supreme Court"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Health Department does not issue these.",
+          "The COMELEC manages elections.",
+          "The Court does not issue these."
+        ],
+        "answer": "DENR is correct.",
+        "hint": "Environment agency."
+      }
+    ]
+  },
+  {
+    "id": "d4-law-climate-drr",
+    "title": "RA 9729 Climate Change Act and RA 10121 Disaster Risk Reduction and Management Act",
+    "leaves": [
+      "D4/Philippine environmental laws/RA 9729: Climate Change Act",
+      "D4/Philippine environmental laws/RA 10121: Philippine Disaster Risk Reduction and Management Act"
+    ],
+    "aliases": [
+      "ra 9729",
+      "ra 10121",
+      "climate change commission",
+      "ndrrmc",
+      "ldrrmf",
+      "quick response fund",
+      "people's survival fund",
+      "lgus disaster"
+    ],
+    "keywords": [
+      "ra 9729",
+      "climate change commission",
+      "president chairs",
+      "framework strategy",
+      "adaptation",
+      "mitigation",
+      "people's survival fund",
+      "ra 10174",
+      "ra 10121",
+      "ndrrmc",
+      "ndcc",
+      "ldrrmc",
+      "ldrrmo",
+      "five percent",
+      "quick response fund",
+      "thirty percent"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Disaster risk reduction/Disaster preparedness"
+    ],
+    "overview": "RA 9729 makes climate change a national policy. RA 10121 shifts disaster work from reacting after a disaster to reducing risk before it.",
+    "definition": "RA 9729 (2009), the Climate Change Act: creates the Climate Change Commission, an office attached to the Office of the President and chaired by the President, with three Commissioners (one a Vice Chairperson). It formulates the National Framework Strategy on Climate Change, which is reviewed every three years, and supports adaptation (adjusting to actual or expected climate effects) and mitigation (reducing greenhouse gas emissions). The People's Survival Fund, created by RA 10174 (2012), finances local adaptation projects. RA 10121 (2010), the Philippine Disaster Risk Reduction and Management Act, replaced the National Disaster Coordinating Council with the National Disaster Risk Reduction and Management Council (NDRRMC), chaired by the Secretary of National Defense, with vice chairs for Disaster Preparedness (DILG), Disaster Response (DSWD), Disaster Prevention and Mitigation (DOST) and Disaster Rehabilitation and Recovery (NEDA Director-General). Each province, city and municipality has a Local DRRM Council and Office, and each barangay a Barangay DRRM Committee. Not less than 5 per cent of estimated regular revenue is set aside for the Local DRRM Fund, of which 30 per cent is the Quick Response Fund.",
+    "when": "Use it for items on who heads each body and the funds.",
+    "principles": [
+      "RA 9729: climate policy; the President chairs the Climate Change Commission.",
+      "RA 10121: DRRM; the NDRRMC replaced the NDCC.",
+      "Vice chairs of the NDRRMC: DILG (preparedness), DSWD (response), DOST (prevention and mitigation), NEDA (rehabilitation and recovery).",
+      "LDRRM Fund: not less than 5 per cent of regular revenue; 30 per cent of it is the Quick Response Fund.",
+      "Local chief executives head the local DRRM councils."
+    ],
+    "formulas": [],
+    "steps": [
+      "Decide whether the question is on climate or disaster.",
+      "Recall the body, head or fund.",
+      "Choose the matching option."
+    ],
+    "examples": [
+      {
+        "problem": "Who chairs the National Disaster Risk Reduction and Management Council?",
+        "options": [
+          "The Secretary of National Defense",
+          "The Secretary of Health",
+          "The Chief of the Armed Forces",
+          "The Secretary of Education"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Health Secretary is not the chair.",
+          "The chair is a civilian Cabinet secretary.",
+          "The Education Secretary is not the chair."
+        ],
+        "answer": "The Secretary of National Defense is correct.",
+        "steps": [
+          "RA 10121 Sec. 5 names the chairperson.",
+          "It is the Secretary of National Defense."
+        ]
+      },
+      {
+        "problem": "What share of estimated regular revenue must local governments set aside for the Local DRRM Fund?",
+        "options": [
+          "Not less than 5 per cent",
+          "Not less than 1 per cent",
+          "Not less than 10 per cent",
+          "Not less than 30 per cent"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is below the legal share.",
+          "The law says 5 per cent.",
+          "30 per cent is the share of the fund for quick response."
+        ],
+        "answer": "Not less than 5 per cent is correct.",
+        "steps": [
+          "Sec. 21 of RA 10121 sets it.",
+          "It is not less than 5 per cent."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up the 5 per cent (whole fund) and the 30 per cent (quick response share).",
+      "Thinking the NDCC still exists; the NDRRMC replaced it.",
+      "Saying the Climate Change Commission is chaired by the DENR Secretary; the President chairs it."
+    ],
+    "exercises": [
+      {
+        "problem": "Which body replaced the National Disaster Coordinating Council?",
+        "options": [
+          "NDRRMC",
+          "NSWMC",
+          "PAMB",
+          "NCIP"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the solid waste commission.",
+          "That manages protected areas.",
+          "That serves indigenous peoples."
+        ],
+        "answer": "NDRRMC is correct.",
+        "hint": "RA 10121."
+      },
+      {
+        "problem": "Which agency is vice chair for Disaster Response in the NDRRMC?",
+        "options": [
+          "Department of Social Welfare and Development",
+          "Department of Science and Technology",
+          "Department of the Interior and Local Government",
+          "National Economic and Development Authority"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "DOST covers prevention and mitigation.",
+          "DILG covers preparedness.",
+          "NEDA covers rehabilitation and recovery."
+        ],
+        "answer": "Department of Social Welfare and Development is correct.",
+        "hint": "Relief goods."
+      },
+      {
+        "problem": "Adaptation means",
+        "options": [
+          "adjusting to actual or expected effects of climate change",
+          "cutting greenhouse gas emissions",
+          "banning all fuel",
+          "building new cities"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is mitigation.",
+          "Not the meaning.",
+          "Not the meaning."
+        ],
+        "answer": "adjusting to actual or expected effects of climate change is correct.",
+        "hint": "Getting ready."
+      }
+    ]
+  },
+  {
+    "id": "d4-protecting-ecosystems",
+    "title": "Sustainable development, forests, seas and watersheds",
+    "leaves": [
+      "D4/Protection practices/Sustainable development",
+      "D4/Protection practices/Forest conservation",
+      "D4/Protection practices/Marine conservation",
+      "D4/Protection practices/Watershed protection"
+    ],
+    "aliases": [
+      "sustainable development",
+      "sdgs",
+      "brundtland",
+      "marine protected area",
+      "watershed",
+      "mangrove",
+      "tubbataha",
+      "fisheries code",
+      "national greening program"
+    ],
+    "keywords": [
+      "sustainable development",
+      "brundtland",
+      "sdgs",
+      "2030",
+      "forest conservation",
+      "reforestation",
+      "marine protected areas",
+      "coral reefs",
+      "mangroves",
+      "tubbataha",
+      "ra 8550",
+      "ra 10654",
+      "municipal waters",
+      "watershed",
+      "angat"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Environmental fundamentals/Environmental sustainability"
+    ],
+    "overview": "Protecting the environment means managing forests, seas and watersheds so that they keep supporting people and nature.",
+    "definition": "Sustainable development is development that meets the needs of the present without compromising the ability of future generations to meet their own needs (the Brundtland Commission, 1987). It balances economic growth, social well-being and environmental protection. The UN's 17 Sustainable Development Goals (SDGs) are set for 2030. Forest conservation protects and restores forests through reforestation, controlling illegal logging and community forest management. Marine conservation protects seas through marine protected areas, protection of coral reefs and mangroves, and regulation of fishing; the Philippine Fisheries Code (RA 8550 of 1998, amended by RA 10654 of 2015) treats the waters within 15 kilometers from the shoreline as municipal waters, and the Tubbataha Reefs Natural Park in the Sulu Sea is a UNESCO World Heritage Site. A watershed is the land area that drains rain into a river, lake or the sea; protecting it keeps drinking water supplies clean and reduces floods.",
+    "when": "Use it for items on definitions and protective measures.",
+    "principles": [
+      "Three pillars of sustainable development: economy, society and environment.",
+      "Forests are in the upper watershed; protecting them protects the water supply downstream.",
+      "Marine protected areas let fish stocks recover; mangroves and coral reefs are nurseries for fish.",
+      "Municipal waters extend 15 kilometers from the shoreline and are managed by the local government.",
+      "Everyone, including the community, shares in conservation."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify the ecosystem (forest, sea, watershed).",
+      "Recall the protective measure.",
+      "Link to sustainability."
+    ],
+    "examples": [
+      {
+        "problem": "Who defined sustainable development as meeting present needs without compromising the needs of future generations?",
+        "options": [
+          "The Brundtland Commission",
+          "The Kyoto Conference",
+          "The Montreal Conference",
+          "The Geneva Conference"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That conference adopted a climate protocol.",
+          "That conference adopted the ozone protocol.",
+          "That conference is about the laws of war."
+        ],
+        "answer": "The Brundtland Commission is correct.",
+        "steps": [
+          "The definition comes from the 1987 report 'Our Common Future'.",
+          "The report was made by the Brundtland Commission."
+        ]
+      },
+      {
+        "problem": "Why protect the forest at the top of a watershed?",
+        "options": [
+          "It keeps water clean and reduces flooding downstream",
+          "It increases taxes",
+          "It attracts typhoons",
+          "It raises the sea level"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is not a reason.",
+          "Forests do not attract typhoons.",
+          "Forests do not raise sea level."
+        ],
+        "answer": "It keeps water clean and reduces flooding downstream is correct.",
+        "steps": [
+          "The watershed feeds rivers and dams.",
+          "Forest cover slows water and holds soil."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking sustainable development means stopping all development.",
+      "Believing the sea is a free-for-all; fishing is regulated by the Fisheries Code.",
+      "Mixing up a watershed (land area that drains to water) with a body of water."
+    ],
+    "exercises": [
+      {
+        "problem": "How many Sustainable Development Goals are there?",
+        "options": [
+          "17",
+          "8",
+          "10",
+          "30"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Eight were the Millennium Development Goals.",
+          "Ten is not the number.",
+          "Thirty is not the number."
+        ],
+        "answer": "17 is correct.",
+        "hint": "Goals for 2030."
+      },
+      {
+        "problem": "Municipal waters extend how far from the shoreline under the Fisheries Code?",
+        "options": [
+          "15 kilometers",
+          "5 kilometers",
+          "50 kilometers",
+          "200 nautical miles"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Not the distance in the Code.",
+          "Not the distance in the Code.",
+          "That is the exclusive economic zone."
+        ],
+        "answer": "15 kilometers is correct.",
+        "hint": "More than ten."
+      },
+      {
+        "problem": "Which Philippine site in the Sulu Sea is a UNESCO World Heritage Site?",
+        "options": [
+          "Tubbataha Reefs Natural Park",
+          "Mayon Volcano",
+          "Hundred Islands",
+          "Taal Lake"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Mayon is in Albay and is not the site.",
+          "Hundred Islands is in Pangasinan and is not the site.",
+          "Taal Lake is in Batangas and is not the site."
+        ],
+        "answer": "Tubbataha Reefs Natural Park is correct.",
+        "hint": "A coral reef park."
+      }
+    ]
+  },
+  {
+    "id": "d4-energy-water-eia-community",
+    "title": "Energy, water, impact assessment and community programs",
+    "leaves": [
+      "D4/Protection practices/Renewable energy",
+      "D4/Protection practices/Energy efficiency",
+      "D4/Protection practices/Water conservation",
+      "D4/Protection practices/Environmental impact assessment",
+      "D4/Protection practices/Community environmental programs"
+    ],
+    "aliases": [
+      "renewable energy act",
+      "ra 9513",
+      "energy efficiency",
+      "ra 11285",
+      "water conservation",
+      "water code",
+      "environmental impact assessment",
+      "pd 1586",
+      "ecc",
+      "adopt an estero",
+      "clean and green"
+    ],
+    "keywords": [
+      "ra 9513",
+      "renewable energy",
+      "solar",
+      "wind",
+      "hydro",
+      "geothermal",
+      "biomass",
+      "ocean energy",
+      "energy efficiency",
+      "ra 11285",
+      "water conservation",
+      "pd 1586",
+      "eis",
+      "ecc",
+      "environmental compliance certificate",
+      "adopt-an-estero",
+      "tree planting",
+      "coastal cleanup"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Environmental fundamentals/Renewable and nonrenewable resources"
+    ],
+    "overview": "Good environmental practice covers how energy and water are used, whether a project is safe to build, and what communities do together.",
+    "definition": "Renewable energy: RA 9513 (2008), the Renewable Energy Act, promotes the development of renewable sources: solar, wind, hydropower, biomass, geothermal and ocean energy. Energy efficiency: using less energy to do the same work, for example LED lighting, efficient appliances and good building design; RA 11285 (2019), the Energy Efficiency and Conservation Act, sets the policy. Water conservation: saving water by fixing leaks, using water-saving fixtures, collecting rainwater, reusing greywater and watering plants at the right time; the Water Code (PD 1067, 1976) governs water rights. Environmental impact assessment (EIA): a study of how a project may affect the environment, done before it starts. Under PD 1586 (1978), the Environmental Impact Statement System requires certain projects to get an Environmental Compliance Certificate (ECC) from the DENR before they begin. Community environmental programs include tree planting, coastal cleanups, Adopt-an-Estero, barangay segregation and composting, and the DENR's Clean and Green programs.",
+    "when": "Use it for items on laws, terms and examples of practices.",
+    "principles": [
+      "RA 9513 encourages renewable sources; RA 11285 focuses on using less energy.",
+      "The ECC shows that the project meets the conditions of the EIA process.",
+      "Environmental protection needs the participation of communities, schools and local governments.",
+      "Conserve water: fix leaks, collect rainwater, reuse greywater."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify the practice (energy, water, assessment, community action).",
+      "Recall the law or term.",
+      "Choose the option that matches."
+    ],
+    "examples": [
+      {
+        "problem": "What certificate must be obtained before starting certain projects under the EIS System?",
+        "options": [
+          "Environmental Compliance Certificate",
+          "Certificate of Occupancy",
+          "Business permit",
+          "Barangay clearance"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That relates to buildings.",
+          "That relates to operating a business.",
+          "That relates to residence or business in the barangay."
+        ],
+        "answer": "Environmental Compliance Certificate is correct.",
+        "steps": [
+          "PD 1586 set up the Environmental Impact Statement System.",
+          "The DENR issues the Environmental Compliance Certificate."
+        ]
+      },
+      {
+        "problem": "Which law promotes the development of solar, wind and other renewable energy in the Philippines?",
+        "options": [
+          "RA 9513",
+          "RA 9003",
+          "RA 8749",
+          "RA 9729"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That law deals with solid waste.",
+          "That law deals with air quality.",
+          "That law deals with climate change policy."
+        ],
+        "answer": "RA 9513 is correct.",
+        "steps": [
+          "The law is the Renewable Energy Act of 2008.",
+          "It is RA 9513."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up renewable energy (new sources) and energy efficiency (using less).",
+      "Believing an EIA is done after the project is built; it is done before.",
+      "Thinking only the government must protect the environment; communities share the task."
+    ],
+    "exercises": [
+      {
+        "problem": "Which is an example of energy efficiency?",
+        "options": [
+          "Replacing incandescent bulbs with LED bulbs",
+          "Leaving lights on all day",
+          "Using more air conditioners",
+          "Building a larger generator"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That wastes energy.",
+          "That increases energy use.",
+          "That does not use less energy."
+        ],
+        "answer": "Replacing incandescent bulbs with LED bulbs is correct.",
+        "hint": "Same light, less power."
+      },
+      {
+        "problem": "An environmental impact assessment is carried out",
+        "options": [
+          "before a project starts",
+          "after a project ends",
+          "only after a disaster",
+          "only for farms"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The purpose is to prevent harm beforehand.",
+          "It is a planning step.",
+          "It applies to many kinds of projects."
+        ],
+        "answer": "before a project starts is correct.",
+        "hint": "Planning stage."
+      },
+      {
+        "problem": "Which saves water at home?",
+        "options": [
+          "Collecting rainwater for watering plants",
+          "Leaving the tap running",
+          "Washing the car daily with a hose",
+          "Ignoring leaks"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That wastes water.",
+          "That wastes water.",
+          "Leaks waste water."
+        ],
+        "answer": "Collecting rainwater for watering plants is correct.",
+        "hint": "Use what falls free."
+      }
+    ]
+  },
+  {
+    "id": "d4-drr-phases",
+    "title": "The phases of disaster risk reduction",
+    "leaves": [
+      "D4/Disaster risk reduction/Disaster preparedness",
+      "D4/Disaster risk reduction/Disaster prevention",
+      "D4/Disaster risk reduction/Disaster mitigation",
+      "D4/Disaster risk reduction/Disaster response",
+      "D4/Disaster risk reduction/Disaster rehabilitation and recovery"
+    ],
+    "aliases": [
+      "disaster management cycle",
+      "drrm phases",
+      "prevention mitigation preparedness response recovery",
+      "evacuation",
+      "go bag",
+      "search and rescue",
+      "ndrrm plan"
+    ],
+    "keywords": [
+      "disaster",
+      "hazard",
+      "vulnerability",
+      "resilience",
+      "prevention",
+      "mitigation",
+      "preparedness",
+      "response",
+      "rehabilitation",
+      "recovery",
+      "evacuation",
+      "go bag",
+      "search and rescue",
+      "drills",
+      "relief"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Philippine environmental laws/RA 10121: Philippine Disaster Risk Reduction and Management Act"
+    ],
+    "overview": "Disaster risk reduction works in four areas under RA 10121: prevention and mitigation, preparedness, response, and rehabilitation and recovery. Each has its own lead agency and its own actions.",
+    "definition": "A hazard is a dangerous phenomenon (typhoon, earthquake, flood). Vulnerability is the condition that makes a community susceptible to a hazard's damaging effects. A disaster is a serious disruption of the functioning of a community that causes widespread losses beyond its ability to cope. Resilience is the ability to resist, absorb, accommodate and recover from a hazard's effects. Prevention is avoiding the hazard's adverse impact altogether (for example, not building in a floodplain). Mitigation is lessening the impact (for example, building dikes or earthquake-resistant buildings). Preparedness is knowing what to do before the event: plans, drills, evacuation routes, go-bags and early warning. Response is the help given during and right after a disaster: search and rescue, first aid, evacuation, relief goods. Rehabilitation and recovery is restoring homes, services and livelihoods and building back better.",
+    "when": "Use it for items that classify an action into a phase.",
+    "principles": [
+      "Before: prevention, mitigation, preparedness. During and right after: response. After: rehabilitation and recovery.",
+      "Lead agencies: DOST (prevention and mitigation), DILG (preparedness), DSWD (response), NEDA (rehabilitation and recovery).",
+      "A go-bag holds water, food, a flashlight, a radio, first aid, documents and medicines.",
+      "Disasters result from a hazard meeting a vulnerable community."
+    ],
+    "formulas": [],
+    "steps": [
+      "Ask: when is the action done (before, during, after)?",
+      "Ask: does it avoid, lessen, prepare for, handle or rebuild?",
+      "Choose the phase."
+    ],
+    "examples": [
+      {
+        "problem": "Holding an earthquake drill in school is",
+        "options": [
+          "disaster preparedness",
+          "disaster response",
+          "disaster recovery",
+          "disaster prevention"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Response happens during and after a disaster.",
+          "Recovery happens after a disaster.",
+          "Prevention avoids the hazard itself."
+        ],
+        "answer": "disaster preparedness is correct.",
+        "steps": [
+          "A drill takes place before the event.",
+          "It prepares people to act, so it is preparedness."
+        ]
+      },
+      {
+        "problem": "Distributing relief goods to evacuees is",
+        "options": [
+          "disaster response",
+          "preparedness",
+          "prevention",
+          "mitigation"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Preparedness happens before the event.",
+          "Prevention avoids the hazard itself.",
+          "Mitigation reduces the impact before the event."
+        ],
+        "answer": "disaster response is correct.",
+        "steps": [
+          "It happens during or right after the disaster.",
+          "It is disaster response."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up prevention (avoid the hazard) and mitigation (reduce its impact).",
+      "Calling evacuation drills 'response'; they are preparedness.",
+      "Confusing hazard (the phenomenon) with disaster (the harm to a community)."
+    ],
+    "exercises": [
+      {
+        "problem": "Building a dike along a river to reduce flood damage is",
+        "options": [
+          "mitigation",
+          "response",
+          "recovery",
+          "preparedness"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Response is help during the disaster.",
+          "Recovery is rebuilding afterwards.",
+          "Preparedness is about plans and drills."
+        ],
+        "answer": "mitigation is correct.",
+        "hint": "Lessens the impact."
+      },
+      {
+        "problem": "Rebuilding damaged houses and restoring livelihoods is",
+        "options": [
+          "rehabilitation and recovery",
+          "prevention",
+          "preparedness",
+          "response"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Prevention avoids a hazard's impact.",
+          "Preparedness is before the event.",
+          "Response is during and right after."
+        ],
+        "answer": "rehabilitation and recovery is correct.",
+        "hint": "After."
+      },
+      {
+        "problem": "A community's ability to resist and recover from a hazard is called",
+        "options": [
+          "resilience",
+          "vulnerability",
+          "hazard",
+          "evacuation"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the opposite: susceptibility.",
+          "A hazard is the dangerous event.",
+          "Evacuation is moving people to safety."
+        ],
+        "answer": "resilience is correct.",
+        "hint": "Bouncing back."
+      }
+    ]
+  },
+  {
+    "id": "d4-hazard-safety",
+    "title": "Earthquakes, floods, typhoons, landslides and early warning",
+    "leaves": [
+      "D4/Disaster risk reduction/Earthquake safety",
+      "D4/Disaster risk reduction/Flood management",
+      "D4/Disaster risk reduction/Typhoon preparedness",
+      "D4/Disaster risk reduction/Landslide prevention",
+      "D4/Disaster risk reduction/Early warning systems"
+    ],
+    "aliases": [
+      "drop cover hold",
+      "phivolcs",
+      "pagasa",
+      "wind signal",
+      "rainfall warning",
+      "landslide",
+      "mgb",
+      "early warning",
+      "project noah",
+      "tsunami",
+      "magnitude intensity"
+    ],
+    "keywords": [
+      "earthquake",
+      "drop cover hold",
+      "phivolcs",
+      "magnitude",
+      "intensity",
+      "tsunami",
+      "flood",
+      "dike",
+      "drainage",
+      "pagasa",
+      "tropical cyclone wind signal",
+      "super typhoon",
+      "landslide",
+      "mgb",
+      "early warning",
+      "project noah",
+      "rainfall warning",
+      "yellow orange red",
+      "ring of fire"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D4/Disaster risk reduction/Disaster preparedness"
+    ],
+    "overview": "The Philippines lies in the Pacific Ring of Fire and the typhoon belt. Knowing the right action for each hazard and the warnings used in the country saves lives.",
+    "definition": "Earthquake safety: during shaking, Drop, Cover and Hold on under a sturdy table; stay away from windows; afterwards, move to an open area and watch for aftershocks; if near the coast and the shaking is strong or long, move to higher ground because of a possible tsunami. PHIVOLCS (under DOST) monitors earthquakes and volcanoes. Magnitude measures the energy released at the source; intensity measures the effects felt at a place (the PHIVOLCS Earthquake Intensity Scale). Flood management: keep drainage clear, build dikes and retention ponds, avoid building in floodplains, and move to higher ground when warned. Typhoon preparedness: PAGASA (under DOST) issues Tropical Cyclone Wind Signals No. 1 to No. 5; a typhoon has maximum winds of 118 to 184 km/h and a super typhoon 185 km/h or more. PAGASA's rainfall warnings are Yellow (7.5 to 15 mm in an hour), Orange (15 to 30 mm) and Red (more than 30 mm). Landslide prevention: keep slopes covered with trees, avoid building on steep slopes, and use the hazard maps of the Mines and Geosciences Bureau (MGB); move out when there are cracks on slopes or days of heavy rain. Early warning systems have four parts: knowing the risk, monitoring and warning, communicating the warning, and responding.",
+    "when": "Use it for items on what to do in each hazard and on the warning agencies and levels.",
+    "principles": [
+      "Earthquake: Drop, Cover and Hold. Do not run outside during shaking.",
+      "PHIVOLCS: earthquakes, volcanoes, tsunamis. PAGASA: weather, typhoons, floods, climate. MGB: landslide and flood hazard maps.",
+      "Rainfall warnings: Yellow, Orange, Red (increasing danger).",
+      "Wind signals: No. 1 (strong winds) to No. 5 (winds over 185 km/h).",
+      "RA 10639 requires mobile networks to send free disaster alerts."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify the hazard.",
+      "Recall the right action and the right agency.",
+      "Pick the option that is safe and timely."
+    ],
+    "examples": [
+      {
+        "problem": "What should you do first when an earthquake strikes while you are indoors?",
+        "options": [
+          "Drop, cover and hold on",
+          "Run to the elevator",
+          "Stand at the window",
+          "Run outside immediately"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Elevators can fail in an earthquake.",
+          "Windows can shatter.",
+          "Falling objects are a danger outside during shaking."
+        ],
+        "answer": "Drop, cover and hold on is correct.",
+        "steps": [
+          "The shaking lasts briefly.",
+          "The safe action is drop, cover and hold on."
+        ]
+      },
+      {
+        "problem": "Which agency issues tropical cyclone wind signals in the Philippines?",
+        "options": [
+          "PAGASA",
+          "PHIVOLCS",
+          "MGB",
+          "NDRRMC"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "PHIVOLCS monitors earthquakes and volcanoes.",
+          "The MGB maps geologic hazards.",
+          "The NDRRMC coordinates disaster response."
+        ],
+        "answer": "PAGASA is correct.",
+        "steps": [
+          "The signals concern weather.",
+          "PAGASA issues them."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Confusing magnitude (energy at the source) with intensity (effects at a place).",
+      "Thinking PHIVOLCS issues typhoon signals; PAGASA does.",
+      "Waiting for water to rise before leaving a flood-prone area."
+    ],
+    "exercises": [
+      {
+        "problem": "A super typhoon has maximum sustained winds of at least",
+        "options": [
+          "185 km/h",
+          "62 km/h",
+          "89 km/h",
+          "118 km/h"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the start of a tropical storm.",
+          "That is a severe tropical storm.",
+          "That is a typhoon, not a super typhoon."
+        ],
+        "answer": "185 km/h is correct.",
+        "hint": "Above a typhoon."
+      },
+      {
+        "problem": "Which rainfall warning color is the most severe?",
+        "options": [
+          "Red",
+          "Yellow",
+          "Orange",
+          "Blue"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Yellow is the least severe.",
+          "Orange is in the middle.",
+          "Blue is not a rainfall warning color."
+        ],
+        "answer": "Red is correct.",
+        "hint": "Danger."
+      },
+      {
+        "problem": "Which agency produces landslide and flood hazard maps of the Philippines?",
+        "options": [
+          "Mines and Geosciences Bureau",
+          "Bureau of Fire Protection",
+          "Philippine Coast Guard",
+          "Department of Tourism"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The BFP handles fire safety.",
+          "The Coast Guard handles maritime safety.",
+          "The DOT promotes tourism."
+        ],
+        "answer": "Mines and Geosciences Bureau is correct.",
+        "hint": "DENR bureau."
+      }
+    ]
+  }
+]

@@ -1,0 +1,952 @@
+[
+  {
+    "id": "d2-norms-of-conduct",
+    "title": "The eight norms of conduct (RA 6713, Sec. 4)",
+    "leaves": [
+      "D2/Fundamental duties/Commitment to public interest",
+      "D2/Fundamental duties/Professionalism",
+      "D2/Fundamental duties/Justness and sincerity",
+      "D2/Fundamental duties/Political neutrality",
+      "D2/Fundamental duties/Responsiveness to the public",
+      "D2/Fundamental duties/Nationalism and patriotism",
+      "D2/Fundamental duties/Commitment to democracy",
+      "D2/Fundamental duties/Simple living"
+    ],
+    "aliases": [
+      "norms of conduct",
+      "section 4 ra 6713",
+      "code of conduct public officials",
+      "ra 6713"
+    ],
+    "keywords": [
+      "norms of conduct",
+      "public interest",
+      "professionalism",
+      "justness",
+      "sincerity",
+      "political neutrality",
+      "responsiveness",
+      "nationalism",
+      "patriotism",
+      "democracy",
+      "simple living"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D2/Ethical standards/Integrity",
+      "D2/Related public service concepts/Public trust"
+    ],
+    "overview": "Section 4 of Republic Act 6713 lists eight norms of conduct that every public official and employee must observe. Exam items ask you to name the norm that fits a short situation.",
+    "definition": "The eight norms are: (a) commitment to public interest, (b) professionalism, (c) justness and sincerity, (d) political neutrality, (e) responsiveness to the public, (f) nationalism and patriotism, (g) commitment to democracy, (h) simple living.",
+    "when": "Use it for items that describe an act of a public servant and ask which norm is shown or broken.",
+    "principles": [
+      "Commitment to public interest: use resources efficiently, honestly and economically; public interest comes before personal interest.",
+      "Professionalism: perform duties with the highest degree of excellence, and with dedication to duty.",
+      "Justness and sincerity: no unfair discrimination, especially against the poor, and no special favors for relatives.",
+      "Political neutrality: serve everyone well, whatever their political party or belief.",
+      "Responsiveness to the public: give prompt, courteous and adequate service, and avoid red tape.",
+      "Nationalism and patriotism: be loyal to the Republic and the Filipino people, promote locally produced goods, and defend Philippine sovereignty.",
+      "Commitment to democracy: uphold the Constitution, keep civilian authority over the military, and put loyalty to country above loyalty to persons or party.",
+      "Simple living: lead a modest life that fits your position and income."
+    ],
+    "formulas": [],
+    "steps": [
+      "Find the key action in the situation (what did the official do or refuse to do?).",
+      "Match it to the norm whose description says the same thing.",
+      "Check the other norms: the one that fits best wins."
+    ],
+    "examples": [
+      {
+        "problem": "A clerk serves a voter from a rival party as quickly and politely as a member of her own party. Which norm is shown?",
+        "options": [
+          "Political neutrality",
+          "Simple living",
+          "Nationalism and patriotism",
+          "Professionalism"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Simple living is about a modest life, not about how citizens are treated.",
+          "Nationalism and patriotism is about loyalty to the country and local goods.",
+          "Professionalism is about excellence in the work, not about party lines."
+        ],
+        "answer": "Political neutrality is correct.",
+        "steps": [
+          "The clerk gives the same service to a person of another party.",
+          "Serving everyone regardless of party is the norm of political neutrality."
+        ]
+      },
+      {
+        "problem": "An employee approves a permit the same day and explains each step politely, so the applicant skips the long queue. Which norm is shown?",
+        "options": [
+          "Responsiveness to the public",
+          "Commitment to democracy",
+          "Simple living",
+          "Justness and sincerity"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Commitment to democracy is about the Constitution and civilian supremacy.",
+          "Simple living is about a modest lifestyle.",
+          "Justness and sincerity is about non-discrimination and not favoring relatives."
+        ],
+        "answer": "Responsiveness to the public is correct.",
+        "steps": [
+          "The act is prompt, courteous service that avoids red tape.",
+          "That is responsiveness to the public."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up responsiveness (fast, courteous service) with professionalism (excellence in the work).",
+      "Thinking political neutrality means an official may not vote or hold a belief; it is about how citizens are served.",
+      "Placing loyalty to party above loyalty to country; the Code says the opposite."
+    ],
+    "exercises": [
+      {
+        "problem": "A city employee drives an old motorcycle and lives modestly although her income would allow more. Which norm is shown?",
+        "options": [
+          "Simple living",
+          "Political neutrality",
+          "Responsiveness to the public",
+          "Nationalism and patriotism"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Political neutrality is about serving people of any party equally.",
+          "Responsiveness is about prompt, courteous service.",
+          "Nationalism and patriotism is about loyalty to the Republic."
+        ],
+        "answer": "Simple living is correct.",
+        "hint": "Modest life."
+      },
+      {
+        "problem": "An official prefers locally made supplies and speaks proudly of the country. Which norm is shown?",
+        "options": [
+          "Nationalism and patriotism",
+          "Professionalism",
+          "Commitment to democracy",
+          "Justness and sincerity"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Professionalism is about excellence in work.",
+          "Commitment to democracy is about the Constitution and civilian supremacy.",
+          "Justness and sincerity is about fairness and not favoring relatives."
+        ],
+        "answer": "Nationalism and patriotism is correct.",
+        "hint": "Local goods."
+      },
+      {
+        "problem": "Which norm says a public servant must not favor a relative over other qualified applicants?",
+        "options": [
+          "Justness and sincerity",
+          "Simple living",
+          "Political neutrality",
+          "Responsiveness to the public"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Simple living is about a modest lifestyle.",
+          "Political neutrality is about party affiliation.",
+          "Responsiveness is about speed and courtesy."
+        ],
+        "answer": "Justness and sincerity is correct.",
+        "hint": "Fair to all, no special favors."
+      }
+    ]
+  },
+  {
+    "id": "d2-ethical-values",
+    "title": "Ethical values in public service",
+    "leaves": [
+      "D2/Ethical standards/Honesty",
+      "D2/Ethical standards/Integrity",
+      "D2/Ethical standards/Accountability",
+      "D2/Ethical standards/Fairness",
+      "D2/Ethical standards/Respect for citizens",
+      "D2/Ethical standards/Avoidance of conflicts of interest"
+    ],
+    "aliases": [
+      "public service ethics",
+      "ethical standards",
+      "honesty integrity accountability"
+    ],
+    "keywords": [
+      "honesty",
+      "integrity",
+      "accountability",
+      "fairness",
+      "respect",
+      "conflict of interest",
+      "ethics"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D2/Fundamental duties/Commitment to public interest",
+      "D2/Other provisions/Divestment"
+    ],
+    "overview": "RA 6713 begins (Sec. 2) by promoting a high standard of ethics in public service: officials must be accountable to the people, act with integrity, and put public interest above personal interest. These values run through the eight norms of conduct.",
+    "definition": "Honesty is telling the truth and using public resources honestly. Integrity is acting on sound principles even when nobody is watching. Accountability is answering to the people for your acts. Fairness is treating people equally, without favorites. Respect for citizens is courteous, dignified service. A conflict of interest arises when a personal interest could influence, or seem to influence, an official duty.",
+    "when": "Use it for items that describe a behavior and ask which ethical value it shows or breaks.",
+    "principles": [
+      "Public office is a public trust: the public's interest comes before the official's own.",
+      "A conflict of interest exists when a private interest could influence an official act; the official should avoid it (see the lesson on divestment).",
+      "Fairness means the same rules for everyone, rich or poor, relative or stranger.",
+      "Accountability means being ready to explain and answer for what you did in office."
+    ],
+    "formulas": [],
+    "steps": [
+      "Name the behavior in one phrase.",
+      "Ask which value it protects or breaks: truth, principle, answerability, equal treatment, courtesy, or private interest versus duty.",
+      "Choose the value that matches."
+    ],
+    "examples": [
+      {
+        "problem": "An employee reports the exact amount collected at the window, although a small shortage would go unnoticed. Which value is shown?",
+        "options": [
+          "Honesty",
+          "Fairness",
+          "Respect for citizens",
+          "Conflict of interest"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Fairness is about equal treatment of people.",
+          "Respect is about courtesy towards citizens.",
+          "A conflict of interest is a problem to avoid, not a value."
+        ],
+        "answer": "Honesty is correct.",
+        "steps": [
+          "She tells the truth about public money even when no one would know.",
+          "That is honesty."
+        ]
+      },
+      {
+        "problem": "An official is asked to evaluate a bid from a company owned by her brother. What should she do?",
+        "options": [
+          "Step aside because of the conflict of interest",
+          "Approve it because her brother is qualified",
+          "Approve it but keep it secret",
+          "Delay the bid silently"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Approving it lets a private interest influence the decision.",
+          "Secrecy makes the conflict worse.",
+          "Silent delay avoids the issue without disclosing or resolving it."
+        ],
+        "answer": "Step aside because of the conflict of interest is correct.",
+        "steps": [
+          "Her family's interest could influence her official duty.",
+          "The correct response is to avoid the conflict by stepping aside and disclosing it."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Treating integrity and honesty as the same thing; integrity is acting on principle, honesty is truthfulness.",
+      "Believing a conflict of interest is only real when money changes hands; the risk of influence is enough.",
+      "Confusing fairness (equal treatment) with respect (courtesy)."
+    ],
+    "exercises": [
+      {
+        "problem": "A guard treats every visitor, including a poor farmer, politely and with dignity. Which value is shown?",
+        "options": [
+          "Respect for citizens",
+          "Accountability",
+          "Honesty",
+          "Divestment"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Accountability is answering for one's acts.",
+          "Honesty is truthfulness.",
+          "Divestment is giving up a private interest."
+        ],
+        "answer": "Respect for citizens is correct.",
+        "hint": "Dignity for the visitor."
+      },
+      {
+        "problem": "An official explains publicly how she used her office budget. Which value is shown?",
+        "options": [
+          "Accountability",
+          "Fairness",
+          "Integrity",
+          "Simple living"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Fairness is equal treatment.",
+          "Integrity is acting on principle; here the focus is answering to the public.",
+          "Simple living is a modest lifestyle."
+        ],
+        "answer": "Accountability is correct.",
+        "hint": "Answering to the people."
+      },
+      {
+        "problem": "Which case is a conflict of interest?",
+        "options": [
+          "An official approves a contract for a firm she part-owns",
+          "An official attends a seminar on ethics",
+          "An official files her report on time",
+          "An official reads a public notice"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Attending a seminar creates no private interest.",
+          "Filing a report on time is a duty, not a conflict.",
+          "Reading a notice has nothing to do with a private interest."
+        ],
+        "answer": "An official approves a contract for a firm she part-owns is correct.",
+        "hint": "Private interest and an official act meet."
+      }
+    ]
+  },
+  {
+    "id": "d2-prohibited-acts",
+    "title": "Prohibited acts and transactions (RA 6713, Sec. 7)",
+    "leaves": [
+      "D2/Prohibited acts and transactions/Conflict of financial and material interests",
+      "D2/Prohibited acts and transactions/Prohibited financial transactions",
+      "D2/Prohibited acts and transactions/Solicitation or acceptance of gifts",
+      "D2/Prohibited acts and transactions/Misuse of confidential information",
+      "D2/Prohibited acts and transactions/Restrictions on outside employment",
+      "D2/Prohibited acts and transactions/Improper disclosure of information"
+    ],
+    "aliases": [
+      "section 7 ra 6713",
+      "prohibited acts",
+      "gifts",
+      "outside employment",
+      "confidential information"
+    ],
+    "keywords": [
+      "prohibited",
+      "financial interest",
+      "material interest",
+      "gift",
+      "gratuity",
+      "confidential",
+      "outside employment",
+      "private practice",
+      "one year"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D2/Other provisions/Administrative sanctions",
+      "D2/Ethical standards/Avoidance of conflicts of interest"
+    ],
+    "overview": "Section 7 of RA 6713 lists four kinds of acts that public officials and employees must not do, in addition to any acts punished by other laws. They apply during service and, for some, for one year after leaving it.",
+    "definition": "The four prohibited acts and transactions are: (a) having a financial or material interest in any transaction that needs the approval of your office; (b) outside employment, such as private practice of a profession unless the Constitution or law allows it and it does not conflict with official duties, or recommending a person to a private firm that has dealings with your office; (c) using or divulging confidential or classified information to benefit private interests or to prejudice the public interest; (d) soliciting or accepting any gift, favor, loan or anything of monetary value in connection with official duties.",
+    "when": "Use it for items that describe a transaction or gift and ask whether it is prohibited and why.",
+    "principles": [
+      "(a) Financial and material interest: do not have any direct or indirect interest in a transaction that your office must approve.",
+      "(b) Outside employment: private practice only if authorized by law and without conflict with official functions; the restriction generally continues for one year after leaving office.",
+      "(c) Confidential information: do not use it or divulge it for private gain or to harm the public.",
+      "(d) Gifts: do not solicit or accept gifts, loans or favors connected to your official duties; unsolicited gifts of nominal value, not given in exchange for a favor, are not covered."
+    ],
+    "formulas": [],
+    "steps": [
+      "Read the situation and find the money, job, information or gift involved.",
+      "Match it to (a), (b), (c) or (d).",
+      "Decide whether the act is prohibited: does it link a private benefit to an official duty?"
+    ],
+    "examples": [
+      {
+        "problem": "A purchasing officer accepts a laptop from a supplier whose bid her office is about to evaluate. Which prohibition applies?",
+        "options": [
+          "Soliciting or accepting gifts in connection with official duties",
+          "Restrictions on outside employment",
+          "Misuse of confidential information",
+          "Simple living"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "She took no outside job.",
+          "No confidential information was used.",
+          "Simple living is a norm of conduct, not a Sec. 7 prohibition."
+        ],
+        "answer": "Soliciting or accepting gifts in connection with official duties is correct.",
+        "steps": [
+          "A valuable gift came from a supplier whose transaction her office affects.",
+          "That is a gift connected with official duties, prohibited by Sec. 7(d)."
+        ]
+      },
+      {
+        "problem": "A records officer gives a friend the confidential list of bidders so that the friend can underbid. Which prohibition applies?",
+        "options": [
+          "Misuse or improper disclosure of confidential information",
+          "Accepting gifts",
+          "Outside employment",
+          "Failure to file a SALN"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "No gift is mentioned.",
+          "No outside job is mentioned.",
+          "The SALN is a separate duty under Sec. 8."
+        ],
+        "answer": "Misuse or improper disclosure of confidential information is correct.",
+        "steps": [
+          "The officer gave away confidential information known because of her office.",
+          "Using it for private advantage is prohibited by Sec. 7(c)."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Believing any gift is prohibited; unsolicited gifts of nominal value not given in exchange for a favor are not covered.",
+      "Forgetting that the outside-employment restriction generally continues for one year after leaving office.",
+      "Mixing up Sec. 7 (prohibited acts) with Sec. 8 (SALN)."
+    ],
+    "exercises": [
+      {
+        "problem": "How long do the Sec. 7 restrictions on outside employment generally continue after leaving public office?",
+        "options": [
+          "One year",
+          "Three months",
+          "Five years",
+          "Ten years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Three months is not the period in the Code.",
+          "Five years is the maximum imprisonment for some violations, not this period.",
+          "Ten years is how long SALNs stay open to the public."
+        ],
+        "answer": "One year is correct.",
+        "hint": "A short period counted in years."
+      },
+      {
+        "problem": "An official holds shares in a company that needs her office's approval for a project. This is prohibited under",
+        "options": [
+          "Sec. 7(a), financial or material interest",
+          "Sec. 7(d), gifts",
+          "Sec. 4, simple living",
+          "Sec. 5, duties"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Sec. 7(d) deals with gifts and favors.",
+          "Sec. 4 lists norms of conduct, not prohibited acts.",
+          "Sec. 5 lists duties such as answering letters."
+        ],
+        "answer": "Sec. 7(a), financial or material interest is correct.",
+        "hint": "Interest in a transaction she must approve."
+      },
+      {
+        "problem": "Which is NOT a prohibited act under Sec. 7?",
+        "options": [
+          "Answering a citizen's letter within the set period",
+          "Accepting a loan from a regulated firm",
+          "Divulging confidential information for private gain",
+          "Holding a material interest in a transaction she approves"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The loan from a regulated firm is a prohibited favor.",
+          "Divulging confidential information for gain is prohibited.",
+          "An interest in a transaction she approves is prohibited."
+        ],
+        "answer": "Answering a citizen's letter within the set period is correct.",
+        "hint": "Look for the proper duty."
+      }
+    ]
+  },
+  {
+    "id": "d2-saln",
+    "title": "Statement of Assets, Liabilities and Net Worth (SALN)",
+    "leaves": [
+      "D2/SALN/Purpose of SALN",
+      "D2/SALN/Declaration of assets",
+      "D2/SALN/Declaration of liabilities",
+      "D2/SALN/Business interests",
+      "D2/SALN/Financial connections",
+      "D2/SALN/Filing requirements and deadlines",
+      "D2/SALN/Public accessibility"
+    ],
+    "aliases": [
+      "saln",
+      "statement of assets liabilities and net worth",
+      "section 8 ra 6713",
+      "april 30"
+    ],
+    "keywords": [
+      "saln",
+      "assets",
+      "liabilities",
+      "net worth",
+      "business interests",
+      "financial connections",
+      "april 30",
+      "spouse",
+      "unmarried children",
+      "eighteen",
+      "public access"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D2/Prohibited acts and transactions/Conflict of financial and material interests",
+      "D2/Other provisions/Administrative sanctions"
+    ],
+    "overview": "Section 8 of RA 6713 requires public officials and employees to declare, under oath, what they own and owe. The public has the right to know these declarations. This is the SALN.",
+    "definition": "The SALN is a sworn declaration of assets, liabilities, net worth, and financial and business interests. It includes those of the official's spouse and of unmarried children under eighteen (18) years of age living in the household.",
+    "when": "Use it for items on what the SALN contains, when it is filed, and who may see it.",
+    "principles": [
+      "Purpose: to promote transparency and accountability, because the public has the right to know the assets, liabilities and interests of its officials.",
+      "Contents: assets (such as real and personal property), liabilities, net worth, business interests and financial connections.",
+      "Covers the official plus the spouse and unmarried children under 18 living in the household.",
+      "Filing dates: within 30 days after assuming office; on or before April 30 of every year; and within 30 days after leaving the service.",
+      "Public access: open for inspection at reasonable hours; copies are given after ten (10) working days; statements are kept available for ten (10) years."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify what the question asks: contents, family covered, deadline, or public access.",
+      "Recall the matching rule.",
+      "Check the numbers: 30 days, April 30, 18 years, 10 working days, 10 years."
+    ],
+    "examples": [
+      {
+        "problem": "A new employee assumes office on June 1. Within how many days must she file her first SALN?",
+        "options": [
+          "30 days",
+          "15 days",
+          "60 days",
+          "90 days"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "15 working days is the period for answering letters, not for the SALN.",
+          "60 days is the period for divesting shareholdings.",
+          "90 days is not a period set in Sec. 8."
+        ],
+        "answer": "30 days is correct.",
+        "steps": [
+          "The SALN is first due after assuming office.",
+          "The Code gives 30 days after assumption of office."
+        ]
+      },
+      {
+        "problem": "Whose assets must be included in an official's SALN, besides her own?",
+        "options": [
+          "Her spouse and unmarried children under 18 living in her household",
+          "All her relatives within the fourth degree",
+          "Her parents and siblings",
+          "Her friends and business partners"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Relatives within the fourth degree are relevant to nepotism and conflicts, not to the SALN.",
+          "Parents and siblings are not named in Sec. 8.",
+          "Friends and partners are not family members covered."
+        ],
+        "answer": "Her spouse and unmarried children under 18 living in her household is correct.",
+        "steps": [
+          "Sec. 8 names the spouse and unmarried children below 18 years of age.",
+          "They must live in the official's household."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Confusing the yearly deadline (on or before April 30) with the 30-day deadlines for entry and exit.",
+      "Including grown or married children; only unmarried children under 18 are covered.",
+      "Thinking the SALN is secret; the public has the right to inspect it."
+    ],
+    "exercises": [
+      {
+        "problem": "By what date must a SALN be filed every year?",
+        "options": [
+          "On or before April 30",
+          "On or before January 31",
+          "On or before June 30",
+          "On or before December 31"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "January 31 is not the date in the Code.",
+          "June 30 is not the date in the Code.",
+          "December 31 is the end of the year, not the filing deadline."
+        ],
+        "answer": "On or before April 30 is correct.",
+        "hint": "Spring."
+      },
+      {
+        "problem": "How many working days after a request are copies of a SALN made available?",
+        "options": [
+          "Ten (10)",
+          "Three (3)",
+          "Fifteen (15)",
+          "Thirty (30)"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Three is not the period stated in Sec. 8.",
+          "Fifteen working days is the period for replying to letters.",
+          "Thirty days is the period for filing after assuming or leaving office."
+        ],
+        "answer": "Ten (10) is correct.",
+        "hint": "Same number as the years a statement stays available."
+      },
+      {
+        "problem": "Which is NOT part of a SALN?",
+        "options": [
+          "The official's performance rating",
+          "Business interests",
+          "Liabilities",
+          "Financial connections"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Business interests are declared in the SALN.",
+          "Liabilities are declared in the SALN.",
+          "Financial connections are declared in the SALN."
+        ],
+        "answer": "The official's performance rating is correct.",
+        "hint": "Look for something that is not about money or interests."
+      }
+    ]
+  },
+  {
+    "id": "d2-other-provisions",
+    "title": "Divestment, review, sanctions and accountability (RA 6713)",
+    "leaves": [
+      "D2/Other provisions/Disclosure of personal interests",
+      "D2/Other provisions/Divestment",
+      "D2/Other provisions/Review and compliance procedures",
+      "D2/Other provisions/Administrative sanctions",
+      "D2/Other provisions/Accountability of public officials"
+    ],
+    "aliases": [
+      "divestment",
+      "section 9 ra 6713",
+      "penalties ra 6713",
+      "disclosure of relatives"
+    ],
+    "keywords": [
+      "divestment",
+      "resign",
+      "thirty days",
+      "sixty days",
+      "review",
+      "penalty",
+      "imprisonment",
+      "five years",
+      "six months salary",
+      "suspension",
+      "removal",
+      "disclosure of relatives"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D2/SALN/Filing requirements and deadlines",
+      "D2/Prohibited acts and transactions/Conflict of financial and material interests"
+    ],
+    "overview": "RA 6713 also requires officials to disclose their relatives in government and to avoid conflicts of interest by resigning from or divesting private business. Violations carry administrative and, for some sections, criminal penalties.",
+    "definition": "Disclosure: officials must identify and disclose, to the best of their knowledge, relatives in the government. Divestment (Sec. 9): when a conflict of interest arises, resign from the private business within 30 days after assuming office and/or divest shareholdings within 60 days. Review (Sec. 10): congressional committees review whether the SALNs are timely and complete. Penalties (Sec. 11): a fine of up to six months' salary, suspension of up to one year, or removal; violations of Sections 7, 8 or 9 can also bring imprisonment of up to five years, a fine of up to P5,000, or both.",
+    "when": "Use it for items on the deadlines for divestment and on the penalties.",
+    "principles": [
+      "Divestment is giving up a private interest that conflicts with your public duty.",
+      "Resign from the private business within 30 days; divest shares within 60 days.",
+      "Administrative penalty: fine up to six months' salary, suspension up to one year, or removal from office.",
+      "Violations of Sections 7, 8 or 9 carry imprisonment of up to five years, a fine of up to P5,000, or both.",
+      "The CSC has primary responsibility for administering and enforcing the Code.",
+      "A private person who conspires with an official is liable as well."
+    ],
+    "formulas": [],
+    "steps": [
+      "Find the topic: disclosure, divestment, review or penalty.",
+      "Recall the number tied to it (30, 60, six months, one year, five years, P5,000).",
+      "Pick the option with that number."
+    ],
+    "examples": [
+      {
+        "problem": "Within how many days after assuming office must an official resign from a conflicting private business?",
+        "options": [
+          "30 days",
+          "60 days",
+          "15 days",
+          "One year"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "60 days is the period to divest shareholdings, not to resign.",
+          "15 days is not the period in the Code.",
+          "One year is the maximum suspension or the post-service employment restriction."
+        ],
+        "answer": "30 days is correct.",
+        "steps": [
+          "Divestment has two periods: one for resigning and one for shares.",
+          "Resigning is within 30 days; divesting shares is within 60 days."
+        ]
+      },
+      {
+        "problem": "What is the maximum imprisonment for violating Section 7, 8 or 9 of RA 6713?",
+        "options": [
+          "Five years",
+          "One year",
+          "Six months",
+          "Ten years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "One year is the maximum administrative suspension.",
+          "Six months' salary is the maximum fine, not a prison term.",
+          "Ten years is how long a SALN stays open to the public."
+        ],
+        "answer": "Five years is correct.",
+        "steps": [
+          "The criminal penalty is stated in Sec. 11.",
+          "It is imprisonment not exceeding five years, a fine not exceeding P5,000, or both."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up 30 days (resign) and 60 days (divest shares).",
+      "Confusing the administrative penalty (fine up to six months' salary, suspension up to one year, or removal) with the criminal penalty (up to five years).",
+      "Assuming only the official is liable; a private person who conspires can be too."
+    ],
+    "exercises": [
+      {
+        "problem": "How long may an official be suspended as an administrative penalty under Sec. 11?",
+        "options": [
+          "Up to one year",
+          "Up to six months",
+          "Up to five years",
+          "Up to two years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Six months' salary is the maximum fine.",
+          "Five years is the maximum imprisonment.",
+          "Two years is not stated in the Code."
+        ],
+        "answer": "Up to one year is correct.",
+        "hint": "Same period as the restriction after leaving office."
+      },
+      {
+        "problem": "Within how many days must shares in a conflicting business be divested?",
+        "options": [
+          "60 days",
+          "30 days",
+          "90 days",
+          "120 days"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "30 days is the period for resigning from the business.",
+          "90 days is not the period in the Code.",
+          "120 days is not the period in the Code."
+        ],
+        "answer": "60 days is correct.",
+        "hint": "Twice the resignation period."
+      },
+      {
+        "problem": "Which agency has the primary responsibility for administering and enforcing RA 6713?",
+        "options": [
+          "Civil Service Commission",
+          "Commission on Audit",
+          "Commission on Elections",
+          "Supreme Court"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The COA audits government funds.",
+          "The COMELEC manages elections.",
+          "The Supreme Court decides cases."
+        ],
+        "answer": "Civil Service Commission is correct.",
+        "hint": "The body for government personnel."
+      }
+    ]
+  },
+  {
+    "id": "d2-public-service-concepts",
+    "title": "Public trust, accountability and good governance",
+    "leaves": [
+      "D2/Related public service concepts/Transparency",
+      "D2/Related public service concepts/Accountability",
+      "D2/Related public service concepts/Anti-corruption",
+      "D2/Related public service concepts/Good governance",
+      "D2/Related public service concepts/Public trust",
+      "D2/Related public service concepts/Citizen-centered service"
+    ],
+    "aliases": [
+      "public office is a public trust",
+      "good governance",
+      "transparency",
+      "anti-graft"
+    ],
+    "keywords": [
+      "public trust",
+      "accountable",
+      "transparency",
+      "anti-corruption",
+      "good governance",
+      "citizen",
+      "ombudsman",
+      "article xi",
+      "ra 3019"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D2/Fundamental duties/Responsiveness to the public",
+      "D2/Ethical standards/Accountability"
+    ],
+    "overview": "Article XI of the 1987 Constitution begins: 'Public office is a public trust.' Public officers and employees must at all times be accountable to the people, serve them with utmost responsibility, integrity, loyalty and efficiency, act with patriotism and justice, and lead modest lives.",
+    "definition": "Public trust means that power is held on behalf of the people. Accountability means answering to the people for what you do. Transparency means making decisions and records open to the public. Anti-corruption means preventing and punishing the abuse of public office for private gain (for example through the Anti-Graft and Corrupt Practices Act, RA 3019, and the Ombudsman). Good governance means managing public affairs in an honest, efficient, open and responsive way. Citizen-centered service means designing public service around what citizens need.",
+    "when": "Use it for items that define these concepts or ask which concept is shown by a case.",
+    "principles": [
+      "Public office is a public trust (Art. XI, Sec. 1, 1987 Constitution).",
+      "Transparency and accountability work together: open records let citizens check the officials.",
+      "Anti-corruption laws and the Ombudsman exist to punish and prevent abuse of office.",
+      "Citizen-centered service asks, 'What does the citizen need?' before 'What is easiest for the office?'"
+    ],
+    "formulas": [],
+    "steps": [
+      "Read the case and find who benefits and who can check.",
+      "Match: trust (holding power for others), accountability (answering), transparency (openness), anti-corruption (preventing abuse), citizen-centered (service built around the citizen).",
+      "Choose the best match."
+    ],
+    "examples": [
+      {
+        "problem": "An office posts its budget and bid results on a public board and website. Which concept is shown?",
+        "options": [
+          "Transparency",
+          "Divestment",
+          "Political neutrality",
+          "Simple living"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Divestment is giving up a conflicting private interest.",
+          "Political neutrality is about serving all parties equally.",
+          "Simple living is a modest lifestyle."
+        ],
+        "answer": "Transparency is correct.",
+        "steps": [
+          "The office makes its records open to everyone.",
+          "That is transparency."
+        ]
+      },
+      {
+        "problem": "An agency redesigns its forms after interviewing citizens who find them confusing. Which concept is shown?",
+        "options": [
+          "Citizen-centered service",
+          "Anti-corruption",
+          "Conflict of interest",
+          "Nationalism"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Anti-corruption is about preventing abuse of office.",
+          "A conflict of interest is a problem to avoid.",
+          "Nationalism is loyalty to the country."
+        ],
+        "answer": "Citizen-centered service is correct.",
+        "steps": [
+          "The design starts from the citizen's experience.",
+          "That is citizen-centered service."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking 'public trust' is only about money; it is about power held for the people.",
+      "Using transparency and accountability as if they were identical: one is openness, the other is answerability.",
+      "Forgetting that the phrase 'Public office is a public trust' is in Article XI of the Constitution."
+    ],
+    "exercises": [
+      {
+        "problem": "Which statement begins Article XI of the 1987 Constitution?",
+        "options": [
+          "Public office is a public trust.",
+          "Sovereignty resides in the people.",
+          "All citizens have equal rights.",
+          "The State values the dignity of every person."
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "'Sovereignty resides in the people' is in Article II.",
+          "Equal rights are covered in the Bill of Rights.",
+          "The dignity of every person is a State policy in Article II."
+        ],
+        "answer": "Public office is a public trust.",
+        "hint": "Trust."
+      },
+      {
+        "problem": "An official explains in a public hearing how funds were spent. Which concept is shown most clearly?",
+        "options": [
+          "Accountability",
+          "Divestment",
+          "Nationalism",
+          "Responsiveness"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Divestment is giving up a private interest.",
+          "Nationalism is loyalty to the Republic.",
+          "Responsiveness is prompt service."
+        ],
+        "answer": "Accountability is correct.",
+        "hint": "Answering to the people."
+      },
+      {
+        "problem": "Which law is commonly called the Anti-Graft and Corrupt Practices Act?",
+        "options": [
+          "RA 3019",
+          "RA 6713",
+          "RA 9003",
+          "RA 8749"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "RA 6713 is the Code of Conduct and Ethical Standards.",
+          "RA 9003 is the Ecological Solid Waste Management Act.",
+          "RA 8749 is the Philippine Clean Air Act."
+        ],
+        "answer": "RA 3019 is correct.",
+        "hint": "An older law, number in the 3000s."
+      }
+    ]
+  }
+]

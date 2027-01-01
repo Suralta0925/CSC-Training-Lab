@@ -3,6 +3,8 @@
 Reconstructed from `git log` and the documents in `docs/`. Dates are commit dates. Types: **feature**, **fix**, **data**, **architecture**, **docs**.
 
 ## 2027-01-01
+- **feature** Results page opens with a plain verdict and one next step instead of a table of numbers; the numbers follow. "All attempts" reads "Past sessions".
+- **fix** "Incorrect" and "Still incorrect" no longer break mid-word on phones; Practice mode cards sit in one row on wide screens.
 - **fix** Percent answer options in Numerical generators (percentage change, profit and loss, discounts) no longer print fractions such as "260/7%"; they show rounded decimals. New test checks every B leaf.
 - **feature** The session page keeps Previous / Next / Mark for review in a sticky bar at the bottom.
 

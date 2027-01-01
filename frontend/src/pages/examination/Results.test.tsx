@@ -50,6 +50,21 @@ describe('Results page', () => {
     expect(rows[1]).toHaveAttribute('aria-expanded', 'false');
     expect(rows[0]).toHaveAttribute('aria-expanded', 'true');
   });
+  it('leads with a plain verdict and the next step', () => {
+    show();
+    expect(screen.getByRole('heading', { name: 'You got 1 of 3' })).toBeInTheDocument();
+    expect(screen.getByText(/1 question was left unanswered/)).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Past sessions' })).toHaveAttribute('href', '/history');
+  });
+  it('celebrates a perfect round', () => {
+    show(
+      session({ submitted_at: '2026-12-23T09:30:00', score: 2, total: 2, answered: 2 }, [
+        answered(0, 1, 1),
+        answered(1, 1, 1),
+      ]),
+    );
+    expect(screen.getByRole('heading', { name: 'Perfect round' })).toBeInTheDocument();
+  });
   it('truncates long stems in the list', () => {
     const long = 'x'.repeat(120);
     show(session({ submitted_at: '2026-12-23T09:30:00', score: 0, total: 1 }, [question(0, { stem: long })]));

@@ -1281,6 +1281,10 @@ main .howto {
 .answerline {
   font-size: 1.05rem;
 }
+.corrected {
+  margin: 10px 0 0;
+  font-family: 'Source Serif 4', Georgia, serif;
+}
 .reflect summary {
   cursor: pointer;
   min-height: 44px;

@@ -40,3 +40,5 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 - D3 lessons: 14 lessons, 50 leaves. 153 lessons, 419 of 473 leaves. Sources: UN UDHR page; UMN Human Rights Library list of Philippine laws; Wikipedia pages for RA 11054, RA 11479 and RA 8371 (secondary sources; the other statute years and numbers come from my own knowledge and are not yet checked against the texts). Only D4 (54 leaves) remained at that point.
 
 - D4 lessons: 14 lessons, 54 leaves. 167 lessons, 473 of 473 leaves. RA 9003, RA 10121 and RA 9729 facts checked on lawphil.net (summaries); RA 8749, 9275, 6969, 9147, 11038, PD 1586, PAGASA wind signals and rainfall warning thresholds are from my own knowledge and unverified. Owner review still needed.
+
+- Phase 3 (part): corrected-sentence line in A2/A3 feedback (`extra.corrected`, excluded from `content_hash` via `FEEDBACK_ONLY`). Tests: backend 895 passed, frontend 94 passed. Remaining for Phase 3: the same line for the other A2/A3 builders, a rule name, and a second example.

@@ -1,0 +1,1757 @@
+[
+  {
+    "id": "d1-due-process-equal-protection",
+    "title": "Due process and equal protection (Art. III, Sec. 1)",
+    "leaves": [
+      "D1/Bill of Rights/Due process",
+      "D1/Bill of Rights/Equal protection"
+    ],
+    "aliases": [
+      "bill of rights",
+      "article iii section 1",
+      "procedural due process",
+      "substantive due process",
+      "reasonable classification"
+    ],
+    "keywords": [
+      "due process",
+      "equal protection",
+      "life liberty property",
+      "notice and hearing",
+      "reasonable classification",
+      "bill of rights"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Bill of Rights/Rights of the accused"
+    ],
+    "overview": "Section 1 of the Bill of Rights says that no person shall be deprived of life, liberty or property without due process of law, nor be denied the equal protection of the laws.",
+    "definition": "Due process has two sides. Procedural due process requires a fair procedure: notice and an opportunity to be heard before an impartial tribunal. Substantive due process requires that the law itself be fair and reasonable, not arbitrary. Equal protection means that all persons or things similarly situated must be treated alike, both in the privileges given and the burdens imposed. A law may classify people if the classification rests on substantial distinctions, is germane to the purpose of the law, is not limited to existing conditions only, and applies equally to all members of the same class.",
+    "when": "Use it for items that ask which right is violated in a case, or what due process and equal protection mean.",
+    "principles": [
+      "The protected interests are life, liberty and property.",
+      "Notice and hearing are the heart of procedural due process.",
+      "A law that is arbitrary or oppressive violates substantive due process.",
+      "Equal protection does not forbid all classification, only unreasonable classification.",
+      "The Bill of Rights protects persons against the government, not against private individuals."
+    ],
+    "formulas": [],
+    "steps": [
+      "Find the government act and the person affected.",
+      "Ask: was there notice and a chance to be heard? Is the law reasonable? Were similar people treated alike?",
+      "Choose the right that was violated."
+    ],
+    "examples": [
+      {
+        "problem": "An employee is dismissed by her agency without being told the charge and without a hearing. Which right is violated?",
+        "options": [
+          "Due process",
+          "Equal protection",
+          "Freedom of religion",
+          "Freedom of the press"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "She was not treated worse than similar employees; the flaw is in the procedure.",
+          "No religious belief is involved.",
+          "No publication is involved."
+        ],
+        "answer": "Due process is correct.",
+        "steps": [
+          "The agency gave no notice and no hearing.",
+          "That violates procedural due process."
+        ]
+      },
+      {
+        "problem": "A law gives a tax break to all farmers with the same size of land. Is this a valid classification?",
+        "options": [
+          "Yes, it applies equally to everyone in the same class",
+          "No, every law must treat everyone exactly the same",
+          "No, taxes cannot be reduced for anyone",
+          "Yes, because the President approved it"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Reasonable classification is allowed.",
+          "Tax incentives are permitted by law.",
+          "Approval is not the test; the classification must be reasonable."
+        ],
+        "answer": "Yes, it applies equally to everyone in the same class is correct.",
+        "steps": [
+          "A reasonable class is based on a real difference.",
+          "All members of the class are treated alike, so equal protection is respected."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Saying that equal protection forbids every classification.",
+      "Thinking due process only means a court trial; it applies to administrative proceedings too.",
+      "Applying the Bill of Rights against a private employer; it restrains the State."
+    ],
+    "exercises": [
+      {
+        "problem": "Notice and an opportunity to be heard belong to",
+        "options": [
+          "procedural due process",
+          "substantive due process",
+          "equal protection",
+          "double jeopardy"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Substantive due process asks whether the law itself is fair.",
+          "Equal protection asks whether similar persons are treated alike.",
+          "Double jeopardy protects against being tried twice for the same offense."
+        ],
+        "answer": "procedural due process is correct.",
+        "hint": "The procedure side."
+      },
+      {
+        "problem": "Which three things may not be taken without due process?",
+        "options": [
+          "Life, liberty and property",
+          "Life, religion and speech",
+          "Property, privacy and travel",
+          "Liberty, citizenship and suffrage"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Religion and speech are protected elsewhere in Art. III.",
+          "Privacy and travel are separate guarantees.",
+          "Citizenship and suffrage are in Articles IV and V."
+        ],
+        "answer": "Life, liberty and property is correct.",
+        "hint": "Section 1."
+      },
+      {
+        "problem": "Equal protection requires that persons similarly situated be",
+        "options": [
+          "treated alike",
+          "paid alike",
+          "punished alike in every case",
+          "exempted from all laws"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "It is not about pay.",
+          "Punishments depend on the offense.",
+          "Nobody is exempt."
+        ],
+        "answer": "treated alike is correct.",
+        "hint": "Same treatment for the same class."
+      }
+    ]
+  },
+  {
+    "id": "d1-expression-religion-information",
+    "title": "Speech, press, assembly, religion and information",
+    "leaves": [
+      "D1/Bill of Rights/Freedom of speech and expression",
+      "D1/Bill of Rights/Freedom of the press",
+      "D1/Bill of Rights/Right to peaceful assembly",
+      "D1/Bill of Rights/Freedom of religion",
+      "D1/Bill of Rights/Right to information"
+    ],
+    "aliases": [
+      "article iii section 4",
+      "article iii section 5",
+      "article iii section 7",
+      "freedom of expression",
+      "non-establishment clause",
+      "free exercise clause",
+      "prior restraint",
+      "petition the government"
+    ],
+    "keywords": [
+      "speech",
+      "expression",
+      "press",
+      "assembly",
+      "petition",
+      "religion",
+      "non-establishment",
+      "free exercise",
+      "information",
+      "public concern",
+      "prior restraint"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Bill of Rights/Due process"
+    ],
+    "overview": "Sections 4, 5 and 7 of Article III protect the freedoms that let people speak, believe, gather and know what their government is doing.",
+    "definition": "Sec. 4: No law shall be passed abridging the freedom of speech, of expression, or of the press, or the right of the people peaceably to assemble and petition the government for redress of grievances. Sec. 5: No law shall be made respecting an establishment of religion, or prohibiting the free exercise thereof. The free exercise of religious profession and worship, without discrimination or preference, shall forever be allowed, and no religious test shall be required for the exercise of civil or political rights. Sec. 7: The right of the people to information on matters of public concern shall be recognized. Access to official records, and to documents and papers pertaining to official acts, transactions, or decisions, shall be afforded the citizen, subject to such limitations as may be provided by law.",
+    "when": "Use it for items that ask which freedom a situation involves.",
+    "principles": [
+      "Prior restraint (stopping speech before it is made) is viewed with great disfavor, but speech may be punished afterwards when the law allows, for example libel.",
+      "Assembly must be peaceable; the State may regulate time and place but not the content.",
+      "Non-establishment: the government cannot favor or set up a religion. Free exercise: the government cannot stop people from practicing their faith.",
+      "Information rights cover matters of public concern and official records, subject to limits set by law.",
+      "The freedom of the press protects publishing; it does not excuse libel."
+    ],
+    "formulas": [],
+    "steps": [
+      "Find the act of the government (banning, permitting, punishing, refusing records).",
+      "Match it to speech, press, assembly, religion or information.",
+      "Remember the limits set by law."
+    ],
+    "examples": [
+      {
+        "problem": "A newspaper is ordered not to print a story before publication. Which freedom is involved?",
+        "options": [
+          "Freedom of the press",
+          "Right to information",
+          "Freedom of religion",
+          "Equal protection"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That right concerns access to public records.",
+          "No religious issue is involved.",
+          "The problem is not unequal treatment."
+        ],
+        "answer": "Freedom of the press is correct.",
+        "steps": [
+          "The order stops publication in advance.",
+          "That is prior restraint on the press."
+        ]
+      },
+      {
+        "problem": "A citizen asks a government office to see the record of a public bidding. Which right does she use?",
+        "options": [
+          "Right to information",
+          "Right to privacy",
+          "Right to assembly",
+          "Freedom of religion"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The privacy right protects communications and correspondence.",
+          "She is not gathering with others.",
+          "No religious issue is involved."
+        ],
+        "answer": "Right to information is correct.",
+        "steps": [
+          "Bidding records pertain to official acts.",
+          "Sec. 7 gives access to them, subject to limits set by law."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Believing that all speech is protected without any limit.",
+      "Confusing non-establishment (no State religion) with free exercise (freedom to practice).",
+      "Thinking the right to information reaches every government document; it is subject to limits set by law."
+    ],
+    "exercises": [
+      {
+        "problem": "Which clause forbids the State from setting up an official religion?",
+        "options": [
+          "Non-establishment clause",
+          "Free exercise clause",
+          "Due process clause",
+          "Equal protection clause"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That clause protects the practice of one's faith.",
+          "That clause protects life, liberty and property.",
+          "That clause requires equal treatment."
+        ],
+        "answer": "Non-establishment clause is correct.",
+        "hint": "The government may not 'establish' a religion."
+      },
+      {
+        "problem": "The right of the people to peaceably assemble is for the purpose of",
+        "options": [
+          "petitioning the government for redress of grievances",
+          "forming a political party",
+          "receiving subsidies",
+          "avoiding taxes"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is a separate right of association.",
+          "Subsidies are not the constitutional purpose.",
+          "Tax relief is not the purpose of the right."
+        ],
+        "answer": "petitioning the government for redress of grievances is correct.",
+        "hint": "Airing complaints to those in power."
+      },
+      {
+        "problem": "Information that citizens may demand must concern",
+        "options": [
+          "matters of public concern",
+          "any private matter of an official",
+          "only matters the official chooses",
+          "personal secrets of the President"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Private matters are protected.",
+          "The right is guaranteed by the Constitution.",
+          "Personal secrets are not matters of public concern."
+        ],
+        "answer": "matters of public concern is correct.",
+        "hint": "Public, not private."
+      }
+    ]
+  },
+  {
+    "id": "d1-privacy-searches",
+    "title": "Privacy and unreasonable searches and seizures",
+    "leaves": [
+      "D1/Bill of Rights/Right to privacy",
+      "D1/Bill of Rights/Protection against unreasonable searches and seizures"
+    ],
+    "aliases": [
+      "article iii section 2",
+      "article iii section 3",
+      "search warrant",
+      "probable cause",
+      "plain view",
+      "inadmissible evidence",
+      "privacy of communication",
+      "data privacy act"
+    ],
+    "keywords": [
+      "privacy",
+      "communication",
+      "correspondence",
+      "search warrant",
+      "probable cause",
+      "judge",
+      "plain view",
+      "inadmissible",
+      "fruit of the poisonous tree",
+      "data privacy act",
+      "anti-wiretapping"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Bill of Rights/Right against self-incrimination"
+    ],
+    "overview": "Section 2 protects persons, houses, papers and effects against unreasonable searches and seizures. Section 3 protects the privacy of communication and correspondence.",
+    "definition": "Sec. 2: The right of the people to be secure in their persons, houses, papers and effects against unreasonable searches and seizures of whatever nature and for any purpose shall be inviolable. No search warrant or warrant of arrest shall issue except upon probable cause to be determined personally by the judge after examination under oath or affirmation of the complainant and the witnesses he may produce, and particularly describing the place to be searched and the persons or things to be seized. Sec. 3: The privacy of communication and correspondence shall be inviolable except upon lawful order of the court, or when public safety or order requires otherwise, as prescribed by law. Any evidence obtained in violation of this or the preceding section shall be inadmissible for any purpose in any proceeding.",
+    "when": "Use it for items on what makes a warrant valid, when a search without a warrant is allowed, and what happens to illegally obtained evidence.",
+    "principles": [
+      "A valid warrant needs probable cause, determined personally by a judge after examining the complainant and witnesses under oath, and a particular description of the place and the things or persons.",
+      "Evidence obtained by an illegal search or by breaking the privacy of communication is inadmissible.",
+      "Recognized searches without a warrant include a search incident to a lawful arrest, plain view, a moving vehicle, consent, customs searches and stop-and-frisk.",
+      "Related laws: the Anti-Wiretapping Act (RA 4200) and the Data Privacy Act (RA 10173)."
+    ],
+    "formulas": [],
+    "steps": [
+      "Check who issued the warrant and whether a judge examined witnesses.",
+      "Check whether the place and the things are particularly described.",
+      "If there is no warrant, ask whether a recognized exception applies."
+    ],
+    "examples": [
+      {
+        "problem": "Who determines probable cause for a search warrant?",
+        "options": [
+          "The judge, personally",
+          "The police officer applying for it",
+          "The prosecutor alone",
+          "The barangay captain"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The officer applies for the warrant; the judge decides.",
+          "The Constitution says the judge must determine it personally.",
+          "A barangay captain cannot issue warrants."
+        ],
+        "answer": "The judge, personally is correct.",
+        "steps": [
+          "Sec. 2 names the person who determines probable cause.",
+          "It is the judge, after examining the complainant and witnesses under oath."
+        ]
+      },
+      {
+        "problem": "Police seize illegal drugs found after an illegal search without a warrant and outside any exception. What happens to the drugs as evidence?",
+        "options": [
+          "They are inadmissible",
+          "They are admissible because they are real",
+          "They are admissible with the judge's permission",
+          "They are admissible against other persons only"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Illegally obtained evidence is inadmissible whatever it proves.",
+          "Sec. 3(2) says 'for any purpose in any proceeding'.",
+          "Inadmissibility applies in any proceeding."
+        ],
+        "answer": "They are inadmissible is correct.",
+        "steps": [
+          "The search violated Sec. 2.",
+          "Evidence obtained this way is inadmissible for any purpose."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Believing that any search needs a warrant; there are recognized exceptions.",
+      "Forgetting that the search warrant must describe the place and the items particularly.",
+      "Thinking a prosecutor, not a judge, issues a search warrant."
+    ],
+    "exercises": [
+      {
+        "problem": "A search warrant that says 'search the whole village for anything illegal' is",
+        "options": [
+          "invalid because it lacks particular description",
+          "valid because a judge signed it",
+          "valid if the police are sure",
+          "valid if the mayor approves it"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "A judge's signature does not cure a general warrant.",
+          "Certainty is not the test.",
+          "A mayor cannot validate a warrant."
+        ],
+        "answer": "invalid because it lacks particular description is correct.",
+        "hint": "Particular description."
+      },
+      {
+        "problem": "Which law protects personal information held by organizations?",
+        "options": [
+          "Data Privacy Act (RA 10173)",
+          "Anti-Graft Act (RA 3019)",
+          "Clean Air Act (RA 8749)",
+          "Code of Conduct (RA 6713)"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That law punishes corrupt practices.",
+          "That law concerns air pollution.",
+          "That law sets standards for public servants."
+        ],
+        "answer": "Data Privacy Act (RA 10173) is correct.",
+        "hint": "A 2012 law."
+      },
+      {
+        "problem": "Which is NOT a recognized exception to the warrant requirement?",
+        "options": [
+          "A hunch of the police that a crime is being planned",
+          "Plain view",
+          "Search incident to a lawful arrest",
+          "Consent of the owner"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Items in plain view may be seized.",
+          "It is a recognized exception.",
+          "Voluntary consent is a recognized exception."
+        ],
+        "answer": "A hunch of the police that a crime is being planned is correct.",
+        "hint": "A hunch is not probable cause."
+      }
+    ]
+  },
+  {
+    "id": "d1-custodial-rights",
+    "title": "Rights of persons under investigation",
+    "leaves": [
+      "D1/Bill of Rights/Rights of persons under investigation",
+      "D1/Bill of Rights/Right to counsel",
+      "D1/Bill of Rights/Right against self-incrimination"
+    ],
+    "aliases": [
+      "miranda rights",
+      "custodial investigation",
+      "article iii section 12",
+      "article iii section 17",
+      "right to remain silent",
+      "ra 7438",
+      "torture"
+    ],
+    "keywords": [
+      "custodial investigation",
+      "remain silent",
+      "counsel",
+      "competent and independent",
+      "torture",
+      "secret detention",
+      "incommunicado",
+      "waiver in writing",
+      "self-incrimination",
+      "inadmissible",
+      "ra 7438"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Bill of Rights/Rights of the accused"
+    ],
+    "overview": "When a person is under investigation for an offense, Section 12 gives rights that apply from the start. Section 17 adds that no person may be compelled to be a witness against himself.",
+    "definition": "Sec. 12: Any person under investigation for the commission of an offense shall have the right to be informed of his right to remain silent and to have competent and independent counsel, preferably of his own choice. If the person cannot afford the services of counsel, he must be provided with one. These rights cannot be waived except in writing and in the presence of counsel. No torture, force, violence, threat, intimidation, or any other means which vitiate the free will shall be used against him. Secret detention places, solitary, incommunicado, or other similar forms of detention are prohibited. Any confession or admission obtained in violation of these rights shall be inadmissible in evidence against him. Sec. 17: No person shall be compelled to be a witness against himself.",
+    "when": "Use it for items that ask what police must tell a suspect, when a confession is valid, and who may waive the rights.",
+    "principles": [
+      "The four warnings: the right to remain silent; that anything said may be used against him; the right to competent and independent counsel, preferably of his own choice; and a lawyer provided for free if he cannot afford one.",
+      "A waiver must be in writing and in the presence of counsel.",
+      "Secret detention and incommunicado detention are prohibited.",
+      "A confession taken in violation of these rules is inadmissible.",
+      "The right against self-incrimination protects a person from being forced to give testimony that could show guilt; it does not protect against giving physical samples such as fingerprints."
+    ],
+    "formulas": [],
+    "steps": [
+      "Check whether the person is under custodial investigation.",
+      "Check whether the four warnings were given and counsel was present.",
+      "Decide whether a confession was obtained legally."
+    ],
+    "examples": [
+      {
+        "problem": "A suspect signs a confession while detained, without a lawyer. Is the confession admissible?",
+        "options": [
+          "No, it is inadmissible",
+          "Yes, because he signed it",
+          "Yes, if the police chief approved it",
+          "Yes, if he confessed freely"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "A signature does not cure the missing counsel.",
+          "The police chief cannot waive the suspect's rights.",
+          "A valid waiver must be in writing and with counsel."
+        ],
+        "answer": "No, it is inadmissible is correct.",
+        "steps": [
+          "Sec. 12 requires counsel during custodial investigation.",
+          "A confession without counsel or a valid waiver is inadmissible."
+        ]
+      },
+      {
+        "problem": "How may the rights of a person under investigation be waived?",
+        "options": [
+          "In writing and in the presence of counsel",
+          "Orally before the police",
+          "By signing a blank form",
+          "They cannot be waived at all"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "An oral waiver is not enough.",
+          "The waiver must be made knowingly and with counsel present.",
+          "They may be waived, but only in the prescribed way."
+        ],
+        "answer": "In writing and in the presence of counsel is correct.",
+        "steps": [
+          "Sec. 12(1) sets the form of waiver.",
+          "It must be in writing and in the presence of counsel."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Believing the police may hold a suspect in a secret place for a few days; secret detention is prohibited.",
+      "Thinking a lawyer chosen by the police is always enough; counsel must be competent and independent.",
+      "Assuming the right against self-incrimination protects the accused from giving fingerprints; it covers testimonial compulsion."
+    ],
+    "exercises": [
+      {
+        "problem": "Which law punishes violation of the rights of persons under custodial investigation?",
+        "options": [
+          "RA 7438",
+          "RA 3019",
+          "RA 9003",
+          "RA 6713"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the Anti-Graft and Corrupt Practices Act.",
+          "That is the Ecological Solid Waste Management Act.",
+          "That is the Code of Conduct for public officials."
+        ],
+        "answer": "RA 7438 is correct.",
+        "hint": "Number in the 7000s; a 1992 law."
+      },
+      {
+        "problem": "Which detention is prohibited by Section 12?",
+        "options": [
+          "Secret detention",
+          "Detention under a court order",
+          "Detention in a known jail",
+          "Detention with family visits"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Lawful detention is allowed.",
+          "A known, lawful place is allowed.",
+          "Visits are allowed."
+        ],
+        "answer": "Secret detention is correct.",
+        "hint": "Hidden places."
+      },
+      {
+        "problem": "A suspect who cannot afford a lawyer must be",
+        "options": [
+          "provided with one",
+          "released immediately",
+          "questioned without counsel",
+          "told to hire one later"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Release is not required.",
+          "That would violate Section 12.",
+          "Counsel is needed at the time of questioning."
+        ],
+        "answer": "provided with one is correct.",
+        "hint": "Free counsel."
+      }
+    ]
+  },
+  {
+    "id": "d1-accused-punishment",
+    "title": "Rights of the accused, double jeopardy, cruel punishment and habeas corpus",
+    "leaves": [
+      "D1/Bill of Rights/Rights of the accused",
+      "D1/Bill of Rights/Double jeopardy",
+      "D1/Bill of Rights/Protection against cruel and unusual punishment",
+      "D1/Bill of Rights/Writ of habeas corpus"
+    ],
+    "aliases": [
+      "presumption of innocence",
+      "bail",
+      "speedy trial",
+      "double jeopardy",
+      "death penalty",
+      "reclusion perpetua",
+      "habeas corpus",
+      "article iii section 14",
+      "article iii section 19"
+    ],
+    "keywords": [
+      "accused",
+      "presumed innocent",
+      "bail",
+      "speedy trial",
+      "public trial",
+      "confront witnesses",
+      "double jeopardy",
+      "cruel",
+      "degrading",
+      "inhuman",
+      "death penalty",
+      "habeas corpus",
+      "invasion",
+      "rebellion"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Bill of Rights/Right against self-incrimination",
+      "D1/Executive Branch/Commander-in-Chief powers"
+    ],
+    "overview": "Sections 13 to 21 protect a person who has been charged with a crime, from the first hearing to the punishment.",
+    "definition": "Sec. 14: The accused is presumed innocent until the contrary is proved; has the right to be heard by himself and counsel, to be informed of the nature and cause of the accusation, to have a speedy, impartial and public trial, to meet the witnesses face to face, and to have compulsory process to secure witnesses. Sec. 13: all persons, except those charged with offenses punishable by reclusion perpetua when evidence of guilt is strong, are bailable before conviction; excessive bail shall not be required. Sec. 21: No person shall be twice put in jeopardy of punishment for the same offense. Sec. 19: Excessive fines shall not be imposed, nor cruel, degrading or inhuman punishment inflicted; the death penalty is not imposed unless Congress provides for it for compelling reasons involving heinous crimes. Sec. 15: The privilege of the writ of habeas corpus shall not be suspended except in cases of invasion or rebellion, when the public safety requires it.",
+    "when": "Use it for items on bail, presumption of innocence, double jeopardy and habeas corpus.",
+    "principles": [
+      "Presumption of innocence: the prosecution must prove guilt beyond reasonable doubt.",
+      "Bail is a matter of right before conviction, except for offenses punishable by reclusion perpetua when the evidence of guilt is strong.",
+      "Double jeopardy applies when a person has been acquitted or convicted, or the case was dismissed without his consent, for the same offense.",
+      "Habeas corpus is a writ that orders a person detaining another to bring him before the court and justify the detention.",
+      "Habeas corpus may be suspended only for invasion or rebellion when public safety requires it."
+    ],
+    "formulas": [],
+    "steps": [
+      "Find the stage of the case: arrest, trial, judgment or punishment.",
+      "Match the right to that stage.",
+      "Check the condition set by the Constitution."
+    ],
+    "examples": [
+      {
+        "problem": "A man is acquitted of theft. The prosecutor files the same theft charge again. Which right protects him?",
+        "options": [
+          "Right against double jeopardy",
+          "Right to information",
+          "Right to privacy",
+          "Freedom of assembly"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That concerns access to public records.",
+          "That concerns communications and correspondence.",
+          "No assembly is involved."
+        ],
+        "answer": "Right against double jeopardy is correct.",
+        "steps": [
+          "He was already tried for the same offense.",
+          "Sec. 21 protects him from being put in jeopardy twice."
+        ]
+      },
+      {
+        "problem": "Until proved otherwise, an accused person is",
+        "options": [
+          "presumed innocent",
+          "presumed guilty",
+          "presumed dangerous",
+          "presumed absent"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The burden is on the prosecution.",
+          "That is not a constitutional presumption.",
+          "That is not a constitutional presumption."
+        ],
+        "answer": "presumed innocent is correct.",
+        "steps": [
+          "Sec. 14(2) gives the presumption.",
+          "The accused is presumed innocent."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking bail is never allowed in serious crimes; it depends on the penalty and the strength of the evidence.",
+      "Believing habeas corpus can be suspended for any emergency; only invasion or rebellion.",
+      "Saying the Constitution abolished the death penalty; it restricted it, and RA 9346 (2006) prohibits it."
+    ],
+    "exercises": [
+      {
+        "problem": "Habeas corpus may be suspended only in cases of",
+        "options": [
+          "invasion or rebellion",
+          "any natural disaster",
+          "any crime wave",
+          "any election"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Disasters are not grounds.",
+          "Crime waves are not grounds.",
+          "Elections are not grounds."
+        ],
+        "answer": "invasion or rebellion is correct.",
+        "hint": "Article III, Section 15."
+      },
+      {
+        "problem": "Which is guaranteed to the accused at trial?",
+        "options": [
+          "A speedy, impartial and public trial",
+          "A secret trial",
+          "A trial without witnesses",
+          "A trial before the police"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Trials must be public.",
+          "The accused has the right to meet the witnesses.",
+          "Trials are before the courts."
+        ],
+        "answer": "A speedy, impartial and public trial is correct.",
+        "hint": "Section 14(2)."
+      },
+      {
+        "problem": "Which punishment is prohibited by Section 19?",
+        "options": [
+          "Cruel, degrading or inhuman punishment",
+          "Imprisonment",
+          "Fines in reasonable amounts",
+          "Community service"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Imprisonment is lawful as a penalty.",
+          "Only excessive fines are prohibited.",
+          "It is not cruel or degrading."
+        ],
+        "answer": "Cruel, degrading or inhuman punishment is correct.",
+        "hint": "Think of dignity."
+      }
+    ]
+  },
+  {
+    "id": "d1-articles-map",
+    "title": "A map of the articles on government and accountability",
+    "leaves": [
+      "D1/Other constitutional articles/Article VI: Legislative Department",
+      "D1/Other constitutional articles/Article VII: Executive Department",
+      "D1/Other constitutional articles/Article VIII: Judicial Department",
+      "D1/Other constitutional articles/Article IX: Constitutional Commissions",
+      "D1/Other constitutional articles/Article XI: Accountability of Public Officers"
+    ],
+    "aliases": [
+      "1987 constitution articles",
+      "constitution outline",
+      "article vi article vii article viii",
+      "article xi"
+    ],
+    "keywords": [
+      "article vi",
+      "article vii",
+      "article viii",
+      "article ix",
+      "article xi",
+      "legislative",
+      "executive",
+      "judicial",
+      "constitutional commissions",
+      "accountability",
+      "ombudsman"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Legislative Branch/Congress of the Philippines",
+      "D1/Executive Branch/President and Vice President",
+      "D1/Judicial Branch/Supreme Court",
+      "D1/Constitutional Commissions/Civil Service Commission (CSC)"
+    ],
+    "overview": "Exam items often ask which Article of the 1987 Constitution deals with a topic. Knowing the article map is the fastest way to answer them.",
+    "definition": "Article VI is the Legislative Department (Congress). Article VII is the Executive Department (the President). Article VIII is the Judicial Department (the Supreme Court and lower courts). Article IX is the Constitutional Commissions (CSC, COMELEC, COA). Article XI is the Accountability of Public Officers (public trust, impeachment, the Ombudsman, the Sandiganbayan). The details are in the lessons on Congress, the President, the courts and the commissions.",
+    "when": "Use it for items that name a topic and ask for its article, or name an article and ask for its topic.",
+    "principles": [
+      "Articles VI, VII and VIII follow the order of the three branches: legislative, executive, judicial.",
+      "Article IX (Constitutional Commissions) comes right after the three branches.",
+      "Article XI: public office is a public trust; impeachment; the Office of the Ombudsman.",
+      "Remember the order: I Territory, II Principles, III Bill of Rights, IV Citizenship, V Suffrage, VI Legislative, VII Executive, VIII Judicial, IX Commissions, X Local Government, XI Accountability."
+    ],
+    "formulas": [],
+    "steps": [
+      "Say the topic out loud.",
+      "Place it on the article list.",
+      "Check the neighbors (IX before X, X before XI) when two choices look close."
+    ],
+    "examples": [
+      {
+        "problem": "Which article creates the Civil Service Commission?",
+        "options": [
+          "Article IX",
+          "Article VII",
+          "Article XI",
+          "Article III"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Article VII is the Executive Department.",
+          "Article XI is about accountability of public officers.",
+          "Article III is the Bill of Rights."
+        ],
+        "answer": "Article IX is correct.",
+        "steps": [
+          "The CSC is one of the three commissions.",
+          "They are in Article IX."
+        ]
+      },
+      {
+        "problem": "Which article contains the power of impeachment?",
+        "options": [
+          "Article XI",
+          "Article VI",
+          "Article VIII",
+          "Article II"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Article VI is Congress, which takes part in impeachment, but impeachment itself is in Article XI.",
+          "Article VIII is the Judicial Department.",
+          "Article II is the declaration of principles."
+        ],
+        "answer": "Article XI is correct.",
+        "steps": [
+          "Impeachment is a means of accountability.",
+          "It is in Article XI, Sec. 2 and 3."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Putting impeachment in Article VI because Congress handles it; it is in Article XI.",
+      "Mixing up Article VIII (Judiciary) and Article IX (Commissions).",
+      "Forgetting that Local Government (Article X) sits between the Commissions and Accountability."
+    ],
+    "exercises": [
+      {
+        "problem": "The Supreme Court and lower courts are in",
+        "options": [
+          "Article VIII",
+          "Article VI",
+          "Article VII",
+          "Article IX"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Article VI is the Legislative Department.",
+          "Article VII is the Executive Department.",
+          "Article IX is the Constitutional Commissions."
+        ],
+        "answer": "Article VIII is correct.",
+        "hint": "Third of the branch articles."
+      },
+      {
+        "problem": "The Bill of Rights is",
+        "options": [
+          "Article III",
+          "Article II",
+          "Article IV",
+          "Article V"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Article II is the declaration of principles.",
+          "Article IV is Citizenship.",
+          "Article V is Suffrage."
+        ],
+        "answer": "Article III is correct.",
+        "hint": "The one after the principles."
+      },
+      {
+        "problem": "The Office of the Ombudsman is provided for in",
+        "options": [
+          "Article XI",
+          "Article IX",
+          "Article XII",
+          "Article X"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Article IX covers the three commissions.",
+          "Article XII is on the national economy.",
+          "Article X is on local government."
+        ],
+        "answer": "Article XI is correct.",
+        "hint": "Accountability article."
+      }
+    ]
+  },
+  {
+    "id": "d1-citizenship-suffrage",
+    "title": "Citizenship and suffrage (Articles IV and V)",
+    "leaves": [
+      "D1/Other constitutional articles/Article IV: Citizenship",
+      "D1/Other constitutional articles/Article V: Suffrage"
+    ],
+    "aliases": [
+      "who is a filipino citizen",
+      "natural-born citizen",
+      "naturalized",
+      "election of citizenship",
+      "right to vote",
+      "qualified voter",
+      "dual allegiance"
+    ],
+    "keywords": [
+      "citizenship",
+      "natural-born",
+      "naturalized",
+      "dual allegiance",
+      "suffrage",
+      "eighteen",
+      "one year",
+      "six months",
+      "absentee voting"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Legislative Branch/Qualifications of senators and representatives"
+    ],
+    "overview": "Article IV says who are citizens of the Philippines. Article V says who may vote.",
+    "definition": "Citizens of the Philippines are: (1) those who were citizens when the 1987 Constitution took effect; (2) those whose fathers or mothers are citizens; (3) those born before January 17, 1973 of Filipino mothers, who elect Philippine citizenship upon reaching the age of majority; and (4) those who are naturalized in accordance with law. Natural-born citizens are those who are citizens from birth without having to perform any act to acquire or perfect their citizenship. Dual allegiance of citizens is inimical to the national interest and shall be dealt with by law. Suffrage (Art. V): all citizens of the Philippines not otherwise disqualified by law, who are at least eighteen years of age, and who shall have resided in the Philippines for at least one year and in the place wherein they propose to vote for at least six months immediately preceding the election, may vote. No literacy, property, or other substantive requirement shall be imposed on the exercise of suffrage.",
+    "when": "Use it for items on who is a citizen, what 'natural-born' means, and who may vote.",
+    "principles": [
+      "Citizenship follows the parent (jus sanguinis): a child of a Filipino father or mother is a citizen.",
+      "A natural-born citizen does not need to do anything to become a citizen; a naturalized citizen does.",
+      "A Filipino woman who marries an alien keeps her citizenship unless, by her act or omission, she is deemed to have renounced it.",
+      "Voters: 18 years old, one year in the Philippines, six months in the place of voting; no literacy or property test.",
+      "Congress provides for secret ballot and absentee voting for Filipinos abroad."
+    ],
+    "formulas": [],
+    "steps": [
+      "Decide whether the question is about citizenship or voting.",
+      "For citizenship, trace the parents and date of birth.",
+      "For voting, check age and the two residence periods."
+    ],
+    "examples": [
+      {
+        "problem": "What is the minimum age to vote in a national election?",
+        "options": [
+          "Eighteen",
+          "Twenty-one",
+          "Fifteen",
+          "Twenty-five"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Twenty-one was an older voting age.",
+          "Fifteen is below the constitutional age.",
+          "Twenty-five is the age to be a Representative."
+        ],
+        "answer": "Eighteen is correct.",
+        "steps": [
+          "Art. V, Sec. 1 sets the age.",
+          "It is eighteen years."
+        ]
+      },
+      {
+        "problem": "Who is a natural-born citizen?",
+        "options": [
+          "A citizen from birth who did nothing to acquire citizenship",
+          "A foreigner who passed the naturalization process",
+          "Any person who lives in the country for ten years",
+          "A person who bought property in the country"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That person is naturalized, not natural-born.",
+          "Residence alone does not confer citizenship.",
+          "Owning property does not confer citizenship."
+        ],
+        "answer": "A citizen from birth who did nothing to acquire citizenship is correct.",
+        "steps": [
+          "The definition is in Art. IV, Sec. 2.",
+          "Natural-born means citizen from birth without performing any act to acquire it."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Thinking naturalized citizens are natural-born.",
+      "Believing a voter must know how to read and write; no literacy requirement may be imposed.",
+      "Mixing up the two residence periods for voting (one year in the Philippines, six months in the place of voting)."
+    ],
+    "exercises": [
+      {
+        "problem": "How long must a voter have lived in the place where he will vote?",
+        "options": [
+          "At least six months",
+          "At least one year",
+          "At least two years",
+          "At least ten years"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "One year is the residence in the Philippines.",
+          "Two years is the residence for a Senator.",
+          "Ten years is the residence for the President."
+        ],
+        "answer": "At least six months is correct.",
+        "hint": "Shorter than the national residence."
+      },
+      {
+        "problem": "Dual allegiance of citizens is",
+        "options": [
+          "inimical to the national interest",
+          "encouraged by the Constitution",
+          "required for overseas workers",
+          "a ground for suffrage"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Constitution treats it as harmful.",
+          "It is not required.",
+          "It has nothing to do with suffrage."
+        ],
+        "answer": "inimical to the national interest is correct.",
+        "hint": "Art. IV, Sec. 5."
+      },
+      {
+        "problem": "A child born to a Filipino father is",
+        "options": [
+          "a citizen of the Philippines",
+          "a citizen only after naturalization",
+          "an alien until age 18",
+          "a citizen only if born in the Philippines"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Citizenship follows the parent.",
+          "A child of a Filipino parent is already a citizen.",
+          "Place of birth is not the test."
+        ],
+        "answer": "a citizen of the Philippines is correct.",
+        "hint": "Jus sanguinis."
+      }
+    ]
+  },
+  {
+    "id": "d1-economy-social-family",
+    "title": "National economy, social justice, education, family and general provisions",
+    "leaves": [
+      "D1/Other constitutional articles/Article XII: National Economy and Patrimony",
+      "D1/Other constitutional articles/Article XIII: Social Justice and Human Rights",
+      "D1/Other constitutional articles/Article XIV: Education, Science, Technology, Arts, Culture and Sports",
+      "D1/Other constitutional articles/Article XV: The Family",
+      "D1/Other constitutional articles/Article XVI: General Provisions"
+    ],
+    "aliases": [
+      "article xii",
+      "article xiii",
+      "article xiv",
+      "article xv",
+      "article xvi",
+      "national language filipino",
+      "commission on human rights",
+      "free public education",
+      "marriage inviolable"
+    ],
+    "keywords": [
+      "national economy",
+      "patrimony",
+      "sixty per centum",
+      "social justice",
+      "labor",
+      "agrarian reform",
+      "commission on human rights",
+      "education",
+      "filipino",
+      "english",
+      "academic freedom",
+      "family",
+      "marriage",
+      "flag"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Fundamental principles/Nature of the Philippine State",
+      "D3/Human rights in the Philippines/Commission on Human Rights (CHR)"
+    ],
+    "overview": "These five articles cover the economy, social justice, education, the family and general provisions. Each gives a few facts that appear often in exams.",
+    "definition": "Art. XII: the State owns all natural resources; franchises for public utilities are limited to corporations at least sixty per centum Filipino-owned. Art. XIII: the State gives priority to social justice, labor, agrarian reform, health and the rights of women, and creates the Commission on Human Rights, which has a Chairman and four Members (a majority from the Bar). Art. XIV: the State maintains free public education in elementary and high school, and elementary education is compulsory for all children of school age; academic freedom is enjoyed in institutions of higher learning; the national language is Filipino, and the official languages are Filipino and, until otherwise provided by law, English. Art. XV: marriage is an inviolable social institution and the foundation of the family; the State protects it. Art. XVI: the flag is red, white and blue with a sun and three stars; the Armed Forces is a citizen armed force; the national police is civilian in character.",
+    "when": "Use it for items that ask what a given article provides.",
+    "principles": [
+      "Art. XII: natural resources belong to the State; 60 per cent Filipino ownership for public utilities.",
+      "Art. XIII: social justice, labor, agrarian reform; the CHR (five members: a Chairman and four Members).",
+      "Art. XIV: free public elementary and high school education; Filipino is the national language; Filipino and English are official languages.",
+      "Art. XV: the family and marriage are protected by the State.",
+      "Art. XVI: the national flag, the armed forces and the police; the armed forces are a citizen armed force."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify the article by its title.",
+      "Recall the fact attached to it.",
+      "Check the numbers (60 per cent, four Members)."
+    ],
+    "examples": [
+      {
+        "problem": "What is the national language of the Philippines?",
+        "options": [
+          "Filipino",
+          "English",
+          "Tagalog",
+          "Spanish"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "English is an official language, not the national language.",
+          "The Constitution names Filipino as the national language.",
+          "Spanish is not an official language today."
+        ],
+        "answer": "Filipino is correct.",
+        "steps": [
+          "Art. XIV, Sec. 6 names the national language.",
+          "It is Filipino."
+        ]
+      },
+      {
+        "problem": "Which commission is created under Article XIII?",
+        "options": [
+          "Commission on Human Rights",
+          "Commission on Audit",
+          "Commission on Elections",
+          "Civil Service Commission"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The COA is created by Article IX.",
+          "The COMELEC is created by Article IX.",
+          "The CSC is created by Article IX."
+        ],
+        "answer": "Commission on Human Rights is correct.",
+        "steps": [
+          "The title of Article XIII includes 'Human Rights'.",
+          "It creates the Commission on Human Rights."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Saying English is the national language; it is an official language only.",
+      "Confusing the CHR (Article XIII) with the three commissions of Article IX.",
+      "Thinking high school education is compulsory; the Constitution makes elementary education compulsory."
+    ],
+    "exercises": [
+      {
+        "problem": "Which level of education is compulsory for all children of school age?",
+        "options": [
+          "Elementary",
+          "High school",
+          "College",
+          "Kindergarten"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "High school is free, but not compulsory under the Constitution.",
+          "College is not compulsory.",
+          "Not stated in Article XIV, Sec. 2."
+        ],
+        "answer": "Elementary is correct.",
+        "hint": "The first level."
+      },
+      {
+        "problem": "Public utilities must be at least what share Filipino-owned?",
+        "options": [
+          "Sixty per centum",
+          "Forty per centum",
+          "Fifty per centum",
+          "One hundred per centum"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Forty per cent is the maximum foreign share.",
+          "Half is not the constitutional share.",
+          "The Constitution does not require total Filipino ownership."
+        ],
+        "answer": "Sixty per centum is correct.",
+        "hint": "More than half."
+      },
+      {
+        "problem": "Marriage is described in Article XV as",
+        "options": [
+          "an inviolable social institution",
+          "a private contract only",
+          "a religious ceremony only",
+          "a matter for the church alone"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Constitution calls it an institution protected by the State.",
+          "It is a social institution.",
+          "The State protects it."
+        ],
+        "answer": "an inviolable social institution is correct.",
+        "hint": "Foundation of the family."
+      }
+    ]
+  },
+  {
+    "id": "d1-amendments-transitory",
+    "title": "Amending the Constitution and the transitory provisions",
+    "leaves": [
+      "D1/Other constitutional articles/Article XVII: Amendments or Revisions",
+      "D1/Other constitutional articles/Article XVIII: Transitory Provisions"
+    ],
+    "aliases": [
+      "amendment",
+      "revision",
+      "constitutional convention",
+      "people's initiative",
+      "plebiscite",
+      "ratification",
+      "transitory provisions"
+    ],
+    "keywords": [
+      "amendment",
+      "revision",
+      "three-fourths",
+      "constitutional convention",
+      "people's initiative",
+      "twelve per centum",
+      "three per centum",
+      "plebiscite",
+      "sixty days",
+      "ninety days",
+      "transitory",
+      "ratification"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Legislative Branch/Congress of the Philippines"
+    ],
+    "overview": "Article XVII tells how the Constitution may be changed. Article XVIII contains rules that carried the country from the old government to the new one.",
+    "definition": "Amendments to, or revisions of, the Constitution may be proposed by (1) Congress, upon a vote of three-fourths of all its Members, or (2) a constitutional convention. Congress may, by a vote of two-thirds of all its Members, call a constitutional convention, or by a majority vote of all its Members, submit the question of calling one to the electorate. Amendments may also be directly proposed by the people through initiative upon a petition of at least twelve per centum of the total number of registered voters, of which every legislative district must be represented by at least three per centum of the registered voters in it. No such amendment may be authorized within five years following the ratification of the Constitution nor oftener than once every five years thereafter. An amendment is valid when ratified by a majority of the votes cast in a plebiscite held not earlier than sixty days nor later than ninety days after the approval of the amendment. The Constitution took effect on ratification by a majority of the votes cast in a plebiscite (Art. XVIII, Sec. 27).",
+    "when": "Use it for items on the numbers for amending the Constitution and the plebiscite timing.",
+    "principles": [
+      "Proposal by Congress: three-fourths vote of all its Members.",
+      "Constitutional convention: called by two-thirds of all Members of Congress, or by a majority vote of all Members submitting the question to the people.",
+      "People's initiative: 12 per cent of all registered voters, with at least 3 per cent from every legislative district; not more often than once every five years.",
+      "Ratification: majority of votes cast in a plebiscite, held 60 to 90 days after approval.",
+      "Transitory provisions: rules for the change from the old to the new government, such as the end of terms and the operation of existing laws."
+    ],
+    "formulas": [],
+    "steps": [
+      "Decide whether the question is about proposing or ratifying.",
+      "Recall the fraction or percentage for that step.",
+      "Check the period (60 to 90 days, five years)."
+    ],
+    "examples": [
+      {
+        "problem": "What vote of all its Members must Congress have to propose an amendment?",
+        "options": [
+          "Three-fourths",
+          "A simple majority",
+          "Two-thirds",
+          "Unanimity"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "A majority is not enough to propose amendments.",
+          "Two-thirds is the vote to call a constitutional convention.",
+          "Unanimity is not required."
+        ],
+        "answer": "Three-fourths is correct.",
+        "steps": [
+          "Art. XVII, Sec. 1 sets the vote for proposals by Congress.",
+          "The vote is three-fourths of all Members."
+        ]
+      },
+      {
+        "problem": "When must the plebiscite on an amendment be held?",
+        "options": [
+          "Not earlier than sixty days nor later than ninety days after approval",
+          "Within thirty days after approval",
+          "Within one year after approval",
+          "Immediately after approval"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Thirty days is too early.",
+          "One year is too late.",
+          "Immediate voting is not allowed."
+        ],
+        "answer": "Not earlier than sixty days nor later than ninety days after approval is correct.",
+        "steps": [
+          "Art. XVII, Sec. 4 sets a window.",
+          "The window is sixty to ninety days."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Mixing up three-fourths (propose) with two-thirds (call a convention).",
+      "Forgetting that a people's initiative needs 12 per cent of all voters and 3 per cent from every district.",
+      "Thinking Congress can ratify its own amendments; the people ratify in a plebiscite."
+    ],
+    "exercises": [
+      {
+        "problem": "What share of registered voters must sign a people's initiative petition?",
+        "options": [
+          "At least twelve per centum",
+          "At least three per centum",
+          "At least fifty per centum",
+          "At least one per centum"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "Three per cent is the minimum in every legislative district.",
+          "Half of the voters is not required.",
+          "One per cent is too low."
+        ],
+        "answer": "At least twelve per centum is correct.",
+        "hint": "About one in eight."
+      },
+      {
+        "problem": "An amendment is ratified by",
+        "options": [
+          "a majority of the votes cast in a plebiscite",
+          "a vote of the Senate",
+          "the President's signature",
+          "a vote of the Supreme Court"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Senate does not ratify amendments.",
+          "The President's signature is not the method.",
+          "The Court does not ratify amendments."
+        ],
+        "answer": "a majority of the votes cast in a plebiscite is correct.",
+        "hint": "The people decide."
+      },
+      {
+        "problem": "How often may the people's initiative be used?",
+        "options": [
+          "Not oftener than once every five years",
+          "Once every year",
+          "Once every ten years",
+          "Whenever 12 per cent sign"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is too often.",
+          "The period is five years.",
+          "The five-year limit still applies."
+        ],
+        "answer": "Not oftener than once every five years is correct.",
+        "hint": "Half of ten."
+      }
+    ]
+  },
+  {
+    "id": "d1-national-government-checks",
+    "title": "National government, checks and balances",
+    "leaves": [
+      "D1/Government structure/National government",
+      "D1/Government structure/Checks and balances"
+    ],
+    "aliases": [
+      "separation of powers",
+      "checks and balances",
+      "three branches",
+      "national government",
+      "veto",
+      "judicial review",
+      "power of the purse"
+    ],
+    "keywords": [
+      "national government",
+      "three branches",
+      "separation of powers",
+      "checks and balances",
+      "veto",
+      "impeachment",
+      "judicial review",
+      "confirmation",
+      "power of the purse"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Fundamental principles/Republican and democratic principles"
+    ],
+    "overview": "The national government has three main branches: legislative, executive and judicial. The Constitution also creates independent commissions and the Ombudsman. Each branch has powers that check the others.",
+    "definition": "The Legislative branch (Congress) makes laws. The Executive branch (the President and the executive departments) carries out the laws. The Judicial branch (the Supreme Court and lower courts) interprets the laws and settles disputes. Separation of powers keeps each branch to its own work. Checks and balances give each branch ways to limit the others.",
+    "when": "Use it for items that ask which branch does what, and which power checks another branch.",
+    "principles": [
+      "Congress checks the President by the power of the purse, by confirmation of appointments (Commission on Appointments), by concurrence in treaties, and by impeachment.",
+      "The President checks Congress by the veto, and the courts by the power to appoint judges from the JBC list.",
+      "The courts check both by judicial review.",
+      "Each branch is bound by the Constitution, which is the supreme law."
+    ],
+    "formulas": [],
+    "steps": [
+      "Name the branch acting and the branch affected.",
+      "Identify the power used.",
+      "Choose the branch that holds the power."
+    ],
+    "examples": [
+      {
+        "problem": "The President vetoes a bill passed by Congress. Which principle does this show?",
+        "options": [
+          "Checks and balances",
+          "Decentralization",
+          "Civilian supremacy",
+          "Separation of Church and State"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the transfer of powers to local governments.",
+          "That concerns civilians and the military.",
+          "That concerns religion and government."
+        ],
+        "answer": "Checks and balances is correct.",
+        "steps": [
+          "The Executive is limiting the Legislature.",
+          "That is a check."
+        ]
+      },
+      {
+        "problem": "Which branch interprets the laws?",
+        "options": [
+          "Judicial",
+          "Executive",
+          "Legislative",
+          "The Commission on Audit"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Executive carries out the laws.",
+          "The Legislature makes the laws.",
+          "The COA audits government funds."
+        ],
+        "answer": "Judicial is correct.",
+        "steps": [
+          "Interpretation happens in deciding cases.",
+          "That is the Judicial branch."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Saying the Executive makes laws; that is Congress.",
+      "Confusing separation of powers (division of work) with checks and balances (mutual limits).",
+      "Forgetting that the judiciary can review acts of both other branches."
+    ],
+    "exercises": [
+      {
+        "problem": "Judicial review is a check by the",
+        "options": [
+          "courts on the other branches",
+          "President on Congress",
+          "Congress on the President",
+          "voters on the courts"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the veto.",
+          "Congress checks through the budget, confirmation and impeachment.",
+          "That is not judicial review."
+        ],
+        "answer": "courts on the other branches is correct.",
+        "hint": "Strikes down unconstitutional acts."
+      },
+      {
+        "problem": "Which power of Congress checks the President's spending?",
+        "options": [
+          "Power of the purse",
+          "Veto power",
+          "Pardoning power",
+          "Appointment of judges"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The veto belongs to the President.",
+          "The pardoning power belongs to the President.",
+          "Judges are appointed by the President."
+        ],
+        "answer": "Power of the purse is correct.",
+        "hint": "Appropriations."
+      },
+      {
+        "problem": "The branch that carries out the laws is the",
+        "options": [
+          "Executive",
+          "Legislative",
+          "Judicial",
+          "Commission on Elections"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Legislature makes the laws.",
+          "The Judiciary interprets the laws.",
+          "The COMELEC enforces election laws only."
+        ],
+        "answer": "Executive is correct.",
+        "hint": "Headed by the President."
+      }
+    ]
+  },
+  {
+    "id": "d1-local-government",
+    "title": "Local government units, autonomy and decentralization",
+    "leaves": [
+      "D1/Other constitutional articles/Article X: Local Government",
+      "D1/Government structure/Local government units",
+      "D1/Government structure/Provinces",
+      "D1/Government structure/Cities",
+      "D1/Government structure/Municipalities",
+      "D1/Government structure/Barangays",
+      "D1/Government structure/Local chief executives",
+      "D1/Government structure/Local legislative councils",
+      "D1/Government structure/Decentralization",
+      "D1/Government structure/Local autonomy"
+    ],
+    "aliases": [
+      "local government code",
+      "ra 7160",
+      "lgu",
+      "province city municipality barangay",
+      "sangguniang",
+      "decentralization",
+      "devolution",
+      "article x"
+    ],
+    "keywords": [
+      "local government",
+      "lgu",
+      "province",
+      "city",
+      "municipality",
+      "barangay",
+      "governor",
+      "mayor",
+      "punong barangay",
+      "sangguniang",
+      "decentralization",
+      "devolution",
+      "autonomy",
+      "ra 7160",
+      "three years",
+      "general supervision"
+    ],
+    "status": "authored",
+    "prerequisites": [],
+    "related": [
+      "D1/Government structure/National government",
+      "D2/Related public service concepts/Good governance"
+    ],
+    "overview": "Article X of the Constitution creates the local governments. The Local Government Code of 1991 (Republic Act 7160) sets out their powers and structure.",
+    "definition": "The territorial and political subdivisions are the provinces, cities, municipalities and barangays, and there are autonomous regions in Muslim Mindanao and in the Cordilleras (Art. X, Sec. 1). Each has a chief executive and a legislative council: a province has a Governor and the Sangguniang Panlalawigan, a city has a Mayor and the Sangguniang Panlungsod, a municipality has a Mayor and the Sangguniang Bayan, and a barangay has a Punong Barangay and the Sangguniang Barangay. The Vice Governor and Vice Mayor preside over their councils. Local autonomy (Art. II, Sec. 25 and Art. X, Sec. 2) means that the State ensures the autonomy of local governments. Decentralization is the transfer of powers and responsibilities from the national government to the local units. Under Art. X, Sec. 4, the President exercises general supervision over local governments, not control.",
+    "when": "Use it for items on units of local government, their heads and councils, and the meaning of autonomy and decentralization.",
+    "principles": [
+      "Units: province, city, municipality, barangay (the barangay is the basic political unit and primary planning and implementing unit).",
+      "Local chief executives are elected: Governor, Mayor, Punong Barangay. The Constitution sets a term of three years and a limit of three consecutive terms for elective local officials (Art. X, Sec. 8); changes for barangay officials have been made by law, so check the latest law for those.",
+      "Councils enact ordinances: the Sangguniang Panlalawigan, Panlungsod, Bayan and Barangay.",
+      "Local governments have the power to create their own sources of revenue and a just share in national taxes (Art. X, Secs. 5 and 6).",
+      "Decentralization transfers power; the President has general supervision only, so local governments keep their autonomy."
+    ],
+    "formulas": [],
+    "steps": [
+      "Identify the unit.",
+      "Match the unit to its chief executive and its council.",
+      "For autonomy questions, recall general supervision, revenue and a just share of national taxes."
+    ],
+    "examples": [
+      {
+        "problem": "What is the legislative council of a city called?",
+        "options": [
+          "Sangguniang Panlungsod",
+          "Sangguniang Panlalawigan",
+          "Sangguniang Bayan",
+          "Sangguniang Barangay"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is the council of a province.",
+          "That is the council of a municipality.",
+          "That is the council of a barangay."
+        ],
+        "answer": "Sangguniang Panlungsod is correct.",
+        "steps": [
+          "The unit is a city.",
+          "Its council is the Sangguniang Panlungsod."
+        ]
+      },
+      {
+        "problem": "The President's power over local governments is",
+        "options": [
+          "general supervision",
+          "full control",
+          "no power at all",
+          "the power to abolish them"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Constitution does not give control.",
+          "The President has general supervision.",
+          "Only Congress, by law, can create or abolish local units."
+        ],
+        "answer": "general supervision is correct.",
+        "steps": [
+          "Art. X, Sec. 4 names the power.",
+          "It is general supervision, not control."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "mistakes": [
+      "Confusing the Sangguniang of each level.",
+      "Saying the President controls local governments; he has only general supervision.",
+      "Forgetting that the barangay is the basic political unit."
+    ],
+    "exercises": [
+      {
+        "problem": "What is the basic political unit of the government?",
+        "options": [
+          "The barangay",
+          "The municipality",
+          "The province",
+          "The region"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "A municipality is made up of barangays.",
+          "A province is made up of municipalities and component cities.",
+          "A region is not a local government unit in the same sense."
+        ],
+        "answer": "The barangay is correct.",
+        "hint": "The smallest unit."
+      },
+      {
+        "problem": "Decentralization means",
+        "options": [
+          "transferring powers from the national government to local units",
+          "moving the capital city",
+          "giving the President more control",
+          "uniting local units into one"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "That is not decentralization.",
+          "Decentralization reduces national control.",
+          "That is not the meaning."
+        ],
+        "answer": "transferring powers from the national government to local units is correct.",
+        "hint": "Power moves downward."
+      },
+      {
+        "problem": "Who presides over the Sangguniang Bayan?",
+        "options": [
+          "The Vice Mayor",
+          "The Mayor",
+          "The Governor",
+          "The Punong Barangay"
+        ],
+        "correct": 0,
+        "why_not": [
+          null,
+          "The Mayor is the chief executive.",
+          "The Governor heads the province.",
+          "The Punong Barangay heads the barangay."
+        ],
+        "answer": "The Vice Mayor is correct.",
+        "hint": "The deputy of the chief executive."
+      }
+    ]
+  }
+]

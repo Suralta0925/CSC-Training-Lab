@@ -56,3 +56,5 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 - T11: D2 fact tables (`facts_d2.py`, 5 term pools). Backend 903 passed. Dropped one row whose answer overlapped another option ("Within 30 days after assuming office" next to "30 days"). Not covered by facts: the D2 prohibited-financial-transactions leaf and a few others (curated only). Filing deadline date left out on purpose: the SALN deadline in the statute text and in later CSC and Ombudsman rules differ, so it needs checking first.
 
 - T11: D1 fact tables (`facts_d1.py`, 6 term pools). Constitution figures (terms, ages, vote thresholds, Article III section numbers) are from my own knowledge of the 1987 text and not yet rechecked against it; please verify before relying on them. Some clues still repeat the answer's own words (for example water conservation), which makes a few questions easy.
+
+- T11: D3 fact tables (`facts_d3.py`, 3 pools). Treaty years and Philippine law numbers are from my own knowledge (the lesson sources were secondary for several) and are not rechecked against the texts. Backend 903 passed.

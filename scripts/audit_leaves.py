@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 os.environ.setdefault("CSC_DATA_DIR", tempfile.mkdtemp(prefix="csc-audit-"))
 sys.path.insert(0, str(ROOT / "backend"))
 
-from app.generators import analytical, numerical, registry, verbal  # noqa: E402
+from app.generators import analytical, general, numerical, registry, verbal  # noqa: E402
 from app.generators.numerical.helpers import FAMILIES  # noqa: E402
 from app.generators.verbal.bank import TABLE  # noqa: E402
 from app.services import seed as seed_mod  # noqa: E402
@@ -91,6 +91,7 @@ def main(draws: int, write: bool) -> None:
     registry.clear()
     numerical.register_all()
     analytical.register_all()
+    general.register_all()
     wordnet_on = verbal.register_all()
     impl: dict[str, list[str]] = {}
     shared: dict[str, set[str]] = collections.defaultdict(set)

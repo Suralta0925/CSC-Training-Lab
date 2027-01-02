@@ -50,3 +50,5 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 - Phase 2 licence check: wrote `docs/ETYMOLOGY-SOURCE.md`. Wiktionary-derived data is CC BY-SA (share-alike, credit needed); wiktextract software is MIT; kaikki data licence not confirmed; Etymonline not usable. Nothing downloaded.
 
 - Phase 5 audit: `scripts/audit_leaves.py` reproduces `docs/LEAF-INVENTORY.md` with no diff (473 leaves, all seeded, no orphan seed questions, file and database counts match). Main gap recorded as TODO T11 (thin D question pools).
+
+- T11 pilot: `generators/general` (FactGenerator; TermPool and ClassPool tables in `facts_d4.py`). 51 of 54 D4 leaves generate 8 to 298 distinct questions each (was 3 stored). Low-variety D4 leaves: Natural resources (8) and Renewable and nonrenewable resources (16); they need more rows. Tests: `test_general_facts.py` (6). Backend 903 passed. `audit_leaves.py` now registers the general generators; inventory regenerated.

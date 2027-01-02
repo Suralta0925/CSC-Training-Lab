@@ -33,9 +33,9 @@ All open items in [TODO.md](TODO.md) (T3 D-content, T3b, T4, T5, T8-T10, L1-L4) 
 - Missing content (not invented): lessons for the other 219 leaves, all General Information (D). Facts must be checked against official sources before they are written.
 
 ## Next exact action
-UX track first: step B1 of [UX-AUDIT.md](UX-AUDIT.md) section 7. The lesson-writing note below resumes after the redesign.
+Done as of 2027-01-02: UX redesign (Phases A to D except the items below), lessons for all 473 leaves, corrected-sentence feedback for A3 and A2 transition items.
 
-Write the next Numerical lesson batch (B1 ratio and proportion, then other arithmetic, fundamental operations, number systems), following `resources/lessons/b1_percentages.json` (every example needs `check` and `expect` so the test recomputes it). Then B1 ratio and other arithmetic, B2, B3. Interleave Phase 3 (sentence-correction feedback) when lesson writing needs a pause.
+Next, in order: Phase 3 rest (rule name, second example, A2 article items), Phase 2 etymology (needs an offline dataset with a licence that allows bundling), Phase 5 integration and validation, Phase 6 backlog (TODO.md, including T8), owner review of lessons and stored questions. Open UX checks: real screen reader, Firefox and Safari, long Filipino text.
 
 ## Files created or modified (Phase 1 first slice)
 `backend/app/services/lessons.py`, `backend/app/resources/lessons/b1_percentages.json`, `backend/app/api/routes/catalog.py`, `backend/tests/test_lessons.py`, `frontend/src/components/Lesson.tsx` and `.test.tsx`, `layouts/Shell.tsx`, `pages/subjects/*`, `services/api.ts`, `types/api.ts`, `style.css`.
@@ -50,6 +50,7 @@ Migration `0004`: tables `examinations`, `concept_prerequisites`; column `subjec
 None known. Fixed 2026-12-28: the Practice question-count field snapped to 1 while typing. Open limits are in TODO.md and TECH-DEBT.md.
 
 ## Tests
+Latest, 2027-01-02: backend 897 passed, ruff and mypy clean; frontend 94 passed, eslint, prettier, `tsc` and `pnpm build` clean. GitHub CI passes on `main` (first confirmed 2027-01-01). Not verified: real screen reader, Firefox and Safari, macOS and Windows installs, Termux scripts (syntax only).
 Latest, 2026-12-28 (after the tech-debt work): backend 580 passed (about 90 s under coverage, 98% lines), ruff and mypy clean; frontend 74 passed (88.6% statements), eslint, prettier and `tsc` clean, `pnpm build` ok; `pip-audit` and `pnpm audit --prod` report nothing. Not run: the CI workflow on GitHub, a browser pass after the Router 7 upgrade.
 Earlier, 2026-12-27: backend 519 passed (497 before, 22 new in `test_examinations.py`); frontend 33 passed; `pnpm build` ok; app run on a fresh database: `/api/examinations` lists only CSC, 4 subjects with 81/85/88/219 leaves, a mock session has 150 items and a 190-minute deadline.
 Not done: upgrade of a copy of the owner's real database (the tests use a synthetic 0003 database), browser check of the Practice page after the default-subject change.

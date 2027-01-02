@@ -6,6 +6,15 @@ from app.models import ExamSession
 from app.schemas.exam import QuestionView, SessionView
 from app.services.exam import _is_exam
 
+# The only `extra` keys a learner needs before answering: the data the question is about. Anything else (worked steps,
+# corrected sentences, source references, word-origin keys) can give the answer away, so it is sent after reveal only.
+STIMULUS_KEYS = frozenset({"figs", "cols", "table", "chart"})
+
+
+def visible_extra(extra: dict | None, revealed: bool) -> dict:
+    extra = extra or {}
+    return dict(extra) if revealed else {k: v for k, v in extra.items() if k in STIMULUS_KEYS}
+
 
 def session_view(sess: ExamSession, now: datetime | None = None) -> SessionView:
     now = now or datetime.now()
@@ -21,7 +30,7 @@ def session_view(sess: ExamSession, now: datetime | None = None) -> SessionView:
                 leaf=s["leaf"],
                 stem=s["stem"],
                 passage=s.get("passage"),
-                extra=s.get("extra") or {},
+                extra=visible_extra(s.get("extra"), revealed),
                 options=s["options"],
                 difficulty=s["difficulty"],
                 marked=sq.marked_for_review,

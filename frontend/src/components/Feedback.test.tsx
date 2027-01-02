@@ -33,4 +33,14 @@ describe('Feedback corrected sentence', () => {
     show(base);
     expect(screen.queryByText(/Corrected sentence/)).toBeNull();
   });
+  it('still shows worked steps for a numerical question once revealed', () => {
+    show({ ...base, leaf: 'B1/Percentages', extra: { steps: ['25% of 240 = 240 / 4', '= 60'] } });
+    expect(screen.getByText('Worked steps')).toBeInTheDocument();
+    expect(screen.getByText('= 60')).toBeInTheDocument();
+  });
+  it('shows no feedback block for an unrevealed question', () => {
+    show({ ...base, revealed: false, answer: null, explanations: null, extra: {} });
+    expect(screen.queryByText('Worked steps')).toBeNull();
+    expect(screen.queryByText(/Corrected sentence/)).toBeNull();
+  });
 });

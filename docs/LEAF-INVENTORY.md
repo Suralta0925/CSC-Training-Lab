@@ -529,57 +529,57 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `D4/Environmental fundamentals/Ecosystems` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental fundamentals/Biodiversity` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental fundamentals/Natural resources` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental fundamentals/Renewable and nonrenewable resources` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental fundamentals/Ecological balance` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental fundamentals/Climate systems` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
+| `D4/Environmental fundamentals/Ecosystems` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
+| `D4/Environmental fundamentals/Biodiversity` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
+| `D4/Environmental fundamentals/Natural resources` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 8 (8/8/8) | low variety (8 distinct in 300 draws); difficulty barely changes the questions |
+| `D4/Environmental fundamentals/Renewable and nonrenewable resources` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 16 (16/16/16) | low variety (16 distinct in 300 draws); difficulty barely changes the questions |
+| `D4/Environmental fundamentals/Ecological balance` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Environmental fundamentals/Climate systems` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
 | `D4/Environmental fundamentals/Environmental sustainability` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Climate change` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Global warming` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Air pollution` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Water pollution` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Soil contamination` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Deforestation` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Illegal logging` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
+| `D4/Environmental problems/Climate change` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
+| `D4/Environmental problems/Global warming` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
+| `D4/Environmental problems/Air pollution` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Environmental problems/Water pollution` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Environmental problems/Soil contamination` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Environmental problems/Deforestation` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 161 (59/62/65) | - |
+| `D4/Environmental problems/Illegal logging` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
 | `D4/Environmental problems/Habitat destruction` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Loss of biodiversity` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Ozone layer depletion` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Ocean pollution` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Waste management/Waste segregation` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D4/Waste management/Biodegradable waste` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Waste management/Non-biodegradable waste` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Waste management/Recyclable materials` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Waste management/Hazardous waste` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Waste management/Composting` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Waste management/Waste reduction` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Waste management/Reuse and recycling` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Waste management/Proper waste disposal` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D4/Philippine environmental laws/RA 9003: Ecological Solid Waste Management Act` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D4/Philippine environmental laws/RA 8749: Philippine Clean Air Act` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D4/Philippine environmental laws/RA 9275: Philippine Clean Water Act` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D4/Philippine environmental laws/RA 6969: Toxic Substances and Hazardous and Nuclear Wastes Control Act` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D4/Philippine environmental laws/RA 9147: Wildlife Resources Conservation and Protection Act` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D4/Philippine environmental laws/RA 9729: Climate Change Act` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Philippine environmental laws/RA 10121: Philippine Disaster Risk Reduction and Management Act` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D4/Philippine environmental laws/RA 11038: Expanded National Integrated Protected Areas System Act` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D4/Protection practices/Sustainable development` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Protection practices/Forest conservation` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D4/Protection practices/Marine conservation` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Protection practices/Watershed protection` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Protection practices/Renewable energy` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Protection practices/Energy efficiency` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Protection practices/Water conservation` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Protection practices/Environmental impact assessment` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
+| `D4/Environmental problems/Loss of biodiversity` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Environmental problems/Ozone layer depletion` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Environmental problems/Ocean pollution` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Waste management/Waste segregation` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 71 (38/45/38) | - |
+| `D4/Waste management/Biodegradable waste` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 108 (43/48/47) | - |
+| `D4/Waste management/Non-biodegradable waste` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 106 (43/47/46) | - |
+| `D4/Waste management/Recyclable materials` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 106 (43/47/46) | - |
+| `D4/Waste management/Hazardous waste` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 120 (45/52/49) | - |
+| `D4/Waste management/Composting` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Waste management/Waste reduction` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Waste management/Reuse and recycling` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
+| `D4/Waste management/Proper waste disposal` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 298 (100/100/100) | - |
+| `D4/Philippine environmental laws/RA 9003: Ecological Solid Waste Management Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
+| `D4/Philippine environmental laws/RA 8749: Philippine Clean Air Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
+| `D4/Philippine environmental laws/RA 9275: Philippine Clean Water Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
+| `D4/Philippine environmental laws/RA 6969: Toxic Substances and Hazardous and Nuclear Wastes Control Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
+| `D4/Philippine environmental laws/RA 9147: Wildlife Resources Conservation and Protection Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
+| `D4/Philippine environmental laws/RA 9729: Climate Change Act` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 160 (62/79/81) | - |
+| `D4/Philippine environmental laws/RA 10121: Philippine Disaster Risk Reduction and Management Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
+| `D4/Philippine environmental laws/RA 11038: Expanded National Integrated Protected Areas System Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
+| `D4/Protection practices/Sustainable development` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Forest conservation` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Marine conservation` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Watershed protection` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Renewable energy` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 116 (48/40/46) | - |
+| `D4/Protection practices/Energy efficiency` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Water conservation` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Environmental impact assessment` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
 | `D4/Protection practices/Community environmental programs` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Disaster risk reduction/Disaster preparedness` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Disaster risk reduction/Disaster prevention` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Disaster risk reduction/Disaster mitigation` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Disaster risk reduction/Disaster response` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Disaster risk reduction/Disaster rehabilitation and recovery` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Disaster risk reduction/Earthquake safety` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Disaster risk reduction/Flood management` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Disaster risk reduction/Typhoon preparedness` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Disaster risk reduction/Landslide prevention` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Disaster risk reduction/Early warning systems` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
+| `D4/Disaster risk reduction/Disaster preparedness` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 16 (8/16/16) | low variety (16 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Disaster prevention` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Disaster mitigation` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Disaster response` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Disaster rehabilitation and recovery` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Earthquake safety` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
+| `D4/Disaster risk reduction/Flood management` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 40 (19/34/36) | - |
+| `D4/Disaster risk reduction/Typhoon preparedness` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
+| `D4/Disaster risk reduction/Landslide prevention` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
+| `D4/Disaster risk reduction/Early warning systems` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |

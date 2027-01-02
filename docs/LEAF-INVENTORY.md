@@ -349,237 +349,237 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `D1/Fundamental principles/Nature of the Philippine State` | generated+curated | `FactGenerator` ×152 | 3/4/3 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Fundamental principles/Sovereignty of the people` | generated+curated | `FactGenerator` ×152 | 3/4/3 | 0/0/0 | 217 (83/87/91) | - |
-| `D1/Fundamental principles/Republican and democratic principles` | generated+curated | `FactGenerator` ×152 | 4/5/1 | 0/0/0 | 217 (83/87/91) | - |
-| `D1/Fundamental principles/Civilian supremacy over the military` | generated+curated | `FactGenerator` ×152 | 4/3/3 | 0/0/0 | 217 (83/87/91) | - |
-| `D1/Fundamental principles/Separation of Church and State` | generated+curated | `FactGenerator` ×152 | 2/5/3 | 0/0/0 | 217 (83/87/91) | - |
-| `D1/Fundamental principles/National territory` | generated+curated | `FactGenerator` ×152 | 3/5/2 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Fundamental principles/Public accountability` | generated+curated | `FactGenerator` ×152 | 3/4/3 | 0/0/0 | 217 (83/87/91) | - |
-| `D1/Legislative Branch/Congress of the Philippines` | generated+curated | `FactGenerator` ×152 | 2/5/3 | 0/0/0 | 141 (56/79/77) | - |
-| `D1/Legislative Branch/Senate` | generated+curated | `FactGenerator` ×152 | 3/5/2 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Fundamental principles/Nature of the Philippine State` | generated+curated | `FactGenerator` ×201 | 3/4/3 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Fundamental principles/Sovereignty of the people` | generated+curated | `FactGenerator` ×201 | 3/4/3 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Fundamental principles/Republican and democratic principles` | generated+curated | `FactGenerator` ×201 | 4/5/1 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Fundamental principles/Civilian supremacy over the military` | generated+curated | `FactGenerator` ×201 | 4/3/3 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Fundamental principles/Separation of Church and State` | generated+curated | `FactGenerator` ×201 | 2/5/3 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Fundamental principles/National territory` | generated+curated | `FactGenerator` ×201 | 3/5/2 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Fundamental principles/Public accountability` | generated+curated | `FactGenerator` ×201 | 3/4/3 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Legislative Branch/Congress of the Philippines` | generated+curated | `FactGenerator` ×201 | 2/5/3 | 0/0/0 | 141 (56/79/77) | - |
+| `D1/Legislative Branch/Senate` | generated+curated | `FactGenerator` ×201 | 3/5/2 | 0/0/0 | 217 (83/87/91) | - |
 | `D1/Legislative Branch/House of Representatives` | curated | - | 2/6/2 | 0/0/0 | - | - |
-| `D1/Legislative Branch/Qualifications of senators and representatives` | generated+curated | `FactGenerator` ×152 | 3/5/2 | 0/0/0 | 261 (91/93/98) | - |
-| `D1/Legislative Branch/Legislative powers` | generated+curated | `FactGenerator` ×152 | 1/6/3 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Legislative Branch/Qualifications of senators and representatives` | generated+curated | `FactGenerator` ×201 | 3/5/2 | 0/0/0 | 261 (91/93/98) | - |
+| `D1/Legislative Branch/Legislative powers` | generated+curated | `FactGenerator` ×201 | 1/6/3 | 0/0/0 | 217 (83/87/91) | - |
 | `D1/Legislative Branch/Lawmaking process` | curated | - | 3/5/2 | 0/0/0 | - | - |
-| `D1/Legislative Branch/Impeachment powers` | generated+curated | `FactGenerator` ×152 | 3/5/3 | 0/0/0 | 257 (89/94/99) | - |
+| `D1/Legislative Branch/Impeachment powers` | generated+curated | `FactGenerator` ×201 | 3/5/3 | 0/0/0 | 257 (89/94/99) | - |
 | `D1/Legislative Branch/Congressional investigations` | curated | - | 2/4/4 | 0/0/0 | - | - |
-| `D1/Executive Branch/President and Vice President` | generated+curated | `FactGenerator` ×152 | 3/5/2 | 0/0/0 | 141 (56/79/77) | - |
-| `D1/Executive Branch/Qualifications and terms of office` | generated+curated | `FactGenerator` ×152 | 3/4/3 | 0/0/0 | 247 (89/89/99) | - |
+| `D1/Executive Branch/President and Vice President` | generated+curated | `FactGenerator` ×201 | 3/5/2 | 0/0/0 | 141 (56/79/77) | - |
+| `D1/Executive Branch/Qualifications and terms of office` | generated+curated | `FactGenerator` ×201 | 3/4/3 | 0/0/0 | 247 (89/89/99) | - |
 | `D1/Executive Branch/Powers of the President` | curated | - | 3/5/2 | 0/0/0 | - | - |
 | `D1/Executive Branch/Executive departments` | curated | - | 2/5/3 | 0/0/0 | - | - |
-| `D1/Executive Branch/Appointment powers` | generated+curated | `FactGenerator` ×152 | 2/3/5 | 0/0/0 | 141 (56/79/77) | - |
-| `D1/Executive Branch/Veto powers` | generated+curated | `FactGenerator` ×152 | 3/4/3 | 0/0/0 | 261 (91/93/98) | - |
-| `D1/Executive Branch/Commander-in-Chief powers` | generated+curated | `FactGenerator` ×152 | 2/4/4 | 0/0/0 | 247 (89/89/99) | - |
-| `D1/Executive Branch/Pardoning powers` | generated+curated | `FactGenerator` ×152 | 2/5/3 | 0/0/0 | 217 (83/87/91) | - |
-| `D1/Judicial Branch/Supreme Court` | generated+curated | `FactGenerator` ×152 | 2/4/4 | 0/0/0 | 217 (77/88/95) | - |
+| `D1/Executive Branch/Appointment powers` | generated+curated | `FactGenerator` ×201 | 2/3/5 | 0/0/0 | 141 (56/79/77) | - |
+| `D1/Executive Branch/Veto powers` | generated+curated | `FactGenerator` ×201 | 3/4/3 | 0/0/0 | 261 (91/93/98) | - |
+| `D1/Executive Branch/Commander-in-Chief powers` | generated+curated | `FactGenerator` ×201 | 2/4/4 | 0/0/0 | 247 (89/89/99) | - |
+| `D1/Executive Branch/Pardoning powers` | generated+curated | `FactGenerator` ×201 | 2/5/3 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Judicial Branch/Supreme Court` | generated+curated | `FactGenerator` ×201 | 2/4/4 | 0/0/0 | 217 (77/88/95) | - |
 | `D1/Judicial Branch/Lower courts` | curated | - | 3/4/3 | 0/0/0 | - | - |
-| `D1/Judicial Branch/Judicial power` | generated+curated | `FactGenerator` ×152 | 2/5/3 | 0/0/0 | 217 (83/87/91) | - |
-| `D1/Judicial Branch/Judicial review` | generated+curated | `FactGenerator` ×152 | 2/4/4 | 0/0/0 | 217 (83/87/91) | - |
-| `D1/Judicial Branch/Qualifications of justices` | generated+curated | `FactGenerator` ×152 | 3/4/3 | 0/0/0 | 217 (83/87/91) | - |
-| `D1/Judicial Branch/Independence of the judiciary` | generated+curated | `FactGenerator` ×152 | 3/5/2 | 0/0/0 | 141 (56/79/77) | - |
+| `D1/Judicial Branch/Judicial power` | generated+curated | `FactGenerator` ×201 | 2/5/3 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Judicial Branch/Judicial review` | generated+curated | `FactGenerator` ×201 | 2/4/4 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Judicial Branch/Qualifications of justices` | generated+curated | `FactGenerator` ×201 | 3/4/3 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Judicial Branch/Independence of the judiciary` | generated+curated | `FactGenerator` ×201 | 3/5/2 | 0/0/0 | 141 (56/79/77) | - |
 | `D1/Judicial Branch/Constitutional interpretation` | curated | - | 3/5/2 | 0/0/0 | - | - |
-| `D1/Constitutional Commissions/Civil Service Commission (CSC)` | generated+curated | `FactGenerator` ×152 | 3/5/3 | 0/0/0 | 141 (56/79/77) | - |
-| `D1/Constitutional Commissions/Commission on Elections (COMELEC)` | generated+curated | `FactGenerator` ×152 | 3/4/3 | 0/0/0 | 141 (56/79/77) | - |
-| `D1/Constitutional Commissions/Commission on Audit (COA)` | generated+curated | `FactGenerator` ×152 | 3/4/3 | 0/0/0 | 141 (56/79/77) | - |
+| `D1/Constitutional Commissions/Civil Service Commission (CSC)` | generated+curated | `FactGenerator` ×201 | 3/5/3 | 0/0/0 | 141 (56/79/77) | - |
+| `D1/Constitutional Commissions/Commission on Elections (COMELEC)` | generated+curated | `FactGenerator` ×201 | 3/4/3 | 0/0/0 | 141 (56/79/77) | - |
+| `D1/Constitutional Commissions/Commission on Audit (COA)` | generated+curated | `FactGenerator` ×201 | 3/4/3 | 0/0/0 | 141 (56/79/77) | - |
 | `D1/Constitutional Commissions/Powers and responsibilities` | curated | - | 3/4/3 | 0/0/0 | - | - |
-| `D1/Constitutional Commissions/Independence of constitutional commissions` | generated+curated | `FactGenerator` ×152 | 3/4/3 | 0/0/0 | 217 (83/87/91) | - |
-| `D1/Bill of Rights/Due process` | generated+curated | `FactGenerator` ×152 | 3/6/2 | 0/0/0 | 256 (86/93/99) | - |
-| `D1/Bill of Rights/Equal protection` | generated+curated | `FactGenerator` ×152 | 3/4/4 | 0/0/0 | 199 (66/88/92) | - |
-| `D1/Bill of Rights/Freedom of speech and expression` | generated+curated | `FactGenerator` ×152 | 2/6/2 | 0/0/0 | 192 (68/88/87) | - |
-| `D1/Bill of Rights/Freedom of religion` | generated+curated | `FactGenerator` ×152 | 3/5/2 | 0/0/0 | 199 (66/92/88) | - |
-| `D1/Bill of Rights/Freedom of the press` | generated+curated | `FactGenerator` ×152 | 2/5/3 | 0/0/0 | 192 (68/88/87) | - |
-| `D1/Bill of Rights/Right to privacy` | generated+curated | `FactGenerator` ×152 | 3/5/2 | 0/0/0 | 202 (73/91/92) | - |
-| `D1/Bill of Rights/Protection against unreasonable searches and seizures` | generated+curated | `FactGenerator` ×152 | 3/6/1 | 0/0/0 | 202 (73/91/92) | - |
-| `D1/Bill of Rights/Right against self-incrimination` | generated+curated | `FactGenerator` ×152 | 2/5/3 | 0/0/0 | 201 (68/91/86) | - |
-| `D1/Bill of Rights/Right to information` | generated+curated | `FactGenerator` ×152 | 2/5/3 | 0/0/0 | 199 (66/92/88) | - |
-| `D1/Bill of Rights/Right to peaceful assembly` | generated+curated | `FactGenerator` ×152 | 3/3/4 | 0/0/0 | 192 (68/88/87) | - |
-| `D1/Bill of Rights/Right to counsel` | generated+curated | `FactGenerator` ×152 | 3/5/2 | 0/0/0 | 193 (69/85/88) | - |
-| `D1/Bill of Rights/Rights of persons under investigation` | generated+curated | `FactGenerator` ×152 | 2/6/2 | 0/0/0 | 193 (69/85/88) | - |
-| `D1/Bill of Rights/Rights of the accused` | generated+curated | `FactGenerator` ×152 | 3/6/2 | 0/0/0 | 201 (68/91/86) | - |
-| `D1/Bill of Rights/Double jeopardy` | generated+curated | `FactGenerator` ×152 | 2/5/3 | 0/0/0 | 201 (68/91/86) | - |
-| `D1/Bill of Rights/Protection against cruel and unusual punishment` | generated+curated | `FactGenerator` ×152 | 3/4/3 | 0/0/0 | 201 (68/91/86) | - |
-| `D1/Bill of Rights/Writ of habeas corpus` | generated+curated | `FactGenerator` ×152 | 3/4/3 | 0/0/0 | 201 (68/91/86) | - |
-| `D1/Other constitutional articles/Article IV: Citizenship` | generated+curated | `FactGenerator` ×152 | 3/6/2 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article V: Suffrage` | generated+curated | `FactGenerator` ×152 | 3/5/3 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article VI: Legislative Department` | generated+curated | `FactGenerator` ×152 | 3/5/3 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article VII: Executive Department` | generated+curated | `FactGenerator` ×152 | 2/6/3 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article VIII: Judicial Department` | generated+curated | `FactGenerator` ×152 | 2/4/4 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article IX: Constitutional Commissions` | generated+curated | `FactGenerator` ×152 | 2/6/3 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article X: Local Government` | generated+curated | `FactGenerator` ×152 | 2/7/2 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article XI: Accountability of Public Officers` | generated+curated | `FactGenerator` ×152 | 2/3/5 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article XII: National Economy and Patrimony` | generated+curated | `FactGenerator` ×152 | 2/6/3 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article XIII: Social Justice and Human Rights` | generated+curated | `FactGenerator` ×152 | 3/6/2 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article XIV: Education, Science, Technology, Arts, Culture and Sports` | generated+curated | `FactGenerator` ×152 | 3/6/2 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article XV: The Family` | generated+curated | `FactGenerator` ×152 | 3/5/3 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article XVI: General Provisions` | generated+curated | `FactGenerator` ×152 | 2/6/3 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article XVII: Amendments or Revisions` | generated+curated | `FactGenerator` ×152 | 2/4/5 | 0/0/0 | 268 (92/95/96) | - |
-| `D1/Other constitutional articles/Article XVIII: Transitory Provisions` | generated+curated | `FactGenerator` ×152 | 2/5/4 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Constitutional Commissions/Independence of constitutional commissions` | generated+curated | `FactGenerator` ×201 | 3/4/3 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Bill of Rights/Due process` | generated+curated | `FactGenerator` ×201 | 3/6/2 | 0/0/0 | 256 (86/93/99) | - |
+| `D1/Bill of Rights/Equal protection` | generated+curated | `FactGenerator` ×201 | 3/4/4 | 0/0/0 | 199 (66/88/92) | - |
+| `D1/Bill of Rights/Freedom of speech and expression` | generated+curated | `FactGenerator` ×201 | 2/6/2 | 0/0/0 | 192 (68/88/87) | - |
+| `D1/Bill of Rights/Freedom of religion` | generated+curated | `FactGenerator` ×201 | 3/5/2 | 0/0/0 | 199 (66/92/88) | - |
+| `D1/Bill of Rights/Freedom of the press` | generated+curated | `FactGenerator` ×201 | 2/5/3 | 0/0/0 | 192 (68/88/87) | - |
+| `D1/Bill of Rights/Right to privacy` | generated+curated | `FactGenerator` ×201 | 3/5/2 | 0/0/0 | 202 (73/91/92) | - |
+| `D1/Bill of Rights/Protection against unreasonable searches and seizures` | generated+curated | `FactGenerator` ×201 | 3/6/1 | 0/0/0 | 202 (73/91/92) | - |
+| `D1/Bill of Rights/Right against self-incrimination` | generated+curated | `FactGenerator` ×201 | 2/5/3 | 0/0/0 | 201 (68/91/86) | - |
+| `D1/Bill of Rights/Right to information` | generated+curated | `FactGenerator` ×201 | 2/5/3 | 0/0/0 | 199 (66/92/88) | - |
+| `D1/Bill of Rights/Right to peaceful assembly` | generated+curated | `FactGenerator` ×201 | 3/3/4 | 0/0/0 | 192 (68/88/87) | - |
+| `D1/Bill of Rights/Right to counsel` | generated+curated | `FactGenerator` ×201 | 3/5/2 | 0/0/0 | 193 (69/85/88) | - |
+| `D1/Bill of Rights/Rights of persons under investigation` | generated+curated | `FactGenerator` ×201 | 2/6/2 | 0/0/0 | 193 (69/85/88) | - |
+| `D1/Bill of Rights/Rights of the accused` | generated+curated | `FactGenerator` ×201 | 3/6/2 | 0/0/0 | 201 (68/91/86) | - |
+| `D1/Bill of Rights/Double jeopardy` | generated+curated | `FactGenerator` ×201 | 2/5/3 | 0/0/0 | 201 (68/91/86) | - |
+| `D1/Bill of Rights/Protection against cruel and unusual punishment` | generated+curated | `FactGenerator` ×201 | 3/4/3 | 0/0/0 | 201 (68/91/86) | - |
+| `D1/Bill of Rights/Writ of habeas corpus` | generated+curated | `FactGenerator` ×201 | 3/4/3 | 0/0/0 | 201 (68/91/86) | - |
+| `D1/Other constitutional articles/Article IV: Citizenship` | generated+curated | `FactGenerator` ×201 | 3/6/2 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article V: Suffrage` | generated+curated | `FactGenerator` ×201 | 3/5/3 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article VI: Legislative Department` | generated+curated | `FactGenerator` ×201 | 3/5/3 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article VII: Executive Department` | generated+curated | `FactGenerator` ×201 | 2/6/3 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article VIII: Judicial Department` | generated+curated | `FactGenerator` ×201 | 2/4/4 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article IX: Constitutional Commissions` | generated+curated | `FactGenerator` ×201 | 2/6/3 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article X: Local Government` | generated+curated | `FactGenerator` ×201 | 2/7/2 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article XI: Accountability of Public Officers` | generated+curated | `FactGenerator` ×201 | 2/3/5 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article XII: National Economy and Patrimony` | generated+curated | `FactGenerator` ×201 | 2/6/3 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article XIII: Social Justice and Human Rights` | generated+curated | `FactGenerator` ×201 | 3/6/2 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article XIV: Education, Science, Technology, Arts, Culture and Sports` | generated+curated | `FactGenerator` ×201 | 3/6/2 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article XV: The Family` | generated+curated | `FactGenerator` ×201 | 3/5/3 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article XVI: General Provisions` | generated+curated | `FactGenerator` ×201 | 2/6/3 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article XVII: Amendments or Revisions` | generated+curated | `FactGenerator` ×201 | 2/4/5 | 0/0/0 | 268 (92/95/96) | - |
+| `D1/Other constitutional articles/Article XVIII: Transitory Provisions` | generated+curated | `FactGenerator` ×201 | 2/5/4 | 0/0/0 | 268 (92/95/96) | - |
 | `D1/Government structure/National government` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Government structure/Local government units` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 171 (69/78/83) | - |
-| `D1/Government structure/Provinces` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 223 (82/86/93) | - |
-| `D1/Government structure/Cities` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D1/Government structure/Local government units` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 171 (69/78/83) | - |
+| `D1/Government structure/Provinces` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 223 (82/86/93) | - |
+| `D1/Government structure/Cities` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
 | `D1/Government structure/Municipalities` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D1/Government structure/Barangays` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 223 (82/86/93) | - |
-| `D1/Government structure/Local chief executives` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 223 (82/86/93) | - |
-| `D1/Government structure/Local legislative councils` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
-| `D1/Government structure/Checks and balances` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 217 (83/87/91) | - |
-| `D1/Government structure/Decentralization` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
-| `D1/Government structure/Local autonomy` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D1/Government structure/Barangays` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 223 (82/86/93) | - |
+| `D1/Government structure/Local chief executives` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 223 (82/86/93) | - |
+| `D1/Government structure/Local legislative councils` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D1/Government structure/Checks and balances` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 217 (83/87/91) | - |
+| `D1/Government structure/Decentralization` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D1/Government structure/Local autonomy` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
 
 ### D2 Code of Conduct and Ethical Standards (RA 6713)
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `D2/Fundamental duties/Commitment to public interest` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 123 (38/66/73) | - |
-| `D2/Fundamental duties/Professionalism` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
-| `D2/Fundamental duties/Justness and sincerity` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
-| `D2/Fundamental duties/Political neutrality` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
-| `D2/Fundamental duties/Responsiveness to the public` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 123 (38/66/73) | - |
-| `D2/Fundamental duties/Nationalism and patriotism` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
-| `D2/Fundamental duties/Commitment to democracy` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
-| `D2/Fundamental duties/Simple living` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 67 (32/51/51) | - |
-| `D2/Ethical standards/Honesty` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
-| `D2/Ethical standards/Integrity` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
-| `D2/Ethical standards/Accountability` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
-| `D2/Ethical standards/Fairness` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
-| `D2/Ethical standards/Respect for citizens` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
-| `D2/Ethical standards/Avoidance of conflicts of interest` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
-| `D2/Prohibited acts and transactions/Conflict of financial and material interests` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/Fundamental duties/Commitment to public interest` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 123 (38/66/73) | - |
+| `D2/Fundamental duties/Professionalism` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D2/Fundamental duties/Justness and sincerity` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D2/Fundamental duties/Political neutrality` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D2/Fundamental duties/Responsiveness to the public` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 123 (38/66/73) | - |
+| `D2/Fundamental duties/Nationalism and patriotism` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D2/Fundamental duties/Commitment to democracy` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D2/Fundamental duties/Simple living` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 67 (32/51/51) | - |
+| `D2/Ethical standards/Honesty` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Ethical standards/Integrity` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Ethical standards/Accountability` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Ethical standards/Fairness` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Ethical standards/Respect for citizens` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Ethical standards/Avoidance of conflicts of interest` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Prohibited acts and transactions/Conflict of financial and material interests` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
 | `D2/Prohibited acts and transactions/Prohibited financial transactions` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Prohibited acts and transactions/Solicitation or acceptance of gifts` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
-| `D2/Prohibited acts and transactions/Misuse of confidential information` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 70 (16/51/52) | - |
-| `D2/Prohibited acts and transactions/Restrictions on outside employment` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 59 (15/39/36) | - |
-| `D2/Prohibited acts and transactions/Improper disclosure of information` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/Prohibited acts and transactions/Solicitation or acceptance of gifts` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/Prohibited acts and transactions/Misuse of confidential information` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/Prohibited acts and transactions/Restrictions on outside employment` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 59 (15/39/36) | - |
+| `D2/Prohibited acts and transactions/Improper disclosure of information` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 70 (16/51/52) | - |
 | `D2/SALN/Purpose of SALN` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/SALN/Declaration of assets` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 59 (15/39/36) | - |
+| `D2/SALN/Declaration of assets` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 59 (15/39/36) | - |
 | `D2/SALN/Declaration of liabilities` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/SALN/Business interests` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/SALN/Business interests` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 70 (16/51/52) | - |
 | `D2/SALN/Financial connections` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/SALN/Filing requirements and deadlines` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
-| `D2/SALN/Public accessibility` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
-| `D2/Other provisions/Disclosure of personal interests` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
-| `D2/Other provisions/Divestment` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 56 (15/32/33) | - |
-| `D2/Other provisions/Review and compliance procedures` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 103 (18/62/63) | - |
-| `D2/Other provisions/Administrative sanctions` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 103 (18/62/63) | - |
-| `D2/Other provisions/Accountability of public officials` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
-| `D2/Related public service concepts/Transparency` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
-| `D2/Related public service concepts/Accountability` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
-| `D2/Related public service concepts/Anti-corruption` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 127 (51/60/70) | - |
-| `D2/Related public service concepts/Good governance` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 135 (50/63/67) | - |
-| `D2/Related public service concepts/Public trust` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 171 (69/78/83) | - |
-| `D2/Related public service concepts/Citizen-centered service` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 135 (50/63/67) | - |
+| `D2/SALN/Filing requirements and deadlines` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/SALN/Public accessibility` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/Other provisions/Disclosure of personal interests` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/Other provisions/Divestment` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 56 (15/32/33) | - |
+| `D2/Other provisions/Review and compliance procedures` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 103 (18/62/63) | - |
+| `D2/Other provisions/Administrative sanctions` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 103 (18/62/63) | - |
+| `D2/Other provisions/Accountability of public officials` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D2/Related public service concepts/Transparency` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Related public service concepts/Accountability` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D2/Related public service concepts/Anti-corruption` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 127 (51/60/70) | - |
+| `D2/Related public service concepts/Good governance` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 135 (50/63/67) | - |
+| `D2/Related public service concepts/Public trust` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Related public service concepts/Citizen-centered service` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 135 (50/63/67) | - |
 
 ### D3 Peace and Human Rights
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `D3/Fundamental human rights/Definition of human rights` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Fundamental human rights/Universal human rights` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Fundamental human rights/Civil rights` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Fundamental human rights/Political rights` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Fundamental human rights/Economic rights` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Fundamental human rights/Social rights` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Fundamental human rights/Cultural rights` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Fundamental human rights/Collective rights` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/International frameworks/Universal Declaration of Human Rights (UDHR)` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/International frameworks/International Covenant on Civil and Political Rights (ICCPR)` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/International frameworks/International Covenant on Economic, Social and Cultural Rights (ICESCR)` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/International frameworks/Convention on the Rights of the Child (CRC)` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/International frameworks/Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW)` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/International frameworks/Convention on the Rights of Persons with Disabilities (CRPD)` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Human rights in the Philippines/Commission on Human Rights (CHR)` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Human rights in the Philippines/Constitutional protection of human rights` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Human rights in the Philippines/Rights of children` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Human rights in the Philippines/Rights of women` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Human rights in the Philippines/Rights of indigenous peoples` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Human rights in the Philippines/Rights of persons with disabilities` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Human rights in the Philippines/Rights of workers` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Human rights in the Philippines/Rights of vulnerable sectors` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Peace and conflict concepts/Definition of peace` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and conflict concepts/Positive and negative peace` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and conflict concepts/Conflict resolution` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and conflict concepts/Conflict prevention` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and conflict concepts/Mediation` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and conflict concepts/Negotiation` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and conflict concepts/Reconciliation` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and conflict concepts/Peacebuilding` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and conflict concepts/Dialogue and diplomacy` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and security issues/Armed conflict` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Peace and security issues/Insurgency` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and security issues/Terrorism` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Peace and security issues/Internal displacement` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and security issues/Social inequality` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and security issues/Religious and cultural discrimination` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
+| `D3/Fundamental human rights/Definition of human rights` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D3/Fundamental human rights/Universal human rights` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D3/Fundamental human rights/Civil rights` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D3/Fundamental human rights/Political rights` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D3/Fundamental human rights/Economic rights` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D3/Fundamental human rights/Social rights` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D3/Fundamental human rights/Cultural rights` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D3/Fundamental human rights/Collective rights` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D3/International frameworks/Universal Declaration of Human Rights (UDHR)` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/International frameworks/International Covenant on Civil and Political Rights (ICCPR)` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/International frameworks/International Covenant on Economic, Social and Cultural Rights (ICESCR)` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/International frameworks/Convention on the Rights of the Child (CRC)` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/International frameworks/Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW)` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/International frameworks/Convention on the Rights of Persons with Disabilities (CRPD)` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/Human rights in the Philippines/Commission on Human Rights (CHR)` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/Human rights in the Philippines/Constitutional protection of human rights` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/Human rights in the Philippines/Rights of children` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/Human rights in the Philippines/Rights of women` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/Human rights in the Philippines/Rights of indigenous peoples` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/Human rights in the Philippines/Rights of persons with disabilities` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/Human rights in the Philippines/Rights of workers` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/Human rights in the Philippines/Rights of vulnerable sectors` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 290 (94/100/100) | - |
+| `D3/Peace and conflict concepts/Definition of peace` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Peace and conflict concepts/Positive and negative peace` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 296 (98/100/100) | - |
+| `D3/Peace and conflict concepts/Conflict resolution` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Peace and conflict concepts/Conflict prevention` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Peace and conflict concepts/Mediation` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Peace and conflict concepts/Negotiation` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Peace and conflict concepts/Reconciliation` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Peace and conflict concepts/Peacebuilding` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Peace and conflict concepts/Dialogue and diplomacy` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 296 (98/100/100) | - |
+| `D3/Peace and security issues/Armed conflict` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Peace and security issues/Insurgency` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Peace and security issues/Terrorism` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 292 (95/100/100) | - |
+| `D3/Peace and security issues/Internal displacement` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Peace and security issues/Social inequality` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Peace and security issues/Religious and cultural discrimination` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
 | `D3/Peace and security issues/Indigenous peoples' rights` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and security issues/Bangsamoro peace process` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Peace and security issues/Transitional justice` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Peace and security issues/Community-based peacebuilding` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Violations and protections/Torture` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Violations and protections/Enforced disappearance` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Violations and protections/Extrajudicial killing` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Violations and protections/Human trafficking` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Violations and protections/Discrimination` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Violations and protections/Child abuse` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Violations and protections/Gender-based violence` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D3/Violations and protections/Protection of civilians` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D3/Violations and protections/Access to justice` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
+| `D3/Peace and security issues/Bangsamoro peace process` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 294 (95/100/100) | - |
+| `D3/Peace and security issues/Transitional justice` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Peace and security issues/Community-based peacebuilding` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Violations and protections/Torture` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 293 (94/100/100) | - |
+| `D3/Violations and protections/Enforced disappearance` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 292 (95/100/100) | - |
+| `D3/Violations and protections/Extrajudicial killing` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Violations and protections/Human trafficking` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 292 (95/100/100) | - |
+| `D3/Violations and protections/Discrimination` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Violations and protections/Child abuse` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 291 (96/100/100) | - |
+| `D3/Violations and protections/Gender-based violence` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 292 (95/100/100) | - |
+| `D3/Violations and protections/Protection of civilians` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 293 (94/100/100) | - |
+| `D3/Violations and protections/Access to justice` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 291 (96/100/100) | - |
 
 ### D4 Environmental Management and Protection
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `D4/Environmental fundamentals/Ecosystems` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
-| `D4/Environmental fundamentals/Biodiversity` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
-| `D4/Environmental fundamentals/Natural resources` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 8 (8/8/8) | low variety (8 distinct in 300 draws); difficulty barely changes the questions |
-| `D4/Environmental fundamentals/Renewable and nonrenewable resources` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 16 (16/16/16) | low variety (16 distinct in 300 draws); difficulty barely changes the questions |
-| `D4/Environmental fundamentals/Ecological balance` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Environmental fundamentals/Climate systems` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
+| `D4/Environmental fundamentals/Ecosystems` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
+| `D4/Environmental fundamentals/Biodiversity` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
+| `D4/Environmental fundamentals/Natural resources` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 8 (8/8/8) | low variety (8 distinct in 300 draws); difficulty barely changes the questions |
+| `D4/Environmental fundamentals/Renewable and nonrenewable resources` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 16 (16/16/16) | low variety (16 distinct in 300 draws); difficulty barely changes the questions |
+| `D4/Environmental fundamentals/Ecological balance` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Environmental fundamentals/Climate systems` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
 | `D4/Environmental fundamentals/Environmental sustainability` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Climate change` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
-| `D4/Environmental problems/Global warming` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
-| `D4/Environmental problems/Air pollution` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
-| `D4/Environmental problems/Water pollution` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
-| `D4/Environmental problems/Soil contamination` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
-| `D4/Environmental problems/Deforestation` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 161 (59/62/65) | - |
-| `D4/Environmental problems/Illegal logging` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
+| `D4/Environmental problems/Climate change` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
+| `D4/Environmental problems/Global warming` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
+| `D4/Environmental problems/Air pollution` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Environmental problems/Water pollution` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Environmental problems/Soil contamination` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Environmental problems/Deforestation` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 161 (59/62/65) | - |
+| `D4/Environmental problems/Illegal logging` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
 | `D4/Environmental problems/Habitat destruction` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Loss of biodiversity` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Environmental problems/Ozone layer depletion` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
-| `D4/Environmental problems/Ocean pollution` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
-| `D4/Waste management/Waste segregation` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 71 (38/45/38) | - |
-| `D4/Waste management/Biodegradable waste` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 108 (43/48/47) | - |
-| `D4/Waste management/Non-biodegradable waste` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 106 (43/47/46) | - |
-| `D4/Waste management/Recyclable materials` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 106 (43/47/46) | - |
-| `D4/Waste management/Hazardous waste` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 120 (45/52/49) | - |
-| `D4/Waste management/Composting` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Waste management/Waste reduction` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Waste management/Reuse and recycling` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
-| `D4/Waste management/Proper waste disposal` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 298 (100/100/100) | - |
-| `D4/Philippine environmental laws/RA 9003: Ecological Solid Waste Management Act` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
-| `D4/Philippine environmental laws/RA 8749: Philippine Clean Air Act` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
-| `D4/Philippine environmental laws/RA 9275: Philippine Clean Water Act` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
-| `D4/Philippine environmental laws/RA 6969: Toxic Substances and Hazardous and Nuclear Wastes Control Act` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
-| `D4/Philippine environmental laws/RA 9147: Wildlife Resources Conservation and Protection Act` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
-| `D4/Philippine environmental laws/RA 9729: Climate Change Act` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 160 (62/79/81) | - |
-| `D4/Philippine environmental laws/RA 10121: Philippine Disaster Risk Reduction and Management Act` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
-| `D4/Philippine environmental laws/RA 11038: Expanded National Integrated Protected Areas System Act` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
-| `D4/Protection practices/Sustainable development` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Protection practices/Forest conservation` | generated+curated | `FactGenerator` ×152 | 1/1/1 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Protection practices/Marine conservation` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Protection practices/Watershed protection` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Protection practices/Renewable energy` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 116 (48/40/46) | - |
-| `D4/Protection practices/Energy efficiency` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Protection practices/Water conservation` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Protection practices/Environmental impact assessment` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Environmental problems/Loss of biodiversity` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Environmental problems/Ozone layer depletion` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Environmental problems/Ocean pollution` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Waste management/Waste segregation` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 71 (38/45/38) | - |
+| `D4/Waste management/Biodegradable waste` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 108 (43/48/47) | - |
+| `D4/Waste management/Non-biodegradable waste` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 106 (43/47/46) | - |
+| `D4/Waste management/Recyclable materials` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 106 (43/47/46) | - |
+| `D4/Waste management/Hazardous waste` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 120 (45/52/49) | - |
+| `D4/Waste management/Composting` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Waste management/Waste reduction` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Waste management/Reuse and recycling` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
+| `D4/Waste management/Proper waste disposal` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 298 (100/100/100) | - |
+| `D4/Philippine environmental laws/RA 9003: Ecological Solid Waste Management Act` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
+| `D4/Philippine environmental laws/RA 8749: Philippine Clean Air Act` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
+| `D4/Philippine environmental laws/RA 9275: Philippine Clean Water Act` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
+| `D4/Philippine environmental laws/RA 6969: Toxic Substances and Hazardous and Nuclear Wastes Control Act` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
+| `D4/Philippine environmental laws/RA 9147: Wildlife Resources Conservation and Protection Act` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
+| `D4/Philippine environmental laws/RA 9729: Climate Change Act` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 160 (62/79/81) | - |
+| `D4/Philippine environmental laws/RA 10121: Philippine Disaster Risk Reduction and Management Act` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
+| `D4/Philippine environmental laws/RA 11038: Expanded National Integrated Protected Areas System Act` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
+| `D4/Protection practices/Sustainable development` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Forest conservation` | generated+curated | `FactGenerator` ×201 | 1/1/1 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Marine conservation` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Watershed protection` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Renewable energy` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 116 (48/40/46) | - |
+| `D4/Protection practices/Energy efficiency` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Water conservation` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Environmental impact assessment` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
 | `D4/Protection practices/Community environmental programs` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Disaster risk reduction/Disaster preparedness` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 16 (8/16/16) | low variety (16 distinct in 300 draws) |
-| `D4/Disaster risk reduction/Disaster prevention` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
-| `D4/Disaster risk reduction/Disaster mitigation` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
-| `D4/Disaster risk reduction/Disaster response` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
-| `D4/Disaster risk reduction/Disaster rehabilitation and recovery` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
-| `D4/Disaster risk reduction/Earthquake safety` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
-| `D4/Disaster risk reduction/Flood management` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 40 (19/34/36) | - |
-| `D4/Disaster risk reduction/Typhoon preparedness` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
-| `D4/Disaster risk reduction/Landslide prevention` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
-| `D4/Disaster risk reduction/Early warning systems` | generated+curated | `FactGenerator` ×152 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
+| `D4/Disaster risk reduction/Disaster preparedness` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 16 (8/16/16) | low variety (16 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Disaster prevention` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Disaster mitigation` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Disaster response` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Disaster rehabilitation and recovery` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Earthquake safety` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
+| `D4/Disaster risk reduction/Flood management` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 40 (19/34/36) | - |
+| `D4/Disaster risk reduction/Typhoon preparedness` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
+| `D4/Disaster risk reduction/Landslide prevention` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
+| `D4/Disaster risk reduction/Early warning systems` | generated+curated | `FactGenerator` ×201 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |

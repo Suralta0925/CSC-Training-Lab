@@ -36,3 +36,5 @@ None open. (T1 per-leaf statistics and T2 overlapping leaves are done: see CHANG
 - **A1. Done 2026-12-28**: lesson prerequisites are loaded into `concept_prerequisites` at seed time (D17).
 - **A2. Stable question ids** so edited questions keep their statistics (D16).
 - **A4. Examination chooser, and scoped export** if a second examination is ever activated.
+
+- **T11. General Information practice depth (found 2027-01-02 by `scripts/audit_leaves.py`).** 153 leaves have only 3 stored questions and 110 have none at difficulty 3, almost all in subject D; 26 generated leaves barely change with difficulty and 10 have low variety (8 to 36 distinct questions in 300 draws). Lessons now exist for every leaf, and their examples and exercises carry options and explanations, so they could seed more D questions. Decide with the owner first: the lesson already shows those answers, so they would be memory checks rather than fresh practice.

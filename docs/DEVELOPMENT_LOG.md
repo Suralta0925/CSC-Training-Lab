@@ -48,3 +48,5 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 - Phase 3 (part 3): A2 transition items show the completed sentence. Backend 897 passed. Left: A2 articles, rule name, second example.
 
 - Phase 2 licence check: wrote `docs/ETYMOLOGY-SOURCE.md`. Wiktionary-derived data is CC BY-SA (share-alike, credit needed); wiktextract software is MIT; kaikki data licence not confirmed; Etymonline not usable. Nothing downloaded.
+
+- Phase 5 audit: `scripts/audit_leaves.py` reproduces `docs/LEAF-INVENTORY.md` with no diff (473 leaves, all seeded, no orphan seed questions, file and database counts match). Main gap recorded as TODO T11 (thin D question pools).

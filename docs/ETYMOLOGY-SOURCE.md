@@ -2,6 +2,8 @@
 
 Date: 2027-01-02. Status: proposal, nothing downloaded or bundled yet.
 
+Design and schema: [ETYMOLOGY-DESIGN.md](ETYMOLOGY-DESIGN.md).
+
 ## Need
 Short, offline word-origin notes (root, prefix, suffix, language of origin) for vocabulary questions and lessons. The app has no runtime network calls, so the data must ship with the app or be installed locally by the owner.
 

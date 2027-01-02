@@ -55,7 +55,7 @@ Only `repositories/exam.categories()` and `subjects()` are scoped to the current
 | Catalog | `GET /api/lesson`, `GET /api/lessons/search`, `GET /api/examinations`, `GET /api/subjects`, `/api/progress`, `/api/mistakes`, `/api/error-categories`, `/api/analytics` |
 | Sessions | `POST /api/sessions`, `GET /api/sessions`, `GET /api/sessions/{sid}`, `PUT /api/sessions/{sid}/answers/{pos}`, `PUT /api/sessions/{sid}/answers/{pos}/reflection`, `PUT /api/sessions/{sid}/questions/{pos}/mark`, `POST /api/sessions/{sid}/submit` |
 
-## 4. Database (migrations `0001` to `0004`: `0004_examinations_prerequisites`)
+## 4. Database (migrations `0001` to `0005`: `0005_etymology`)
 
 | Table | Purpose | Notes |
 |---|---|---|
@@ -69,6 +69,8 @@ Only `repositories/exam.categories()` and `subjects()` are scoped to the current
 | `study_progress` | Per leaf: attempts, correct, streak, `mastery_status`, last attempt | `category_id` unique |
 | `question_stats` | Per question memory: attempts, `ever_wrong`, `last_ok`, `streak`, `due_at` (index), `days_json` | Unique per `(category_id, content_hash)`: identical content under two leaves has two rows |
 | `concept_prerequisites` | (concept, prerequisite) pairs between leaves | Empty for CSC; filled by content packs |
+| `etymology_sources` | Where word-origin claims come from: `key` (unique), `kind`, `license`, `attribution_text`, `url` | Content, empty until Phase 3. See [ETYMOLOGY-DESIGN.md](ETYMOLOGY-DESIGN.md) |
+| `etymology_entries` | One origin per word and sense: `lemma_norm` (indexed), `origin_language`, `root_word`, `root_meaning`, `development`, `verification_status` and evidence, `source_id`, `source_ref` | Unique on (`lemma_norm`, `pos`, `sense_key`); CHECK: `verified` needs evidence of a check |
 | `application_settings` | key/value, including `seed_version` (4: examinations and content packs; 3 added `curated_questions_d.json`) | |
 
 Migrations run on every start (`services/migrate.upgrade`), after a backup when a migration is pending. Seeding (`services/seed.ensure_seeded`) is add-only.

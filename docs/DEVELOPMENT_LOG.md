@@ -58,3 +58,5 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 - T11: D1 fact tables (`facts_d1.py`, 6 term pools). Constitution figures (terms, ages, vote thresholds, Article III section numbers) are from my own knowledge of the 1987 text and not yet rechecked against it; please verify before relying on them. Some clues still repeat the answer's own words (for example water conservation), which makes a few questions easy.
 
 - T11: D3 fact tables (`facts_d3.py`, 3 pools). Treaty years and Philippine law numbers are from my own knowledge (the lesson sources were secondary for several) and are not rechecked against the texts. Backend 903 passed.
+
+- Etymology Phase 1 on branch `feat/etymology-phase1`: reveal-gating of `extra` (audit: stimulus keys figs, cols, table, chart stay; steps, corrected, ref are feedback-only; `ref` is a curated citation the UI never shows), migration 0005, models, repository, service, tests. Not merged to main pending owner review.

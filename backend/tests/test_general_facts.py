@@ -95,6 +95,6 @@ def test_wrong_options_are_explained_with_what_they_really_are():
 
 
 def test_fact_tables_cover_most_d4_and_d2_leaves():
-    for prefix, need in (("D4/", 50), ("D2/", 30)):
+    for prefix, need in (("D4/", 50), ("D2/", 30), ("D1/", 50)):
         leaves = {k for k in syllabus_keys() if k.startswith(prefix)}
         assert len(leaves & set(registry.registered())) >= need, prefix

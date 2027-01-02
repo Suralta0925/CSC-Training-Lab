@@ -6,7 +6,7 @@ from collections import defaultdict
 
 import pytest
 from app.generators import general, registry
-from app.generators.general.facts_d4 import CLASS_POOLS, TERM_POOLS
+from app.generators.general.facts import CLASS_POOLS, TERM_POOLS
 from app.services.seed import SEED_DIR
 from app.validators.question import validate
 
@@ -94,6 +94,7 @@ def test_wrong_options_are_explained_with_what_they_really_are():
     assert checked > 500
 
 
-def test_d4_pilot_covers_most_leaves():
-    d4 = {k for k in syllabus_keys() if k.startswith("D4/")}
-    assert len(d4 & set(registry.registered())) >= 50
+def test_fact_tables_cover_most_d4_and_d2_leaves():
+    for prefix, need in (("D4/", 50), ("D2/", 30)):
+        leaves = {k for k in syllabus_keys() if k.startswith(prefix)}
+        assert len(leaves & set(registry.registered())) >= need, prefix

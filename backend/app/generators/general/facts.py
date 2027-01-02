@@ -15,8 +15,11 @@ import random
 from app.generators.base import GenerationError, QuestionDraft
 from app.generators.numerical.helpers import mk
 
-from .facts_d4 import CLASS_POOLS, TERM_POOLS
+from . import facts_d2, facts_d4
 from .model import ClassPool, Item, Row, TermPool
+
+TERM_POOLS = facts_d2.TERM_POOLS + facts_d4.TERM_POOLS
+CLASS_POOLS = facts_d2.CLASS_POOLS + facts_d4.CLASS_POOLS
 
 
 def up(s: str) -> str:

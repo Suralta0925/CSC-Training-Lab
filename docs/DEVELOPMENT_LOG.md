@@ -52,3 +52,5 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 - Phase 5 audit: `scripts/audit_leaves.py` reproduces `docs/LEAF-INVENTORY.md` with no diff (473 leaves, all seeded, no orphan seed questions, file and database counts match). Main gap recorded as TODO T11 (thin D question pools).
 
 - T11 pilot: `generators/general` (FactGenerator; TermPool and ClassPool tables in `facts_d4.py`). 51 of 54 D4 leaves generate 8 to 298 distinct questions each (was 3 stored). Low-variety D4 leaves: Natural resources (8) and Renewable and nonrenewable resources (16); they need more rows. Tests: `test_general_facts.py` (6). Backend 903 passed. `audit_leaves.py` now registers the general generators; inventory regenerated.
+
+- T11: D2 fact tables (`facts_d2.py`, 5 term pools). Backend 903 passed. Dropped one row whose answer overlapped another option ("Within 30 days after assuming office" next to "30 days"). Not covered by facts: the D2 prohibited-financial-transactions leaf and a few others (curated only). Filing deadline date left out on purpose: the SALN deadline in the statute text and in later CSC and Ombudsman rules differ, so it needs checking first.

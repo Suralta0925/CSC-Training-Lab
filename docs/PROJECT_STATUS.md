@@ -35,7 +35,7 @@ All open items in [TODO.md](TODO.md) (T3 D-content, T3b, T4, T5, T8-T10, L1-L4) 
 ## Next exact action
 Done as of 2027-01-02: UX redesign (Phases A to D except the items below), lessons for all 473 leaves, corrected-sentence feedback for A3 and A2 transition items.
 
-Next, in order: Phase 3 rest (rule name, second example, A2 article items), Phase 2 etymology (needs an offline dataset with a licence that allows bundling), Phase 5 integration and validation, Phase 6 backlog (TODO.md, including T8), owner review of lessons and stored questions. Open UX checks: real screen reader, Firefox and Safari, long Filipino text.
+Next, in order: Phase 3 rest (rule name, second example, A2 article items), Phase 2 etymology (source options and licence notes in [ETYMOLOGY-SOURCE.md](ETYMOLOGY-SOURCE.md); waiting for the owner to choose CC BY-SA data or hand-written notes), Phase 5 integration and validation, Phase 6 backlog (TODO.md, including T8), owner review of lessons and stored questions. Open UX checks: real screen reader, Firefox and Safari, long Filipino text.
 
 ## Files created or modified (Phase 1 first slice)
 `backend/app/services/lessons.py`, `backend/app/resources/lessons/b1_percentages.json`, `backend/app/api/routes/catalog.py`, `backend/tests/test_lessons.py`, `frontend/src/components/Lesson.tsx` and `.test.tsx`, `layouts/Shell.tsx`, `pages/subjects/*`, `services/api.ts`, `types/api.ts`, `style.css`.

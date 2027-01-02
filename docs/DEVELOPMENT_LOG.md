@@ -46,3 +46,5 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 - Phase 3 (part 2): `GrammarGenerator` adds the corrected sentence to every A3 item whose right option is a whole sentence. Backend 896 passed. Remaining for Phase 3: A2 articles/transitions, a rule name, a second example.
 
 - Phase 3 (part 3): A2 transition items show the completed sentence. Backend 897 passed. Left: A2 articles, rule name, second example.
+
+- Phase 2 licence check: wrote `docs/ETYMOLOGY-SOURCE.md`. Wiktionary-derived data is CC BY-SA (share-alike, credit needed); wiktextract software is MIT; kaikki data licence not confirmed; Etymonline not usable. Nothing downloaded.

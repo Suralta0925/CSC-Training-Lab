@@ -431,44 +431,44 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `D2/Fundamental duties/Commitment to public interest` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Fundamental duties/Professionalism` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Fundamental duties/Justness and sincerity` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Fundamental duties/Political neutrality` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Fundamental duties/Responsiveness to the public` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D2/Fundamental duties/Nationalism and patriotism` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Fundamental duties/Commitment to democracy` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Fundamental duties/Simple living` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D2/Ethical standards/Honesty` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Ethical standards/Integrity` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Ethical standards/Accountability` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Ethical standards/Fairness` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Ethical standards/Respect for citizens` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Ethical standards/Avoidance of conflicts of interest` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Prohibited acts and transactions/Conflict of financial and material interests` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
+| `D2/Fundamental duties/Commitment to public interest` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 123 (38/66/73) | - |
+| `D2/Fundamental duties/Professionalism` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D2/Fundamental duties/Justness and sincerity` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D2/Fundamental duties/Political neutrality` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D2/Fundamental duties/Responsiveness to the public` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 123 (38/66/73) | - |
+| `D2/Fundamental duties/Nationalism and patriotism` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D2/Fundamental duties/Commitment to democracy` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 67 (32/51/51) | - |
+| `D2/Fundamental duties/Simple living` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 67 (32/51/51) | - |
+| `D2/Ethical standards/Honesty` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Ethical standards/Integrity` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Ethical standards/Accountability` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Ethical standards/Fairness` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Ethical standards/Respect for citizens` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Ethical standards/Avoidance of conflicts of interest` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Prohibited acts and transactions/Conflict of financial and material interests` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
 | `D2/Prohibited acts and transactions/Prohibited financial transactions` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Prohibited acts and transactions/Solicitation or acceptance of gifts` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D2/Prohibited acts and transactions/Misuse of confidential information` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Prohibited acts and transactions/Restrictions on outside employment` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Prohibited acts and transactions/Improper disclosure of information` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
+| `D2/Prohibited acts and transactions/Solicitation or acceptance of gifts` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/Prohibited acts and transactions/Misuse of confidential information` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/Prohibited acts and transactions/Restrictions on outside employment` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 59 (15/39/36) | - |
+| `D2/Prohibited acts and transactions/Improper disclosure of information` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 70 (16/51/52) | - |
 | `D2/SALN/Purpose of SALN` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/SALN/Declaration of assets` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
+| `D2/SALN/Declaration of assets` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 59 (15/39/36) | - |
 | `D2/SALN/Declaration of liabilities` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/SALN/Business interests` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
+| `D2/SALN/Business interests` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 70 (16/51/52) | - |
 | `D2/SALN/Financial connections` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/SALN/Filing requirements and deadlines` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D2/SALN/Public accessibility` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D2/Other provisions/Disclosure of personal interests` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D2/Other provisions/Divestment` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D2/Other provisions/Review and compliance procedures` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Other provisions/Administrative sanctions` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D2/Other provisions/Accountability of public officials` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Related public service concepts/Transparency` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Related public service concepts/Accountability` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Related public service concepts/Anti-corruption` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D2/Related public service concepts/Good governance` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D2/Related public service concepts/Public trust` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
-| `D2/Related public service concepts/Citizen-centered service` | curated | - | 1/1/1 | 0/0/0 | - | only 3 stored questions |
+| `D2/SALN/Filing requirements and deadlines` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/SALN/Public accessibility` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/Other provisions/Disclosure of personal interests` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 70 (16/51/52) | - |
+| `D2/Other provisions/Divestment` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 56 (15/32/33) | - |
+| `D2/Other provisions/Review and compliance procedures` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 103 (18/62/63) | - |
+| `D2/Other provisions/Administrative sanctions` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 103 (18/62/63) | - |
+| `D2/Other provisions/Accountability of public officials` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D2/Related public service concepts/Transparency` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Related public service concepts/Accountability` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D2/Related public service concepts/Anti-corruption` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 127 (51/60/70) | - |
+| `D2/Related public service concepts/Good governance` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 135 (50/63/67) | - |
+| `D2/Related public service concepts/Public trust` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 171 (69/78/83) | - |
+| `D2/Related public service concepts/Citizen-centered service` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 135 (50/63/67) | - |
 
 ### D3 Peace and Human Rights
 
@@ -529,57 +529,57 @@ Variety is the number of distinct questions in the probe; it is a lower bound on
 
 | Leaf key | Source | Implementation | cur | leg | Probe (distinct d1/d2/d3) | Flags |
 |---|---|---|---|---|---|---|
-| `D4/Environmental fundamentals/Ecosystems` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
-| `D4/Environmental fundamentals/Biodiversity` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
-| `D4/Environmental fundamentals/Natural resources` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 8 (8/8/8) | low variety (8 distinct in 300 draws); difficulty barely changes the questions |
-| `D4/Environmental fundamentals/Renewable and nonrenewable resources` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 16 (16/16/16) | low variety (16 distinct in 300 draws); difficulty barely changes the questions |
-| `D4/Environmental fundamentals/Ecological balance` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Environmental fundamentals/Climate systems` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
+| `D4/Environmental fundamentals/Ecosystems` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
+| `D4/Environmental fundamentals/Biodiversity` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
+| `D4/Environmental fundamentals/Natural resources` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 8 (8/8/8) | low variety (8 distinct in 300 draws); difficulty barely changes the questions |
+| `D4/Environmental fundamentals/Renewable and nonrenewable resources` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 16 (16/16/16) | low variety (16 distinct in 300 draws); difficulty barely changes the questions |
+| `D4/Environmental fundamentals/Ecological balance` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Environmental fundamentals/Climate systems` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 298 (100/100/100) | - |
 | `D4/Environmental fundamentals/Environmental sustainability` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Climate change` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
-| `D4/Environmental problems/Global warming` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
-| `D4/Environmental problems/Air pollution` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
-| `D4/Environmental problems/Water pollution` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
-| `D4/Environmental problems/Soil contamination` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
-| `D4/Environmental problems/Deforestation` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 161 (59/62/65) | - |
-| `D4/Environmental problems/Illegal logging` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
+| `D4/Environmental problems/Climate change` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
+| `D4/Environmental problems/Global warming` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
+| `D4/Environmental problems/Air pollution` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Environmental problems/Water pollution` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Environmental problems/Soil contamination` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Environmental problems/Deforestation` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 161 (59/62/65) | - |
+| `D4/Environmental problems/Illegal logging` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
 | `D4/Environmental problems/Habitat destruction` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Environmental problems/Loss of biodiversity` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Environmental problems/Ozone layer depletion` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
-| `D4/Environmental problems/Ocean pollution` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
-| `D4/Waste management/Waste segregation` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 71 (38/45/38) | - |
-| `D4/Waste management/Biodegradable waste` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 108 (43/48/47) | - |
-| `D4/Waste management/Non-biodegradable waste` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 106 (43/47/46) | - |
-| `D4/Waste management/Recyclable materials` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 106 (43/47/46) | - |
-| `D4/Waste management/Hazardous waste` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 120 (45/52/49) | - |
-| `D4/Waste management/Composting` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Waste management/Waste reduction` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Waste management/Reuse and recycling` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
-| `D4/Waste management/Proper waste disposal` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 298 (100/100/100) | - |
-| `D4/Philippine environmental laws/RA 9003: Ecological Solid Waste Management Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
-| `D4/Philippine environmental laws/RA 8749: Philippine Clean Air Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
-| `D4/Philippine environmental laws/RA 9275: Philippine Clean Water Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
-| `D4/Philippine environmental laws/RA 6969: Toxic Substances and Hazardous and Nuclear Wastes Control Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
-| `D4/Philippine environmental laws/RA 9147: Wildlife Resources Conservation and Protection Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
-| `D4/Philippine environmental laws/RA 9729: Climate Change Act` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 160 (62/79/81) | - |
-| `D4/Philippine environmental laws/RA 10121: Philippine Disaster Risk Reduction and Management Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
-| `D4/Philippine environmental laws/RA 11038: Expanded National Integrated Protected Areas System Act` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
-| `D4/Protection practices/Sustainable development` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Protection practices/Forest conservation` | generated+curated | `FactGenerator` ×51 | 1/1/1 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Protection practices/Marine conservation` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Protection practices/Watershed protection` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Protection practices/Renewable energy` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 116 (48/40/46) | - |
-| `D4/Protection practices/Energy efficiency` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Protection practices/Water conservation` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
-| `D4/Protection practices/Environmental impact assessment` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Environmental problems/Loss of biodiversity` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Environmental problems/Ozone layer depletion` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Environmental problems/Ocean pollution` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 20 (10/19/20) | low variety (20 distinct in 300 draws) |
+| `D4/Waste management/Waste segregation` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 71 (38/45/38) | - |
+| `D4/Waste management/Biodegradable waste` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 108 (43/48/47) | - |
+| `D4/Waste management/Non-biodegradable waste` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 106 (43/47/46) | - |
+| `D4/Waste management/Recyclable materials` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 106 (43/47/46) | - |
+| `D4/Waste management/Hazardous waste` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 120 (45/52/49) | - |
+| `D4/Waste management/Composting` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Waste management/Waste reduction` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Waste management/Reuse and recycling` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 297 (100/100/100) | - |
+| `D4/Waste management/Proper waste disposal` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 298 (100/100/100) | - |
+| `D4/Philippine environmental laws/RA 9003: Ecological Solid Waste Management Act` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
+| `D4/Philippine environmental laws/RA 8749: Philippine Clean Air Act` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
+| `D4/Philippine environmental laws/RA 9275: Philippine Clean Water Act` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
+| `D4/Philippine environmental laws/RA 6969: Toxic Substances and Hazardous and Nuclear Wastes Control Act` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
+| `D4/Philippine environmental laws/RA 9147: Wildlife Resources Conservation and Protection Act` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 118 (52/69/73) | - |
+| `D4/Philippine environmental laws/RA 9729: Climate Change Act` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 160 (62/79/81) | - |
+| `D4/Philippine environmental laws/RA 10121: Philippine Disaster Risk Reduction and Management Act` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
+| `D4/Philippine environmental laws/RA 11038: Expanded National Integrated Protected Areas System Act` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 160 (62/79/81) | - |
+| `D4/Protection practices/Sustainable development` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Forest conservation` | generated+curated | `FactGenerator` ×85 | 1/1/1 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Marine conservation` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Watershed protection` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Renewable energy` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 116 (48/40/46) | - |
+| `D4/Protection practices/Energy efficiency` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Water conservation` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
+| `D4/Protection practices/Environmental impact assessment` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 296 (100/99/100) | - |
 | `D4/Protection practices/Community environmental programs` | curated | - | 1/2/0 | 0/0/0 | - | only 3 stored questions; no stored question at difficulty [3] |
-| `D4/Disaster risk reduction/Disaster preparedness` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 16 (8/16/16) | low variety (16 distinct in 300 draws) |
-| `D4/Disaster risk reduction/Disaster prevention` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
-| `D4/Disaster risk reduction/Disaster mitigation` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
-| `D4/Disaster risk reduction/Disaster response` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
-| `D4/Disaster risk reduction/Disaster rehabilitation and recovery` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
-| `D4/Disaster risk reduction/Earthquake safety` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
-| `D4/Disaster risk reduction/Flood management` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 40 (19/34/36) | - |
-| `D4/Disaster risk reduction/Typhoon preparedness` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
-| `D4/Disaster risk reduction/Landslide prevention` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
-| `D4/Disaster risk reduction/Early warning systems` | generated+curated | `FactGenerator` ×51 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
+| `D4/Disaster risk reduction/Disaster preparedness` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 16 (8/16/16) | low variety (16 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Disaster prevention` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Disaster mitigation` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Disaster response` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Disaster rehabilitation and recovery` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 11 (4/11/11) | low variety (11 distinct in 300 draws) |
+| `D4/Disaster risk reduction/Earthquake safety` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
+| `D4/Disaster risk reduction/Flood management` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 40 (19/34/36) | - |
+| `D4/Disaster risk reduction/Typhoon preparedness` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
+| `D4/Disaster risk reduction/Landslide prevention` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |
+| `D4/Disaster risk reduction/Early warning systems` | generated+curated | `FactGenerator` ×85 | 1/2/0 | 0/0/0 | 83 (36/54/58) | - |

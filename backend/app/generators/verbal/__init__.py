@@ -1,3 +1,5 @@
+import re
+
 from app.generators import registry
 from app.generators.numerical.helpers import FAMILIES, FamilyGenerator
 from app.services import wordnet_status
@@ -14,6 +16,10 @@ class GrammarGenerator(FamilyGenerator):
         wants = leaf_key.startswith("A3/") and "corrected" not in q.extra
         if wants and q.stem.startswith(SENTENCE_STEMS) and "WRONG" not in q.stem:
             q.extra["corrected"] = q.options[q.answer]
+        if leaf_key == "A2/Transitional words" and "corrected" not in q.extra:
+            m = re.search(r"“(.*___.*)”", q.stem)
+            if m:
+                q.extra["corrected"] = m.group(1).replace("___", q.options[q.answer])
         return q
 
 

@@ -44,3 +44,5 @@ Concise, chronological. Earlier history: [CHANGELOG.md](CHANGELOG.md).
 - Phase 3 (part): corrected-sentence line in A2/A3 feedback (`extra.corrected`, excluded from `content_hash` via `FEEDBACK_ONLY`). Tests: backend 895 passed, frontend 94 passed. Remaining for Phase 3: the same line for the other A2/A3 builders, a rule name, and a second example.
 
 - Phase 3 (part 2): `GrammarGenerator` adds the corrected sentence to every A3 item whose right option is a whole sentence. Backend 896 passed. Remaining for Phase 3: A2 articles/transitions, a rule name, a second example.
+
+- Phase 3 (part 3): A2 transition items show the completed sentence. Backend 897 passed. Left: A2 articles, rule name, second example.

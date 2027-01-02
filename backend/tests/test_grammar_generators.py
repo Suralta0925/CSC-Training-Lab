@@ -439,7 +439,7 @@ def test_a2_and_a3_feedback_carries_the_corrected_sentence_without_changing_iden
         with_it += 1
         corrected = q.extra["corrected"]
         assert corrected and "___" not in corrected
-        assert (ok(q) in corrected) if q.stem.startswith("Choose the word") else (corrected == ok(q))
+        assert (ok(q) in corrected) if q.stem.startswith("Choose the") else (corrected == ok(q))
         plain = q.content_hash()
         del q.extra["corrected"]
         assert q.content_hash() == plain
@@ -458,3 +458,10 @@ def test_a3_sentence_items_show_the_correct_sentence_except_the_wrong_article_it
                 break
             assert q.extra["corrected"] in q.options[q.answer] or q.options[q.answer] in q.extra["corrected"]
     assert missing == ["A3/Incorrect article usage"]
+
+
+def test_transition_items_show_the_completed_sentence():
+    for seed in range(8):
+        q = gen("A2/Transitional words", 1 + seed % 3, seed)
+        assert "___" not in q.extra["corrected"]
+        assert ok(q) in q.extra["corrected"]
